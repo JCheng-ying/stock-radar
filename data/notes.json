@@ -343,6 +343,11 @@
   ],
   "TSLA": [
    {
+    "date": "2026-11-29",
+    "text": "产业面 / 基本面偏正：据 DCD 转述社交媒体，SpaceX 在 Starbase 数据中心地块已装超过 2.5 亿美元 Megapack（金额未确认），AI 数据中心表后供电正在拉动储能需求。",
+    "url": "https://www.datacenterdynamics.com/en/news/spacex-installs-250m-worth-of-tesla-megapack-batteries-at-starbase-data-center-site-in-texas-report/"
+   },
+   {
     "date": "2026-11-23",
     "text": "预期面：据 FT，特斯拉与 SpaceX 已指定五名独立董事（特斯拉 3 名、SpaceX 2 名）牵头合并谈判，尚无拟议条款；彭博此前称最快 12 月宣布、也可能拖到 2027 年，若宣布需股东特别会议表决。",
     "url": "https://www.devdiscourse.com/article/international/4011155-spacex-and-tesla-entrusts-five-directors-for-merger-talks-ft-reports"
@@ -361,11 +366,6 @@
     "date": "2026-11-16",
     "text": "产业面偏正（未查证）：据 Electrek 标题，确认在柏林工厂投资 30 亿欧元建 Cybercab 产线、年产能最高 100 万辆；其他来源暂未见同等数字。",
     "url": "https://electrek.co/2026/11/16/tesla-cybercab-giga-berlin-3-billion-1-million/"
-   },
-   {
-    "date": "2026-11-16",
-    "text": "情绪面 / 监管面偏负：据 Electrek 标题，一起 Autopilot/FSD 状态下 74 英里时速的起火事故致 3 人死亡（细节未查证）；同日 CNBC 标题称预测市场给与 SpaceX 2027 年 4 月前合并的概率超 60%，预期面偏正。",
-    "url": ""
    }
   ],
   "MSFT": [
@@ -1421,6 +1421,10 @@
   ],
   "aerospace": [
    {
+    "date": "2026-11-29",
+    "text": "太空国防支出是太空经济里最确定的付款方：据 Novaspace 新闻稿，2025 年全球政府太空国防与安全投入约 718 亿美元，约 336 亿美元以合同流向产业界（未经独立验证）。"
+   },
+   {
     "date": "2026-11-25",
     "text": "政策面：参议院 FY27 国防拨款法案限制两个卫星项目的 1 亿美元以上独家合同（SatNews），彭博标题称针对 SpaceX；法案未通过，竞标格局小幅变化。"
    },
@@ -1436,10 +1440,6 @@
    {
     "date": "2026-11-18",
     "text": "太空军 NSSL Lane 2 最高 9.85 亿美元合同修改授予 SpaceX、ULA、Blue Origin，Rocket Lab 未入选；太空股普遍回落（RKLB −3.6%、ASTS −7.6%、LUNR −8.4%）。"
-   },
-   {
-    "date": "2026-11-15",
-    "text": "Vulcan 11-15 复飞失败、40 颗亚马逊 Leo 卫星损失（SpaceNews），ULA 再度停飞；与 11-14 Starship 上面级首次塔架回收对照，西方重型运力进一步向 SpaceX 集中（判断）。"
    }
   ],
   "autonomous": [
@@ -1467,6 +1467,45 @@
  },
  "margin_debt": null,
  "daily": [
+  {
+   "date": "2026-11-29",
+   "market": "（周末 / 早间增量，周日休市；完整研判下一个交易日 14:20 发布）【05:40 更新，含 Summizer 新增的 10 篇】周末新增的都是产业面的小读数，没有财报、指引或管理层变动，五个面的整体结论不变：资金面仍是“钱贵”，情绪面仍是极端恐惧（读数沿用 11-28 快照），AI 二浪信号仍为“尚未启动”。产业面有两条偏正的线：一是 AI 数据中心“表后供电”带动储能，据 DCD 转述社交媒体说法，SpaceX 在 Starbase 数据中心地块已装超过 2.5 亿美元的 Tesla Megapack（金额未获确认）；二是太空国防支出，据 Novaspace 付费报告的新闻稿，2025 年全球政府太空国防与安全投入约 718 亿美元，其中约 336 亿美元以合同流向产业界（数据未经独立验证）。下周关注 Salesforce 财报，MarketWatch 把它看作软件股应对 AI 冲击的一次检验。",
+   "sectors": {
+    "ai": "【05:40】产业面：据 DCD，SpaceX 计划在 Brownsville 附近投资超过 240 亿美元建表后供电的数据中心并配天然气电厂，Starbase 地块已装 Megapack（2.5 亿美元金额来自社交媒体，未确认），储能正在成为 AI 数据中心供电的核心部件。llama.cpp 发布 1.0，本地推理软件层趋于成熟，对端侧 AI 偏正，对算力链需求判断没有影响。",
+    "quantum": "【05:40】产业面偏正但偏远期：英格兰银行金融政策委员会把后量子密码迁移列为“当务之急”，要求系统重要性机构走在 NCSC 时间表（2028 年底前定计划、2035 年底前全部迁移）前面；以太坊核心开发者计划改用哈希签名。说明后量子安全进入监管和工程排期，但不是量子计算机商业化的直接收入。SAP 与 planqc 的演示实际在模拟器上完成，真机测试要到 2027 年。",
+    "robotics": "无重要新信息",
+    "aerospace": "【05:40】产业面偏正：据 Novaspace 新闻稿，2025 年全球政府太空国防与安全投入约 718 亿美元，美中俄日法合计约占 90%，约 336 亿美元以合同流向产业界，最大采购领域是安全卫星通信、反太空和 ISR（数据未经独立验证）。另据 NASASpaceflight，Stoke Space 的 Nova 一级已进驻 SLC-14，首飞目标 2027 年初，可复用中型火箭的竞争者在增加。",
+    "autonomous": "无重要新信息"
+   },
+   "watch": [
+    {
+     "t": "TSLA",
+     "why": "现价 380.14，处于 2027 前瞻区间 111.09 / 311.16 / 772.08 的中值~上沿之间；据 DCD 转述社交媒体，SpaceX Starbase 数据中心地块已装超过 2.5 亿美元 Megapack（未确认），储能业务受 AI 表后供电带动，叠加特斯拉 / SpaceX 合并谈判，预期面偏正。"
+    }
+   ],
+   "sources": [
+    [
+     "SpaceX installs $250m worth of Tesla Megapack batteries at Starbase data center site (DCD)",
+     "https://www.datacenterdynamics.com/en/news/spacex-installs-250m-worth-of-tesla-megapack-batteries-at-starbase-data-center-site-in-texas-report/"
+    ],
+    [
+     "Governments Invest $71.8B in Space Defense (SpaceNews)",
+     "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/"
+    ],
+    [
+     "Bank of England Urges Firms to Move Faster on Quantum Security (The Quantum Insider)",
+     "https://thequantuminsider.com/2026/11/27/bank-of-england-urges-firms-to-move-faster-on-quantum-security/"
+    ],
+    [
+     "Ethereum Plans Shift to Hash-Based Signatures (The Quantum Insider)",
+     "https://thequantuminsider.com/2026/11/27/ethereum-shift-hash-based-signatures-post-quantum-security/"
+    ],
+    [
+     "Stoke Space's Nova Pathfinder booster arrives at SLC-14 (NASASpaceflight)",
+     "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/"
+    ]
+   ]
+  },
   {
    "date": "2026-11-28",
    "market": "（周末增量，周六休市；完整研判下一个交易日 14:20 发布）五个面里只有政策 / 合规面和浪位有新读数，整体结论不变。浪位：本站 AI 板块二浪信号在 11-28 02:27 由“财报已改善，价格未反映”回落到“尚未启动”，EBITDA 利润率一项不再满足，只剩收入增速和 RPO 两项，说明基本面确认的力度比两天前弱。资金面仍是“钱贵”（10 年期美债 4.85%，一年上行 81bp），情绪面仍是极端恐惧（CNN 恐贪 25，VIX 26.8、期限结构倒挂）。据 Seeking Alpha 标题，纳指感恩节当周上涨约 7%，主要靠黄仁勋复任带动（细节未查证），价格先修复了治理面，但资金面和情绪面读数还没有跟着转向。合规面仍偏负：据 Bloomberg / Tom's Hardware 标题，被禁售的 Blackwell 整机出现在中国一处与 Alice Huang 相关、涉及 1,400 万美元贷款的数据中心；另据 Seeking Alpha 标题，英伟达正在准备国会听证（两条细节都未查证）。这和东南亚暂停发运、“过半算力租给非中国客户”的要求是同一条线：管制只会从渠道这一侧继续收紧。据 Bloomberg 标题，特朗普称 SEC 将要求使用“Super Intelligence”这个说法；白宫 9 月的行政令已经要求联邦机构改用这一术语，SEC 这一步是否落地还没查证，对基本面没有影响。",
@@ -3577,128 +3616,9 @@
      "https://www.thestar.com.my/tech/tech-news/2026/11/16/trump-administration-to-name-nvidia-other-ai-firms-as-us-039national-champions039-wsj-reports"
     ]
    ]
-  },
-  {
-   "date": "2026-11-14",
-   "market": "【14:30 完整研判，周六休市，行情截至 11-13；含 12:27 之后 Summizer 新增的 1 篇】资金面 21 分（钱贵 / 紧缩）不变：10 年期美债 5.15%、一年上行 109bp，美元指数 103.4，高收益债相对长债近 3 个月 −0.6%；情绪热度 51（中性），CNN 恐贪 39（一周前 24），VIX 19.3，三倍杠杆 ETF 成交占比仍在近一年 93% 分位。浪位：量子一浪和机器人一浪都在“尚未启动”与“财报已改善，价格未反映”之间来回切换（毛利率改善占比贴近 55% 阈值，属边界摆动，不是基本面变化）；AI 二浪、航空航天二浪仍为“启动初期”。周末的主线仍是英伟达治理：据 TechCrunch，要求恢复黄仁勋职务的请愿书签名超过 11.5 万（网站自述含约 6 千名现任员工，马斯克公开署名，未经核实），加上 CNBC 报道的两家大投资者致信董事会，CEO 更替“不是定局”，但 FBI / 出口管制调查未结，治理不确定性大概率拖到财报之后；产业面的好消息来自航天：Starship 第 15 次试飞的上面级 Ship 42 在轨约 22.5 小时后被发射塔“筷子”接住，是上面级首次塔架回收（CNBC、Teslarati），但助推器没有回收、据报道在溅落前爆炸（更正 11-13 记录里的“可控溅落”）。结论：需求侧没有转弱，压力集中在资金面偏紧和英伟达治理 / 监管；下周三个验证点：11-16 小鹏、百度财报，11-17 英伟达财报，11-18 Anthropic IPO 定价（区间 70~78 美元、最多融资约 644 亿美元，据 CNBC）——后者是 AI 资产一级到二级市场定价的直接测试。\n【今日早间增量摘要】06:27 AirTrunk 印度 1.8GW MoU；07:28~08:28 据 Tom's Hardware，研究人员指称中国模型用 Blackwell 训练、财政部长质疑英伟达是否明知向空壳公司出货（均未查证）；09:28 韩国重申 26 万颗 GPU 供应、新加坡点名美方在 Supermicro 相关信息上配合有限；10:28 两家大投资者要求董事会考虑黄仁勋回归；12:27 AT&T 日处理约 450 亿 AI token（公司自述）。\n【16:27 更新，含 Summizer 新增的 1 篇】据 TechCrunch 评论文章，英伟达任职四年的首席安全官 David Reber 今年 8 月以健康原因离职、由 Saša Zdjelar 接任；文章称没有公开信息把这次人事变动与 Megaspeed 事件联系起来，主要是追问安全与法务体系的知情情况。没有新的硬事实，只是让“治理 / 内控”这条线多了一个董事会调查需要回答的问题；预期面的治理风险溢价方向不变，整体结论不变。百度 11-16 财报前瞻（Seeking Alpha）已在观察名单内，无新增。",
-   "sectors": {
-    "ai": "预期面 / 治理：黄仁勋回归请愿（TechCrunch，签名数据为网站自述）和投资者来信让继任路径重新打开，但调查未结束前董事会让其回归的可能性低（判断），英伟达风险溢价可能拖得更久；新云依赖英伟达信用背书的融资谈判继续受影响，资金面对新云偏负。资金面 / 产业面：Anthropic 定于 11-18 定价、11-19 上市（CNBC：区间 70~78 美元，825 百万股，最多约 644 亿美元；估值口径从约 9,000 亿到 1.4 万亿美元不等，来源分歧）；台积电董事会批准对 Anthropic、OpenAI 各最多 5 亿美元投资（Focus Taiwan，只是上限）。若定价顺利，等于给模型层的资本开支续上融资渠道，对算力链偏正；若破发或下调，将强化“AI 交易拥挤”的担忧。早间增量：AirTrunk 印度 1.8GW MoU、AT&T 企业推理用量（产业面小幅偏正）；出口管制执法向“公司责任”和服务器整机层延伸（监管面偏负）。\n【16:27】TechCrunch 追问英伟达安全团队在黄仁勋 / Megaspeed 事件中的角色（CSO 8 月已换人，未见关联证据）；属治理风险溢价的延续，算力需求面无变化。",
-    "quantum": "无重要新信息；一浪信号在“尚未启动”与“财报已改善，价格未反映”之间来回切换，属于毛利率改善占比贴近阈值的边界摆动。",
-    "robotics": "无重要新信息；一浪信号同样在两个状态之间来回切换（周五夜间先切到“尚未启动”又切回），原因同量子，不代表基本面变化。",
-    "aerospace": "产业面向上：Starship Ship 42 在轨约 22.5 小时后被塔架接住，上面级首次回收成功（CNBC、Teslarati），是“完全可复用”最难的一半；助推器未回收、据报道溅落前爆炸，说明双回收仍未打通。对 SPCX 的发射成本曲线和星链 V3 部署节奏是正面验证，对 Rocket Lab 等竞争者意味着重型运力的成本差可能继续拉大（判断）。",
-    "autonomous": "无重要新信息；下周两场中国自动驾驶相关财报：小鹏 11-16 盘前（三季度交付 118,390 辆创纪录、10 月首次过 5 万辆，市场关注车辆毛利率，CnEVPost），小马智行 11-18（据财报预览）。"
-   },
-   "watch": [
-    {
-     "t": "NVDA",
-     "why": "现价 162.85（周五 −2.0%，本周 −12.8%），位于 2027 前瞻区间 111.84 / 199.45 / 306.67 的下沿到中值之间；周末黄仁勋回归请愿 + 投资者来信让继任问题悬而未决，11-17 财报看数据中心收入、毛利率和对客户融资担保的口径。 另据 TechCrunch，CSO 已于 8 月更替（健康原因），董事会调查是否涉及安全 / 法务知情情况待看。"
-    },
-    {
-     "t": "SPCX",
-     "why": "Starship 上面级首次被塔架接住（在轨约 22.5 小时），助推器未回收；现价 139.11，位于 2027 前瞻区间 9.96 / 160.22 / 685.20 的下沿~中值，但分析师分歧极大，中值参考意义有限。"
-    },
-    {
-     "t": "TSM",
-     "why": "董事会批准对 Anthropic（按 IPO 价认购普通股）、OpenAI（优先股）各最多 5 亿美元投资，并批准约 409 亿美元资本拨款；现价 398.73，位于 2027 前瞻区间 335.95 / 488.34 / 702.30 的下沿~中值。"
-    },
-    {
-     "t": "XPEV",
-     "why": "11-16 盘前发三季报：交付 118,390 辆创纪录、10 月 50,237 辆；此前三季度收入指引 217~234 亿元低于当时市场预期，焦点在车辆毛利率（二季度 12.1%）；现价 9.37，位于 2027 前瞻区间 7.39 / 11.20 / 15.95 的下沿~中值。"
-    },
-    {
-     "t": "BIDU",
-     "why": "日历显示 11-16 发三季报（公司官方日期未查到）；二季度收入 −4%、在线营销 −19%，AI 云基础设施 +50%、GPU 云 +283%，资本开支 113.9 亿元。现价 78.14，位于 2027 前瞻区间 47.23 / 95.70 / 180.00 的下沿~中值。"
-    },
-    {
-     "t": "PONY",
-     "why": "据财报预览 11-18 发三季报；二季度末车队 1,975 辆，年底目标 3,000 辆，看第七代车型单车经济性和现金消耗；现价 4.46，位于 2027 前瞻区间 3.81 / 4.89 / 6.39 的下沿~中值。"
-    },
-    {
-     "t": "VUZI",
-     "why": "三季度收入约 71.4 万美元（−38%，远低于约 130 万美元预期），毛亏损扩大，季末现金 920 万美元；股价财报后连跌，11-13 单日 −26.6%、收于 1.35，一周 −28.9%。公司在从自有品牌眼镜转向 OEM / 数据中心光连接，现金跑道是核心约束。"
-    },
-    {
-     "t": "SMCI",
-     "why": "新加坡调查 Megaspeed 时称美方在 Supermicro 相关信息上配合有限（未见对公司指控）；英伟达治理与出口管制执法收紧对整机层是持续的监管面风险。现价 26.87，位于 2027 前瞻区间 22.00 / 30.91 / 43.61 的下沿~中值。"
-    }
-   ],
-   "sources": [
-    [
-     "CNBC：SpaceX 首次塔架回收 Starship 上面级",
-     "https://www.cnbc.com/2026/11/14/spacex-plans-to-try-first-ever-catch-of-starship-rocket-from-orbit.html"
-    ],
-    [
-     "Teslarati：SpaceX catches Starship from orbit",
-     "https://www.teslarati.com/spacex-catches-starship-first/"
-    ],
-    [
-     "TechCrunch（经 Summizer）：马斯克等签署请愿要求恢复黄仁勋职务",
-     "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/"
-    ],
-    [
-     "CNBC：投资者要求英伟达董事会考虑黄仁勋回归",
-     "https://www.cnbc.com/2026/11/14/nvidia-investors-jensen-huang-return-board-letter.html"
-    ],
-    [
-     "TechCrunch：亚洲各国政府对黄仁勋离职的反应",
-     "https://techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit/"
-    ],
-    [
-     "CNBC：Anthropic IPO 定价区间 70~78 美元",
-     "https://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html"
-    ],
-    [
-     "The Next Web：Anthropic IPO 条款",
-     "https://thenextweb.com/news/anthropic-ipo-terms-1-4-trillion-valuation"
-    ],
-    [
-     "Focus Taiwan：台积电董事会批准投资与资本拨款",
-     "https://focustaiwan.tw/business/202611110009"
-    ],
-    [
-     "StockTitan：Vuzix 三季报",
-     "https://www.stocktitan.net/news/VUZI/vuzix-reports-third-quarter-2026-1ee49uowygo3.html"
-    ],
-    [
-     "CnEVPost：小鹏 11-16 发三季报",
-     "https://cnevpost.com/2026/11/02/xpeng-q3-2026-results-nov-16/"
-    ],
-    [
-     "Panabee：小马智行三季报预览",
-     "https://www.panabee.com/news/pony-ai-earnings-q3-2026"
-    ],
-    [
-     "The Next Web：百度二季报",
-     "https://thenextweb.com/news/baidu-q2-2026-earnings-revenue-fifth-drop-ai-cloud"
-    ],
-    [
-     "DCD：AirTrunk 印度 1.8GW MoU",
-     "https://www.datacenterdynamics.com/en/news/airtrunk-signs-mou-for-1-8gw-of-data-center-capacity-in-andhra-pradesh-india/"
-    ],
-    [
-     "Tom's Hardware：财政部长质疑英伟达",
-     "https://www.tomshardware.com/tech-industry/artificial-intelligence/u-s-treasury-secretary-questions-whether-nvidia-knowingly-sold-ai-gpus-to-shell-companies-says-company-itself-is-responsible-i-think-it-is-important-that-anyone-at-the-company-there-be-held-accountable-for-that"
-    ],
-    [
-     "Researchers allege DeepSeek, Kimi, and other Chinese AI models were trained using banned Nvidia Blackwell GPUs (Tom's Hardware)",
-     "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-allege-deepseek-kimi-and-other-chinese-ai-models-were-trained-on-export-controlled-nvidia-blackwell-chips-statistical-analysis-on-model-weights-reveals-high-correlation-to-nvidia-hardware"
-    ],
-    [
-     "TechCrunch：AI graveyard",
-     "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
-    ],
-    [
-     "SiliconANGLE：AT&T uses agentic AI to reinvent business processes",
-     "https://siliconangle.com/2026/11/14/att-uses-agentic-ai-to-reinvent-business-processes-from-the-ground-up/"
-    ],
-    [
-     "TechCrunch: Where was Nvidia’s security team?",
-     "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team/"
-    ]
-   ]
   }
  ],
- "updated": "2026-11-28T22:32",
+ "updated": "2026-11-29T05:40",
  "trend": {
   "NVDA": {
    "date": "2026-11-25",
