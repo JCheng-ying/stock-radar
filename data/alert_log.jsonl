@@ -1525,3 +1525,17 @@
 {"ts": "2026-11-26T02:42:42+00:00", "title": "📝 今日研判 2026-11-25", "body": "资金面主导：10 月 PCE 3.8%、核心 3.3% 超预期，12 月加息定价九成以上，叠加新 20% 关税；资金面 22（钱贵）。情绪面极端恐惧（VIX 约 28、98% 分位，恐贪 15），纳指早盘大跌后收窄，标普 −0.25%。浪位不变，基本面与价格背离扩大。NVDA 被 S&P 列入负面观察（治理面偏负），存储与服务器链财报后重新定价（SNDK、MU、NTNX、AMBA），理想汽车毛利修复 +10.5%。 关注：NVDA, SNDK, MU, NTNX, AMBA, LI, ORCL, CRWV", "priority": "normal", "sent": true}
 {"ts": "2026-11-26T04:06:31+00:00", "title": "🔴 TRV 进入「回调风险」", "body": "The Travelers Companies, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 62；处于52周区间的 98% 位置；偏离200日线 +20%", "priority": "normal", "sent": true}
 {"ts": "2026-11-26T15:43:13+00:00", "title": "📝 研判更新 07:42", "body": "据报 NVDA 暂停向马来西亚、新加坡、泰国、印尼发运服务器（商务部许可规则落地），政策面偏负；广达向 Bloom 采购 3.67 亿美元微电网。涉及：NVDA BE", "priority": "normal", "sent": true}
+{"ts": "2026-11-26T23:34:54+00:00", "title": "🌊 AI 二浪：财报已改善，价格未反映", "body": "此前：尚未启动。已满足：收入增速、EBITDA 利润率（经营效率）、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-11-28T10:27:03+00:00", "title": "🟢 HXL 进入「关注买点」", "body": "Hexcel Corporation：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：观察）\nRSI 36；处于52周区间的 8% 位置；偏离200日线 -17%", "priority": "high", "sent": true}
+{"ts": "2026-11-28T10:27:03+00:00", "title": "🟢 PH 进入「关注买点」", "body": "Parker-Hannifin Corporation：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：观察）\nRSI 44；处于52周区间的 31% 位置；偏离200日线 -5%", "priority": "high", "sent": true}
+{"ts": "2026-11-28T10:27:03+00:00", "title": "🟢 SMCI 进入「关注买点」", "body": "Super Micro Computer, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：观察）\nRSI 37；处于52周区间的 9% 位置；偏离200日线 -28%", "priority": "high", "sent": true}
+{"ts": "2026-11-28T10:27:04+00:00", "title": "🌊 AI 二浪：尚未启动", "body": "此前：财报已改善，价格未反映。已满足：收入增速、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-11-28T10:27:04+00:00", "title": "📅 CRDO 3 天后发财报", "body": "Credo Technology Group Holding  2026-12-01，一致预期 EPS 1.28。当前信号：关注买点，情绪热度 10。", "priority": "normal", "sent": true}
+{"ts": "2026-11-28T10:27:04+00:00", "title": "📅 CRNC 3 天后发财报", "body": "Cerence Inc. 2026-12-01，一致预期 EPS 0.22。当前信号：关注买点，情绪热度 9。", "priority": "normal", "sent": true}
+{"ts": "2026-11-28T10:42:07+00:00", "title": "📅 GTLB 3 天后发财报", "body": "GitLab Inc. 2026-12-01，一致预期 EPS 0.20。当前信号：中性，情绪热度 58。", "priority": "normal", "sent": false}
+{"ts": "2026-11-28T10:42:08+00:00", "title": "📅 MDB 3 天后发财报", "body": "MongoDB, Inc. 2026-12-01，一致预期 EPS 1.61。当前信号：关注买点，情绪热度 38。", "priority": "normal", "sent": true}
+{"ts": "2026-11-28T10:42:08+00:00", "title": "📅 MRVL 3 天后发财报", "body": "Marvell Technology, Inc. 2026-12-01，一致预期 EPS 1.10。当前信号：关注买点，情绪热度 16。", "priority": "normal", "sent": true}
+{"ts": "2026-11-28T10:42:08+00:00", "title": "📅 NIO 3 天后发财报", "body": "NIO Inc. 2026-12-01，一致预期 EPS -0.03。当前信号：关注买点，情绪热度 7。", "priority": "normal", "sent": true}
+{"ts": "2026-11-28T10:42:09+00:00", "title": "📅 NNE 2 天后发财报", "body": "Nano Nuclear Energy Inc. 2026-11-30，一致预期 EPS -0.26。当前信号：观察，情绪热度 1。", "priority": "normal", "sent": true}
+{"ts": "2026-11-28T10:42:10+00:00", "title": "📅 NTAP 3 天后发财报", "body": "NetApp, Inc. 2026-12-01，一致预期 EPS 2.61。当前信号：趋势中，情绪热度 42。", "priority": "normal", "sent": true}
+{"ts": "2026-11-28T10:42:10+00:00", "title": "还有 3 条更新", "body": "📅 OKTA 3 天后发财报\n📅 RBRK 2 天后发财报\n📅 SIDU 2 天后发财报", "priority": "low", "sent": true}
