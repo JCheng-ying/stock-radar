@@ -2,6 +2,11 @@
  "companies": {
   "NVDA": [
    {
+    "date": "2026-11-30",
+    "text": "政策面偏负加码：据 Bloomberg 标题，美国政府在黄仁勋国会作证前放风更严格的芯片出口管制（细节未查证），延续 11 月中旬商务部数据中心出口新规的方向；需求侧仍无新负面数据。",
+    "url": "https://news.google.com/search?q=US%20Floats%20Tighter%20Chip%20Curbs%20Ahead%20of%20Testimony%20From%20Nvidia%E2%80%99s%20Huang"
+   },
+   {
     "date": "2026-11-29",
     "text": "合规面偏负延续：Bloomberg 把 Alice Huang 关联公司与中国境内的 GB200 / GB300 机柜联系起来，国会听证据报道在 12 月初（日期未确认）；需求侧没有新的负面数据。",
     "url": "https://inc.com/melissa-angell/jensen-huang-testify-congress-nvidia-probe-china/91435429"
@@ -20,11 +25,6 @@
     "date": "2026-11-26",
     "text": "预期面偏负：据 CNBC 标题与 FT / DCD，公司口头要求云客户在新合同中把过半算力租给非中国客户（来源对门槛是 50% 还是 51% 说法不一）；东南亚暂停发运的出处为 FT，Dell / Supermicro 已通知客户。管制从“卖给谁”延伸到“租给谁”，海外新云需求的确定性下降。",
     "url": "https://www.datacenterdynamics.com/en/news/nvidia-tells-data-center-partners-to-cut-china-exposure-limits-rtx-chip-sales-to-mainland"
-   },
-   {
-    "date": "2026-11-26",
-    "text": "政策面偏负：据 DCD / Seeking Alpha 标题，公司暂停向马来西亚、新加坡、泰国、印尼发运服务器（商务部转运风险许可规则落地，细节未查证），东南亚收入确认可能后移；治理面：特朗普称特赦黄仁勋“始终是选项”、众议院听证在即（Tom's Hardware 标题）。",
-    "url": "https://www.datacenterdynamics.com/en/news/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-in-wake-of-new-dept-of-commerce-export-rule-report/"
    }
   ],
   "ANET": [
@@ -143,6 +143,11 @@
   ],
   "AMZN": [
    {
+    "date": "2026-11-30",
+    "text": "产业面延续向上：据 Seeking Alpha 标题，亚马逊拟以自研 AI 芯片业务对标英伟达（细节未查证），与 11-23 收购 Decart、对外出售 Trainium 的线索一致。",
+    "url": "https://seekingalpha.com/"
+   },
+   {
     "date": "2026-11-23",
     "text": "产业面向上：75 亿美元收购 Decart 优化栈技术与团队获确认（TechCrunch 援引 Bloomberg），并准备对外出售 Trainium，直接降低客户从 CUDA 迁移的成本。",
     "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/"
@@ -161,11 +166,6 @@
     "date": "2026-11-19",
     "text": "预期面向上：ANT 首日开盘 111.50 美元（+34%，估值约 2 万亿美元），亚马逊所持 Anthropic 股权按市价再重估。",
     "url": "https://siliconangle.com/2026/11/18/after-anthropic-prices-ipo-higher-than-expected-shares-shoot-up-34-trading-debut/"
-   },
-   {
-    "date": "2026-11-18",
-    "text": "预期面向上：Anthropic 以 83 美元定价、高于 70~78 区间，市场重估亚马逊持股价值，股价 +3.8%。",
-    "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html"
    }
   ],
   "WULF": [
@@ -1505,6 +1505,41 @@
  },
  "margin_debt": null,
  "daily": [
+  {
+   "date": "2026-11-30",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【00:46 更新】政策面（属资金面与预期面的外部约束）继续偏负：据 Bloomberg 标题，美国政府在黄仁勋国会作证前放风更严格的芯片出口管制（细节未查证）；此前商务部已于 11 月中旬对向军售禁运国家企业提供“大量算力”的数据中心收紧出口（Fortune），这次是同一方向的加码而非新方向。另据 Seeking Alpha 标题，亚马逊拟以自研 AI 芯片业务正面对标英伟达，与 11-23 已记录的 Trainium 对外出售一致，属于延续。宏观上，CNBC 标题称日本央行提示 2027 年核心通胀月度读数可能超过 3%、加息预期上升，若日元利差收窄会给全球长端利率再添压力，资金面“钱贵”的判断不变。整体结论不变：基本面与需求侧没有新的负面数据，逆风仍集中在合规 / 政策，等今天开盘与 12-01 MRVL、CRDO 财报。",
+   "sectors": {
+    "ai": "【00:46】据 Bloomberg 标题，美国在黄仁勋作证前酝酿更严格的芯片管制（细节未查证），AI 一浪龙头的政策折价可能延续；亚马逊自研芯片对外销售（Seeking Alpha 标题）延续 11-23 的 Trainium 线索，长期看是算力供应多元化、对 NVDA 定价权的边际压力。",
+    "quantum": "无重要新信息",
+    "robotics": "无重要新信息",
+    "aerospace": "无重要新信息",
+    "autonomous": "无重要新信息"
+   },
+   "watch": [
+    {
+     "t": "NVDA",
+     "why": "据 Bloomberg 标题，美国在作证前放风更严芯片管制（细节未查证）；现价 150.49，2027 前瞻区间 102/184/271（下沿/中值/上沿）。看听证日期与新规文本。"
+    }
+   ],
+   "sources": [
+    [
+     "Bloomberg（标题）：US Floats Tighter Chip Curbs Ahead of Testimony From Nvidia’s Huang",
+     "https://news.google.com/search?q=US%20Floats%20Tighter%20Chip%20Curbs%20Ahead%20of%20Testimony%20From%20Nvidia%E2%80%99s%20Huang"
+    ],
+    [
+     "Fortune：商务部新规收紧对新加坡 / 马来西亚数据中心出口",
+     "https://fortune.com/2026/11/16/new-commerce-rule-nvidia-chip-singapore-malaysia-china/"
+    ],
+    [
+     "Seeking Alpha（标题）：Amazon said to target Nvidia with new AI chip business",
+     "https://seekingalpha.com/"
+    ],
+    [
+     "CNBC（标题）：Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+     "https://www.cnbc.com/"
+    ]
+   ]
+  },
   {
    "date": "2026-11-29",
    "market": "（周日休市；行情已更新到 11-27 周五半日交易收盘，含今天 Summizer 新增的 14 篇：早间 10 篇、下午 4 篇）资金面没有转向：10 年期美债 4.94%，一年上行 93bp（11-28 研判时为 4.85%），美元指数 104.2，资金面得分 20，仍是“钱贵”。情绪面从极端恐惧稍有回暖：VIX 从 26.8 降到 23.8，期限结构从倒挂回到持平（VIX ÷ 3 个月 VIX = 1.0），CNN 恐贪 25（一周前 19），本站情绪热度 35，属于“偏悲观”；站上 200 日线的公司只有 31%。周五半日交易里小盘 AI 硬件、光通信、量子、太空股普遍上涨 6%~14%（COHR +14%、AAOI +10%、CRDO +8%、MRVL +7%、RGTI +9%），但按快照近一周 SMH −1.7%、QQQ +0.9%、IGV +1.5%，近一月 SMH −22%，所以这是低位反弹，还不是趋势反转。浪位：AI 一浪读数为“财报已改善，价格未反映”，二浪“尚未启动”；量子二浪、航天一二浪为“财报已改善，价格未反映”；自动驾驶三浪都“尚未启动”。整体结论：基本面和预期面没有变坏，价格因为资金面紧还没有跟上；下周要看的是 MRVL / CRDO（12-01）和 CRM / SNOW（12-02）财报能不能确认需求。宏观博主（美投，2026-10-17）认为市场怕的不是通胀本身而是被迫激进加息，“2~3 次温和加息已定价”；与本站资金面读数一致的是长端利率仍在上行（一年 +93bp），不一致在于本站显示 3 个月美债一年只上行 42bp，资金面压力主要来自长端而不是政策利率。",
@@ -3607,133 +3642,14 @@
      "https://siliconangle.com/2026/11/16/noeri-raises-110m-to-help-companies-build-living-ai-systems-that-self-improve-over-time/"
     ]
    ]
-  },
-  {
-   "date": "2026-11-15",
-   "market": "【14:30 完整研判，周日休市，行情截至 11-13；整合今日 06:28~13:28 增量，含 Summizer 新增的 2 篇】资金面 21 分（钱贵 / 紧缩）不变：10 年期美债 5.15%、一年上行 109bp，3 个月美债 4.12%，美元指数 103.4，高收益债相对长债近 3 个月 −0.6%，资金仍在避险。情绪热度 51（中性）：CNN 恐贪 39（一周前 24、一月前 46），VIX 19.3（期限结构 0.94，未倒挂），三倍杠杆 ETF 成交占比仍在近一年 93% 分位——指数层面情绪不极端，但杠杆资金偏激进，遇到利空时放大波动的风险仍在。浪位与昨天相同：AI 一浪、量子二浪、机器人一浪、航空航天一浪、自动驾驶一浪为“财报已改善，价格未反映”，AI 二浪、航空航天二浪为“启动初期”。周末新增的硬事实有两件：①财长贝森特 11-15 在福克斯新闻上呼吁英伟达“大幅改组”、由外部人出任 CEO，并质疑公司是否靠可疑销售拉高营收（CNBC；黄仁勋 11-12 辞职，CFO Colette Kress 暂代 CEO），同时又有黄仁勋与盟友讨论回归、同意国会闭门问询但未定日期的标题（FT / Bloomberg 标题，未查证）——继任路径出现“外部 CEO vs 回归”两种方向，治理风险溢价加重，但没有涉及需求数字；②ULA Vulcan 11-15 复飞约 10 分钟后出现异常、发射失败，40 颗亚马逊 Leo 卫星损失（SpaceNews），西方非 SpaceX 运力更紧。另有 DRAM 价格操纵集体诉讼撤诉动议被驳回（Tom's Hardware 标题，细节未查证），给存储涨价周期加一层监管折价。结论：需求侧仍未见转弱，压力集中在资金面偏紧和英伟达治理 / 政策；本周验证点依次为 11-16 小鹏、百度、Powell，11-17 英伟达，11-18 Palo Alto、K&S、小马智行、Anthropic 定价，11-19 阿里、Intuit。\n【今日增量记录】06:28 董事售股与 Megaspeed 内部调查标题；07:28 DRAM 诉讼撤诉动议被驳回；09:28 贝森特呼吁外部 CEO；12:28 黄仁勋同意国会闭门问询、FT 称其讨论回归；13:28 Vulcan 失败、Skydio F10 无人机（Summizer）。\n【16:28 更新，含 Summizer 新增的 1 篇】量子计算二浪（B 端应用：IBM、IONQ、RGTI、QUBT、ARQQ、LAES 等 10 家）信号从“财报已改善，价格未反映”回落为“尚未启动”：周末基本面数据刷新后，毛利率改善的公司占比降到 33%（阈值 55%），只剩收入增速（中位数 +182%）和 RPO（4 家披露，同比中位数 +44%）两项满足；价格面不变（篮子近 3 个月 −37%，仅 10% 站上 50 日线）。这是基本面信号的边际转弱而非新闻事件，量子一浪仍为“财报已改善，价格未反映”；另据 TechCrunch，印度初创 Bharat Semi 获 2400 万美元种子轮做集成 AI 的可编程图像传感器（未上市、尚无收入、量产目标 2027 年），属边缘 AI 下沉到传感器的产业面信号，影响有限。整体结论不变。\n【18:28 更新，含 Summizer 新增的 1 篇】量子计算二浪信号在 18:15 刷新后又回到“财报已改善，价格未反映”（16:28 刚回落为“尚未启动”）：这次满足项变为收入增速、EBITDA 利润率（经营效率）和 RPO 三项，毛利率仍未满足——说明二浪的基本面面正处在阈值边缘来回切换，应视为“基本面面持平、边际不稳”而非趋势转向；价格面仍弱。英伟达方面，Bloomberg / CNBC 晚间标题延续“科技界呼吁黄仁勋回归、回归报道或带来反弹”的叙事（标题，未查证正文），与 12:28 已记录的 FT 报道属同一事件的发酵，预期面 / 治理仍待 11-17 财报和后续董事会表态验证。Apple 联合 OpenEvidence 推出健康 AI 研究 App（TechCrunch），属应用层产业面信号，对算力需求增量可忽略。整体结论不变。\n【21:28 更新】据 WSJ（Reuters 转述，称未能独立核实），特朗普政府计划在一周内把英伟达、亚马逊、微软、OpenAI、Anthropic 等二十多家 AI 公司列为“国家冠军”，目的是帮助它们拓展海外、与中国对手竞争；名单、实施方式和具体优惠尚未公开（个别媒体称含出口许可加速，未查证）。这是英伟达预期面 / 政策面的偏正向信号，与上午贝森特主张外部 CEO 形成对冲：政府在治理上施压、在产业上扶持，说明压力集中在管理层而非业务本身（判断）。资金面、情绪面不变，整体结论不变，11-17 财报仍是首要验证点。",
-   "sectors": {
-    "ai": "预期面 / 治理向下：贝森特公开主张英伟达外部 CEO 并质疑新加坡营收与可疑销售（CNBC），把治理问题推到政策层面；黄仁勋回归与外部 CEO 两种方向并存，11-17 财报和之后的国会问询是验证点。需求面无新数字。存储：DRAM 价格操纵集体诉讼进入取证（标题未查证），属预期面的监管折价，不改 HBM / DRAM 需求。资金面：Anthropic 11-18 定价是 AI 资产一级到二级定价的直接测试（Barron's / Nikkei 等周末前瞻）。\n【16:28】Bharat Semi（印度，未上市）获 2400 万美元种子轮，做把图像传感、ISP 和 AI 推理合一的可编程传感器，宣称已获 General Atomics 设计导入、2027 年量产（公司自述，未验证）——边缘 AI 继续下沉，短期不影响上市公司。\n【18:28】Apple 与 OpenEvidence 推出健康 AI 研究 App（目标招募 20 万人、为期 12 个月以上，回答以 NEJM / JAMA / Nature 等临床文献为依据，可接入 HealthKit 数据，推理在第三方云端完成；TechCrunch）——应用层信号，受益在“可追溯内容 + 设备数据”一层，对 GPU 需求几乎无增量。英伟达“黄仁勋回归”叙事继续发酵（Bloomberg / CNBC 标题，未查证），属已记录事件的延续。\n【21:28】据 WSJ（Reuters 转述，未独立核实），政府将把英伟达、亚马逊、微软、OpenAI、Anthropic 等 25 家以上 AI 公司列为“国家冠军”，支持海外拓展；具体优惠未公开。产业面 / 政策偏正向，若含出口许可便利将直接利好 AI 一浪算力出海（未查证）；对 11-18 Anthropic 定价也是加分叙事。",
-    "quantum": "无重要新信息\n【16:28】二浪信号回落为“尚未启动”：毛利率改善占比降到 33%（原为满足项），只剩收入增速和 RPO 满足，基本面面边际转弱；一浪不变。\n【18:28】二浪信号重新回到“财报已改善，价格未反映”（满足：收入增速、EBITDA 利润率、RPO），与 16:28 的回落相互抵消，基本面面在阈值边缘反复，按持平看待；一浪不变。",
-    "robotics": "无重要新信息；Summizer 一篇 Skydio F10 固定翼无人机 + 机库机械臂回收（IEEE Spectrum），属“机库 + 自主调度”系统化趋势的小样本，Skydio 未上市。",
-    "aerospace": "产业面分化：Starship 上面级首次塔架回收（11-14）抬高 SpaceX 的成本优势，Vulcan 11-15 失败（SpaceNews）让 ULA 再度停飞、亚马逊 Leo 部署再延后，西方重型运力进一步向 SpaceX 集中（判断）。据 Startup Fortune 标题，Rocket Lab 完成第 100 次 Electron 发射（细节未查证）。",
-    "autonomous": "无重要新信息；11-16 小鹏、11-18 小马智行财报是本周验证点。"
-   },
-   "watch": [
-    {
-     "t": "NVDA",
-     "why": "11-17 财报（一致预期 EPS 2.47 美元、营收约 1088 亿美元）；财长贝森特 11-15 公开主张外部 CEO 并质疑可疑销售（CNBC），继任路径分化。现价 162.85 美元，一个月 −25%，处于 2027 前瞻区间 111.8~199.5~306.7 的下沿~中值之间、距中值约 +22%。 21:28：据 WSJ 将被列为 AI“国家冠军”（细节未公开），政策面对冲治理压力。"
-    },
-    {
-     "t": "MU",
-     "why": "DRAM 价格操纵集体诉讼撤诉动议被驳回、进入取证（Tom's Hardware 标题，未查证）；现价 778.31 美元，处于 2027 前瞻区间 554.0~809.8~1280.6 的下沿~中值之间、距中值约 +4%。"
-    },
-    {
-     "t": "AMZN",
-     "why": "Vulcan 失败损失 40 颗 Leo 卫星（SpaceNews），星座部署再延后；对整体利润影响有限。现价 266.66 美元，处于 2027 前瞻区间 138.4~218.3~358.3 的中值~上沿之间，已高于中值约 22%。"
-    },
-    {
-     "t": "XPEV",
-     "why": "11-16 盘前财报，三季度交付 118,390 辆创纪录，看车辆毛利率；现价 9.37 美元，处于 2027 前瞻区间 7.39~11.2~15.95 的下沿~中值之间。"
-    },
-    {
-     "t": "BIDU",
-     "why": "11-16 财报，一致预期 EPS 6.16 美元；现价 78.14 美元，处于 2027 前瞻区间 47.2~95.7~180.0 的下沿~中值之间，距中值约 +22%。"
-    },
-    {
-     "t": "POWL",
-     "why": "11-16 财报（FY2026 四季度），三季度曾拿下史上最大 4 亿美元以上数据中心订单；现价 142.72 美元，一个月 −16%，处于 2027 前瞻区间 117.9~174.8~244.5 的下沿~中值之间，信号为「关注买点」。"
-    },
-    {
-     "t": "PANW",
-     "why": "11-18 财报；现价 322.24 美元，低于 2027 前瞻区间下沿 382.6（中值 513.8），是关注清单里少数处于“低于下沿”的公司，看平台化转换与 CyberArk 整合。"
-    },
-    {
-     "t": "KLIC",
-     "why": "11-18 财报（FY 四季度指引收入 3.55~3.95 亿美元，据 MarketBeat）；现价 69.07 美元、一个月 −17%，处于 2027 前瞻区间 51.6~84.6~125.7 的下沿~中值之间，信号「关注买点」。"
-    },
-    {
-     "t": "BABA",
-     "why": "11-19 财报，Jefferies 预计云与算力业务增速超 50%（SCMP）；现价 94.38 美元，一个月 −15%，处于 2027 前瞻区间 57.6~115.6~196.1 的下沿~中值之间。"
-    }
-   ],
-   "sources": [
-    [
-     "CNBC：Bessent calls for ‘dramatic shakeup’ at Nvidia, urges outside CEO",
-     "https://www.cnbc.com/2026/11/15/bessent-nvidia-ceo-lutnick-megaspeed.html"
-    ],
-    [
-     "SpaceNews：Vulcan launch of Amazon Leo satellites fails",
-     "https://spacenews.com/vulcan-launch-of-amazon-leo-satellites-fails/"
-    ],
-    [
-     "Tom's Hardware：Judge denies motion to dismiss DRAM price-fixing lawsuit",
-     "https://www.tomshardware.com/tech-industry/big-tech/judge-denies-motion-to-dismiss-dram-price-fixing-lawsuit-against-micron-samsung-and-sk-hynix-says-chipmakers-acted-like-hawks-flying-in-formation-finds-evidence-of-dram-collusion-plausible-after-500-percent-price-surge"
-    ],
-    [
-     "SCMP：Alibaba’s AI cloud revenue set to surge over 50%",
-     "https://www.scmp.com/tech/big-tech/article/3370209/alibabas-ai-cloud-revenue-set-surge-over-50-investment-blitz-pays-analysts"
-    ],
-    [
-     "Powell Industries FY2026 三季度 8-K",
-     "https://www.sec.gov/Archives/edgar/data/0000080420/000008042026000103/ex991-powlq3xfy2026earning.htm"
-    ],
-    [
-     "MarketBeat：Kulicke and Soffa Q4 2026 guidance",
-     "https://www.marketbeat.com/instant-alerts/kulicke-and-soffa-industries-nasdaqklic-releases-q4-2026-earnings-guidance-2026-08-05/"
-    ],
-    [
-     "Tom's Hardware：Nvidia board director cashed out $1 billion in stock before Jensen Huang scandal",
-     "https://www.tomshardware.com/tech-industry/nvidia-board-director-cashed-out-usd1-billion-in-stock-before-jensen-huang-scandal-mark-stevens-sold-4-2-million-shares-without-a-trading-plan"
-    ],
-    [
-     "CNBC：Megaspeed says Alice Huang left in 2025, launches internal probe",
-     "https://www.cnbc.com/2026/11/15/megaspeed-alice-huang-probe-nvidia-scandal.html"
-    ],
-    [
-     "DCD：Airsys invests in digital boiler startup ThermAI",
-     "https://www.datacenterdynamics.com/en/news/airsys-invests-in-digital-boiler-startup-thermai/"
-    ],
-    [
-     "MLex：Samsung, SK Hynix, Micron move to dismiss US DRAM price-fixing claims",
-     "https://www.mlex.com/mlex/antitrust/articles/2521308"
-    ],
-    [
-     "Axios：国会要求黄仁勋就涉嫌间谍关联出席闭门简报",
-     "https://axios.com/2026/11/05/jensen-huang-nvidia-congress-china"
-    ],
-    [
-     "Axios：卢特尼克曾收到关于黄仁勋关系的机密备忘录",
-     "https://axios.com/2026/11/10/lutnick-nvidia-jensen-huang-china-memo"
-    ],
-    [
-     "Spaceflight Now: ULA delays to Sunday Vulcan launch of 40 Leo satellites",
-     "https://spaceflightnow.com/2026/11/13/ulas-vulcan-rocket-plans-return-to-flight-with-launch-of-40-leo-satellites-for-amazon/"
-    ],
-    [
-     "IEEE Spectrum: Why Skydio Built a Lopsided Drone",
-     "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone"
-    ],
-    [
-     "Indian chip startup Bharat Semi lands $24M seed round as it eyes global AI sensor market",
-     "https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/"
-    ],
-    [
-     "Apple launches new app to study how people use AI for health (TechCrunch)",
-     "https://techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health/"
-    ],
-    [
-     "Reuters / The Star：政府拟将英伟达等列为 AI 国家冠军（WSJ 报道）",
-     "https://www.thestar.com.my/tech/tech-news/2026/11/16/trump-administration-to-name-nvidia-other-ai-firms-as-us-039national-champions039-wsj-reports"
-    ]
-   ]
   }
  ],
- "updated": "2026-11-29T21:51",
+ "updated": "2026-11-30T00:50",
  "trend": {
   "NVDA": {
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "dir": "分化",
-   "text": "顺风是需求：三季度收入 1,158 亿美元（+103%）、数据中心 1,076 亿美元（+110%），四季度指引 1,300 亿美元 ±3% 且不含中国，Vera Rubin 据 Benzinga 需求强劲，云厂商与新云的资本开支仍在扩张。逆风集中在治理与政策：黄仁勋离任后继任未定（本人表示愿回任，董事长已在电话会上明确不让其复任），SEC 据 WSJ 就披露展开民事调查，Megaspeed 刑事调查、远程算力出口管制和东南亚渠道许可证让“卖给谁”的确定性下降；员工公开警告人才流失（判断：继任拖得越久，产品节奏和客户关系的风险越大）。 11-18：财报后两日回吐至 150.96；10-Q 未与财报同日提交，UBS 称与是否就黄仁勋相关调查新增风险因素有关，目标价 240→220、仍维持买入——分析师眼中的基本面与价格之间的差距，主要是“未披露风险”的折价（判断）。 11-21：11-20 单日 −14% 收 125.53、连跌 7 周（CNBC），已回到 2027 前瞻区间下沿与中值之间；Bloomberg 标题称加州调查涵盖潜在刑事违法（正文未查证），合规面风险从“披露 / 民事”向“刑事”扩展的可能性是新增逆风；贝森特称出口政策不变、Kress 确认不再向中国卖 H200。需求侧没有新的负面数据。 11-22：贝森特称 10 天期限内仍未收到对华出口合规答复，追问谁负责合规、知情到哪一层；董事长 Harvey Jones 表态不聘回黄仁勋——联邦层面的合规压力与加州调查同向，治理无落点的时间在拉长（判断：这是情绪与估值折价的主因，需求侧仍无负面数据）。 晚间：特朗普再次公开呼吁聘回黄仁勋，据 CNBC 董事会未考虑；CNBC 标题称 Megaspeed 案出现新涉案人物（细节未查证）。 11-23：董事会一致投票复任黄仁勋（CEO/总裁/董事，立即生效），Kress 回任 CFO，据报美方认定无国家安全风险；盘前约 +28%~31%——此前估值折价的主因（CEO 悬空、人才流失）解除，治理面转正；合规面调查仍未落地（判断：剩余折价将主要取决于 SEC / 加州 / Megaspeed 的结论）。 11-23：董事会复任黄仁勋，治理面主要逆风解除，股价 +31.5%；同日 Megaspeed 据报将被列入实体清单（来源对是否已正式列入有分歧），合规面在“人放行、渠道收紧”，海外渠道的确定性反而下降（判断）。 11-25：S&P 将 AA 评级列入负面观察（治理评估正面→中性，90 天内可能降至 AA-），理由是复任未回答董事会监督问题；WaPo 称五角大楼曾讨论以《国防生产法》施压复任（五角大楼否认）——复任带来的治理面转正被部分抵消，治理折价从“人”转向“董事会独立性”（判断）。 11-29：渠道合规线延伸到美国本土——C4ADS 应 CBS 调查称 preferred partner RiCloud AI 为深圳公司子公司，Bloomberg 把 Alice Huang 关联公司与园区内的 H200 服务器、GB200 / GB300 机柜联系起来（被用作贷款抵押）。据多方报道，国会听证日期在 12 月初（参议院银行委员会提出 12-03），日期未经一手来源确认。",
+   "text": "顺风是需求：三季度收入 1,158 亿美元（+103%）、数据中心 1,076 亿美元（+110%），四季度指引 1,300 亿美元 ±3% 且不含中国，Vera Rubin 据 Benzinga 需求强劲，云厂商与新云的资本开支仍在扩张。逆风集中在治理与政策：黄仁勋离任后继任未定（本人表示愿回任，董事长已在电话会上明确不让其复任），SEC 据 WSJ 就披露展开民事调查，Megaspeed 刑事调查、远程算力出口管制和东南亚渠道许可证让“卖给谁”的确定性下降；员工公开警告人才流失（判断：继任拖得越久，产品节奏和客户关系的风险越大）。 11-18：财报后两日回吐至 150.96；10-Q 未与财报同日提交，UBS 称与是否就黄仁勋相关调查新增风险因素有关，目标价 240→220、仍维持买入——分析师眼中的基本面与价格之间的差距，主要是“未披露风险”的折价（判断）。 11-21：11-20 单日 −14% 收 125.53、连跌 7 周（CNBC），已回到 2027 前瞻区间下沿与中值之间；Bloomberg 标题称加州调查涵盖潜在刑事违法（正文未查证），合规面风险从“披露 / 民事”向“刑事”扩展的可能性是新增逆风；贝森特称出口政策不变、Kress 确认不再向中国卖 H200。需求侧没有新的负面数据。 11-22：贝森特称 10 天期限内仍未收到对华出口合规答复，追问谁负责合规、知情到哪一层；董事长 Harvey Jones 表态不聘回黄仁勋——联邦层面的合规压力与加州调查同向，治理无落点的时间在拉长（判断：这是情绪与估值折价的主因，需求侧仍无负面数据）。 晚间：特朗普再次公开呼吁聘回黄仁勋，据 CNBC 董事会未考虑；CNBC 标题称 Megaspeed 案出现新涉案人物（细节未查证）。 11-23：董事会一致投票复任黄仁勋（CEO/总裁/董事，立即生效），Kress 回任 CFO，据报美方认定无国家安全风险；盘前约 +28%~31%——此前估值折价的主因（CEO 悬空、人才流失）解除，治理面转正；合规面调查仍未落地（判断：剩余折价将主要取决于 SEC / 加州 / Megaspeed 的结论）。 11-23：董事会复任黄仁勋，治理面主要逆风解除，股价 +31.5%；同日 Megaspeed 据报将被列入实体清单（来源对是否已正式列入有分歧），合规面在“人放行、渠道收紧”，海外渠道的确定性反而下降（判断）。 11-25：S&P 将 AA 评级列入负面观察（治理评估正面→中性，90 天内可能降至 AA-），理由是复任未回答董事会监督问题；WaPo 称五角大楼曾讨论以《国防生产法》施压复任（五角大楼否认）——复任带来的治理面转正被部分抵消，治理折价从“人”转向“董事会独立性”（判断）。 11-29：渠道合规线延伸到美国本土——C4ADS 应 CBS 调查称 preferred partner RiCloud AI 为深圳公司子公司，Bloomberg 把 Alice Huang 关联公司与园区内的 H200 服务器、GB200 / GB300 机柜联系起来（被用作贷款抵押）。据多方报道，国会听证日期在 12 月初（参议院银行委员会提出 12-03），日期未经一手来源确认。 11-30：据 Bloomberg 标题，美方在作证前放风更严芯片管制（细节未查证），合规 / 政策逆风方向不变。",
    "miss": "前瞻区间假设毛利率 70% 以上、份额大体不变、管理层稳定；没有反映继任期的人才与客户关系风险、SEC 调查若涉及收入地区口径（新加坡曾占季度收入约 22%，口径已改为客户总部）带来的重述 / 信任折价、出口管制“管使用者”对东南亚新云需求的影响，以及收紧客户担保后新云下单能力下降（判断）。",
    "watch": "次日股价能否修复六连周跌；电话会 / 10-Q 中地区口径与担保余额；SEC 调查是否被公司确认及范围；国会作证与 11-18 闭门简报；CEO 搜寻结果；四季度毛利率（memory 成本压力）。 对华 H200 退出与远程算力新规的实际收入影响（Jefferies 440 亿~620 亿美元 vs 公司“无影响”）；新云 320 亿美元承诺的兑现条件。 10-Q 何时提交、法律诉讼与风险因素章节是否新增 SEC / 司法部调查、渠道与客户集中度表述。 加州调查是否正式立案及是否涉刑事；海外数据中心征税细则（东南亚渠道）；下周能否止跌结束连跌。 英伟达何时、以何种形式回复财政部；CEO 正式人选。 复任后：10-Q 风险因素表述、对财政部的合规答复、董事长职位口径（AP 称兼任董事长，其他报道称 Jones 留任）、盘前涨幅能否守住。 S&P 90 天观察期结论；董事会是否调整治理结构 / 独立董事安排。 穆迪（维持 Aa1/稳定）与 S&P（负面观察）的评级分歧如何收敛。",
    "src": [
