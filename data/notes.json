@@ -2,6 +2,11 @@
  "companies": {
   "NVDA": [
    {
+    "date": "2026-11-29",
+    "text": "合规面偏负延续：C4ADS 应 CBS 调查称英伟达美国 preferred partner RiCloud AI 为深圳公司子公司，另有经销商与走私案关联；渠道可追溯性问题从海外延伸到美国本土。",
+    "url": "https://siliconangle.com/2026/11/26/report-sheds-light-on-china-ties-of-some-us-based-nvidia-partners/"
+   },
+   {
     "date": "2026-11-28",
     "text": "合规面偏负：据 Bloomberg / Tom's Hardware 标题，被禁售的 Blackwell 整机出现在中国一处与 Alice Huang 相关的数据中心，公司正在准备国会听证（细节未查证），渠道管制继续收紧的概率上升；AI 二浪信号回落到“尚未启动”。",
     "url": "https://www.tomshardware.com/"
@@ -20,11 +25,6 @@
     "date": "2026-11-25",
     "text": "治理面分歧：据 Seeking Alpha 标题，穆迪在复任后维持 Aa1/稳定展望（11-18 已从正面降为稳定），与 S&P 负面观察判断不一，治理面偏负略缓；Burry 据报平掉纳指看跌期权、转为净多（细节未查证），情绪面空方叙事松动。",
     "url": "https://investinglive.com/stocks/moody-s-cuts-nvidia-outlook-to-stable-saying-huang-s-exit-clouds-strategy-and-policy/"
-   },
-   {
-    "date": "2026-11-25",
-    "text": "治理面偏负加深：S&P 把 AA 评级列入负面观察、管理与治理评估下调为中性，90 天内可能降一级；问题从“CEO 去留”转向“董事会独立性”。产业面与基本面不变。",
-    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-s-shares-drop-credit-rating-on-watch-two-days-after-huang-s-return"
    }
   ],
   "ANET": [
@@ -344,6 +344,11 @@
   "TSLA": [
    {
     "date": "2026-11-29",
+    "text": "预期面大幅变化：WSJ 报道特斯拉与 SpaceX 接近全股票合并（合计约 3.4 万亿美元，未宣布），据报道顾问认为特斯拉股东会要求约 20% 以上溢价，需过半数流通股批准；估值锚从汽车 EPS 转向合并后的 AI / 太空平台。",
+    "url": "https://www.tipranks.com/news/spacex-and-tesla-tsla-near-year-end-merger-deal-what-it-means-for-shareholders"
+   },
+   {
+    "date": "2026-11-29",
     "text": "产业面 / 基本面偏正：据 DCD 转述社交媒体，SpaceX 在 Starbase 数据中心地块已装超过 2.5 亿美元 Megapack（金额未确认），AI 数据中心表后供电正在拉动储能需求。",
     "url": "https://www.datacenterdynamics.com/en/news/spacex-installs-250m-worth-of-tesla-megapack-batteries-at-starbase-data-center-site-in-texas-report/"
    },
@@ -361,11 +366,6 @@
     "date": "2026-11-16",
     "text": "产业面：Robotaxi 已于 11-02 扩展到沃斯堡（143 平方英里、无安全员，第七个付费城市），柏林 Cybercab 产线据 Electrek 为 30 亿欧元（未独立查证）；监管面有致命事故报道（细节未查证），方向分化。",
     "url": "https://teslanorth.com/2026/11/01/tesla-robotaxi-fort-worth-launch/"
-   },
-   {
-    "date": "2026-11-16",
-    "text": "产业面偏正（未查证）：据 Electrek 标题，确认在柏林工厂投资 30 亿欧元建 Cybercab 产线、年产能最高 100 万辆；其他来源暂未见同等数字。",
-    "url": "https://electrek.co/2026/11/16/tesla-cybercab-giga-berlin-3-billion-1-million/"
    }
   ],
   "MSFT": [
@@ -1444,6 +1444,10 @@
   ],
   "autonomous": [
    {
+    "date": "2026-11-29",
+    "text": "预期面：WSJ 报道特斯拉与 SpaceX 接近全股票合并（未宣布），若成行，自动驾驶龙头将与太空、算力资产合并估值。"
+   },
+   {
     "date": "2026-11-25",
     "text": "理想汽车三季度毛利率回升到 16.7%、股价 +10.5%，AMBA 财报后 −18.5%：自动驾驶链基本面分化，整车端修复、芯片端受存储涨价拖累。"
    },
@@ -1458,10 +1462,6 @@
    {
     "date": "2026-11-17",
     "text": "加州 DMV 正式以“迫在眉睫的公共安全危险”禁止 Waymo 上州内高速，Waymo 全美暂停高速载客——此前标注“细节未查证”的消息已被多家媒体证实，监管面由质询升级为运营限制。"
-   },
-   {
-    "date": "2026-11-17",
-    "text": "政策面转负：据 TechCrunch 标题，Waymo 在加州 DMV 下令后暂停全美高速公路载客（细节未查证），L4 高速场景监管不确定性上升。"
    }
   ]
  },
@@ -1469,18 +1469,18 @@
  "daily": [
   {
    "date": "2026-11-29",
-   "market": "（周末 / 早间增量，周日休市；完整研判下一个交易日 14:20 发布）【05:40 更新，含 Summizer 新增的 10 篇】周末新增的都是产业面的小读数，没有财报、指引或管理层变动，五个面的整体结论不变：资金面仍是“钱贵”，情绪面仍是极端恐惧（读数沿用 11-28 快照），AI 二浪信号仍为“尚未启动”。产业面有两条偏正的线：一是 AI 数据中心“表后供电”带动储能，据 DCD 转述社交媒体说法，SpaceX 在 Starbase 数据中心地块已装超过 2.5 亿美元的 Tesla Megapack（金额未获确认）；二是太空国防支出，据 Novaspace 付费报告的新闻稿，2025 年全球政府太空国防与安全投入约 718 亿美元，其中约 336 亿美元以合同流向产业界（数据未经独立验证）。下周关注 Salesforce 财报，MarketWatch 把它看作软件股应对 AI 冲击的一次检验。",
+   "market": "（周末 / 早间增量，周日休市；完整研判下一个交易日 14:20 发布）【05:40 更新，含 Summizer 新增的 10 篇】周末新增的都是产业面的小读数，没有财报、指引或管理层变动，五个面的整体结论不变：资金面仍是“钱贵”，情绪面仍是极端恐惧（读数沿用 11-28 快照），AI 二浪信号仍为“尚未启动”。产业面有两条偏正的线：一是 AI 数据中心“表后供电”带动储能，据 DCD 转述社交媒体说法，SpaceX 在 Starbase 数据中心地块已装超过 2.5 亿美元的 Tesla Megapack（金额未获确认）；二是太空国防支出，据 Novaspace 付费报告的新闻稿，2025 年全球政府太空国防与安全投入约 718 亿美元，其中约 336 亿美元以合同流向产业界（数据未经独立验证）。下周关注 Salesforce 财报，MarketWatch 把它看作软件股应对 AI 冲击的一次检验。【18:03 更新，含 Summizer 新增的 4 篇】预期面出现一条重要变化：WSJ 周日报道特斯拉与 SpaceX 正接近全股票合并（据转述报道，两家合计估值约 3.4 万亿美元，SpaceX 约 1.8 万亿、特斯拉约 1.6 万亿），最快年底前、也可能拖到 2027 年初，尚无已宣布的协议；据报道顾问认为特斯拉股东会要求约 20% 以上溢价，需过半数流通股批准。这只改变 TSLA 的预期面（估值锚从“汽车 EPS”转向“AI + 太空 + 储能”的合并体），对五个板块的整体结论没有改变：资金面仍是“钱贵”，情绪面仍是极端恐惧，AI 二浪信号仍为“尚未启动”。英伟达渠道合规线继续发酵（C4ADS 调查指向美国本土合作伙伴网络），属于已有的偏负判断的延伸。",
    "sectors": {
-    "ai": "【05:40】产业面：据 DCD，SpaceX 计划在 Brownsville 附近投资超过 240 亿美元建表后供电的数据中心并配天然气电厂，Starbase 地块已装 Megapack（2.5 亿美元金额来自社交媒体，未确认），储能正在成为 AI 数据中心供电的核心部件。llama.cpp 发布 1.0，本地推理软件层趋于成熟，对端侧 AI 偏正，对算力链需求判断没有影响。",
+    "ai": "【05:40】产业面：据 DCD，SpaceX 计划在 Brownsville 附近投资超过 240 亿美元建表后供电的数据中心并配天然气电厂，Starbase 地块已装 Megapack（2.5 亿美元金额来自社交媒体，未确认），储能正在成为 AI 数据中心供电的核心部件。llama.cpp 发布 1.0，本地推理软件层趋于成熟，对端侧 AI 偏正，对算力链需求判断没有影响。 【18:03】合规面偏负延续：据 SiliconAngle 转述 CBS / C4ADS 调查，英伟达美国本土 preferred partner RiCloud AI 被指为深圳公司子公司，另有经销商链条与涉嫌走私案关联；Bloomberg 进一步把 Alice Huang 关联公司与园区内的 H200 服务器、GB200 / GB300 机柜联系起来。资本形成方面，卢森堡数据中心开发商 Lian 计划 2027 上半年在伦敦 IPO 募资约 5 亿美元。",
     "quantum": "【05:40】产业面偏正但偏远期：英格兰银行金融政策委员会把后量子密码迁移列为“当务之急”，要求系统重要性机构走在 NCSC 时间表（2028 年底前定计划、2035 年底前全部迁移）前面；以太坊核心开发者计划改用哈希签名。说明后量子安全进入监管和工程排期，但不是量子计算机商业化的直接收入。SAP 与 planqc 的演示实际在模拟器上完成，真机测试要到 2027 年。",
     "robotics": "无重要新信息",
-    "aerospace": "【05:40】产业面偏正：据 Novaspace 新闻稿，2025 年全球政府太空国防与安全投入约 718 亿美元，美中俄日法合计约占 90%，约 336 亿美元以合同流向产业界，最大采购领域是安全卫星通信、反太空和 ISR（数据未经独立验证）。另据 NASASpaceflight，Stoke Space 的 Nova 一级已进驻 SLC-14，首飞目标 2027 年初，可复用中型火箭的竞争者在增加。",
-    "autonomous": "无重要新信息"
+    "aerospace": "【05:40】产业面偏正：据 Novaspace 新闻稿，2025 年全球政府太空国防与安全投入约 718 亿美元，美中俄日法合计约占 90%，约 336 亿美元以合同流向产业界，最大采购领域是安全卫星通信、反太空和 ISR（数据未经独立验证）。另据 NASASpaceflight，Stoke Space 的 Nova 一级已进驻 SLC-14，首飞目标 2027 年初，可复用中型火箭的竞争者在增加。 【18:03】预期面：SpaceX 若与特斯拉全股票合并，等于借特斯拉上市地位间接上市，太空板块最大的私有资产将第一次有公开定价（据转述报道 SpaceX 估值约 1.8 万亿美元，WSJ 原文未直接查看）。另据 TechCrunch 标题，印度 Astrobase 融资 7500 万美元做可复用火箭（细节未查证）。",
+    "autonomous": "【18:03】预期面：WSJ 称特斯拉与 SpaceX 接近全股票合并（未宣布、无正式条款），若成行，Robotaxi / Optimus 将与 SpaceX 的算力、数据中心和星链合并估值，TSLA 的估值逻辑会从车企彻底转向综合 AI 平台。"
    },
    "watch": [
     {
      "t": "TSLA",
-     "why": "现价 380.14，处于 2027 前瞻区间 111.09 / 311.16 / 772.08 的中值~上沿之间；据 DCD 转述社交媒体，SpaceX Starbase 数据中心地块已装超过 2.5 亿美元 Megapack（未确认），储能业务受 AI 表后供电带动，叠加特斯拉 / SpaceX 合并谈判，预期面偏正。"
+     "why": "现价 380.14，处于 2027 前瞻区间 111.09 / 311.16 / 772.08 的中值~上沿之间；据 DCD 转述社交媒体，SpaceX Starbase 数据中心地块已装超过 2.5 亿美元 Megapack（未确认），储能业务受 AI 表后供电带动，叠加特斯拉 / SpaceX 合并谈判，预期面偏正。 18:03 更新：WSJ 报道与 SpaceX 接近全股票合并；快照价 380.14 美元处于 2027 前瞻区间（111 / 311 / 772）的中值到上沿之间、距中值约 -18%；转述报道称上周五收于约 400 美元、20% 溢价对应约 480 美元（与快照价有差，快照早于周五收盘）。"
     }
    ],
    "sources": [
@@ -1503,6 +1503,22 @@
     [
      "Stoke Space's Nova Pathfinder booster arrives at SLC-14 (NASASpaceflight)",
      "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/"
+    ],
+    [
+     "TipRanks 转述 WSJ：SpaceX 与特斯拉接近合并",
+     "https://www.tipranks.com/news/spacex-and-tesla-tsla-near-year-end-merger-deal-what-it-means-for-shareholders"
+    ],
+    [
+     "SiliconAngle：Report sheds light on China ties of some US-based Nvidia partners",
+     "https://siliconangle.com/2026/11/26/report-sheds-light-on-china-ties-of-some-us-based-nvidia-partners/"
+    ],
+    [
+     "SiliconAngle：Report links Alice Huang to Chinese firms with smuggled Nvidia chips",
+     "https://siliconangle.com/2026/11/27/report-links-alice-huang-to-chinese-firms-with-smuggled-nvidia-chips/"
+    ],
+    [
+     "DCD：Lian plans $500m IPO in London",
+     "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/"
     ]
    ]
   },
@@ -3618,7 +3634,7 @@
    ]
   }
  ],
- "updated": "2026-11-29T05:40",
+ "updated": "2026-11-29T18:03",
  "trend": {
   "NVDA": {
    "date": "2026-11-25",
@@ -3966,12 +3982,16 @@
    ]
   },
   "TSLA": {
-   "date": "2026-11-08",
+   "date": "2026-11-29",
    "dir": "分化",
-   "text": "市场给的倍数远高于按增速应得的倍数，股价的大部分是在给 Robotaxi 和 Optimus 定价，而不是卖车。公司正在把重心从车转向 Robotaxi（明年拆除 Cybertruck 产线），但自营 Robotaxi 规模仍很小、Cybercab 仍待监管豁免。",
+   "text": "市场给的倍数远高于按增速应得的倍数，股价的大部分是在给 Robotaxi 和 Optimus 定价，而不是卖车。公司正在把重心从车转向 Robotaxi（明年拆除 Cybertruck 产线），但自营 Robotaxi 规模仍很小、Cybercab 仍待监管豁免。 11-29：WSJ 报道与 SpaceX 接近全股票合并（未宣布），若成行，估值将改为按合并后的 AI + 太空 + 储能平台定价。",
    "miss": "前瞻区间按汽车 EPS 算，反映不了 Robotaxi / Optimus 的期权价值——上下两个方向都是：兑现则远高于区间，失败则倍数会大幅压缩。",
-   "watch": "Robotaxi 车队规模和无安全员城市数、Cybercab 监管豁免、Optimus 外部交付。",
+   "watch": "合并条款（换股比例、溢价）和股东投票时间；Robotaxi 车队规模和无安全员城市数、Cybercab 监管豁免、Optimus 外部交付。",
    "src": [
+    [
+     "TipRanks 转述 WSJ：SpaceX 与特斯拉接近合并",
+     "https://www.tipranks.com/news/spacex-and-tesla-tsla-near-year-end-merger-deal-what-it-means-for-shareholders"
+    ],
     [
      "Reuters：特斯拉明年拆除 Cybertruck 产线",
      "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRUhMT1JwanVVTTN4eGhvcXBNTHo3UV80QXFDU2hMWTRuUGppME9ab3RkNVkwZnFOWXh"
