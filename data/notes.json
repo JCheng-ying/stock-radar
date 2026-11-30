@@ -3,6 +3,11 @@
   "NVDA": [
    {
     "date": "2026-11-30",
+    "text": "治理面打折扣：据 Reuters 标题，新首席合规官向黄仁勋汇报、被指治理隐患（细节未查证）；与独立董事出口管制委员会的方向相反，董事会独立性问题未真正解决。",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0RjN09DZkx5RUg0ZkNYUXM2NUc3U1d2SUJ6Zm9DWHlEczZhWk10SWhmN3RMT0JWX2c2c0hzdk1lRk9DVko2RkgwUEVsLS01UzVhQ0E0VXFZN1BqZWZnU2h0azZENkNNYjNRX01FOFd6NkZtR1hTRk1rQU1zLW0yNElUNkg2emVvUDRIMWNVX0xRdmdsSVJqRUJ6bw?oc=5"
+   },
+   {
+    "date": "2026-11-30",
     "text": "治理面边际转正：据 Semafor，董事会考虑扩编或更换部分董事（公司未确认），并已设独立董事组成的国家安全与出口管制委员会、招聘首席合规官，回应 S&P 对董事会独立性的质疑；合规调查结论仍未出。",
     "url": "https://www.proactiveinvestors.com/companies/news/1102673/nvidia-weighs-sweeping-board-changes-after-criticism-over-jensen-huang-saga-1102673.html"
    },
@@ -20,11 +25,6 @@
     "date": "2026-11-29",
     "text": "合规面偏负延续：C4ADS 应 CBS 调查称英伟达美国 preferred partner RiCloud AI 为深圳公司子公司，另有经销商与走私案关联；渠道可追溯性问题从海外延伸到美国本土。",
     "url": "https://siliconangle.com/2026/11/26/report-sheds-light-on-china-ties-of-some-us-based-nvidia-partners/"
-   },
-   {
-    "date": "2026-11-28",
-    "text": "合规面偏负：据 Bloomberg / Tom's Hardware 标题，被禁售的 Blackwell 整机出现在中国一处与 Alice Huang 相关的数据中心，公司正在准备国会听证（细节未查证），渠道管制继续收紧的概率上升；AI 二浪信号回落到“尚未启动”。",
-    "url": "https://www.tomshardware.com/"
    }
   ],
   "ANET": [
@@ -344,6 +344,11 @@
   "TSLA": [
    {
     "date": "2026-11-30",
+    "text": "预期面 / 情绪面：11-30 +5.2% 至 400 美元，Bloomberg 标题称 SpaceX 收购临近（未宣布），现价在 2027 前瞻中值 327 与上沿 812 之间。",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVBCc2V5SU5sMTdPX1g2UlBzcHlRd1hWSVUtZUNjUi1xcHZKUHFFNjVyUHI4MzlFeGVhQmg1MHBpSVk5c0VnekxuTzdoLXNQdkxteWpaT2t2WW9mbWR1ZzRjd2VyblRISTEyQ2dxMVl6eXRXOGhteDA0cU9YLUxHU1E2Vkg5M21oVm94SkxEd1hyTEFaMldGT19qSzZDdGd6NnlRbTNJR1ZtWGVnb01r?oc=5"
+   },
+   {
+    "date": "2026-11-30",
     "text": "预期面 / 情绪面继续升温：一周约 +15.7%（18 个月最佳一周），合并据报要在 1 月 3 日新国会开会前完成、股东或要求约 20% 溢价，仍未宣布；现价已高于 2027 前瞻中值约 22%。",
     "url": "https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush/"
    },
@@ -361,11 +366,6 @@
     "date": "2026-11-29",
     "text": "产业面 / 基本面偏正：据 DCD 转述社交媒体，SpaceX 在 Starbase 数据中心地块已装超过 2.5 亿美元 Megapack（金额未确认），AI 数据中心表后供电正在拉动储能需求。",
     "url": "https://www.datacenterdynamics.com/en/news/spacex-installs-250m-worth-of-tesla-megapack-batteries-at-starbase-data-center-site-in-texas-report/"
-   },
-   {
-    "date": "2026-11-23",
-    "text": "预期面：据 FT，特斯拉与 SpaceX 已指定五名独立董事（特斯拉 3 名、SpaceX 2 名）牵头合并谈判，尚无拟议条款；彭博此前称最快 12 月宣布、也可能拖到 2027 年，若宣布需股东特别会议表决。",
-    "url": "https://www.devdiscourse.com/article/international/4011155-spacex-and-tesla-entrusts-five-directors-for-merger-talks-ft-reports"
    }
   ],
   "MSFT": [
@@ -1307,6 +1307,11 @@
   ],
   "AMTM": [
    {
+    "date": "2026-11-30",
+    "text": "基本面 / 预期面偏正：据 Seeking Alpha 标题获 52.4 亿美元美国空军合同（细节未查证，约为 FY2026 收入 38%，可能是多年期上限口径）；积压与收入能见度提升。",
+    "url": "https://seekingalpha.com/symbol/AMTM/news?source=feed_symbol_AMTM"
+   },
+   {
     "date": "2026-11-24",
     "text": "基本面 / 资金面向上：四季度收入与 EPS 双超、首次授权最高 5 亿美元回购、给出 FY27 指引，股价 +17.2%。",
     "url": "https://finance.yahoo.com/markets/stocks/articles/amentum-amtm-stock-14-5-150051315.html"
@@ -1460,6 +1465,10 @@
   ],
   "aerospace": [
    {
+    "date": "2026-11-30",
+    "text": "国防订单再分配：据 Reuters 转述 Bloomberg 标题，SpaceX 等被移出金穹软件合同（细节未查证）；Amentum 获 52.4 亿美元空军合同（标题）。"
+   },
+   {
     "date": "2026-11-29",
     "text": "太空国防支出是太空经济里最确定的付款方：据 Novaspace 新闻稿，2025 年全球政府太空国防与安全投入约 718 亿美元，约 336 亿美元以合同流向产业界（未经独立验证）。"
    },
@@ -1475,10 +1484,6 @@
    {
     "date": "2026-11-19",
     "text": "Relativity Terran R 首飞二级完成 400 秒以上全时长点火、首飞主结构鉴定全部关闭（NASASpaceflight）：SpaceX 之外的中重型运力在靠近，对 Neutron 是竞争、对卫星运营商是议价改善。"
-   },
-   {
-    "date": "2026-11-18",
-    "text": "太空军 NSSL Lane 2 最高 9.85 亿美元合同修改授予 SpaceX、ULA、Blue Origin，Rocket Lab 未入选；太空股普遍回落（RKLB −3.6%、ASTS −7.6%、LUNR −8.4%）。"
    }
   ],
   "autonomous": [
@@ -1508,22 +1513,26 @@
  "daily": [
   {
    "date": "2026-11-30",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【00:46 更新】政策面（属资金面与预期面的外部约束）继续偏负：据 Bloomberg 标题，美国政府在黄仁勋国会作证前放风更严格的芯片出口管制（细节未查证）；此前商务部已于 11 月中旬对向军售禁运国家企业提供“大量算力”的数据中心收紧出口（Fortune），这次是同一方向的加码而非新方向。另据 Seeking Alpha 标题，亚马逊拟以自研 AI 芯片业务正面对标英伟达，与 11-23 已记录的 Trainium 对外出售一致，属于延续。宏观上，CNBC 标题称日本央行提示 2027 年核心通胀月度读数可能超过 3%、加息预期上升，若日元利差收窄会给全球长端利率再添压力，资金面“钱贵”的判断不变。整体结论不变：基本面与需求侧没有新的负面数据，逆风仍集中在合规 / 政策，等今天开盘与 12-01 MRVL、CRDO 财报。【09:41 更新】三件事：① 特斯拉过去一周约 +15.7%（Electrek，收于 400 美元附近），驱动是 SpaceX 合并据报要赶在 1 月新国会开会前完成、股东或要求约 20% 溢价，仍未正式宣布——预期面大幅上修，但这是事件定价而非基本面变化，现价已在 2027 前瞻区间中值~上沿。② 据 Semafor，英伟达考虑扩大董事会或更换部分董事（公司未确认），并已设立仅由独立董事组成的国家安全与出口管制委员会、招聘首席合规官——这是在回应 S&P 负面观察指向的“董事会独立性”问题，治理面边际改善，合规调查本身仍未落地。③ 中国商务部与海关宣布对部分高性能足式 / 轮足机器人及一体化关节、灵巧手等关键部件实施出口许可管理，12-29 生效，多数报道称不能改装的双足人形机器人除外（覆盖范围各家报道有分歧）——机器人板块产业面出现供应链变量。整体结论不变：AI 逆风仍集中在合规 / 政策，等 12-01 MRVL、CRDO 财报和 12-03 听证。【10:43 更新，含 Summizer 新增的 2 篇】均为产业面的中长期信息，不改变五个面的结论：① Import AI 483 介绍 Google 的数据中心故障诊断模型 HardwareDx，在 50 多个集群运行 6 个月，GPU / TPU 停机时间分别减少 18.3% / 16.1%，说明超大集群的可用率本身是瓶颈，算力一层的产业面逻辑延续；同期机器人操作类基准最高成功率约两成，机器人“差距被量化而非被弥补”。② 欧洲 Isar Aerospace 公布 50 吨级可复用 Spectrum Super Heavy，2031 年首飞目标，并称现有小火箭档期已卖到 2028 年——发射供给仍是太空板块瓶颈，对已在飞的可复用运力偏正面，但 Isar 未上市、项目距首飞尚有五年。整体结论不变，仍等 12-01 MRVL、CRDO 财报和 12-03 听证。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【00:46 更新】政策面（属资金面与预期面的外部约束）继续偏负：据 Bloomberg 标题，美国政府在黄仁勋国会作证前放风更严格的芯片出口管制（细节未查证）；此前商务部已于 11 月中旬对向军售禁运国家企业提供“大量算力”的数据中心收紧出口（Fortune），这次是同一方向的加码而非新方向。另据 Seeking Alpha 标题，亚马逊拟以自研 AI 芯片业务正面对标英伟达，与 11-23 已记录的 Trainium 对外出售一致，属于延续。宏观上，CNBC 标题称日本央行提示 2027 年核心通胀月度读数可能超过 3%、加息预期上升，若日元利差收窄会给全球长端利率再添压力，资金面“钱贵”的判断不变。整体结论不变：基本面与需求侧没有新的负面数据，逆风仍集中在合规 / 政策，等今天开盘与 12-01 MRVL、CRDO 财报。【09:41 更新】三件事：① 特斯拉过去一周约 +15.7%（Electrek，收于 400 美元附近），驱动是 SpaceX 合并据报要赶在 1 月新国会开会前完成、股东或要求约 20% 溢价，仍未正式宣布——预期面大幅上修，但这是事件定价而非基本面变化，现价已在 2027 前瞻区间中值~上沿。② 据 Semafor，英伟达考虑扩大董事会或更换部分董事（公司未确认），并已设立仅由独立董事组成的国家安全与出口管制委员会、招聘首席合规官——这是在回应 S&P 负面观察指向的“董事会独立性”问题，治理面边际改善，合规调查本身仍未落地。③ 中国商务部与海关宣布对部分高性能足式 / 轮足机器人及一体化关节、灵巧手等关键部件实施出口许可管理，12-29 生效，多数报道称不能改装的双足人形机器人除外（覆盖范围各家报道有分歧）——机器人板块产业面出现供应链变量。整体结论不变：AI 逆风仍集中在合规 / 政策，等 12-01 MRVL、CRDO 财报和 12-03 听证。【10:43 更新，含 Summizer 新增的 2 篇】均为产业面的中长期信息，不改变五个面的结论：① Import AI 483 介绍 Google 的数据中心故障诊断模型 HardwareDx，在 50 多个集群运行 6 个月，GPU / TPU 停机时间分别减少 18.3% / 16.1%，说明超大集群的可用率本身是瓶颈，算力一层的产业面逻辑延续；同期机器人操作类基准最高成功率约两成，机器人“差距被量化而非被弥补”。② 欧洲 Isar Aerospace 公布 50 吨级可复用 Spectrum Super Heavy，2031 年首飞目标，并称现有小火箭档期已卖到 2028 年——发射供给仍是太空板块瓶颈，对已在飞的可复用运力偏正面，但 Isar 未上市、项目距首飞尚有五年。整体结论不变，仍等 12-01 MRVL、CRDO 财报和 12-03 听证。【15:00 更新】三条标题级信息（检索未找到正文，细节均未查证）：① 据 Reuters 标题，英伟达新设的首席合规官将向 CEO 黄仁勋汇报、引发治理担忧——与早间“设独立董事出口管制委员会、考虑重组董事会”的治理面边际改善相互抵消，治理折价的焦点仍是“董事会与合规能否独立于 CEO”。② 据 Reuters 转述 Bloomberg 标题，SpaceX 等公司被移出“金穹”（Golden Dome）软件合同，太空 / 国防板块的政府订单分配出现变数。③ 据 Seeking Alpha 标题，Amentum 获得 52.4 亿美元美国空军合同（约为其 FY2026 收入 138 亿美元的 38%，多半是多年期 / IDIQ 上限口径，未查证）。特斯拉当日 +5.2% 至 400 美元，Bloomberg 标题称 SpaceX 收购“临近”，仍未宣布。整体结论不变：AI 逆风仍集中在合规 / 政策，等 12-01 MRVL、CRDO 财报和 12-03 听证。",
    "sectors": {
-    "ai": "【00:46】据 Bloomberg 标题，美国在黄仁勋作证前酝酿更严格的芯片管制（细节未查证），AI 一浪龙头的政策折价可能延续；亚马逊自研芯片对外销售（Seeking Alpha 标题）延续 11-23 的 Trainium 线索，长期看是算力供应多元化、对 NVDA 定价权的边际压力。【09:41】据 Semafor，英伟达考虑重组董事会、已设独立董事组成的出口管制委员会并招聘首席合规官，治理折价有望从“董事会独立性”层面边际收窄（判断）；Seeking Alpha 标题称英伟达将在以色列部署约 20 万 GPU 的 AI 工厂至 2030 年（细节未查证），需求侧延续。【10:43】据 Import AI 483，Google 自研的 HardwareDx 在 50 多个 ML 集群上把 GPU / TPU 生产停机时间降低 18.3% / 16.1%、上线质检时间缩短约 28% / 25%；集群越大，可用率与运维软件越值钱，产业面延续偏正，不改变板块结论。",
+    "ai": "【00:46】据 Bloomberg 标题，美国在黄仁勋作证前酝酿更严格的芯片管制（细节未查证），AI 一浪龙头的政策折价可能延续；亚马逊自研芯片对外销售（Seeking Alpha 标题）延续 11-23 的 Trainium 线索，长期看是算力供应多元化、对 NVDA 定价权的边际压力。【09:41】据 Semafor，英伟达考虑重组董事会、已设独立董事组成的出口管制委员会并招聘首席合规官，治理折价有望从“董事会独立性”层面边际收窄（判断）；Seeking Alpha 标题称英伟达将在以色列部署约 20 万 GPU 的 AI 工厂至 2030 年（细节未查证），需求侧延续。【10:43】据 Import AI 483，Google 自研的 HardwareDx 在 50 多个 ML 集群上把 GPU / TPU 生产停机时间降低 18.3% / 16.1%、上线质检时间缩短约 28% / 25%；集群越大，可用率与运维软件越值钱，产业面延续偏正，不改变板块结论。【15:00】据 Reuters 标题，英伟达首席合规官设在 CEO 之下，被批治理隐患（细节未查证）；与独立董事委员会的设置方向相反，治理面的改善打折扣（判断）。",
     "quantum": "【09:41】据 The Quantum Insider，量子纠错公司 Riverlane 完成 1.4 亿美元 D 轮（未上市）；Reuters 标题称 Anthropic 拟就后量子加密安全发布消息（细节未查证）。一级市场资金继续流入纠错层，产业面偏正，不改变板块结论。",
     "robotics": "【09:41】中国对部分高性能足式 / 轮足机器人及一体化关节、灵巧手等部件实施出口许可（12-29 生效），称涉及侦察、排爆等军事用途；Nikkei 等称多数人形机器人除外，但覆盖范围报道有分歧。对美股机器人公司而言，若关节 / 灵巧手依赖中国供应，产业面成本和交付确定性下降；同时与 7 月美国禁止进口外国人形 / 四足机器人方向相互强化，两边供应链加速分离（判断）。【10:43】Import AI 483 汇总的仿真机器人基准 WorldLeague 最高成功率 21.67%、实体电子实验台基准最高一次通过率 36.7%，通用模型直接操控机器人仍处早期，产业面无新拐点。",
-    "aerospace": "【09:41】SpaceX 与特斯拉合并据报提速至 1 月前完成（未宣布），Barron's 标题称 SpaceX 股价未跟上 AI 反弹；WSJ 标题指出双方董事会交叉关系是障碍。【10:43】德国 Isar Aerospace 公布 50 吨级（可复用构型 LEO）Spectrum Super Heavy，2031 年首飞目标，新总部设计年产 40 枚 Spectrum，并称发射档期已排到 2028 年；欧洲主权发射需求获政府背书，印证发射供给仍是瓶颈。对美股而言是对 SpaceX / Rocket Lab 等已在飞或接近首飞运力的间接支撑，Isar 本身未上市（判断）。",
+    "aerospace": "【09:41】SpaceX 与特斯拉合并据报提速至 1 月前完成（未宣布），Barron's 标题称 SpaceX 股价未跟上 AI 反弹；WSJ 标题指出双方董事会交叉关系是障碍。【10:43】德国 Isar Aerospace 公布 50 吨级（可复用构型 LEO）Spectrum Super Heavy，2031 年首飞目标，新总部设计年产 40 枚 Spectrum，并称发射档期已排到 2028 年；欧洲主权发射需求获政府背书，印证发射供给仍是瓶颈。对美股而言是对 SpaceX / Rocket Lab 等已在飞或接近首飞运力的间接支撑，Isar 本身未上市（判断）。【15:00】据 Reuters 转述 Bloomberg 标题，SpaceX 等被移出金穹软件合同（细节未查证，范围与原因不明）；同日据 Seeking Alpha 标题 Amentum 获 52.4 亿美元空军合同。国防订单仍在放量，但在供应商之间重新分配（判断）。特斯拉 +5.2%，合并据报临近但未宣布。",
     "autonomous": "无重要新信息"
    },
    "watch": [
     {
      "t": "NVDA",
-     "why": "据 Bloomberg 标题，美国在作证前放风更严芯片管制（细节未查证）；现价 150.49，2027 前瞻区间 102/184/271（下沿/中值/上沿）。看听证日期与新规文本。 11-30 盘中据 Semafor 考虑重组董事会（未确认），现价约 150 美元，在 2027 前瞻区间下沿 102~中值 184 之间。"
+     "why": "据 Bloomberg 标题，美国在作证前放风更严芯片管制（细节未查证）；现价 150.49，2027 前瞻区间 102/184/271（下沿/中值/上沿）。看听证日期与新规文本。 11-30 盘中据 Semafor 考虑重组董事会（未确认），现价约 150 美元，在 2027 前瞻区间下沿 102~中值 184 之间。 15:00 据 Reuters 标题，新首席合规官向黄仁勋汇报、引发治理担忧（未查证）。"
     },
     {
      "t": "TSLA",
-     "why": "过去一周约 +15.7% 至约 400 美元，合并据报要在 1 月前完成（未宣布）；现价在 2027 前瞻区间中值 327 与上沿 812 之间、偏中值，距中值高约 22%，溢价主要来自合并预期。"
+     "why": "过去一周约 +15.7% 至约 400 美元，合并据报要在 1 月前完成（未宣布）；现价在 2027 前瞻区间中值 327 与上沿 812 之间、偏中值，距中值高约 22%，溢价主要来自合并预期。 11-30 收 400 美元、+5.2%，Bloomberg 标题称 SpaceX 收购临近（未宣布）。"
+    },
+    {
+     "t": "AMTM",
+     "why": "据 Seeking Alpha 标题获 52.4 亿美元美国空军合同（细节未查证，约为 FY2026 收入的 38%）；现价 24.71，在 2027 前瞻区间 20.21/30.26/41.96（下沿/中值/上沿）的下沿~中值之间，距中值约 −18%。"
     }
    ],
    "sources": [
@@ -1566,6 +1575,22 @@
     [
      "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy (NASASpaceFlight)",
      "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/"
+    ],
+    [
+     "Reuters（经 Google 新闻）：Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0RjN09DZkx5RUg0ZkNYUXM2NUc3U1d2SUJ6Zm9DWHlEczZhWk10SWhmN3RMT0JWX2c2c0hzdk1lRk9DVko2RkgwUEVsLS01UzVhQ0E0VXFZN1BqZWZnU2h0azZENkNNYjNRX01FOFd6NkZtR1hTRk1rQU1zLW0yNElUNkg2emVvUDRIMWNVX0xRdmdsSVJqRUJ6bw?oc=5"
+    ],
+    [
+     "Reuters（经 Google 新闻）：SpaceX, others cut from Golden Dome software contracts, Bloomberg News reports",
+     "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT1BCZmlYQzdNQlZRbEgzdFVDb0s0cTViYUxJdnE0YzlET29NZS0wam1XWU80Y1JmMzJUVVhBR3lSeXRmcU5MU3pndUZ5SWlwWHJKLVZlNHJGaTl5Z1gwZWdnSk5CX0RWalhOaE54dVpLRjBjaENsSmh4Qmw1ckFUWjlBbTV4Tk1lWWhpZHNGNmFxLWxJZ3RkdzM5QjYwQXotQ05NQ0RCMUFwRGE0b0tXakh6R0ZQajJWZFF3MWFhbE1pazVNXzBsRTNn?oc=5"
+    ],
+    [
+     "Seeking Alpha：Amentum secures $5.24B U.S. Air Force contract",
+     "https://seekingalpha.com/symbol/AMTM/news?source=feed_symbol_AMTM"
+    ],
+    [
+     "Bloomberg（经 Google 新闻）：Tesla Shares Rise on Report SpaceX Takeover Is Drawing Near",
+     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVBCc2V5SU5sMTdPX1g2UlBzcHlRd1hWSVUtZUNjUi1xcHZKUHFFNjVyUHI4MzlFeGVhQmg1MHBpSVk5c0VnekxuTzdoLXNQdkxteWpaT2t2WW9mbWR1ZzRjd2VyblRISTEyQ2dxMVl6eXRXOGhteDA0cU9YLUxHU1E2Vkg5M21oVm94SkxEd1hyTEFaMldGT19qSzZDdGd6NnlRbTNJR1ZtWGVnb01r?oc=5"
     ]
    ]
   },
@@ -3673,7 +3698,7 @@
    ]
   }
  ],
- "updated": "2026-11-30T10:43",
+ "updated": "2026-11-30T15:00",
  "trend": {
   "NVDA": {
    "date": "2026-11-30",
