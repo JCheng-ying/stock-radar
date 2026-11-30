@@ -3,6 +3,11 @@
   "NVDA": [
    {
     "date": "2026-11-29",
+    "text": "合规面偏负延续：Bloomberg 把 Alice Huang 关联公司与中国境内的 GB200 / GB300 机柜联系起来，国会听证据报道在 12 月初（日期未确认）；需求侧没有新的负面数据。",
+    "url": "https://inc.com/melissa-angell/jensen-huang-testify-congress-nvidia-probe-china/91435429"
+   },
+   {
+    "date": "2026-11-29",
     "text": "合规面偏负延续：C4ADS 应 CBS 调查称英伟达美国 preferred partner RiCloud AI 为深圳公司子公司，另有经销商与走私案关联；渠道可追溯性问题从海外延伸到美国本土。",
     "url": "https://siliconangle.com/2026/11/26/report-sheds-light-on-china-ties-of-some-us-based-nvidia-partners/"
    },
@@ -20,11 +25,6 @@
     "date": "2026-11-26",
     "text": "政策面偏负：据 DCD / Seeking Alpha 标题，公司暂停向马来西亚、新加坡、泰国、印尼发运服务器（商务部转运风险许可规则落地，细节未查证），东南亚收入确认可能后移；治理面：特朗普称特赦黄仁勋“始终是选项”、众议院听证在即（Tom's Hardware 标题）。",
     "url": "https://www.datacenterdynamics.com/en/news/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-in-wake-of-new-dept-of-commerce-export-rule-report/"
-   },
-   {
-    "date": "2026-11-25",
-    "text": "治理面分歧：据 Seeking Alpha 标题，穆迪在复任后维持 Aa1/稳定展望（11-18 已从正面降为稳定），与 S&P 负面观察判断不一，治理面偏负略缓；Burry 据报平掉纳指看跌期权、转为净多（细节未查证），情绪面空方叙事松动。",
-    "url": "https://investinglive.com/stocks/moody-s-cuts-nvidia-outlook-to-stable-saying-huang-s-exit-clouds-strategy-and-policy/"
    }
   ],
   "ANET": [
@@ -344,6 +344,11 @@
   "TSLA": [
    {
     "date": "2026-11-29",
+    "text": "预期面：Bloomberg 称 SpaceX 最快 12 月宣布收购特斯拉、WSJ 称接近全股票合并，均未宣布；估值锚可能从汽车 EPS 转向合并平台，方向取决于换股比例和溢价。",
+    "url": "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/"
+   },
+   {
+    "date": "2026-11-29",
     "text": "预期面大幅变化：WSJ 报道特斯拉与 SpaceX 接近全股票合并（合计约 3.4 万亿美元，未宣布），据报道顾问认为特斯拉股东会要求约 20% 以上溢价，需过半数流通股批准；估值锚从汽车 EPS 转向合并后的 AI / 太空平台。",
     "url": "https://www.tipranks.com/news/spacex-and-tesla-tsla-near-year-end-merger-deal-what-it-means-for-shareholders"
    },
@@ -361,11 +366,6 @@
     "date": "2026-11-19",
     "text": "产业面向上（厂商自述）：发布 Powercore 中压固态变压器平台（最高 7.4MW、800VDC 输出、内置固态断路器），正与英伟达做 DSX Ready 认证，明年投运，能源业务切入数据中心供电。",
     "url": "https://www.datacenterdynamics.com/en/news/tesla-unveils-powercore-solid-state-transformer-platform-aimed-at-data-centers/"
-   },
-   {
-    "date": "2026-11-16",
-    "text": "产业面：Robotaxi 已于 11-02 扩展到沃斯堡（143 平方英里、无安全员，第七个付费城市），柏林 Cybercab 产线据 Electrek 为 30 亿欧元（未独立查证）；监管面有致命事故报道（细节未查证），方向分化。",
-    "url": "https://teslanorth.com/2026/11/01/tesla-robotaxi-fort-worth-launch/"
    }
   ],
   "MSFT": [
@@ -664,6 +664,11 @@
   ],
   "PANW": [
    {
+    "date": "2026-11-29",
+    "text": "产业面偏正：英格兰银行等监管推动后量子密码迁移，PANW 已有 Quantum-Safe Security 和 PAN-OS 12.1 的 PQC 支持；价格低于 2027 前瞻下沿。",
+    "url": "https://www.paloaltonetworks.com/blog/2026/01/introducing-quantum-safe-security/"
+   },
+   {
     "date": "2026-11-23",
     "text": "产业面向下（判断）：CRWD+ZS 把端点与网络安全合并为一个平台，直接对标 PANW 的平台化路线；股价仍低于 2027 前瞻下沿。",
     "url": "https://siliconangle.com/2026/11/23/crowdstrikes-zscaler-deal-is-a-44b-vote-for-platformization-and-a-long-term-threat-to-palo-alto-networks/"
@@ -682,11 +687,6 @@
     "date": "2026-11-18",
     "text": "基本面 / 预期面向上：一季度收入约 34.4 亿美元（+39%）、NGS ARR 97.3 亿美元（+66%），全年收入指引上调至 145.2~145.7 亿美元；但 GAAP 经营利润降至 9,600 万美元，并以约 45 亿美元全股票收购 Applied Compute（稀释）。",
     "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-reports-fiscal-first-quarter-2027-financial"
-   },
-   {
-    "date": "2026-11-17",
-    "text": "预期面：11-18 盘后一季报，一致预期 EPS 约 0.97 美元、收入约 33.1 亿美元，市场关注 NGS ARR 与 FY27 收入指引 141~142 亿美元能否维持（Finviz 汇总）；股价低于 2027 前瞻下沿。",
-    "url": "https://finviz.com/news/420783/palo-alto-networks-faces-a-credibility-test-as-stock-lags-its-upbeat-ai-security-story"
    }
   ],
   "AMPX": [
@@ -920,6 +920,11 @@
   ],
   "CRM": [
    {
+    "date": "2026-11-29",
+    "text": "预期面：12-02 财报被看作软件股应对 AI 冲击的检验，IGV 近一月 −12.9%，价格略高于 2027 中值。",
+    "url": "https://finance.yahoo.com/quote/CRM"
+   },
+   {
     "date": "2026-11-17",
     "text": "产业面（中性偏正）：与微软合作 Copilotforce，Fabric 与 Data 360 双向零拷贝，把 Salesforce 客户数据带进 Copilot / Teams，附 38 个预置技能——Agentforce 之外多一个分销渠道，但有把客户界面让给微软的风险。今日 −9.45% 收 194.52，约在 2027 前瞻中值 193.35。",
     "url": "https://siliconangle.com/2026/11/18/at-ignite-2026-microsoft-reinvents-copilot-as-the-autonomous-engine-of-enterprise-work/"
@@ -957,6 +962,11 @@
    }
   ],
   "MRVL": [
+   {
+    "date": "2026-11-29",
+    "text": "预期面：12-01 财报前周五 +7.3%，价格处于 2027 区间下沿到中值之间；财报的数据中心指引将检验 AI 互连需求。",
+    "url": "https://finance.yahoo.com/quote/MRVL"
+   },
    {
     "date": "2026-11-18",
     "text": "产业面偏正：SC26 访谈称 pod 级 scale-up 必须用光、光互联共享 HBM 池每比特能耗降至铜缆约 1/4（厂商自述）。",
@@ -1349,6 +1359,34 @@
     "text": "基本面小幅修复：三季度毛利率从 11.0% 回到 16.7%，交付 99,964 辆（同比 +7.2%），净亏损收窄到约 3.1 亿元；但 10 月交付同比 −8.6%，需求端仍弱。",
     "url": "https://www.sec.gov/Archives/edgar/data/0001791706/000110465926131768/tm2630657d1_ex99-1.htm"
    }
+  ],
+  "CRDO": [
+   {
+    "date": "2026-11-29",
+    "text": "预期面：12-01 财报前周五 +8.2%，价格处于 2027 区间下沿到中值之间，市场在提前反映光电互连的需求。",
+    "url": "https://finance.yahoo.com/quote/CRDO"
+   }
+  ],
+  "SNOW": [
+   {
+    "date": "2026-11-29",
+    "text": "预期面：12-02 财报，价格高于 2027 中值约 22%，对指引要求较高。",
+    "url": "https://finance.yahoo.com/quote/SNOW"
+   }
+  ],
+  "NTAP": [
+   {
+    "date": "2026-11-29",
+    "text": "预期面：12-01 财报，价格处于 2027 区间下沿到中值之间，看 AI 存储需求能否抵消传统存储周期。",
+    "url": "https://finance.yahoo.com/quote/NTAP"
+   }
+  ],
+  "ENVX": [
+   {
+    "date": "2026-11-29",
+    "text": "预期面：周五 +13.5% 没有对应新消息；四季度指引环比下降、手机电池推进已搁置，增长依赖 2027 年无人机订单翻倍。",
+    "url": "https://finviz.com/news/422435/enovix-misses-the-whisper-and-shelves-its-smartphone-push-betting-the-story-on-a-doubling-of-drone-revenue-in-2027"
+   }
   ]
  },
  "sectors": {
@@ -1376,6 +1414,10 @@
   ],
   "quantum": [
    {
+    "date": "2026-11-29",
+    "text": "后量子迁移进入监管和工程排期（英格兰银行、以太坊），先受益的是安全厂商的存量产品升级（PANW、ZS、FTNT 已支持 ML-KEM），量子云收入仍很小（D-Wave 三季度 QCaaS 220 万美元）。"
+   },
+   {
     "date": "2026-11-19",
     "text": "Google 在《Science》用 Willow 做量子语境性实验：魔方阵游戏胜率 98.3%（经典上限 88.9%），71 名玩家的 GHZ 游戏仍超经典上限、确认 45 比特整体纠缠——用经典上限数学上写死的任务做基准，硬件验证更扎实，但仍非商业应用。"
    },
@@ -1390,10 +1432,6 @@
    {
     "date": "2026-11-14",
     "text": "一浪信号转为“财报已改善，价格未反映”：收入同比中位数 +50%、57% 的公司毛利率改善、RPO 同比中位数 +119%，但篮子近 3 个月 −41%、无一家站上 200 日线；基本面先行、资金面和情绪面尚未跟上，毛利率指标处在阈值边缘。"
-   },
-   {
-    "date": "2026-11-13",
-    "text": "PsiQuantum 与 AMD 据报共同设计混合量子-经典基础设施（标题，细节未查证），GPU / CPU 厂商在量子-经典接口层的合作继续扩大。"
    }
   ],
   "robotics": [
@@ -1469,21 +1507,77 @@
  "daily": [
   {
    "date": "2026-11-29",
-   "market": "（周末 / 早间增量，周日休市；完整研判下一个交易日 14:20 发布）【05:40 更新，含 Summizer 新增的 10 篇】周末新增的都是产业面的小读数，没有财报、指引或管理层变动，五个面的整体结论不变：资金面仍是“钱贵”，情绪面仍是极端恐惧（读数沿用 11-28 快照），AI 二浪信号仍为“尚未启动”。产业面有两条偏正的线：一是 AI 数据中心“表后供电”带动储能，据 DCD 转述社交媒体说法，SpaceX 在 Starbase 数据中心地块已装超过 2.5 亿美元的 Tesla Megapack（金额未获确认）；二是太空国防支出，据 Novaspace 付费报告的新闻稿，2025 年全球政府太空国防与安全投入约 718 亿美元，其中约 336 亿美元以合同流向产业界（数据未经独立验证）。下周关注 Salesforce 财报，MarketWatch 把它看作软件股应对 AI 冲击的一次检验。【18:03 更新，含 Summizer 新增的 4 篇】预期面出现一条重要变化：WSJ 周日报道特斯拉与 SpaceX 正接近全股票合并（据转述报道，两家合计估值约 3.4 万亿美元，SpaceX 约 1.8 万亿、特斯拉约 1.6 万亿），最快年底前、也可能拖到 2027 年初，尚无已宣布的协议；据报道顾问认为特斯拉股东会要求约 20% 以上溢价，需过半数流通股批准。这只改变 TSLA 的预期面（估值锚从“汽车 EPS”转向“AI + 太空 + 储能”的合并体），对五个板块的整体结论没有改变：资金面仍是“钱贵”，情绪面仍是极端恐惧，AI 二浪信号仍为“尚未启动”。英伟达渠道合规线继续发酵（C4ADS 调查指向美国本土合作伙伴网络），属于已有的偏负判断的延伸。",
+   "market": "（周日休市；行情已更新到 11-27 周五半日交易收盘，含今天 Summizer 新增的 14 篇：早间 10 篇、下午 4 篇）资金面没有转向：10 年期美债 4.94%，一年上行 93bp（11-28 研判时为 4.85%），美元指数 104.2，资金面得分 20，仍是“钱贵”。情绪面从极端恐惧稍有回暖：VIX 从 26.8 降到 23.8，期限结构从倒挂回到持平（VIX ÷ 3 个月 VIX = 1.0），CNN 恐贪 25（一周前 19），本站情绪热度 35，属于“偏悲观”；站上 200 日线的公司只有 31%。周五半日交易里小盘 AI 硬件、光通信、量子、太空股普遍上涨 6%~14%（COHR +14%、AAOI +10%、CRDO +8%、MRVL +7%、RGTI +9%），但按快照近一周 SMH −1.7%、QQQ +0.9%、IGV +1.5%，近一月 SMH −22%，所以这是低位反弹，还不是趋势反转。浪位：AI 一浪读数为“财报已改善，价格未反映”，二浪“尚未启动”；量子二浪、航天一二浪为“财报已改善，价格未反映”；自动驾驶三浪都“尚未启动”。整体结论：基本面和预期面没有变坏，价格因为资金面紧还没有跟上；下周要看的是 MRVL / CRDO（12-01）和 CRM / SNOW（12-02）财报能不能确认需求。宏观博主（美投，2026-10-17）认为市场怕的不是通胀本身而是被迫激进加息，“2~3 次温和加息已定价”；与本站资金面读数一致的是长端利率仍在上行（一年 +93bp），不一致在于本站显示 3 个月美债一年只上行 42bp，资金面压力主要来自长端而不是政策利率。",
    "sectors": {
-    "ai": "【05:40】产业面：据 DCD，SpaceX 计划在 Brownsville 附近投资超过 240 亿美元建表后供电的数据中心并配天然气电厂，Starbase 地块已装 Megapack（2.5 亿美元金额来自社交媒体，未确认），储能正在成为 AI 数据中心供电的核心部件。llama.cpp 发布 1.0，本地推理软件层趋于成熟，对端侧 AI 偏正，对算力链需求判断没有影响。 【18:03】合规面偏负延续：据 SiliconAngle 转述 CBS / C4ADS 调查，英伟达美国本土 preferred partner RiCloud AI 被指为深圳公司子公司，另有经销商链条与涉嫌走私案关联；Bloomberg 进一步把 Alice Huang 关联公司与园区内的 H200 服务器、GB200 / GB300 机柜联系起来。资本形成方面，卢森堡数据中心开发商 Lian 计划 2027 上半年在伦敦 IPO 募资约 5 亿美元。",
-    "quantum": "【05:40】产业面偏正但偏远期：英格兰银行金融政策委员会把后量子密码迁移列为“当务之急”，要求系统重要性机构走在 NCSC 时间表（2028 年底前定计划、2035 年底前全部迁移）前面；以太坊核心开发者计划改用哈希签名。说明后量子安全进入监管和工程排期，但不是量子计算机商业化的直接收入。SAP 与 planqc 的演示实际在模拟器上完成，真机测试要到 2027 年。",
-    "robotics": "无重要新信息",
-    "aerospace": "【05:40】产业面偏正：据 Novaspace 新闻稿，2025 年全球政府太空国防与安全投入约 718 亿美元，美中俄日法合计约占 90%，约 336 亿美元以合同流向产业界，最大采购领域是安全卫星通信、反太空和 ISR（数据未经独立验证）。另据 NASASpaceflight，Stoke Space 的 Nova 一级已进驻 SLC-14，首飞目标 2027 年初，可复用中型火箭的竞争者在增加。 【18:03】预期面：SpaceX 若与特斯拉全股票合并，等于借特斯拉上市地位间接上市，太空板块最大的私有资产将第一次有公开定价（据转述报道 SpaceX 估值约 1.8 万亿美元，WSJ 原文未直接查看）。另据 TechCrunch 标题，印度 Astrobase 融资 7500 万美元做可复用火箭（细节未查证）。",
-    "autonomous": "【18:03】预期面：WSJ 称特斯拉与 SpaceX 接近全股票合并（未宣布、无正式条款），若成行，Robotaxi / Optimus 将与 SpaceX 的算力、数据中心和星链合并估值，TSLA 的估值逻辑会从车企彻底转向综合 AI 平台。"
+    "ai": "合规面偏负，影响在延伸：据 SiliconAngle 转述 CBS / C4ADS 调查，英伟达美国本土 preferred partner RiCloud AI 被指为深圳公司子公司；Bloomberg 把 Alice Huang 关联公司与园区内的 H200 服务器、GB200 / GB300 机柜联系起来，这些设备还被用作贷款抵押。多方报道称国会听证在 12 月初，日期未经一手来源确认。产业面偏正：SpaceX 在 Starbase 数据中心地块装 Megapack（2.5 亿美元金额未确认），储能正在成为 AI 数据中心供电的一部分；卢森堡开发商 Lian 计划 2027 上半年在伦敦 IPO 募资约 5 亿美元，“已签约电力 + 已签约租户”开始在公开市场定价。周五光通信 / 互连股领涨，预期面要等 12-01 MRVL、CRDO 财报确认。",
+    "quantum": "产业面偏正但偏远期：英格兰银行把后量子密码迁移列为“当务之急”，以太坊计划改用哈希签名；后量子迁移已经排进监管和工程计划，受益方先是安全厂商（PANW、ZS 等已在防火墙 / 云代理上支持 ML-KEM），而不是量子计算机。基本面：D-Wave 三季度 QCaaS 收入 220 万美元，云收入规模仍很小。周五量子股反弹（RGTI +8.7%、QBTS +8.3%、IONQ +6.1%），但近一月 QTUM −16%。",
+    "robotics": "无重要新信息。周五 ENVX +13.5%（无人机电池，公司已搁置手机电池推进、2027 收入指引 6,500 万~8,500 万美元），属于反弹，没有新的基本面消息。",
+    "aerospace": "预期面：据 Bloomberg（11-12）与周日 WSJ 报道，SpaceX 与特斯拉在谈全股票合并，最快 12 月宣布、也可能拖到 2027 年初，特斯拉中国业务如何拆分是主要障碍，尚无已宣布的协议；若成行，太空板块最大的私有资产将第一次有公开定价。产业面偏正：据 Novaspace 新闻稿，2025 年全球政府太空国防与安全投入约 718 亿美元，约 336 亿美元以合同流向产业界（数据未经独立验证）；Stoke Space 的 Nova 一级已进驻 SLC-14，首飞目标 2027 年初。",
+    "autonomous": "预期面：特斯拉与 SpaceX 的合并若成行，Robotaxi / Optimus 将和 SpaceX 的算力、数据中心、星链合并估值；12-03 特斯拉股东大会是近期的时间点。三浪读数都“尚未启动”，周五 INVZ +16%、OUST +9.6% 属于低位反弹。"
    },
    "watch": [
     {
      "t": "TSLA",
-     "why": "现价 380.14，处于 2027 前瞻区间 111.09 / 311.16 / 772.08 的中值~上沿之间；据 DCD 转述社交媒体，SpaceX Starbase 数据中心地块已装超过 2.5 亿美元 Megapack（未确认），储能业务受 AI 表后供电带动，叠加特斯拉 / SpaceX 合并谈判，预期面偏正。 18:03 更新：WSJ 报道与 SpaceX 接近全股票合并；快照价 380.14 美元处于 2027 前瞻区间（111 / 311 / 772）的中值到上沿之间、距中值约 -18%；转述报道称上周五收于约 400 美元、20% 溢价对应约 480 美元（与快照价有差，快照早于周五收盘）。"
+     "why": "合并传闻：Bloomberg 称最快 12 月宣布、WSJ 称接近全股票合并，均未宣布；12-03 股东大会。现价 400.00（周五 +5.2%），2027 前瞻区间 116.89 / 327.41 / 812.41，处于中值到上沿之间，高于中值约 22%。"
+    },
+    {
+     "t": "NVDA",
+     "why": "渠道合规线延伸到美国本土合作伙伴（C4ADS / CBS）和中国境内的 GB200 / GB300 机柜（Bloomberg），国会听证据报道在 12 月初。现价 150.49，2027 区间 102.14 / 184.31 / 271.06，处于下沿到中值之间，到中值约 +22%。"
+    },
+    {
+     "t": "MRVL",
+     "why": "12-01 发财报，周五 +7.3%。现价 140.54，2027 区间 109.70 / 172.13 / 249.59，处于下沿到中值之间；看数据中心定制芯片和光电互连的指引。"
+    },
+    {
+     "t": "CRDO",
+     "why": "12-01 发财报，周五 +8.2%。现价 115.57，2027 区间 94.99 / 141.54 / 214.27，处于下沿到中值之间；看有源电缆（AEC）客户集中度和下季指引。"
+    },
+    {
+     "t": "CRM",
+     "why": "12-02 发财报，MarketWatch 把它看作软件股应对 AI 冲击的检验；IGV 近一月 −12.9%。现价 198.21，2027 区间 135.20 / 195.28 / 286.92，略高于中值。"
+    },
+    {
+     "t": "SNOW",
+     "why": "12-02 发财报。现价 276.29，2027 区间 141.08 / 226.15 / 390.11，处于中值到上沿之间，高于中值约 22%，对指引的要求更高。"
+    },
+    {
+     "t": "NTAP",
+     "why": "12-01 发财报，周五 +4.7%。现价 172.67，2027 区间 151.35 / 211.48 / 313.07，处于下沿到中值之间，看 AI 存储订单。"
+    },
+    {
+     "t": "PANW",
+     "why": "后量子安全的主要受益者之一（Quantum-Safe Security、PAN-OS 12.1 支持 PQC）。现价 366.76，低于 2027 区间下沿 440.71（区间 440.71 / 595.98 / 798.29），是本站“低于下沿”的公司之一。"
+    },
+    {
+     "t": "ENVX",
+     "why": "周五 +13.5%，没有查到对应的新消息；三季度收入 1,100 万美元，四季度指引 900 万~1,000 万美元（环比下降），2027 指引 6,500 万~8,500 万美元，公司已搁置手机电池推进。"
     }
    ],
    "sources": [
+    [
+     "Electrek 转述 Bloomberg：SpaceX 最快 12 月宣布收购特斯拉",
+     "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/"
+    ],
+    [
+     "TechRepublic：SpaceX and Tesla Move Closer to a Merger",
+     "https://www.techrepublic.com/article/news-spacex-tesla-merger-talks-december-2026/"
+    ],
+    [
+     "Inc.：Huang, Lutnick reportedly to testify before Congress",
+     "https://inc.com/melissa-angell/jensen-huang-testify-congress-nvidia-probe-china/91435429"
+    ],
+    [
+     "Finviz：Enovix shelves smartphone push, bets on drones",
+     "https://finviz.com/news/422435/enovix-misses-the-whisper-and-shelves-its-smartphone-push-betting-the-story-on-a-doubling-of-drone-revenue-in-2027"
+    ],
+    [
+     "Quantum Computing Report：D-Wave Q3 2026 results",
+     "https://quantumcomputingreport.com/d-wave-reports-q3-2026-results-revenue-up-21-yoy-rpo-surges-1221-to-38-3m-and-finalizes-100m-chips-act-agreement/"
+    ],
+    [
+     "Palo Alto Networks：Introducing Quantum-Safe Security",
+     "https://www.paloaltonetworks.com/blog/2026/01/introducing-quantum-safe-security/"
+    ],
     [
      "SpaceX installs $250m worth of Tesla Megapack batteries at Starbase data center site (DCD)",
      "https://www.datacenterdynamics.com/en/news/spacex-installs-250m-worth-of-tesla-megapack-batteries-at-starbase-data-center-site-in-texas-report/"
@@ -3634,15 +3728,23 @@
    ]
   }
  ],
- "updated": "2026-11-29T18:03",
+ "updated": "2026-11-29T18:14",
  "trend": {
   "NVDA": {
-   "date": "2026-11-25",
+   "date": "2026-11-29",
    "dir": "分化",
-   "text": "顺风是需求：三季度收入 1,158 亿美元（+103%）、数据中心 1,076 亿美元（+110%），四季度指引 1,300 亿美元 ±3% 且不含中国，Vera Rubin 据 Benzinga 需求强劲，云厂商与新云的资本开支仍在扩张。逆风集中在治理与政策：黄仁勋离任后继任未定（本人表示愿回任，董事长已在电话会上明确不让其复任），SEC 据 WSJ 就披露展开民事调查，Megaspeed 刑事调查、远程算力出口管制和东南亚渠道许可证让“卖给谁”的确定性下降；员工公开警告人才流失（判断：继任拖得越久，产品节奏和客户关系的风险越大）。 11-18：财报后两日回吐至 150.96；10-Q 未与财报同日提交，UBS 称与是否就黄仁勋相关调查新增风险因素有关，目标价 240→220、仍维持买入——分析师眼中的基本面与价格之间的差距，主要是“未披露风险”的折价（判断）。 11-21：11-20 单日 −14% 收 125.53、连跌 7 周（CNBC），已回到 2027 前瞻区间下沿与中值之间；Bloomberg 标题称加州调查涵盖潜在刑事违法（正文未查证），合规面风险从“披露 / 民事”向“刑事”扩展的可能性是新增逆风；贝森特称出口政策不变、Kress 确认不再向中国卖 H200。需求侧没有新的负面数据。 11-22：贝森特称 10 天期限内仍未收到对华出口合规答复，追问谁负责合规、知情到哪一层；董事长 Harvey Jones 表态不聘回黄仁勋——联邦层面的合规压力与加州调查同向，治理无落点的时间在拉长（判断：这是情绪与估值折价的主因，需求侧仍无负面数据）。 晚间：特朗普再次公开呼吁聘回黄仁勋，据 CNBC 董事会未考虑；CNBC 标题称 Megaspeed 案出现新涉案人物（细节未查证）。 11-23：董事会一致投票复任黄仁勋（CEO/总裁/董事，立即生效），Kress 回任 CFO，据报美方认定无国家安全风险；盘前约 +28%~31%——此前估值折价的主因（CEO 悬空、人才流失）解除，治理面转正；合规面调查仍未落地（判断：剩余折价将主要取决于 SEC / 加州 / Megaspeed 的结论）。 11-23：董事会复任黄仁勋，治理面主要逆风解除，股价 +31.5%；同日 Megaspeed 据报将被列入实体清单（来源对是否已正式列入有分歧），合规面在“人放行、渠道收紧”，海外渠道的确定性反而下降（判断）。 11-25：S&P 将 AA 评级列入负面观察（治理评估正面→中性，90 天内可能降至 AA-），理由是复任未回答董事会监督问题；WaPo 称五角大楼曾讨论以《国防生产法》施压复任（五角大楼否认）——复任带来的治理面转正被部分抵消，治理折价从“人”转向“董事会独立性”（判断）。",
+   "text": "顺风是需求：三季度收入 1,158 亿美元（+103%）、数据中心 1,076 亿美元（+110%），四季度指引 1,300 亿美元 ±3% 且不含中国，Vera Rubin 据 Benzinga 需求强劲，云厂商与新云的资本开支仍在扩张。逆风集中在治理与政策：黄仁勋离任后继任未定（本人表示愿回任，董事长已在电话会上明确不让其复任），SEC 据 WSJ 就披露展开民事调查，Megaspeed 刑事调查、远程算力出口管制和东南亚渠道许可证让“卖给谁”的确定性下降；员工公开警告人才流失（判断：继任拖得越久，产品节奏和客户关系的风险越大）。 11-18：财报后两日回吐至 150.96；10-Q 未与财报同日提交，UBS 称与是否就黄仁勋相关调查新增风险因素有关，目标价 240→220、仍维持买入——分析师眼中的基本面与价格之间的差距，主要是“未披露风险”的折价（判断）。 11-21：11-20 单日 −14% 收 125.53、连跌 7 周（CNBC），已回到 2027 前瞻区间下沿与中值之间；Bloomberg 标题称加州调查涵盖潜在刑事违法（正文未查证），合规面风险从“披露 / 民事”向“刑事”扩展的可能性是新增逆风；贝森特称出口政策不变、Kress 确认不再向中国卖 H200。需求侧没有新的负面数据。 11-22：贝森特称 10 天期限内仍未收到对华出口合规答复，追问谁负责合规、知情到哪一层；董事长 Harvey Jones 表态不聘回黄仁勋——联邦层面的合规压力与加州调查同向，治理无落点的时间在拉长（判断：这是情绪与估值折价的主因，需求侧仍无负面数据）。 晚间：特朗普再次公开呼吁聘回黄仁勋，据 CNBC 董事会未考虑；CNBC 标题称 Megaspeed 案出现新涉案人物（细节未查证）。 11-23：董事会一致投票复任黄仁勋（CEO/总裁/董事，立即生效），Kress 回任 CFO，据报美方认定无国家安全风险；盘前约 +28%~31%——此前估值折价的主因（CEO 悬空、人才流失）解除，治理面转正；合规面调查仍未落地（判断：剩余折价将主要取决于 SEC / 加州 / Megaspeed 的结论）。 11-23：董事会复任黄仁勋，治理面主要逆风解除，股价 +31.5%；同日 Megaspeed 据报将被列入实体清单（来源对是否已正式列入有分歧），合规面在“人放行、渠道收紧”，海外渠道的确定性反而下降（判断）。 11-25：S&P 将 AA 评级列入负面观察（治理评估正面→中性，90 天内可能降至 AA-），理由是复任未回答董事会监督问题；WaPo 称五角大楼曾讨论以《国防生产法》施压复任（五角大楼否认）——复任带来的治理面转正被部分抵消，治理折价从“人”转向“董事会独立性”（判断）。 11-29：渠道合规线延伸到美国本土——C4ADS 应 CBS 调查称 preferred partner RiCloud AI 为深圳公司子公司，Bloomberg 把 Alice Huang 关联公司与园区内的 H200 服务器、GB200 / GB300 机柜联系起来（被用作贷款抵押）。据多方报道，国会听证日期在 12 月初（参议院银行委员会提出 12-03），日期未经一手来源确认。",
    "miss": "前瞻区间假设毛利率 70% 以上、份额大体不变、管理层稳定；没有反映继任期的人才与客户关系风险、SEC 调查若涉及收入地区口径（新加坡曾占季度收入约 22%，口径已改为客户总部）带来的重述 / 信任折价、出口管制“管使用者”对东南亚新云需求的影响，以及收紧客户担保后新云下单能力下降（判断）。",
    "watch": "次日股价能否修复六连周跌；电话会 / 10-Q 中地区口径与担保余额；SEC 调查是否被公司确认及范围；国会作证与 11-18 闭门简报；CEO 搜寻结果；四季度毛利率（memory 成本压力）。 对华 H200 退出与远程算力新规的实际收入影响（Jefferies 440 亿~620 亿美元 vs 公司“无影响”）；新云 320 亿美元承诺的兑现条件。 10-Q 何时提交、法律诉讼与风险因素章节是否新增 SEC / 司法部调查、渠道与客户集中度表述。 加州调查是否正式立案及是否涉刑事；海外数据中心征税细则（东南亚渠道）；下周能否止跌结束连跌。 英伟达何时、以何种形式回复财政部；CEO 正式人选。 复任后：10-Q 风险因素表述、对财政部的合规答复、董事长职位口径（AP 称兼任董事长，其他报道称 Jones 留任）、盘前涨幅能否守住。 S&P 90 天观察期结论；董事会是否调整治理结构 / 独立董事安排。 穆迪（维持 Aa1/稳定）与 S&P（负面观察）的评级分歧如何收敛。",
    "src": [
+    [
+     "SiliconAngle：Report sheds light on China ties of some US-based Nvidia partners",
+     "https://siliconangle.com/2026/11/26/report-sheds-light-on-china-ties-of-some-us-based-nvidia-partners/"
+    ],
+    [
+     "Inc.：Huang, Lutnick reportedly to testify before Congress",
+     "https://inc.com/melissa-angell/jensen-huang-testify-congress-nvidia-probe-china/91435429"
+    ],
     [
      "CBS News：英伟达复任黄仁勋",
      "https://www.cbsnews.com/news/nvidia-reinstates-jensen-huang-ceo/"
@@ -3654,22 +3756,6 @@
     [
      "MLQ：商务部尚未确认、联邦公报公示清单中暂无该规则",
      "https://mlq.ai/news/commerce-is-set-to-add-megaspeed-to-the-entity-list-the-us-trade-blacklist/"
-    ],
-    [
-     "CBS News：英伟达复任黄仁勋",
-     "https://www.cbsnews.com/news/nvidia-reinstates-jensen-huang-ceo/"
-    ],
-    [
-     "PBS / AP：董事会一致复任",
-     "https://www.pbs.org/newshour/nation/nvidia-board-unanimously-reinstates-jensen-huang-as-ceo-and-chairman"
-    ],
-    [
-     "CBS News：贝森特称需要英伟达就对华芯片给出答复",
-     "https://www.cbsnews.com/news/bessent-nvidia-china-ai-chips-alice-huang-canard/"
-    ],
-    [
-     "Seeking Alpha：S&P 负面观察",
-     "https://seekingalpha.com/news/4676682-nvidias-aa-credit-rating-placed-on-credit-watch-negative-by-sp-global"
     ]
    ]
   },
@@ -3984,10 +4070,18 @@
   "TSLA": {
    "date": "2026-11-29",
    "dir": "分化",
-   "text": "市场给的倍数远高于按增速应得的倍数，股价的大部分是在给 Robotaxi 和 Optimus 定价，而不是卖车。公司正在把重心从车转向 Robotaxi（明年拆除 Cybertruck 产线），但自营 Robotaxi 规模仍很小、Cybercab 仍待监管豁免。 11-29：WSJ 报道与 SpaceX 接近全股票合并（未宣布），若成行，估值将改为按合并后的 AI + 太空 + 储能平台定价。",
+   "text": "市场给的倍数远高于按增速应得的倍数，股价的大部分是在给 Robotaxi 和 Optimus 定价，而不是卖车。公司正在把重心从车转向 Robotaxi（明年拆除 Cybertruck 产线），但自营 Robotaxi 规模仍很小、Cybercab 仍待监管豁免。 11-29：合并传闻多源：Bloomberg 11-12 报道 SpaceX 最快 12 月宣布收购特斯拉（双方董事会成立特别委员会，谈判涉及价格与控制权，也可能拖到 2027 年初），特斯拉中国业务如何拆分是主要障碍；WSJ 周日报道称接近全股票合并。尚无已宣布的协议。",
    "miss": "前瞻区间按汽车 EPS 算，反映不了 Robotaxi / Optimus 的期权价值——上下两个方向都是：兑现则远高于区间，失败则倍数会大幅压缩。",
-   "watch": "合并条款（换股比例、溢价）和股东投票时间；Robotaxi 车队规模和无安全员城市数、Cybercab 监管豁免、Optimus 外部交付。",
+   "watch": "12-03 特斯拉股东大会；合并条款（换股比例、溢价、中国业务安排）和股东投票；Robotaxi 车队规模和无安全员城市数、Cybercab 监管豁免、Optimus 外部交付。",
    "src": [
+    [
+     "Electrek：SpaceX-Tesla merger announcement December report",
+     "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/"
+    ],
+    [
+     "TechRepublic：SpaceX and Tesla Move Closer to a Merger",
+     "https://www.techrepublic.com/article/news-spacex-tesla-merger-talks-december-2026/"
+    ],
     [
      "TipRanks 转述 WSJ：SpaceX 与特斯拉接近合并",
      "https://www.tipranks.com/news/spacex-and-tesla-tsla-near-year-end-merger-deal-what-it-means-for-shareholders"
@@ -5266,6 +5360,108 @@
      "https://finviz.com/news/417260/blackskys-record-gen-3-quarter-delivers-margin-breakout-and-higher-guidance-but-backlog-satellite-timing-and-a-soft-q4-setup-keep-the-market-skeptical"
     ]
    ]
+  },
+  "ENVX": {
+   "dir": "分化",
+   "text": "顺风：无人机 / 国防客户带动三季度收入 1,100 万美元（+38%），非 GAAP 毛利率 34.5% 创新高，首次给出 2027 年收入指引 6,500 万~8,500 万美元（约为 2026 年两倍）。逆风：四季度指引 900 万~1,000 万美元，环比、同比都下降；据报道公司搁置了智能手机电池推进，增长故事从消费电子转到无人机这个较小的市场。",
+   "miss": "前瞻估值按一致预期算，而 2027 预期依赖无人机订单翻倍这一条线；手机业务搁置意味着长期市场空间被压缩（判断）。现金 5.1 亿美元，短期融资风险不大，但亏损仍大。",
+   "watch": "四季度收入是否落在指引内；2027 年无人机 / 国防客户订单与新增客户数；毛利率能否维持 30% 以上。",
+   "src": [
+    [
+     "Finviz：Enovix Q3 revenue rises 38% to $11 million",
+     "https://finviz.com/news/401240/enovix-q3-revenue-rises-38-to-11-million-exceeding-guidance-as-defence-demand-grows"
+    ],
+    [
+     "Finviz：Enovix shelves smartphone push, bets on drone revenue",
+     "https://finviz.com/news/422435/enovix-misses-the-whisper-and-shelves-its-smartphone-push-betting-the-story-on-a-doubling-of-drone-revenue-in-2027"
+    ]
+   ],
+   "date": "2026-11-29"
+  },
+  "FLNC": {
+   "dir": "分化",
+   "text": "顺风：储能需求强，三季度订单超过 14.4 亿美元，接近去年同期三倍，AI 数据中心表后供电让储能需求更多。逆风是执行：9 月第二次下调 2026 财年指引，收入从约 30 亿美元降到约 24 亿美元，调整后 EBITDA 从约 −1,000 万美元降到约 −2 亿美元，主要原因是休斯敦代工厂爬坡延误，约 4 亿美元交付推迟到 2027 财年。",
+   "miss": "前瞻估值假设推迟的收入会在 2027 年兑现，但连续两次下调说明制造执行本身就是风险；当日没查到 2026 财年全年报告和 2027 财年指引（公司说全年报告时给出）。",
+   "watch": "2026 财年全年报告中的 2027 财年收入 / EBITDA 指引；休斯敦产线产出；经营现金流能否转为中性到正。",
+   "src": [
+    [
+     "Zacks：FLNC revises FY2026 outlook on manufacturing delays",
+     "https://www.zacks.com/stock/news/2992105/flnc-revises-fy2026-outlook-on-manufacturing-delays-whats-ahead"
+    ],
+    [
+     "Fluence：Third Fiscal Quarter 2026 Results",
+     "https://ir.fluenceenergy.com/news-releases/news-release-details/fluence-energy-inc-reports-third-fiscal-quarter-2026-results"
+    ]
+   ],
+   "date": "2026-11-29"
+  },
+  "VELO": {
+   "dir": "分化",
+   "text": "顺风：国防和航天对金属 3D 打印的需求，三季度收入 2,050 万美元（+50%），新订单 2,890 万美元，积压订单 4,010 万美元，毛利率从 3.2% 升到 26.5%，2026 年收入指引维持。逆风：经营费用翻倍到 2,270 万美元，净亏损扩大，正的经营现金流推迟到 2028 年，Livermore 新园区还没达产。",
+   "miss": "前瞻估值看收入增长，但盈利时间点在推后；现金 7,570 万美元，按当前亏损速度可能需要再融资（判断）。",
+   "watch": "Livermore 园区产能利用率；季度订单是否持续高于收入；经营费用和现金消耗。",
+   "src": [
+    [
+     "Metal AM：Velo3D reports 50% revenue growth in Q3 2026",
+     "https://www.metal-am.com/?p=119194"
+    ],
+    [
+     "3DPrint.com：Velo3D revenue jumps but profitability moves further away",
+     "https://3dprint.com/336757/3d-printing-financials-velo3d-revenue-jumps-but-profitability-moves-further-away/"
+    ]
+   ],
+   "date": "2026-11-29"
+  },
+  "DDD": {
+   "dir": "分化",
+   "text": "顺风：航空航天与国防销售增长超过 50%，三季度收入 9,930 万美元（+9%，剔除软件剥离 +11%），调整后 EBITDA 转正到 310 万美元，管理层看到 2027 年的顺风。逆风：四季度收入指引 1.00 亿~1.03 亿美元，中值比一致预期低约 4%；与 Intrepid Automation 的诉讼陪审团裁决计提 1,250 万美元；CEO 继任未定，四季度和 2030 年各有债务到期。",
+   "miss": "前瞻估值反映不到诉讼结果（法院尚未判决）和 CEO 空缺；消费 / 工业 3D 打印竞争激烈，增长集中在国防这一块（判断）。",
+   "watch": "四季度 EBITDA 是否在 −200 万到 0 之间；CEO 人选；诉讼判决；国防订单占比。",
+   "src": [
+    [
+     "3D Systems Reports Third Quarter 2026 Financial Results",
+     "https://finviz.com/news/415898/3d-systems-reports-third-quarter-2026-financial-results"
+    ],
+    [
+     "StockStory：DDD Q3 2026 beats on revenue but guidance misses",
+     "https://stockstory.org/us/stocks/nyse/ddd/news/earnings/3d-systemss-nyseddd-q3-2026-beats-on-revenue-but-quarterly-revenue-guidance-misses-expectations"
+    ]
+   ],
+   "date": "2026-11-29"
+  },
+  "KSCP": {
+   "dir": "分化",
+   "text": "顺风：安保机器人和应急电话服务收入快速增长，三季度收入 868 万美元（+177%），连续三个季度三位数增长，毛利转正约 40 万美元，5 月以来续约和新订单约 2,700 万美元创新高，K7 开始在总部生产。逆风：收入环比约下降 3%，每股亏损 0.50 美元，据 Earnings Whispers 现金余额低于一个季度的亏损，稀释风险大。",
+   "miss": "前瞻估值按收入增速算，但小盘公司持续融资会稀释每股价值；订单到收入的转化速度也不确定。",
+   "watch": "四季度收入能否恢复环比增长；现金余额和增发规模；K7 部署数量。",
+   "src": [
+    [
+     "Knightscope Reports Third Quarter Revenue Up 177%",
+     "https://finviz.com/news/422098/knightscope-reports-third-quarter-revenue-up-177-year-over-year-to-87-million"
+    ],
+    [
+     "Finviz：Knightscope beats on EPS but cash balance below one quarter's loss",
+     "https://finviz.com/news/422331/knightscope-beats-on-eps-but-a-sequential-revenue-slip-and-a-cash-balance-below-one-quarters-loss-overshadow-record-bookings"
+    ]
+   ],
+   "date": "2026-11-29"
+  },
+  "STXS": {
+   "dir": "逆风",
+   "text": "顺风：磁导航手术机器人系统收入增长 60% 到 300 万美元，三季度总收入 890 万美元（+20%）。逆风更重：导管供应不足，约 190 万美元导管订单季末没有交付，经常性收入环比下降 4%，收入低于公司计划；季末现金只有 400 万美元，被迫做最高 2,400 万美元可转债融资，现金流转正的时间各来源说法不一。",
+   "miss": "前瞻估值假设经常性收入恢复增长，但供应链和融资都是硬约束，可转债会稀释（判断）。",
+   "watch": "导管供应是否恢复、积压订单交付；季度经营费用能否降到约 800 万美元；第二笔 1,200 万美元是否提取。",
+   "src": [
+    [
+     "Stereotaxis Reports 2026 Third Quarter Financial Results",
+     "https://finviz.com/news/420472/stereotaxis-reports-2026-third-quarter-financial-results-business-updates"
+    ],
+    [
+     "RTTNews：Stereotaxis 20% Q3 revenue growth, up to $24 million convertible",
+     "https://www.rttnews.com/3713155/stereotaxis-reports-20-q3-revenue-growth-secures-up-to-24-million-in-convertible-note-financing.aspx"
+    ]
+   ],
+   "date": "2026-11-29"
   }
  }
 }

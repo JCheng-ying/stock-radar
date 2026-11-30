@@ -6226,5 +6226,287 @@
     ]
    }
   ]
+ },
+ "quantum/pqc/secsw": {
+  "updated": "2026-11-29",
+  "note": "安全厂商的 PQC 路线分成三类：网络边界“代为加密”（PANW 的密码转换、ZS 的内联检测、FTNT/CHKP 防火墙支持 ML-KEM），协议默认开启（NET），以及身份 / 终端厂商目前多停留在“规划与倡导”层面（OKTA、CRWD）。PQC 对这些公司是存量产品的功能升级和迁移服务，不是独立收入线，财报里很难单独看到。",
+  "companies": {
+   "PANW": {
+    "products": "Quantum-Safe Security（2026-01 推出）；PAN-OS 12.1 PQC 支持；第五代硬件防火墙、抗量子 IPsec VPN",
+    "what": "先帮企业盘点哪些系统还在用会被量子计算机破解的旧加密，再在防火墙这一层把流量“翻译”成抗量子加密，老设备和应用不用改代码。",
+    "diff": "四步流程（发现、风险评估、修复、持续治理）最完整；“密码转换”专门解决 IoT / 老旧设备无法升级的问题。",
+    "ties": "自家防火墙与 SASE 存量客户",
+    "src": [
+     [
+      "Palo Alto Networks：Introducing Quantum-Safe Security（2026-01）",
+      "https://www.paloaltonetworks.com/blog/2026/01/introducing-quantum-safe-security/"
+     ],
+     [
+      "Palo Alto Networks：5th gen hardware firewalls built for AI scale and quantum resilience",
+      "https://www.paloaltonetworks.com/blog/network-security/expanding-our-5th-gen-hardware-firewalls-built-for-ai-scale-and-quantum-resilience.md/"
+     ]
+    ]
+   },
+   "ZS": {
+    "products": "Zero Trust Exchange 内联检测支持混合 ML-KEM 密钥交换（2026-02 上线）；IPsec 后量子预共享密钥",
+    "what": "员工上网的流量都经过 Zscaler 的云，Zscaler 在这一段用抗量子算法加密，即使目标网站还不支持也能先护住“最后一公里”，防止“先截获、以后再解密”。",
+    "diff": "云端代理架构，PQC 升级不需要客户换硬件；公司博客提到部分第三方网络设备在握手包变大时会出错，是落地的兼容性障碍。",
+    "ties": "SSE / 零信任存量客户",
+    "src": [
+     [
+      "Zscaler：Future-proof security: first quantum-ready SSE",
+      "https://www.zscaler.com/jp/blogs/product-insights/future-proof-security-first-quantum-ready-security-service-edge-sse"
+     ],
+     [
+      "Zscaler：How to govern and inspect post-quantum traffic",
+      "https://www.zscaler.com/jp/blogs/product-insights/future-proofing-enterprise-traffic-how-govern-and-inspect-post-quantum"
+     ]
+    ]
+   },
+   "FTNT": {
+    "products": "FortiOS 7.6 支持 ML-KEM 与 HQC（部分功能试点中）",
+    "what": "在 Fortinet 防火墙的操作系统里加入抗量子算法，让企业之间的 VPN 和流量加密能抵御未来的量子破解。",
+    "diff": "据 ABI Research，同时支持 ML-KEM 与 HQC 两种算法；来源为第三方研究，年份未在摘录中确认。",
+    "ties": "防火墙存量客户",
+    "src": [
+     [
+      "ABI Research：Firewall Vendors Rolling out PQC Support",
+      "https://www.abiresearch.com/market-research/insight/7786833-firewall-vendors-rolling-out-pqc-support-s?hsLang=en"
+     ]
+    ],
+    "unverified": true
+   },
+   "CHKP": {
+    "products": "基于 Kyber（即 ML-KEM 前身）的 VPN / 防火墙变体",
+    "what": "Check Point 防火墙里提供抗量子的密钥交换选项。",
+    "diff": "据 ABI Research 提及，未查到公司当日一手资料和版本号。",
+    "ties": "防火墙存量客户",
+    "src": [
+     [
+      "ABI Research：Firewall Vendors Rolling out PQC Support",
+      "https://www.abiresearch.com/market-research/insight/7786833-firewall-vendors-rolling-out-pqc-support-s?hsLang=en"
+     ]
+    ],
+    "unverified": true
+   },
+   "NET": {
+    "products": "默认对 HTTPS 流量启用后量子密钥交换；Radar 公开后量子流量占比；回源连接的后量子认证",
+    "what": "Cloudflare 在自己网络上默认替网站和访客开启抗量子加密，不需要客户做任何设置，并公开统计有多少流量已经是抗量子的。",
+    "diff": "唯一做到“默认开启 + 公开数据”的厂商；认证（签名）层面的 PQC 才刚开始。当日流量占比数字未查到。",
+    "ties": "CDN / 零信任客户",
+    "src": [
+     [
+      "Cloudflare Radar：Post-quantum encryption adoption",
+      "https://radar.cloudflare.com/post-quantum/as3608"
+     ]
+    ]
+   },
+   "OKTA": {
+    "products": "目前为身份安全的 PQC 规划指南，未查到已发布的 PQC 产品",
+    "what": "Okta 管的是“谁能登录什么”，它的观点是每个系统都要靠身份认证，所以身份系统要先规划迁移到 NIST 抗量子标准（FIPS 203/204/205）。",
+    "diff": "处于倡导阶段，没有具体产品时间表。",
+    "ties": "与 CRWD 在身份 + 终端风险信号上集成（非量子相关）",
+    "src": [
+     [
+      "Okta：Quantum computing and identity security",
+      "https://www.okta.com/blog/product-innovation/quantum-computing-identity-security-risks/"
+     ],
+     [
+      "Okta + CrowdStrike 合作页",
+      "https://okta.com/partners/crowdstrike/"
+     ]
+    ]
+   },
+   "CRWD": {
+    "products": "未查到公司一手的 PQC 产品资料",
+    "what": "CrowdStrike 以终端和身份安全为主；第三方文章把 CISA 要求联邦采购优先选择支持 PQC 的产品作为行业推动力。",
+    "diff": "与 PQC 的直接关系尚未由公司资料确认。",
+    "ties": "与 OKTA 身份集成",
+    "src": [
+     [
+      "MarketChameleon：CrowdStrike Earns Top Identity Security Ratings as Enterprises Address Post-Quantum Threats",
+      "https://marketchameleon.com/articles/b/2026/2/17/crowdstrike-earns-top-identity-security-ratings-as-enterprises-address-post-quantum-threats"
+     ]
+    ],
+    "unverified": true
+   }
+  },
+  "relations": [
+   {
+    "a": "PANW",
+    "b": "ZS",
+    "type": "竞争",
+    "desc": "两家都在卖“边界代为加密”的 PQC 方案：PANW 偏硬件防火墙 + SASE，ZS 偏纯云代理。",
+    "src": [
+     "Zscaler：Future-proof security: first quantum-ready SSE",
+     "https://www.zscaler.com/jp/blogs/product-insights/future-proof-security-first-quantum-ready-security-service-edge-sse"
+    ]
+   },
+   {
+    "a": "PANW",
+    "b": "FTNT",
+    "type": "竞争",
+    "desc": "防火墙厂商都在 OS 层加入 ML-KEM 支持（PAN-OS 12.1 / FortiOS 7.6）。",
+    "src": [
+     "ABI Research：Firewall Vendors Rolling out PQC Support",
+     "https://www.abiresearch.com/market-research/insight/7786833-firewall-vendors-rolling-out-pqc-support-s?hsLang=en"
+    ]
+   },
+   {
+    "a": "OKTA",
+    "b": "CRWD",
+    "type": "合作",
+    "desc": "身份登录风险与终端健康信号实时共享（SSF 标准），PQC 方面暂无联合产品。",
+    "src": [
+     "Okta + CrowdStrike 合作页",
+     "https://okta.com/partners/crowdstrike/"
+    ]
+   }
+  ]
+ },
+ "quantum/sc/cloud": {
+  "updated": "2026-11-29",
+  "note": "量子云分成两种：超大云厂商做“多家硬件的货架”（AWS Braket、Azure Quantum），硬件厂商自营平台（IBM Quantum Platform、D-Wave Leap）。触发点是云上用量和企业合同额放大；目前能看到的数字仍很小（D-Wave 三季度 QCaaS 收入 220 万美元），季度订单波动大。",
+  "companies": {
+   "IBM": {
+    "products": "IBM Quantum Platform：Nighthawk（ibm_miami，2026-01 向 Premium / Flex 付费计划早期开放）、Nighthawk r2、Heron r3（ibm_boston）；Quantum Network 300+ 成员",
+    "what": "IBM 把自己的超导量子计算机放在云上，企业、大学按付费计划远程提交量子程序，不用自己买机器。",
+    "diff": "自研硬件 + 自营云，只卖自家机器；按付费计划分级开放最新芯片。",
+    "ties": "Quantum Network 成员；大学合作（如 UMD QLab 2026-07 协议）",
+    "src": [
+     [
+      "The Quantum Insider：IBM Announces Nighthawk And Latest Heron Are Now Available（2026-01-13）",
+      "https://thequantuminsider.com/2026/01/13/ibm-announces-nighthawk-and-latest-heron-are-now-available/"
+     ],
+     [
+      "DCD：IBM announces availability of its Nighthawk r2 quantum processor",
+      "https://www.datacenterdynamics.com/en/news/ibm-announces-availability-of-its-nighthawk-r2-quantum-processor/"
+     ],
+     [
+      "UMD：QLab expands quantum computing access to IBM platform",
+      "https://umdrightnow.umd.edu/news-releases/qlab-expands-quantum-computing-access-to-ibm-platform"
+     ]
+    ]
+   },
+   "AMZN": {
+    "products": "Amazon Braket：IQM、Rigetti（超导），AQT、IonQ（离子阱），QuEra（中性原子）",
+    "what": "亚马逊云上的“量子计算机商场”，用户用同一套工具调用多家公司的量子硬件，按次付费。",
+    "diff": "自己不靠量子硬件赚钱（自研 Ocelot 芯片尚属研究），做多硬件聚合。",
+    "ties": "IonQ、Rigetti、IQM、QuEra、AQT",
+    "src": [
+     [
+      "AWS：Amazon Braket",
+      "https://aws.amazon.com/braket"
+     ]
+    ]
+   },
+   "MSFT": {
+    "products": "Azure Quantum：IonQ、Quantinuum 等硬件；Rigetti 状态各来源不一致",
+    "what": "微软云上的量子计算接入服务，同样聚合多家硬件。",
+    "diff": "据 2026 年 arXiv 研究，Rigetti Ankaa-2 已于 2024-10 在 Azure 下线；另一家二手指南仍把 Rigetti、Pasqal、Atom Computing 列为在线——两种说法有分歧。",
+    "ties": "IonQ、Quantinuum",
+    "src": [
+     [
+      "arXiv：Three Months in the Life of Cloud Quantum Computing（2026-01）",
+      "https://arxiv.org/html/2601.09943v1"
+     ],
+     [
+      "Quantum Zeitgeist：Top Quantum Cloud Providers",
+      "https://quantumzeitgeist.com/top-quantum-cloud-providers/"
+     ]
+    ],
+    "unverified": true
+   },
+   "IONQ": {
+    "products": "Forte（Braket 上 2024-11 起正式可用）；同时上架 AWS、Azure",
+    "what": "IonQ 的离子阱量子计算机主要通过各大云平台出租算力。",
+    "diff": "多云分发最广；当日未查到 2026 年三季度云收入数字。",
+    "ties": "AMZN、MSFT",
+    "src": [
+     [
+      "AWS：Amazon Braket",
+      "https://aws.amazon.com/braket"
+     ],
+     [
+      "arXiv：Three Months in the Life of Cloud Quantum Computing（2026-01）",
+      "https://arxiv.org/html/2601.09943v1"
+     ]
+    ]
+   },
+   "RGTI": {
+    "products": "超导 QPU 通过 Amazon Braket 提供",
+    "what": "Rigetti 的超导量子芯片可以在亚马逊云上按次调用。",
+    "diff": "Azure 上的在线状态各来源不一致。",
+    "ties": "AMZN",
+    "src": [
+     [
+      "AWS：Amazon Braket",
+      "https://aws.amazon.com/braket"
+     ],
+     [
+      "arXiv：Three Months in the Life of Cloud Quantum Computing（2026-01）",
+      "https://arxiv.org/html/2601.09943v1"
+     ]
+    ]
+   },
+   "QBTS": {
+    "products": "Leap 云（量子退火 + 混合求解器，2018 年起运营）",
+    "what": "D-Wave 自营的云服务，主要用量子退火机解决排班、物流等优化问题。",
+    "diff": "退火路线、偏实用优化；2026 年三季度 QCaaS 收入 220 万美元（同比 +80 万），当季订单 190 万美元同比 −19%，九个月订单 3,740 万美元含一笔 2,000 万系统销售。",
+    "ties": "企业优化客户；Florida Atlantic University（系统销售）",
+    "src": [
+     [
+      "Quantum Computing Report：D-Wave Q3 2026 results, RPO 38.3M",
+      "https://quantumcomputingreport.com/d-wave-reports-q3-2026-results-revenue-up-21-yoy-rpo-surges-1221-to-38-3m-and-finalizes-100m-chips-act-agreement/"
+     ],
+     [
+      "TIKR：D-Wave Revenue Rises 21% as Quarterly Bookings Drop 19%",
+      "https://www.tikr.com/blog/d-wave-revenue-rises-21-as-quarterly-bookings-drop-19-and-losses-widen"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "AMZN",
+    "b": "IONQ",
+    "type": "客户",
+    "desc": "IonQ Forte 在 Amazon Braket 上正式提供。",
+    "src": [
+     "arXiv：Three Months in the Life of Cloud Quantum Computing",
+     "https://arxiv.org/html/2601.09943v1"
+    ]
+   },
+   {
+    "a": "AMZN",
+    "b": "RGTI",
+    "type": "客户",
+    "desc": "Rigetti 超导 QPU 上架 Amazon Braket。",
+    "src": [
+     "AWS：Amazon Braket",
+     "https://aws.amazon.com/braket"
+    ]
+   },
+   {
+    "a": "MSFT",
+    "b": "IONQ",
+    "type": "客户",
+    "desc": "IonQ 硬件在 Azure Quantum 上提供。",
+    "src": [
+     "arXiv：Three Months in the Life of Cloud Quantum Computing（2026-01）",
+     "https://arxiv.org/html/2601.09943v1"
+    ]
+   },
+   {
+    "a": "IBM",
+    "b": "QBTS",
+    "type": "竞争",
+    "desc": "自营量子云的两种路线：IBM 门控超导 vs D-Wave 退火。",
+    "src": [
+     "Quantum Zeitgeist：Top Quantum Cloud Providers",
+     "https://quantumzeitgeist.com/top-quantum-cloud-providers/"
+    ]
+   }
+  ]
  }
 }
