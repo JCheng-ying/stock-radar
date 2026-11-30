@@ -6508,5 +6508,247 @@
     ]
    }
   ]
+ },
+ "robotics/humanoid/struct": {
+  "updated": "2026-11-30",
+  "note": "路线分歧在“用什么减重”：PEEK / 碳纤维增强 PEEK 用在高负载、空间紧的关节与肢体，镁铝合金和普通工程塑料用在非关键件，行业趋向多材料混用；PEEK 单价约为镁合金的 30 倍，所以成本是最大约束。多数报道称机器人用量仍处小批量阶段，对上市材料公司的收入贡献目前很小（判断）。",
+  "companies": {
+   "HXL": {
+    "products": "碳纤维、预浸料、蜂窝芯材（HexTow、HexPly）",
+    "what": "把碳纤维和树脂做成又轻又硬的复合材料，主要卖给飞机制造商；机器人手臂、大腿这类结构件理论上也能用。",
+    "diff": "航空级复合材料龙头，收入几乎全来自航空航天与工业，机器人只是潜在新用途。",
+    "ties": "空客、波音等航空客户（机器人客户未见公开披露）",
+    "src": [
+     [
+      "Hexcel Reports 2026 Third Quarter Results（Q3 销售 4.96 亿美元，+8.8%）",
+      "https://finviz.com/news/405912/hexcel-reports-2026-third-quarter-results"
+     ],
+     [
+      "China Humanoid Robotics Tracker：Lightweight Materials",
+      "https://robotics.techbuzzchina.com/reports/lightweight-materials.html"
+     ]
+    ]
+   },
+   "ATI": {
+    "products": "钛合金、镍基高温合金、特种钢材",
+    "what": "生产钛合金等高强度金属材料，主要供飞机发动机和机身用；在机器人里可用于需要高强度又要轻的关键件。",
+    "diff": "偏航空航天的特种金属，机器人用途未见公司披露。",
+    "ties": "航空发动机制造商",
+    "src": [],
+    "unverified": true
+   },
+   "AA": {
+    "products": "铝锭、铝合金",
+    "what": "生产原铝和铝合金，是机器人外壳、框架最常用的轻金属原料之一。",
+    "diff": "大宗原材料，机器人需求在其收入中占比极小（判断）。",
+    "ties": "",
+    "src": [],
+    "unverified": true
+   },
+   "CE": {
+    "products": "工程塑料（如 POM、PA 等）",
+    "what": "生产耐磨、强度高的工程塑料，可做机器人里不承受主要载荷的齿轮、外壳件。",
+    "diff": "通用工程塑料，单价远低于 PEEK，适合非关键件。",
+    "ties": "",
+    "src": [],
+    "unverified": true
+   },
+   "Victrex": {
+    "products": "PEEK 聚合物及碳纤维增强 PEEK",
+    "what": "PEEK 是一种耐高温、强度接近金属但轻得多的塑料，行业估计一台人形机器人用 5~10kg，用在齿轮、关节和肢体上。",
+    "diff": "PEEK 专业厂商（伦敦上市，无美股代码），但多数机器人 PEEK 采购公开报道集中在中国供应商。",
+    "ties": "未见公开披露的机器人客户",
+    "src": [
+     [
+      "London Loves Business：PEEK-carbon fibre composites are driving the humanoid robot lightweighting wave",
+      "https://londonlovesbusiness.com/peek-carbon-fibre-composites-are-driving-the-humanoid-robot-lightweighting-wave/"
+     ],
+     [
+      "China Humanoid Robotics Tracker：Lightweight Materials",
+      "https://robotics.techbuzzchina.com/reports/lightweight-materials.html"
+     ]
+    ]
+   },
+   "XMTR": {
+    "products": "Xometry 按需制造平台（CNC、3D 打印、注塑等外包撮合）",
+    "what": "工程师上传零件图纸，平台在全球供应商网络里报价和下单，适合机器人原型和小批量结构件。",
+    "diff": "轻资产撮合平台；三季度收入约 2.52 亿美元（+40%），首次 GAAP 盈利，四季度指引增长 32%~33%。机器人客户未单独披露。",
+    "ties": "年支出 5 万美元以上客户 2,172 家（+26%）",
+    "src": [
+     [
+      "Xometry Q3 2026 Earnings Call Transcript（Benzinga）",
+      "https://www.benzinga.com/news/26/11/62824172/xometry-q3-2026-earnings-call-transcript"
+     ],
+     [
+      "Xometry 8-K：2026 年三季度业绩",
+      "https://www.sec.gov/Archives/edgar/data/0001657573/000119312526444354/xmtr-ex99_1.htm"
+     ]
+    ]
+   },
+   "PRLB": {
+    "products": "Protolabs 快速成型：CNC、注塑、3D 打印、钣金",
+    "what": "自有工厂快速做出原型件和小批量零件，机器人公司在样机迭代阶段大量使用。",
+    "diff": "自营工厂（区别于 Xometry 撮合模式）；公司称 2026 上半年机器人客户收入同比翻倍以上。",
+    "ties": "机器人客户（未披露名称）",
+    "src": [
+     [
+      "3D Printing Industry：Protolabs Reports Robotics Revenue More Than Doubled in First Half of 2026",
+      "https://3dprintingindustry.com/news/protolabs-reports-robotics-revenue-more-than-doubled-in-first-half-of-2026-255171/"
+     ]
+    ]
+   },
+   "DD": {
+    "products": "高性能材料（如 Kevlar 芳纶、Vespel 等）",
+    "what": "生产特种纤维和高性能聚合物，可用于机器人线缆护套、耐磨件等。",
+    "diff": "多元化材料公司，机器人用途未见披露。",
+    "ties": "",
+    "src": [],
+    "unverified": true
+   }
+  },
+  "relations": [
+   {
+    "a": "PRLB",
+    "b": "机器人客户",
+    "type": "客户",
+    "desc": "Protolabs 称 2026 上半年机器人客户收入同比翻倍以上，样机与小批量阶段受益。",
+    "src": [
+     "3D Printing Industry",
+     "https://3dprintingindustry.com/news/protolabs-reports-robotics-revenue-more-than-doubled-in-first-half-of-2026-255171/"
+    ]
+   },
+   {
+    "a": "XMTR",
+    "b": "PRLB",
+    "type": "竞争",
+    "desc": "两家都做按需制造：Xometry 撮合第三方供应商，Protolabs 用自有工厂，争夺机器人原型与小批量订单（判断）。",
+    "src": [
+     "Xometry Q3 2026 Earnings Call Transcript",
+     "https://www.benzinga.com/news/26/11/62824172/xometry-q3-2026-earnings-call-transcript"
+    ]
+   },
+   {
+    "a": "Victrex",
+    "b": "HXL",
+    "type": "替代",
+    "desc": "碳纤维增强 PEEK 与传统碳纤维复合材料、镁铝合金在机器人结构件上互为替代，行业趋向多材料混用；PEEK 约为镁合金单价的 30 倍。",
+    "src": [
+     "London Loves Business",
+     "https://londonlovesbusiness.com/peek-carbon-fibre-composites-are-driving-the-humanoid-robot-lightweighting-wave/"
+    ]
+   }
+  ]
+ },
+ "robotics/industrial/servo": {
+  "updated": "2026-11-30",
+  "note": "工业伺服是成熟市场（发那科、安川、西门子、罗克韦尔等），增量故事在人形机器人：每台需要 30~40 个轴的执行器。分歧在“卖电机”还是“卖整个关节”（电机 + 丝杠 + 减速器）。人形机器人目前出货仍很小（Regal 新 CEO 称约每周 10~20 台的量级），对上市公司收入仍以原型订单为主。",
+  "companies": {
+   "RRX": {
+    "products": "Kollmorgen 无框 / 有框伺服电机与驱动器、Portescap 微型电机、减速与传动件",
+    "what": "伺服电机是机器人每个关节里负责精确转动的“肌肉”；Regal 想卖整个关节组件，而不只是电机。",
+    "diff": "能一家供电机、丝杠、齿轮的完整关节；管理层称可覆盖人形机器人约 10% 的价值量、30~40 个轴，已有约 4,000 万美元原型订单；JPMorgan 据报称在手年化 3,000 万美元以上、管线 2 亿美元（分析师口径，公司未确认）。",
+    "ties": "人形机器人客户（未披露名称）；与发那科合作协作机器人方案",
+    "src": [
+     [
+      "Investing.com：Regal Rexnord at Baird 2026 Global Industrial Conference",
+      "https://za.investing.com/news/stock-market-news/regal-rexnord-at-baird-2026-global-industrial-conference-reset-and-growth-93CH-4568566"
+     ],
+     [
+      "Investing.com：Regal Rexnord at Citi’s Conference",
+      "https://www.investing.com/news/transcripts/regal-rexnord-at-citis-conference-strategic-growth-and-challenges-93CH-4514683"
+     ],
+     [
+      "Kollmorgen：Regal Rexnord Motion Brands at the Humanoid Robot Forum, Automate 2026",
+      "https://www.kollmorgen.com/en-us/company/events/join-regal-rexnord-motion-brands-humanoid-robot-forum-automate-2026"
+     ],
+     [
+      "Sahm Capital：JPMorgan Flags $200 Million Humanoid Robot Opportunity",
+      "https://www.sahmcapital.com/news/content/regal-rexnord-soars-as-jpmorgan-flags-200-million-humanoid-robot-opportunity-2026-02-20"
+     ]
+    ]
+   },
+   "ALNT": {
+    "products": "精密电机、伺服驱动、运动控制系统",
+    "what": "给国防、工业自动化、医疗设备做定制电机和驱动器，机器人和无人机是其中的应用。",
+    "diff": "小型定制化厂商；三季度收入 1.644 亿美元（+18%）、订单 2.181 亿美元创纪录、积压 3.515 亿美元（+52%），但自由现金流略负，有分析提示部分订单可能提前；未见人形机器人专项披露，无人机贡献管理层预计在 2027~2028 年。",
+    "ties": "国防、工业自动化、数据中心电能质量客户",
+    "src": [
+     [
+      "Allient delivers record revenue, margins and orders in third quarter 2026",
+      "https://finviz.com/news/416075/allient-delivers-record-revenue-margins-and-orders-in-third-quarter-2026"
+     ],
+     [
+      "Nasdaq：Allient Q3 Earnings Call Highlights",
+      "https://www.nasdaq.com/articles/allient-q3-earnings-call-highlights"
+     ]
+    ]
+   },
+   "ROK": {
+    "products": "Kinetix 伺服驱动与电机、Logix 控制器、独立小车输送系统",
+    "what": "给工厂产线提供控制器和伺服系统，让传送带、机械臂按程序精准运动。",
+    "diff": "强在控制软件 + 硬件一体；2026 财年销售 89.89 亿美元（+8%），Logix 平台四季度 +25%，2027 财年指引增长 4.5%~7.5%，智能设备（含驱动与运动）预计中个位数增长；不单独披露运动控制。",
+    "ties": "汽车、食品饮料、半导体等制造业客户",
+    "src": [
+     [
+      "Rockwell Automation Reports Fourth Quarter and Full Year 2026 Results",
+      "https://www.rockwellautomation.com/en-au/company/news/press-releases/Rockwell-Automation-Reports-Fourth-Quarter-and-Full-Year-2026-Results-Introduces-Fiscal-2027-Guidance.html"
+     ]
+    ]
+   },
+   "PH": {
+    "products": "Parker 电动 / 液压执行器、伺服驱动",
+    "what": "做运动与控制部件，从液压缸到电动执行器，覆盖工业和航空航天。",
+    "diff": "运动控制只是其庞大产品线的一部分，机器人用途未见专项披露。",
+    "ties": "",
+    "src": [],
+    "unverified": true
+   },
+   "YASKY": {
+    "products": "Σ 系列伺服电机与驱动、MOTOMAN 工业机器人",
+    "what": "日本安川电机，全球主要的伺服和工业机器人供应商之一，自己既卖伺服也卖整机机器人。",
+    "diff": "伺服 + 机器人本体垂直一体（美股为 OTC 代码）。",
+    "ties": "",
+    "src": [],
+    "unverified": true
+   },
+   "EMR": {
+    "products": "自动化控制系统、测量与运动相关产品",
+    "what": "艾默生主要做流程工业的控制系统和仪表，离散运动控制占比较小。",
+    "diff": "偏流程工业，与机器人伺服关联较弱（判断）。",
+    "ties": "",
+    "src": [],
+    "unverified": true
+   },
+   "AIT": {
+    "products": "工业零部件分销（电机、轴承、传动、自动化方案）",
+    "what": "把各家的电机、伺服、轴承等零件分销给工厂，并提供自动化集成服务。",
+    "diff": "渠道商而非制造商，受益于整体工业自动化开支。",
+    "ties": "",
+    "src": [],
+    "unverified": true
+   }
+  },
+  "relations": [
+   {
+    "a": "RRX",
+    "b": "FANUY",
+    "type": "合作",
+    "desc": "Regal Rexnord 与发那科合作推出协作机器人方案。",
+    "src": [
+     "Quality Magazine：Regal Rexnord Announces New Collaborative Robotics Solution with FANUC",
+     "https://www.qualitymag.com/articles/99807-regal-rexnord-announces-new-collaborative-robotics-solution-with-fanuc"
+    ]
+   },
+   {
+    "a": "RRX",
+    "b": "人形机器人厂商",
+    "type": "供应",
+    "desc": "管理层称已获约 4,000 万美元人形机器人原型订单，可供完整关节与 30~40 个轴。",
+    "src": [
+     "Investing.com：Regal Rexnord at Citi’s Conference",
+     "https://www.investing.com/news/transcripts/regal-rexnord-at-citis-conference-strategic-growth-and-challenges-93CH-4514683"
+    ]
+   }
+  ]
  }
 }

@@ -3,6 +3,11 @@
   "NVDA": [
    {
     "date": "2026-11-30",
+    "text": "治理面打折扣：Reuters 称新首席合规官等三个岗位向黄仁勋汇报（原计划向董事会委员会），董事会目前不打算大改——与早间 Semafor“考虑重组董事会”报道相反；12-01 闭门问询。",
+    "url": "https://gvwire.com/2026/11/30/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-concerns/"
+   },
+   {
+    "date": "2026-11-30",
     "text": "治理面打折扣：据 Reuters 标题，新首席合规官向黄仁勋汇报、被指治理隐患（细节未查证）；与独立董事出口管制委员会的方向相反，董事会独立性问题未真正解决。",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0RjN09DZkx5RUg0ZkNYUXM2NUc3U1d2SUJ6Zm9DWHlEczZhWk10SWhmN3RMT0JWX2c2c0hzdk1lRk9DVko2RkgwUEVsLS01UzVhQ0E0VXFZN1BqZWZnU2h0azZENkNNYjNRX01FOFd6NkZtR1hTRk1rQU1zLW0yNElUNkg2emVvUDRIMWNVX0xRdmdsSVJqRUJ6bw?oc=5"
    },
@@ -20,11 +25,6 @@
     "date": "2026-11-29",
     "text": "合规面偏负延续：Bloomberg 把 Alice Huang 关联公司与中国境内的 GB200 / GB300 机柜联系起来，国会听证据报道在 12 月初（日期未确认）；需求侧没有新的负面数据。",
     "url": "https://inc.com/melissa-angell/jensen-huang-testify-congress-nvidia-probe-china/91435429"
-   },
-   {
-    "date": "2026-11-29",
-    "text": "合规面偏负延续：C4ADS 应 CBS 调查称英伟达美国 preferred partner RiCloud AI 为深圳公司子公司，另有经销商与走私案关联；渠道可追溯性问题从海外延伸到美国本土。",
-    "url": "https://siliconangle.com/2026/11/26/report-sheds-light-on-china-ties-of-some-us-based-nvidia-partners/"
    }
   ],
   "ANET": [
@@ -40,6 +40,11 @@
    }
   ],
   "BE": [
+   {
+    "date": "2026-11-30",
+    "text": "产业面 / 预期面向上：据德州环保署许可文件（Bloomberg 报道），SpaceX 计划在 Starbase 超算用约 4.3GW Bloom 燃料电池，约为其年初全球装机的近 3 倍；尚无已披露合同条款，确认节奏未知。股价 +18% 至 192.42，接近 2027 前瞻中值 198。",
+    "url": "https://www.benzinga.com/trading-ideas/movers/26/11/63730245/spacex-taps-bloom-energy-for-24-billion-texas-data-center-shares-soar"
+   },
    {
     "date": "2026-11-26",
     "text": "产业面 / 预期面偏正：广达美国子公司采购两套燃料电池微电网约 3.67 亿美元（加州约 2.499 亿、田纳西约 1.171 亿），双方第三笔交易，AI 服务器制造端开始自建电源。",
@@ -344,6 +349,11 @@
   "TSLA": [
    {
     "date": "2026-11-30",
+    "text": "预期面 / 情绪面：11-30 收 413.73（+3.4%），合并据报临近仍未宣布，现价高于 2027 前瞻中值约 26%。",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-tesla-shares-rise-tech-170044425.html"
+   },
+   {
+    "date": "2026-11-30",
     "text": "预期面 / 情绪面：11-30 +5.2% 至 400 美元，Bloomberg 标题称 SpaceX 收购临近（未宣布），现价在 2027 前瞻中值 327 与上沿 812 之间。",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVBCc2V5SU5sMTdPX1g2UlBzcHlRd1hWSVUtZUNjUi1xcHZKUHFFNjVyUHI4MzlFeGVhQmg1MHBpSVk5c0VnekxuTzdoLXNQdkxteWpaT2t2WW9mbWR1ZzRjd2VyblRISTEyQ2dxMVl6eXRXOGhteDA0cU9YLUxHU1E2Vkg5M21oVm94SkxEd1hyTEFaMldGT19qSzZDdGd6NnlRbTNJR1ZtWGVnb01r?oc=5"
    },
@@ -361,11 +371,6 @@
     "date": "2026-11-29",
     "text": "预期面大幅变化：WSJ 报道特斯拉与 SpaceX 接近全股票合并（合计约 3.4 万亿美元，未宣布），据报道顾问认为特斯拉股东会要求约 20% 以上溢价，需过半数流通股批准；估值锚从汽车 EPS 转向合并后的 AI / 太空平台。",
     "url": "https://www.tipranks.com/news/spacex-and-tesla-tsla-near-year-end-merger-deal-what-it-means-for-shareholders"
-   },
-   {
-    "date": "2026-11-29",
-    "text": "产业面 / 基本面偏正：据 DCD 转述社交媒体，SpaceX 在 Starbase 数据中心地块已装超过 2.5 亿美元 Megapack（金额未确认），AI 数据中心表后供电正在拉动储能需求。",
-    "url": "https://www.datacenterdynamics.com/en/news/spacex-installs-250m-worth-of-tesla-megapack-batteries-at-starbase-data-center-site-in-texas-report/"
    }
   ],
   "MSFT": [
@@ -664,6 +669,11 @@
   ],
   "PANW": [
    {
+    "date": "2026-11-30",
+    "text": "情绪面向上：Anthropic 后量子加密“理论攻击”传闻带动安全股，PANW +10.1%；传闻本身未证实可实用，基本面未变，股价仍低于 2027 前瞻下沿。",
+    "url": "https://stockanalysis.com/news/cybersecurity-stocks-rally-anthropic-encryption-finding/"
+   },
+   {
     "date": "2026-11-29",
     "text": "产业面偏正：英格兰银行等监管推动后量子密码迁移，PANW 已有 Quantum-Safe Security 和 PAN-OS 12.1 的 PQC 支持；价格低于 2027 前瞻下沿。",
     "url": "https://www.paloaltonetworks.com/blog/2026/01/introducing-quantum-safe-security/"
@@ -682,11 +692,6 @@
     "date": "2026-11-19",
     "text": "情绪面向上：财报次日 +6.4%（快照 361.73），据 CNBC 标题市场认可季报超预期与“开源权重模型安全”方向；价格仍低于 2027 前瞻区间下沿 448.59，修复尚未确认新一浪。",
     "url": "https://www.cnbc.com/2026/11/19/palo-alto-networks-earnings-applied-compute.html"
-   },
-   {
-    "date": "2026-11-18",
-    "text": "基本面 / 预期面向上：一季度收入约 34.4 亿美元（+39%）、NGS ARR 97.3 亿美元（+66%），全年收入指引上调至 145.2~145.7 亿美元；但 GAAP 经营利润降至 9,600 万美元，并以约 45 亿美元全股票收购 Applied Compute（稀释）。",
-    "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-reports-fiscal-first-quarter-2027-financial"
    }
   ],
   "AMPX": [
@@ -963,6 +968,11 @@
   ],
   "MRVL": [
    {
+    "date": "2026-11-30",
+    "text": "预期面待验证：12-01 财报指引约 31.5 亿美元，市场关注四季度指引与定制 XPU 加速；期权隐含约 ±10.7%。",
+    "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262327161-stock-marvell-lumentum-mrvl-earnings-preview-tradingkey"
+   },
+   {
     "date": "2026-11-29",
     "text": "预期面：12-01 财报前周五 +7.3%，价格处于 2027 区间下沿到中值之间；财报的数据中心指引将检验 AI 互连需求。",
     "url": "https://finance.yahoo.com/quote/MRVL"
@@ -1036,6 +1046,11 @@
    }
   ],
   "CRWD": [
+   {
+    "date": "2026-11-30",
+    "text": "情绪面向上：同一加密传闻带动 +8.3%；12-01 财报是合并 ZS 后的首份，验证净新增 ARR 与整合节奏。",
+    "url": "https://stockanalysis.com/news/cybersecurity-stocks-rally-anthropic-encryption-finding/"
+   },
    {
     "date": "2026-11-23",
     "text": "资金面 / 预期面：全股票收购 ZS 后股价 −8.9%，市场为稀释与整合定价；产业面上平台化逻辑被分析师视为对 PANW 的长期威胁。",
@@ -1367,6 +1382,11 @@
   ],
   "CRDO": [
    {
+    "date": "2026-11-30",
+    "text": "预期面 / 产业面：12-01 财报指引收入同比约翻倍；MaxLinear 目标拿下一代 AEC 20%~30% 份额，竞争格局是新变量。",
+    "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/11/63694891/credo-technology-earnings-are-imminent-these-most-accurate-analysts-revise-forecasts-ahead-of-earnings-call-2"
+   },
+   {
     "date": "2026-11-29",
     "text": "预期面：12-01 财报前周五 +8.2%，价格处于 2027 区间下沿到中值之间，市场在提前反映光电互连的需求。",
     "url": "https://finance.yahoo.com/quote/CRDO"
@@ -1381,6 +1401,11 @@
   ],
   "NTAP": [
    {
+    "date": "2026-11-30",
+    "text": "基本面待验证：12-01 财报指引收入 +23%，关注零部件涨价对毛利率的挤压和上季是否提前拉货。",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/earnings-preview-expect-netapp-report-122706701.html"
+   },
+   {
     "date": "2026-11-29",
     "text": "预期面：12-01 财报，价格处于 2027 区间下沿到中值之间，看 AI 存储需求能否抵消传统存储周期。",
     "url": "https://finance.yahoo.com/quote/NTAP"
@@ -1392,10 +1417,21 @@
     "text": "预期面：周五 +13.5% 没有对应新消息；四季度指引环比下降、手机电池推进已搁置，增长依赖 2027 年无人机订单翻倍。",
     "url": "https://finviz.com/news/422435/enovix-misses-the-whisper-and-shelves-its-smartphone-push-betting-the-story-on-a-doubling-of-drone-revenue-in-2027"
    }
+  ],
+  "FLY": [
+   {
+    "date": "2026-11-30",
+    "text": "预期面向下：据 Bloomberg 被移出金穹天基拦截器发射技术组（首个里程碑表现不佳，五角大楼未公开确认）。",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/spacex-other-firms-cut-from-golden-dome-space-missile-defense"
+   }
   ]
  },
  "sectors": {
   "ai": [
+   {
+    "date": "2026-11-30",
+    "text": "11-30 收盘：SpaceX 计划用约 4.3GW Bloom 燃料电池为 Starbase 超算供电（许可文件），现场发电路线获大客户背书；英伟达合规岗位改为向 CEO 汇报，治理独立性存疑；12-01 MRVL / CRDO / NTAP 财报验证一浪三条线。"
+   },
    {
     "date": "2026-11-28",
     "text": "AI 二浪信号由“财报已改善”回落到“尚未启动”（EBITDA 利润率项不再满足）；被禁的 Blackwell 整机出现在中国（标题，未查证），合规面继续偏负，产业面（资本开支管线）不变。"
@@ -1411,13 +1447,13 @@
    {
     "date": "2026-11-25",
     "text": "政策面偏紧：华为在美被陪审团判定窃取商业秘密、违反制裁等罪名成立，美国对华技术封锁有了司法依据，中美 AI 硬件供应链继续分离；产业面液冷 / 电力瓶颈继续得到确认（Schneider CDU 扩产翻倍、美国陆军招标要求自带电源）；资金面再收紧：PCE 3.8% 使 12 月加息几成定局，叠加新 20% 关税，半导体连续两日大跌；产业面（电力 / 液冷瓶颈、算力需求）无新负面数据。 治理面：S&P 将 NVDA 评级列入负面观察，龙头公司的董事会监督问题从股价折价延伸到信用评级。"
-   },
-   {
-    "date": "2026-11-24",
-    "text": "Dell 盘后上调全年 AI 服务器指引到 780 亿美元、AI 积压 1,323 亿美元，需求侧继续确认；同日 BNP 把存储供需平衡点提前到 2027 年中、费城半导体指数 −7.9%，分歧从“需求有没有”转到“利润落在哪一层、存储周期何时见顶”。"
    }
   ],
   "quantum": [
+   {
+    "date": "2026-11-30",
+    "text": "11-30：Anthropic 后量子加密“理论攻击”传闻（据称针对格密码、远不可实用、与 RSA-2048 无关）推动安全股大涨；后量子迁移讨论升温，量子硬件产业面不变（判断）。"
+   },
    {
     "date": "2026-11-29",
     "text": "后量子迁移进入监管和工程排期（英格兰银行、以太坊），先受益的是安全厂商的存量产品升级（PANW、ZS、FTNT 已支持 ML-KEM），量子云收入仍很小（D-Wave 三季度 QCaaS 220 万美元）。"
@@ -1433,10 +1469,6 @@
    {
     "date": "2026-11-15",
     "text": "二浪信号 11-15 内两次切换：16:28 回落为“尚未启动”，18:15 又回到“财报已改善，价格未反映”（满足收入增速、EBITDA 利润率、RPO；毛利率未满足）。基本面面在阈值边缘反复，价格面仍弱（篮子近 3 个月 −37%）。"
-   },
-   {
-    "date": "2026-11-14",
-    "text": "一浪信号转为“财报已改善，价格未反映”：收入同比中位数 +50%、57% 的公司毛利率改善、RPO 同比中位数 +119%，但篮子近 3 个月 −41%、无一家站上 200 日线；基本面先行、资金面和情绪面尚未跟上，毛利率指标处在阈值边缘。"
    }
   ],
   "robotics": [
@@ -1466,6 +1498,10 @@
   "aerospace": [
    {
     "date": "2026-11-30",
+    "text": "11-30：据 Bloomberg，SpaceX 等被移出金穹拦截器软件组、Booz Allen 与 Firefly 被移出发射技术组（未经五角大楼公开确认）；SpaceX 保留军用卫星网络角色。国防订单向更少的承包商集中（判断）。"
+   },
+   {
+    "date": "2026-11-30",
     "text": "国防订单再分配：据 Reuters 转述 Bloomberg 标题，SpaceX 等被移出金穹软件合同（细节未查证）；Amentum 获 52.4 亿美元空军合同（标题）。"
    },
    {
@@ -1480,10 +1516,6 @@
     "date": "2026-11-22",
     "text": "中国首次完整披露载人登月排序（2027 初梦舟无人对接、2028 无人揽月着陆、2029 全流程彩排、2030 前载人），中美登月竞赛叙事加强，边际利于美国 Artemis / CLPS 预算稳定。",
     "url": "https://www.nasaspaceflight.com/2026/11/china-roundup-2026-11/"
-   },
-   {
-    "date": "2026-11-19",
-    "text": "Relativity Terran R 首飞二级完成 400 秒以上全时长点火、首飞主结构鉴定全部关闭（NASASpaceflight）：SpaceX 之外的中重型运力在靠近，对 Neutron 是竞争、对卫星运营商是议价改善。"
    }
   ],
   "autonomous": [
@@ -1513,29 +1545,121 @@
  "daily": [
   {
    "date": "2026-11-30",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【00:46 更新】政策面（属资金面与预期面的外部约束）继续偏负：据 Bloomberg 标题，美国政府在黄仁勋国会作证前放风更严格的芯片出口管制（细节未查证）；此前商务部已于 11 月中旬对向军售禁运国家企业提供“大量算力”的数据中心收紧出口（Fortune），这次是同一方向的加码而非新方向。另据 Seeking Alpha 标题，亚马逊拟以自研 AI 芯片业务正面对标英伟达，与 11-23 已记录的 Trainium 对外出售一致，属于延续。宏观上，CNBC 标题称日本央行提示 2027 年核心通胀月度读数可能超过 3%、加息预期上升，若日元利差收窄会给全球长端利率再添压力，资金面“钱贵”的判断不变。整体结论不变：基本面与需求侧没有新的负面数据，逆风仍集中在合规 / 政策，等今天开盘与 12-01 MRVL、CRDO 财报。【09:41 更新】三件事：① 特斯拉过去一周约 +15.7%（Electrek，收于 400 美元附近），驱动是 SpaceX 合并据报要赶在 1 月新国会开会前完成、股东或要求约 20% 溢价，仍未正式宣布——预期面大幅上修，但这是事件定价而非基本面变化，现价已在 2027 前瞻区间中值~上沿。② 据 Semafor，英伟达考虑扩大董事会或更换部分董事（公司未确认），并已设立仅由独立董事组成的国家安全与出口管制委员会、招聘首席合规官——这是在回应 S&P 负面观察指向的“董事会独立性”问题，治理面边际改善，合规调查本身仍未落地。③ 中国商务部与海关宣布对部分高性能足式 / 轮足机器人及一体化关节、灵巧手等关键部件实施出口许可管理，12-29 生效，多数报道称不能改装的双足人形机器人除外（覆盖范围各家报道有分歧）——机器人板块产业面出现供应链变量。整体结论不变：AI 逆风仍集中在合规 / 政策，等 12-01 MRVL、CRDO 财报和 12-03 听证。【10:43 更新，含 Summizer 新增的 2 篇】均为产业面的中长期信息，不改变五个面的结论：① Import AI 483 介绍 Google 的数据中心故障诊断模型 HardwareDx，在 50 多个集群运行 6 个月，GPU / TPU 停机时间分别减少 18.3% / 16.1%，说明超大集群的可用率本身是瓶颈，算力一层的产业面逻辑延续；同期机器人操作类基准最高成功率约两成，机器人“差距被量化而非被弥补”。② 欧洲 Isar Aerospace 公布 50 吨级可复用 Spectrum Super Heavy，2031 年首飞目标，并称现有小火箭档期已卖到 2028 年——发射供给仍是太空板块瓶颈，对已在飞的可复用运力偏正面，但 Isar 未上市、项目距首飞尚有五年。整体结论不变，仍等 12-01 MRVL、CRDO 财报和 12-03 听证。【15:00 更新】三条标题级信息（检索未找到正文，细节均未查证）：① 据 Reuters 标题，英伟达新设的首席合规官将向 CEO 黄仁勋汇报、引发治理担忧——与早间“设独立董事出口管制委员会、考虑重组董事会”的治理面边际改善相互抵消，治理折价的焦点仍是“董事会与合规能否独立于 CEO”。② 据 Reuters 转述 Bloomberg 标题，SpaceX 等公司被移出“金穹”（Golden Dome）软件合同，太空 / 国防板块的政府订单分配出现变数。③ 据 Seeking Alpha 标题，Amentum 获得 52.4 亿美元美国空军合同（约为其 FY2026 收入 138 亿美元的 38%，多半是多年期 / IDIQ 上限口径，未查证）。特斯拉当日 +5.2% 至 400 美元，Bloomberg 标题称 SpaceX 收购“临近”，仍未宣布。整体结论不变：AI 逆风仍集中在合规 / 政策，等 12-01 MRVL、CRDO 财报和 12-03 听证。",
+   "market": "【收盘完整研判，含早间增量】资金面没变：10 年期美债 4.92%、3 个月美债 4.15%（近一年 99% 分位），仍是“钱贵”。情绪面继续从极端恐惧回暖：11-30 纳指 +1.45% 收 24,479、标普 +0.65%、道指 +0.1%（Reuters 口径纳指 +1.33%，来源有小分歧），但纳指仍录得连续第二个月下跌（CNBC）；当天领涨的是事件驱动而非基本面——Bloom Energy 因 SpaceX 德州数据中心许可文件 +18%，网络安全股因 Anthropic 后量子加密“理论攻击”传闻普涨（PANW +10.1%、CRWD +8.3%、CIBR +3.6%），特斯拉因合并传闻再 +3.4%。本站收盘读数：情绪热度从 35 升到 39（VIX 22.0、CNN 恐贪 29），资金面得分 20、10 年期 4.92%；人工确认公司里单日涨超 6% 的有 70 余家，后量子加密小盘（BTQ +36.8%、LAES +27.0%、ARQQ +18.7%）、存储（STX +10.6%、WDC +10.1%）、GOOGL +7.3% 领涨，反弹面很广但集中在高弹性品种。浪位不变：AI 一浪“财报已改善，价格未反映”、二浪“尚未启动”。早间增量要点：英伟达治理线反复——Semafor 称考虑重组董事会，但 Reuters 当晚称董事会“目前不打算大改”，且新首席合规官向黄仁勋汇报（11-23 原计划向董事会委员会汇报），两种说法方向相反；中国对高性能足式机器人及关节 / 灵巧手实施出口许可（12-29 生效）。宏观博主（美投，2026-10-17）认为通胀引发的回调不必应对、唯一尾部风险是通胀失控迫使激进加息并冲击 AI 融资链；与本站资金面一致之处是短端利率仍在高位、钱贵，不一致在于本站情绪面读数显示市场已在为这一风险定价（CNN 恐贪 25）。整体结论：底部情绪修复在继续，但驱动是传闻和单一大单，需要 12-01 MRVL / CRDO / NTAP 财报与黄仁勋闭门问询来验证。",
    "sectors": {
-    "ai": "【00:46】据 Bloomberg 标题，美国在黄仁勋作证前酝酿更严格的芯片管制（细节未查证），AI 一浪龙头的政策折价可能延续；亚马逊自研芯片对外销售（Seeking Alpha 标题）延续 11-23 的 Trainium 线索，长期看是算力供应多元化、对 NVDA 定价权的边际压力。【09:41】据 Semafor，英伟达考虑重组董事会、已设独立董事组成的出口管制委员会并招聘首席合规官，治理折价有望从“董事会独立性”层面边际收窄（判断）；Seeking Alpha 标题称英伟达将在以色列部署约 20 万 GPU 的 AI 工厂至 2030 年（细节未查证），需求侧延续。【10:43】据 Import AI 483，Google 自研的 HardwareDx 在 50 多个 ML 集群上把 GPU / TPU 生产停机时间降低 18.3% / 16.1%、上线质检时间缩短约 28% / 25%；集群越大，可用率与运维软件越值钱，产业面延续偏正，不改变板块结论。【15:00】据 Reuters 标题，英伟达首席合规官设在 CEO 之下，被批治理隐患（细节未查证）；与独立董事委员会的设置方向相反，治理面的改善打折扣（判断）。",
-    "quantum": "【09:41】据 The Quantum Insider，量子纠错公司 Riverlane 完成 1.4 亿美元 D 轮（未上市）；Reuters 标题称 Anthropic 拟就后量子加密安全发布消息（细节未查证）。一级市场资金继续流入纠错层，产业面偏正，不改变板块结论。",
-    "robotics": "【09:41】中国对部分高性能足式 / 轮足机器人及一体化关节、灵巧手等部件实施出口许可（12-29 生效），称涉及侦察、排爆等军事用途；Nikkei 等称多数人形机器人除外，但覆盖范围报道有分歧。对美股机器人公司而言，若关节 / 灵巧手依赖中国供应，产业面成本和交付确定性下降；同时与 7 月美国禁止进口外国人形 / 四足机器人方向相互强化，两边供应链加速分离（判断）。【10:43】Import AI 483 汇总的仿真机器人基准 WorldLeague 最高成功率 21.67%、实体电子实验台基准最高一次通过率 36.7%，通用模型直接操控机器人仍处早期，产业面无新拐点。",
-    "aerospace": "【09:41】SpaceX 与特斯拉合并据报提速至 1 月前完成（未宣布），Barron's 标题称 SpaceX 股价未跟上 AI 反弹；WSJ 标题指出双方董事会交叉关系是障碍。【10:43】德国 Isar Aerospace 公布 50 吨级（可复用构型 LEO）Spectrum Super Heavy，2031 年首飞目标，新总部设计年产 40 枚 Spectrum，并称发射档期已排到 2028 年；欧洲主权发射需求获政府背书，印证发射供给仍是瓶颈。对美股而言是对 SpaceX / Rocket Lab 等已在飞或接近首飞运力的间接支撑，Isar 本身未上市（判断）。【15:00】据 Reuters 转述 Bloomberg 标题，SpaceX 等被移出金穹软件合同（细节未查证，范围与原因不明）；同日据 Seeking Alpha 标题 Amentum 获 52.4 亿美元空军合同。国防订单仍在放量，但在供应商之间重新分配（判断）。特斯拉 +5.2%，合并据报临近但未宣布。",
-    "autonomous": "无重要新信息"
+    "ai": "产业面（电力）偏正：据 Bloomberg 引述的德州环保署许可申请，SpaceX 计划在 Starbase 附近建约 240 亿美元的超算设施，配约 4.3GW Bloom 燃料电池（约为 Bloom 年初全球装机 1.5GW 的近 3 倍，未披露合同条款），“先有电才有算力”的现场发电路线再获大客户背书。政策 / 治理面：英伟达新首席合规官向黄仁勋汇报，被指独立性不足；12-01 黄仁勋接受三个众议院委员会闭门问询。明天 MRVL、CRDO、NTAP 财报分别验证定制芯片、AEC 铜缆和 AI 存储三条线。",
+    "quantum": "预期面 / 情绪面：据 Reuters、NPR 等，Anthropic 准备就后量子加密发布研究，未公开论文据称对格密码存在理论攻击、远不可实用，且与 RSA-2048 无关；“RSA-2048 被破解”的说法未经证实。本站后量子加密篮子当天暴涨（BTQ +36.8%、LAES +27.0%、ARQQ +18.7%），量子硬件 QBTS +7.1%、IQMX +11.3%；这是后量子迁移紧迫性的情绪定价，若研究最终证明只影响个别候选算法，回吐风险大，量子硬件的产业面不变（判断）。",
+    "robotics": "产业面：中国对部分高性能足式 / 轮足机器人及一体化关节、灵巧手实施出口许可（12-29 生效），覆盖范围报道有分歧，依赖中国关节 / 灵巧手供应的美股公司交付确定性下降；其余无重要新信息。",
+    "aerospace": "产业面分化：据 Bloomberg，SpaceX、Turion、通用动力任务系统因首个里程碑表现不佳被移出金穹天基拦截器的软件组，Booz Allen 与 Firefly（FLY）被移出拦截器发射技术组；五角大楼未公开确认，SpaceX 仍保留军用卫星网络等更大角色，Anduril、洛马、True Anomaly 仍在竞争。另 FCC 据报批准 SpaceX 发射最多 100 万颗用于轨道数据中心的卫星（ExecutiveGov 标题）；Amentum 获 52.4 亿美元空军合同（Seeking Alpha）。",
+    "autonomous": "预期面：特斯拉 11-30 收 413.73 美元（+3.4%），Bloomberg / WSJ 称与 SpaceX 的全股票合并临近，仍未正式宣布；Robotaxi / 监管层面无重要新信息。"
    },
    "watch": [
     {
+     "t": "BE",
+     "why": "11-30 收 192.42 美元（+18.0%），盘后约 208；据德州许可文件，SpaceX 计划用约 4.3GW Bloom 燃料电池为约 240 亿美元的 Starbase 超算供电（尚非已披露合同）。收盘价略低于 2027 前瞻中值 198、远低于上沿 360（下沿 82）。"
+    },
+    {
+     "t": "PANW",
+     "why": "11-30 收 403.96（+10.1%），因 Anthropic 后量子加密传闻带动安全股；仍低于 2027 前瞻下沿 440.71。传闻本身指向“理论攻击、非实用”，涨幅是情绪面而非基本面。"
+    },
+    {
+     "t": "CRWD",
+     "why": "11-30 收 235.24（+8.3%），同一安全股情绪驱动，位于 2027 前瞻中值 178 与上沿 282 之间；12-01 发财报（宣布收购 ZS 后首份）。"
+    },
+    {
      "t": "NVDA",
-     "why": "据 Bloomberg 标题，美国在作证前放风更严芯片管制（细节未查证）；现价 150.49，2027 前瞻区间 102/184/271（下沿/中值/上沿）。看听证日期与新规文本。 11-30 盘中据 Semafor 考虑重组董事会（未确认），现价约 150 美元，在 2027 前瞻区间下沿 102~中值 184 之间。 15:00 据 Reuters 标题，新首席合规官向黄仁勋汇报、引发治理担忧（未查证）。"
+     "why": "新首席合规官、首席安全官、全球情报副总裁三个新岗位都向黄仁勋汇报，与 11-23 “向董事会委员会汇报”的安排相反，Reuters 称董事会目前不打算大改（与早间 Semafor 报道相反）；12-01 黄仁勋接受三委员会闭门问询。11-30 收 152.55（+1.4%），在 2027 前瞻下沿 102 与中值 184 之间。"
     },
     {
      "t": "TSLA",
-     "why": "过去一周约 +15.7% 至约 400 美元，合并据报要在 1 月前完成（未宣布）；现价在 2027 前瞻区间中值 327 与上沿 812 之间、偏中值，距中值高约 22%，溢价主要来自合并预期。 11-30 收 400 美元、+5.2%，Bloomberg 标题称 SpaceX 收购临近（未宣布）。"
+     "why": "11-30 收 413.73（+3.4%），合并据报临近但未宣布；现价高于 2027 前瞻中值 327 约 26%、远低于上沿 812，溢价来自合并与 Robotaxi 期权预期；12-03 股东大会。"
     },
     {
-     "t": "AMTM",
-     "why": "据 Seeking Alpha 标题获 52.4 亿美元美国空军合同（细节未查证，约为 FY2026 收入的 38%）；现价 24.71，在 2027 前瞻区间 20.21/30.26/41.96（下沿/中值/上沿）的下沿~中值之间，距中值约 −18%。"
+     "t": "MRVL",
+     "why": "12-01 盘后财报：指引约 31.5 亿美元（±2%），一致预期 EPS 约 1.10；期权隐含波动约 ±10.7%。关注四季度指引和定制 XPU 加速节奏。11-30 收 144.93（+3.1%），在 2027 前瞻下沿 110 与中值 172 之间。"
+    },
+    {
+     "t": "CRDO",
+     "why": "12-01 盘后财报：公司指引收入 5.25~5.35 亿美元（同比约翻倍）、毛利率 67%~69%；MaxLinear 目标拿下下一代 AEC 20%~30% 份额，竞争是新变量。11-30 收 120.43（+4.2%），在 2027 前瞻下沿 95 与中值 142 之间。"
+    },
+    {
+     "t": "NTAP",
+     "why": "12-01 盘后财报：指引收入约 21 亿美元（+23%）、EPS 2.54~2.64；看全闪存 / AI 存储能否抵消零部件成本上涨，以及上季是否有提前拉货。11-30 收 169.20（−2.0%，存储同行 STX / WDC 当天涨约 10%），在 2027 前瞻下沿 151 与中值 211 之间。"
+    },
+    {
+     "t": "FLY",
+     "why": "据 Bloomberg 被移出金穹天基拦截器发射技术组（因首个里程碑表现，五角大楼未公开确认），预期面边际负面。11-30 收 20.06（+3.2%，消息在收盘前后传出），在 2027 前瞻下沿 15.3 与中值 23.2 之间。"
+    },
+    {
+     "t": "BTQ",
+     "why": "11-30 +36.8%，后量子加密小盘因 Anthropic 研究传闻集体暴涨（LAES +27.0%、ARQQ +18.7%）；研究尚未公开、据称不可实用，属典型情绪面定价，关注正式论文发布后的回吐风险。"
     }
    ],
    "sources": [
+    [
+     "Stock Titan：Stock Market Today Live, November 30, 2026",
+     "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026"
+    ],
+    [
+     "CNBC：Nasdaq rises more than 1% Monday, but index posts back-to-back monthly losses",
+     "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+    ],
+    [
+     "Benzinga：SpaceX Taps Bloom Energy for $24 Billion Texas Data Center, Shares Soar",
+     "https://www.benzinga.com/trading-ideas/movers/26/11/63730245/spacex-taps-bloom-energy-for-24-billion-texas-data-center-shares-soar"
+    ],
+    [
+     "FourWeekMBA：SpaceX Plans 4.3GW of Bloom Fuel Cells; Bloom Jumps 18%",
+     "https://fourweekmba.com/ai-spacex-plans-4-3gw-of-bloom-fuel-cells-bloom-jumps-18/"
+    ],
+    [
+     "StockAnalysis：Cybersecurity stocks surged on reports Anthropic found a flaw in quantum-proof encryption",
+     "https://stockanalysis.com/news/cybersecurity-stocks-rally-anthropic-encryption-finding/"
+    ],
+    [
+     "The Company Chronicle：Cybersecurity stocks jump up to 12% on an AI encryption scare: what is confirmed and what is not",
+     "https://thecompanychronicle.com/story/encryption-rsa-2048-rumor-anthropic-post-quantum-cybersecurity-stocks-cloudflare-palo-alto-november-30-2026"
+    ],
+    [
+     "MarketWatch（经 Longbridge）：Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear",
+     "https://longbridge.com/en/news/307260116"
+    ],
+    [
+     "Reuters（经 GV Wire）：Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
+     "https://gvwire.com/2026/11/30/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-concerns/"
+    ],
+    [
+     "Engadget：NVIDIA's new chief compliance officer will report directly to Jensen Huang",
+     "https://www.engadget.com/2330953/nvidias-new-chief-compliance-officer-will-report-directly-to-jensen-huang/"
+    ],
+    [
+     "Bloomberg：SpaceX Among Firms Removed From Key Part of Trump’s Golden Dome",
+     "https://www.bloomberg.com/news/articles/2026-11-30/spacex-other-firms-cut-from-golden-dome-space-missile-defense"
+    ],
+    [
+     "Stocktwits：SpaceX, Firefly Aerospace Cut From Golden Dome Space-Based Missile Interceptor Race After Milestone Miss",
+     "https://stocktwits.com/news-articles/markets/equity/space-x-firefly-aerospace-cut-from-golden-dome-space-based-missile-interceptor-race-after-milestone-miss-report/cNR4tiiR98f"
+    ],
+    [
+     "Yahoo Finance：Anthropic, Tesla shares rise as tech stocks continue strong comeback",
+     "https://finance.yahoo.com/markets/stocks/articles/anthropic-tesla-shares-rise-tech-170044425.html"
+    ],
+    [
+     "Electrek：Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
+     "https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush/"
+    ],
+    [
+     "TradingKey：Marvell Earnings Preview: Q3 Revenue Seen Surging Over 50%",
+     "https://www.tradingkey.com/analysis/stocks/us-stocks/262327161-stock-marvell-lumentum-mrvl-earnings-preview-tradingkey"
+    ],
+    [
+     "Benzinga：Credo Technology Earnings Are Imminent; These Most Accurate Analysts Revise Forecasts",
+     "https://www.benzinga.com/analyst-stock-ratings/price-target/26/11/63694891/credo-technology-earnings-are-imminent-these-most-accurate-analysts-revise-forecasts-ahead-of-earnings-call-2"
+    ],
+    [
+     "Yahoo Finance：Earnings Preview: What to Expect From NetApp’s Report",
+     "https://finance.yahoo.com/markets/stocks/articles/earnings-preview-expect-netapp-report-122706701.html"
+    ],
     [
      "Bloomberg（标题）：US Floats Tighter Chip Curbs Ahead of Testimony From Nvidia’s Huang",
      "https://news.google.com/search?q=US%20Floats%20Tighter%20Chip%20Curbs%20Ahead%20of%20Testimony%20From%20Nvidia%E2%80%99s%20Huang"
@@ -1551,10 +1675,6 @@
     [
      "CNBC（标题）：Bank of Japan flags monthly core inflation could exceed 3% in 2027",
      "https://www.cnbc.com/"
-    ],
-    [
-     "Electrek：Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
-     "https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush/"
     ],
     [
      "Proactive Investors：Nvidia weighs sweeping board changes（转述 Semafor）",
@@ -3698,22 +3818,22 @@
    ]
   }
  ],
- "updated": "2026-11-30T15:00",
+ "updated": "2026-11-30T15:06",
  "trend": {
   "NVDA": {
    "date": "2026-11-30",
    "dir": "分化",
-   "text": "顺风是需求：三季度收入 1,158 亿美元（+103%）、数据中心 1,076 亿美元（+110%），四季度指引 1,300 亿美元 ±3% 且不含中国，Vera Rubin 据 Benzinga 需求强劲，云厂商与新云的资本开支仍在扩张。逆风集中在治理与政策：黄仁勋离任后继任未定（本人表示愿回任，董事长已在电话会上明确不让其复任），SEC 据 WSJ 就披露展开民事调查，Megaspeed 刑事调查、远程算力出口管制和东南亚渠道许可证让“卖给谁”的确定性下降；员工公开警告人才流失（判断：继任拖得越久，产品节奏和客户关系的风险越大）。 11-18：财报后两日回吐至 150.96；10-Q 未与财报同日提交，UBS 称与是否就黄仁勋相关调查新增风险因素有关，目标价 240→220、仍维持买入——分析师眼中的基本面与价格之间的差距，主要是“未披露风险”的折价（判断）。 11-21：11-20 单日 −14% 收 125.53、连跌 7 周（CNBC），已回到 2027 前瞻区间下沿与中值之间；Bloomberg 标题称加州调查涵盖潜在刑事违法（正文未查证），合规面风险从“披露 / 民事”向“刑事”扩展的可能性是新增逆风；贝森特称出口政策不变、Kress 确认不再向中国卖 H200。需求侧没有新的负面数据。 11-22：贝森特称 10 天期限内仍未收到对华出口合规答复，追问谁负责合规、知情到哪一层；董事长 Harvey Jones 表态不聘回黄仁勋——联邦层面的合规压力与加州调查同向，治理无落点的时间在拉长（判断：这是情绪与估值折价的主因，需求侧仍无负面数据）。 晚间：特朗普再次公开呼吁聘回黄仁勋，据 CNBC 董事会未考虑；CNBC 标题称 Megaspeed 案出现新涉案人物（细节未查证）。 11-23：董事会一致投票复任黄仁勋（CEO/总裁/董事，立即生效），Kress 回任 CFO，据报美方认定无国家安全风险；盘前约 +28%~31%——此前估值折价的主因（CEO 悬空、人才流失）解除，治理面转正；合规面调查仍未落地（判断：剩余折价将主要取决于 SEC / 加州 / Megaspeed 的结论）。 11-23：董事会复任黄仁勋，治理面主要逆风解除，股价 +31.5%；同日 Megaspeed 据报将被列入实体清单（来源对是否已正式列入有分歧），合规面在“人放行、渠道收紧”，海外渠道的确定性反而下降（判断）。 11-25：S&P 将 AA 评级列入负面观察（治理评估正面→中性，90 天内可能降至 AA-），理由是复任未回答董事会监督问题；WaPo 称五角大楼曾讨论以《国防生产法》施压复任（五角大楼否认）——复任带来的治理面转正被部分抵消，治理折价从“人”转向“董事会独立性”（判断）。 11-29：渠道合规线延伸到美国本土——C4ADS 应 CBS 调查称 preferred partner RiCloud AI 为深圳公司子公司，Bloomberg 把 Alice Huang 关联公司与园区内的 H200 服务器、GB200 / GB300 机柜联系起来（被用作贷款抵押）。据多方报道，国会听证日期在 12 月初（参议院银行委员会提出 12-03），日期未经一手来源确认。 11-30：据 Bloomberg 标题，美方在作证前放风更严芯片管制（细节未查证），合规 / 政策逆风方向不变。 11-30：据 Semafor 考虑重组董事会（未确认），已设独立董事组成的出口管制委员会并招聘首席合规官——治理折价有望从董事会独立性层面边际收窄。",
-   "miss": "前瞻区间假设毛利率 70% 以上、份额大体不变、管理层稳定；没有反映继任期的人才与客户关系风险、SEC 调查若涉及收入地区口径（新加坡曾占季度收入约 22%，口径已改为客户总部）带来的重述 / 信任折价、出口管制“管使用者”对东南亚新云需求的影响，以及收紧客户担保后新云下单能力下降（判断）。",
-   "watch": "次日股价能否修复六连周跌；电话会 / 10-Q 中地区口径与担保余额；SEC 调查是否被公司确认及范围；国会作证与 11-18 闭门简报；CEO 搜寻结果；四季度毛利率（memory 成本压力）。 对华 H200 退出与远程算力新规的实际收入影响（Jefferies 440 亿~620 亿美元 vs 公司“无影响”）；新云 320 亿美元承诺的兑现条件。 10-Q 何时提交、法律诉讼与风险因素章节是否新增 SEC / 司法部调查、渠道与客户集中度表述。 加州调查是否正式立案及是否涉刑事；海外数据中心征税细则（东南亚渠道）；下周能否止跌结束连跌。 英伟达何时、以何种形式回复财政部；CEO 正式人选。 复任后：10-Q 风险因素表述、对财政部的合规答复、董事长职位口径（AP 称兼任董事长，其他报道称 Jones 留任）、盘前涨幅能否守住。 S&P 90 天观察期结论；董事会是否调整治理结构 / 独立董事安排。 穆迪（维持 Aa1/稳定）与 S&P（负面观察）的评级分歧如何收敛。 董事会重组是否落地、新独立董事人选。",
+   "text": "顺风是需求：三季度收入 1,158 亿美元（+103%）、数据中心 1,076 亿美元（+110%），四季度指引 1,300 亿美元 ±3% 且不含中国，云厂商与新云的资本开支仍在扩张，需求侧没有负面数据。逆风集中在治理与合规：11-23 董事会复任黄仁勋，“CEO 悬空”折价解除（当日 +31.5%）；但 S&P 11-25 把 AA 评级列入负面观察、理由是董事会监督；11-30 公司又把新首席合规官、首席安全官、全球情报副总裁都改为向黄仁勋汇报（11-23 原计划合规官向董事会委员会汇报），Reuters 称董事会目前不打算大改，与 Semafor“考虑重组董事会”的报道相反。渠道层面 Megaspeed 实体清单、RiCloud 等美国本土伙伴的中国关联仍在发酵（判断：剩余折价取决于调查结论和治理结构，而不是需求）。",
+   "miss": "前瞻区间假设毛利率 70% 以上、份额大体不变、合规不影响出货；没有反映 SEC / 加州 / Megaspeed 调查若涉及收入口径带来的信任折价、出口管制“管使用者”对东南亚新云需求的影响、亚马逊 Trainium 等自研芯片对外销售对定价权的长期压力，以及合规岗位缺乏独立性可能招致的评级下调（判断）。",
+   "watch": "12-01 黄仁勋闭门问询内容与后续公开听证；S&P 90 天观察期结论；合规官人选与汇报线是否再调整；10-Q 风险因素中的调查表述；四季度毛利率与 Rubin 出货节奏。",
    "src": [
     [
-     "SiliconAngle：Report sheds light on China ties of some US-based Nvidia partners",
-     "https://siliconangle.com/2026/11/26/report-sheds-light-on-china-ties-of-some-us-based-nvidia-partners/"
+     "Reuters（经 GV Wire）：Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
+     "https://gvwire.com/2026/11/30/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-concerns/"
     ],
     [
-     "Inc.：Huang, Lutnick reportedly to testify before Congress",
-     "https://inc.com/melissa-angell/jensen-huang-testify-congress-nvidia-probe-china/91435429"
+     "Engadget：NVIDIA's new chief compliance officer will report directly to Jensen Huang",
+     "https://www.engadget.com/2330953/nvidias-new-chief-compliance-officer-will-report-directly-to-jensen-huang/"
     ],
     [
      "CBS News：英伟达复任黄仁勋",
@@ -3722,10 +3842,6 @@
     [
      "Semafor：商务部将把 Megaspeed 列入实体清单",
      "https://www.semafor.com/article/11/23/2026/commerce-to-add-megaspeed-to-trade-blacklist"
-    ],
-    [
-     "MLQ：商务部尚未确认、联邦公报公示清单中暂无该规则",
-     "https://mlq.ai/news/commerce-is-set-to-add-megaspeed-to-the-entity-list-the-us-trade-blacklist/"
     ],
     [
      "Proactive Investors：Nvidia weighs sweeping board changes",
@@ -4042,12 +4158,20 @@
    ]
   },
   "TSLA": {
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "dir": "分化",
-   "text": "市场给的倍数远高于按增速应得的倍数，股价的大部分是在给 Robotaxi 和 Optimus 定价，而不是卖车。公司正在把重心从车转向 Robotaxi（明年拆除 Cybertruck 产线），但自营 Robotaxi 规模仍很小、Cybercab 仍待监管豁免。 11-29：合并传闻多源：Bloomberg 11-12 报道 SpaceX 最快 12 月宣布收购特斯拉（双方董事会成立特别委员会，谈判涉及价格与控制权，也可能拖到 2027 年初），特斯拉中国业务如何拆分是主要障碍；WSJ 周日报道称接近全股票合并。尚无已宣布的协议。",
+   "text": "市场给的倍数远高于按增速应得的倍数，股价的大部分是在给 Robotaxi 和 Optimus 定价，而不是卖车。公司正在把重心从车转向 Robotaxi（明年拆除 Cybertruck 产线），但自营 Robotaxi 规模仍很小、Cybercab 仍待监管豁免。 11-29：合并传闻多源：Bloomberg 11-12 报道 SpaceX 最快 12 月宣布收购特斯拉（双方董事会成立特别委员会，谈判涉及价格与控制权，也可能拖到 2027 年初），特斯拉中国业务如何拆分是主要障碍；WSJ 周日报道称接近全股票合并。尚无已宣布的协议。 11-30：收 413.73（+3.4%），一周累计约 +16%；Bloomberg / WSJ 称全股票合并临近，Electrek 称要赶在 1 月新国会开会前完成，仍未宣布。现价已高于 2027 前瞻中值约 26%，这部分溢价是事件定价（判断）。",
    "miss": "前瞻区间按汽车 EPS 算，反映不了 Robotaxi / Optimus 的期权价值——上下两个方向都是：兑现则远高于区间，失败则倍数会大幅压缩。",
    "watch": "12-03 特斯拉股东大会；合并条款（换股比例、溢价、中国业务安排）和股东投票；Robotaxi 车队规模和无安全员城市数、Cybercab 监管豁免、Optimus 外部交付。",
    "src": [
+    [
+     "Yahoo Finance：Anthropic, Tesla shares rise as tech stocks continue strong comeback",
+     "https://finance.yahoo.com/markets/stocks/articles/anthropic-tesla-shares-rise-tech-170044425.html"
+    ],
+    [
+     "Electrek：Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
+     "https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush/"
+    ],
     [
      "Electrek：SpaceX-Tesla merger announcement December report",
      "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/"
@@ -4138,12 +4262,20 @@
    "src": []
   },
   "BE": {
-   "date": "2026-11-08",
+   "date": "2026-11-30",
    "dir": "顺风",
-   "text": "“先有电才有算力”，燃料电池可以绕开电网排队：与 NTT Data 签下 900MW、谷歌怀俄明园区也用它供电。",
-   "miss": "燃料电池用天然气，若天然气价格大涨或碳排放规则收紧，经济性会变；大单多为框架协议，按批次确认。",
-   "watch": "确定订单占比、交付速度、天然气价格。",
+   "text": "“先有电才有算力”：燃料电池可以绕开电网排队，大客户从框架协议走向超大规模部署——NTT Data 900MW、广达美国子公司约 3.67 亿美元微电网，11-30 又据德州许可文件显示 SpaceX 计划在 Starbase 约 240 亿美元的超算上用约 4.3GW，相当于 Bloom 年初全球装机（约 1.5GW）的近 3 倍。逆风是产能与交付：单一项目体量远超现有装机，能否按期扩产决定订单转化（判断）。",
+   "miss": "前瞻区间按一致预期 EPS 算，没有反映 SpaceX 级别订单若落地带来的上修（许可文件不是合同，条款未披露）；也没有反映燃料电池依赖天然气、气价或排放规则变化对经济性的影响，以及扩产期毛利率被摊薄的风险（判断）。",
+   "watch": "SpaceX 项目是否转为公司公告的合同及交付节奏；季度产能（MW/季）与在手订单；产品毛利率；天然气价格。",
    "src": [
+    [
+     "Benzinga：SpaceX Taps Bloom Energy for $24 Billion Texas Data Center, Shares Soar",
+     "https://www.benzinga.com/trading-ideas/movers/26/11/63730245/spacex-taps-bloom-energy-for-24-billion-texas-data-center-shares-soar"
+    ],
+    [
+     "FourWeekMBA：SpaceX Plans 4.3GW of Bloom Fuel Cells; Bloom Jumps 18%",
+     "https://fourweekmba.com/ai-spacex-plans-4-3gw-of-bloom-fuel-cells-bloom-jumps-18/"
+    ],
     [
      "DataCenterDynamics：NTT Data 与 Bloom 签 900MW",
      "https://www.datacenterdynamics.com/en/news/ntt-data-signs-900mw-fuel-cell-supply-deal-with-bloom-energy/"
@@ -4273,12 +4405,20 @@
    ]
   },
   "PANW": {
-   "date": "2026-11-23",
+   "date": "2026-11-30",
    "dir": "分化",
-   "text": "顺风：AI 带来的攻击面扩大正变成采购理由——国土安全部长在国会警告 AI 驱动攻击后安全股集体上涨；一季度收入约 34.4 亿美元（+39%）、NGS ARR 97.3 亿美元（+66%，高于自身指引），全年收入指引从 141~142 亿上调到 145.2~145.7 亿美元。逆风：高增速很大部分来自 CyberArk 等并表，全年 NGS ARR 指引只有 +26%~27%（TradingKey 指出 66% 不可持续）；GAAP 经营利润从 3.09 亿降到 9,600 万美元，又以约 45 亿美元全股票收购 Applied Compute，股本继续扩张。 11-23：CRWD 宣布全股票收购 ZS，SiliconANGLE 分析师认为这是对平台化的投票、长期威胁 PANW——竞争者从“单品类联盟”变成“直接对标的平台”，产业面逆风加大（判断）。",
-   "miss": "现价 353.43 低于 2027 前瞻区间下沿 462.70；前瞻区间按每股收益算，没有反映连续全股票收购带来的稀释和整合费用，也没有反映 CRWD+ZS 合并后平台竞争加剧对定价的压力；反过来，若 AI agent 安全成为强制采购，有机增长可能高于一致预期（判断）。",
-   "watch": "二季度 NGS ARR 指引 102.0~102.2 亿美元能否兑现、有机增速（剔除 CyberArk）、GAAP 经营利润率、Applied Compute 收购完成后的股本数。",
+   "text": "顺风：AI 带来的攻击面扩大正变成采购理由——国土安全部长在国会警告 AI 驱动攻击后安全股集体上涨；一季度收入约 34.4 亿美元（+39%）、NGS ARR 97.3 亿美元（+66%，高于自身指引），全年收入指引从 141~142 亿上调到 145.2~145.7 亿美元。逆风：高增速很大部分来自 CyberArk 等并表，全年 NGS ARR 指引只有 +26%~27%（TradingKey 指出 66% 不可持续）；GAAP 经营利润从 3.09 亿降到 9,600 万美元，又以约 45 亿美元全股票收购 Applied Compute，股本继续扩张。 11-23：CRWD 宣布全股票收购 ZS，SiliconANGLE 分析师认为这是对平台化的投票、长期威胁 PANW——竞争者从“单品类联盟”变成“直接对标的平台”，产业面逆风加大（判断）。 11-30：Anthropic 后量子加密“理论攻击”传闻带动安全股，PANW +10.1%（CIBR +3.6%）；传闻指向格密码的理论弱点，若属实是加速后量子迁移的采购理由，但当天涨幅属情绪面，基本面数据未变（判断）。",
+   "miss": "11-30 收 403.96仍低于 2027 前瞻下沿 440.71；前瞻区间没有反映连续全股票收购的稀释与整合费用、CRWD+ZS 平台竞争对定价的压力；反过来也没有反映 AI agent 安全与后量子迁移若成为强制采购时的有机增长上修（判断）。",
+   "watch": "二季度 NGS ARR 指引 102.0~102.2 亿美元能否兑现、有机增速（剔除 CyberArk）、GAAP 经营利润率、Applied Compute 收购完成后的股本数。 Anthropic 研究正式发布后的独立评估（是否可实用）、PQC 相关订单是否出现在指引里。",
    "src": [
+    [
+     "StockAnalysis：Cybersecurity stocks surged on reports Anthropic found a flaw in quantum-proof encryption",
+     "https://stockanalysis.com/news/cybersecurity-stocks-rally-anthropic-encryption-finding/"
+    ],
+    [
+     "The Company Chronicle：Cybersecurity stocks jump up to 12% on an AI encryption scare: what is confirmed and what is not",
+     "https://thecompanychronicle.com/story/encryption-rsa-2048-rumor-anthropic-post-quantum-cybersecurity-stocks-cloudflare-palo-alto-november-30-2026"
+    ],
     [
      "SiliconANGLE：CrowdStrike 收购 Zscaler 是对平台化的投票、长期威胁 Palo Alto",
      "https://siliconangle.com/2026/11/23/crowdstrikes-zscaler-deal-is-a-44b-vote-for-platformization-and-a-long-term-threat-to-palo-alto-networks/"
@@ -4294,10 +4434,6 @@
     [
      "TradingKey：PANW 一季报 ARR 大增、GAAP 经营利润下降",
      "https://www.tradingkey.com/news/earnings/262311769-"
-    ],
-    [
-     "Seeking Alpha：国土安全部长警告 AI 攻击，安全股走高",
-     "https://seekingalpha.com/news/4674237-palo-alto-leads-cyber-stocks-higher-after-dhs-secretary-warns-of-ai-powered-attacks"
     ]
    ]
   },
@@ -4926,12 +5062,16 @@
    ]
   },
   "CRWD": {
-   "date": "2026-11-23",
+   "date": "2026-11-30",
    "dir": "分化",
-   "text": "顺风：AI agent 让攻击以机器速度发生，安全支出优先级上升；三季度净新增 ARR 4.19 亿美元创纪录，并以全股票约 439 亿美元收购 ZS，合并 ARR 超 100 亿美元，端点 + 网络覆盖 agent 行为的两端，公司预计 30 个月内约 10 亿美元年化收入协同。逆风：全股票收购稀释股本，宣布当日股价 −8.9%；SiliconANGLE 分析师认为按“一个数据集、一个策略引擎”的标准，CrowdStrike 目前还不算真正的平台，整合执行是主要风险。",
+   "text": "顺风：AI agent 让攻击以机器速度发生，安全支出优先级上升；三季度净新增 ARR 4.19 亿美元创纪录，并以全股票约 439 亿美元收购 ZS，合并 ARR 超 100 亿美元，端点 + 网络覆盖 agent 行为的两端，公司预计 30 个月内约 10 亿美元年化收入协同。逆风：全股票收购稀释股本，宣布当日股价 −8.9%；SiliconANGLE 分析师认为按“一个数据集、一个策略引擎”的标准，CrowdStrike 目前还不算真正的平台，整合执行是主要风险。 11-30：加密传闻带动 +8.3%，属情绪面；12-01 财报是宣布收购 ZS 后的首份，验证净新增 ARR 能否延续 4 亿美元以上。",
    "miss": "前瞻区间按单体一致预期计算，没有反映合并后的股本扩张、整合费用和交叉销售协同的兑现节奏；端点厂商自身发布流程出事故的尾部风险也不在区间内（判断）。",
    "watch": "交割进度与监管审查、Zscaler 客户转入 Falcon Flex 的数量、合并后净新增 ARR、GAAP 经营利润率。",
    "src": [
+    [
+     "StockAnalysis：Cybersecurity stocks surged on reports Anthropic found a flaw in quantum-proof encryption",
+     "https://stockanalysis.com/news/cybersecurity-stocks-rally-anthropic-encryption-finding/"
+    ],
     [
      "CrowdStrike 8-K：收购 Zscaler 及三季度业绩",
      "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm"
@@ -5436,6 +5576,61 @@
     ]
    ],
    "date": "2026-11-29"
+  },
+  "MRVL": {
+   "date": "2026-11-30",
+   "dir": "顺风",
+   "text": "顺风：定制 XPU 进入放量期——管理层称定制业务自 2027 财年下半年显著加速，目标 2029 财年定制收入超过 120 亿美元（约为 2028 财年的 3 倍以上），并据报与 Alphabet 有 TPU 相关的大额长期合作；三季度指引约 31.5 亿美元（11-02 已把区间收窄到 ±2%）。逆风：定制芯片客户集中、单一客户项目的代际切换会造成收入断档；股价已从高位大幅回调，市场在等四季度指引确认（判断）。",
+   "miss": "前瞻区间假设定制项目按时量产；没有反映客户自研比例提高（把设计拿回内部）、单一大客户换代时的空窗，以及 Alphabet 合作的确认节奏不确定（预览文章指出其近期收入贡献存疑）。",
+   "watch": "12-01 财报：四季度收入指引、定制业务增速、数据中心占比、毛利率；2028 财年展望。",
+   "src": [
+    [
+     "TradingKey：Marvell Earnings Preview: Q3 Revenue Seen Surging Over 50%",
+     "https://www.tradingkey.com/analysis/stocks/us-stocks/262327161-stock-marvell-lumentum-mrvl-earnings-preview-tradingkey"
+    ],
+    [
+     "TipRanks：Marvell Q3 Earnings Preview: Here’s What Analysts and Options Traders Expect",
+     "https://www.tipranks.com/news/marvell-q3-earnings-preview-heres-what-analysts-and-options-traders-expect"
+    ]
+   ]
+  },
+  "CRDO": {
+   "date": "2026-11-30",
+   "dir": "分化",
+   "text": "顺风：AI 机柜内短距互连仍以铜缆为主，AEC（有源电缆）是 CRDO 几乎全部增量来源，本季指引收入 5.25~5.35 亿美元、同比约翻倍，毛利率 67%~69%，光学产品本财年目标超 6 亿美元。逆风：股价距 6 月高点一度回撤约 57%；MaxLinear 等新进入者瞄准下一代 AEC 20%~30% 份额，CPO / 光互连若提前替代铜缆会压缩 AEC 的生命周期（判断）。",
+   "miss": "前瞻区间假设份额与毛利率维持；没有反映新竞争者进入后的价格压力、客户集中（少数超大规模云厂商）以及铜转光的技术路线风险。",
+   "watch": "12-01 财报：收入与毛利率是否在指引上沿、下季指引、前十大客户占比、光学产品进度、对 MaxLinear 竞争的表态。",
+   "src": [
+    [
+     "Benzinga：Credo Technology Earnings Are Imminent; These Most Accurate Analysts Revise Forecasts",
+     "https://www.benzinga.com/analyst-stock-ratings/price-target/26/11/63694891/credo-technology-earnings-are-imminent-these-most-accurate-analysts-revise-forecasts-ahead-of-earnings-call-2"
+    ],
+    [
+     "Longbridge：How copper cables became a multibillion-dollar battleground for the future of AI",
+     "https://longbridge.com/en/news/307244669"
+    ]
+   ]
+  },
+  "NTAP": {
+   "date": "2026-11-30",
+   "dir": "分化",
+   "text": "顺风：AI 训练 / 推理数据湖带动全闪存，一季度全闪存收入 13.1 亿美元（+47%），约 350 个 AI 与数据湖现代化订单；本季指引收入约 21 亿美元（+23%）、EPS 2.54~2.64。逆风：存储芯片涨价推高零部件成本、压缩产品毛利率；有分析质疑上季创纪录是否包含客户为躲涨价的提前采购（公司称不重大但未量化）。",
+   "miss": "前瞻区间没有反映 NAND 涨价周期对硬件毛利的挤压，也没有反映若上季有提前拉货、后续季度可能的回落（判断）。",
+   "watch": "12-01 财报：产品毛利率、全闪存增速、全年 81 亿美元指引是否维持或上调、对提前拉货的口径。",
+   "src": [
+    [
+     "Yahoo Finance：Earnings Preview: What to Expect From NetApp’s Report",
+     "https://finance.yahoo.com/markets/stocks/articles/earnings-preview-expect-netapp-report-122706701.html"
+    ],
+    [
+     "Yahoo Finance：Did NetApp Borrow Its Record Quarter From The Rest Of The Year?",
+     "https://finance.yahoo.com/markets/stocks/articles/did-netapp-borrow-record-quarter-150855033.html"
+    ],
+    [
+     "Alphastreet：NetApp (NTAP) Q2 2027 Preview: EPS Est. $2.61, Reports December 1",
+     "https://news.alphastreet.com/netapp-ntap-q2-2027-preview-eps-est-2-61-reports-december-1/"
+    ]
+   ]
   }
  }
 }
