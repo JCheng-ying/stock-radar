@@ -1582,3 +1582,27 @@
 {"ts": "2026-12-01T10:17:11+00:00", "title": "🌊 AI 二浪：财报已改善，价格未反映", "body": "此前：尚未启动。已满足：收入增速、EBITDA 利润率（经营效率）、RPO（长期大单）", "priority": "high", "sent": true}
 {"ts": "2026-12-01T11:20:26+00:00", "title": "🌊 AI 二浪：尚未启动", "body": "此前：财报已改善，价格未反映。已满足：收入增速、RPO（长期大单）", "priority": "high", "sent": true}
 {"ts": "2026-12-01T11:20:26+00:00", "title": "🌊 量子计算 二浪：财报已改善，价格未反映", "body": "此前：尚未启动。已满足：收入增速、EBITDA 利润率（经营效率）、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-01T14:29:23+00:00", "title": "📝 研判更新 06:29", "body": "英伟达政策面双向：Semafor 称政府考虑入股（未与公司讨论）；Reuters 称 Megaspeed 记录约 133 亿美元英伟达硬件合同（含阿里 Apex，交付未确认）。另发布与 SpaceX 的太空版 Vera Rubin。整体结论不变，待今晚 MRVL/CRDO/NTAP 财报。涉及：NVDA BABA MRVL", "priority": "normal", "sent": true}
+{"ts": "2026-12-01T14:41:49+00:00", "title": "🔴 DD 进入「回调风险」", "body": "DuPont de Nemours, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 63；处于52周区间的 98% 位置；偏离200日线 +12%", "priority": "normal", "sent": true}
+{"ts": "2026-12-01T14:41:49+00:00", "title": "🚀 AEHR 单日 +8.5%", "body": "Aehr Test Systems 收于 50.29。信号：关注买点。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T14:41:50+00:00", "title": "🚀 BE 单日 +12.6%", "body": "Bloom Energy Corporation 收于 216.59。信号：趋势中。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T14:41:50+00:00", "title": "🚀 BTDR 单日 +9.0%", "body": "Bitdeer Technologies Group 收于 3.87。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T14:41:50+00:00", "title": "💥 BTQ 单日 -10.5%", "body": "BTQ Technologies Corp. 收于 1.66。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T14:41:50+00:00", "title": "🚀 CBRS 单日 +19.4%", "body": "Cerebras Systems Inc. 收于 118.88。信号：中性。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T14:41:51+00:00", "title": "🚀 GETY 单日 +100.0%", "body": "Getty Images Holdings, Inc. 收于 0.01。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T14:41:51+00:00", "title": "🚀 HUT 单日 +12.4%", "body": "Hut 8 Corp. 收于 63.33。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T14:41:51+00:00", "title": "🚀 INFQ 单日 +8.1%", "body": "Infleqtion, Inc. 收于 7.87。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T14:41:52+00:00", "title": "💥 RBRK 单日 -13.1%", "body": "Rubrik, Inc. 收于 101.46。信号：趋势中。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T14:41:52+00:00", "title": "🚀 VICR 单日 +12.9%", "body": "Vicor Corporation 收于 156.2。信号：关注买点。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T15:08:27+00:00", "title": "🟢 CE 进入「关注买点」", "body": "Celanese Corporation：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 46；处于52周区间的 22% 位置；偏离200日线 -10%", "priority": "high", "sent": true}
+{"ts": "2026-12-01T15:08:27+00:00", "title": "🟢 CVGI 进入「关注买点」", "body": "Commercial Vehicle Group, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 46；处于52周区间的 38% 位置；偏离200日线 -16%", "priority": "high", "sent": true}
+{"ts": "2026-12-01T15:08:28+00:00", "title": "🟢 GEV 进入「关注买点」", "body": "GE Vernova Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 48；处于52周区间的 35% 位置；偏离200日线 -17%", "priority": "high", "sent": true}
+{"ts": "2026-12-01T15:08:28+00:00", "title": "🟢 IRM 进入「关注买点」", "body": "Iron Mountain Incorporated (Del：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 40；处于52周区间的 50% 位置；偏离200日线 -10%", "priority": "high", "sent": true}
+{"ts": "2026-12-01T15:08:28+00:00", "title": "🟢 SNDR 进入「关注买点」", "body": "Schneider National, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 45；处于52周区间的 38% 位置；偏离200日线 -9%", "priority": "high", "sent": true}
+{"ts": "2026-12-01T15:08:28+00:00", "title": "🔴 NET 进入「回调风险」", "body": "Cloudflare, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 60；处于52周区间的 87% 位置；偏离200日线 +29%", "priority": "normal", "sent": true}
+{"ts": "2026-12-01T15:08:29+00:00", "title": "🚀 CIFR 单日 +10.1%", "body": "Cipher Digital Inc. 收于 6.96。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T15:08:29+00:00", "title": "🚀 IREN 单日 +8.1%", "body": "IREN LIMITED 收于 16.09。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T15:08:29+00:00", "title": "🚀 KDK 单日 +9.2%", "body": "Kodiak AI, Inc. 收于 1.6。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T15:08:30+00:00", "title": "🚀 NBIS 单日 +8.6%", "body": "Nebius Group N.V. 收于 103.57。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T15:08:30+00:00", "title": "🚀 VUZI 单日 +10.3%", "body": "Vuzix Corporation 收于 1.4。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T15:13:45+00:00", "title": "🌊 航空航天 三浪：价格先行，财报待验证", "body": "此前：尚未启动。已满足：上涨广度", "priority": "high", "sent": true}
