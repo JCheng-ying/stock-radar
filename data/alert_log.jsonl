@@ -1663,3 +1663,16 @@
 {"ts": "2026-12-01T17:18:04+00:00", "title": "🌊 航空航天 二浪：财报已改善，价格未反映", "body": "此前：尚未启动。已满足：毛利率（产品力）、EBITDA 利润率（经营效率）、RPO（长期大单）", "priority": "high", "sent": true}
 {"ts": "2026-12-01T17:18:04+00:00", "title": "🚀 FN 单日 +8.1%", "body": "Fabrinet 收于 352.33。信号：关注买点。", "priority": "low", "sent": true}
 {"ts": "2026-12-01T17:18:05+00:00", "title": "🚀 INVZ 单日 +8.2%", "body": "Innoviz Technologies Ltd. 收于 0.14。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T17:39:23+00:00", "title": "🟢 CE 进入「关注买点」", "body": "Celanese Corporation：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 50；处于52周区间的 26% 位置；偏离200日线 -8%", "priority": "high", "sent": true}
+{"ts": "2026-12-01T17:39:23+00:00", "title": "🟢 TT 进入「关注买点」", "body": "Trane Technologies plc：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 48；处于52周区间的 31% 位置；偏离200日线 -9%", "priority": "high", "sent": true}
+{"ts": "2026-12-01T17:39:24+00:00", "title": "🔴 V 进入「回调风险」", "body": "Visa Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 58；处于52周区间的 92% 位置；偏离200日线 +21%", "priority": "normal", "sent": true}
+{"ts": "2026-12-01T17:39:24+00:00", "title": "🚀 AMPX 单日 +8.2%", "body": "Amprius Technologies, Inc. 收于 7.59。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T17:39:24+00:00", "title": "🚀 INDI 单日 +12.6%", "body": "indie Semiconductor, Inc. 收于 1.87。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T17:39:25+00:00", "title": "🚀 LWLG 单日 +9.7%", "body": "Lightwave Logic, Inc. 收于 3.5。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T17:39:25+00:00", "title": "🚀 OKLO 单日 +8.2%", "body": "Oklo Inc. 收于 23.42。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T17:39:25+00:00", "title": "🚀 TSEM 单日 +8.2%", "body": "Tower Semiconductor Ltd. 收于 144.62。信号：关注买点。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T18:10:13+00:00", "title": "🟢 AXTI 进入「关注买点」", "body": "AXT Inc：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：观察）\nRSI 47；处于52周区间的 23% 位置；偏离200日线 -40%", "priority": "high", "sent": true}
+{"ts": "2026-12-01T18:10:13+00:00", "title": "🟢 OLED 进入「关注买点」", "body": "Universal Display Corporation：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 50；处于52周区间的 20% 位置；偏离200日线 -4%", "priority": "high", "sent": true}
+{"ts": "2026-12-01T18:10:13+00:00", "title": "🚀 AEVA 单日 +8.3%", "body": "Aeva Technologies, Inc. 收于 10.58。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T18:10:14+00:00", "title": "🚀 PRIM 单日 +8.7%", "body": "Primoris Services Corporation 收于 64.54。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T18:17:07+00:00", "title": "🚀 TTMI 单日 +8.2%", "body": "TTM Technologies, Inc. 收于 72.54。信号：关注买点。", "priority": "low", "sent": true}
