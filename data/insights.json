@@ -6750,5 +6750,338 @@
     ]
    }
   ]
+ },
+ "aerospace/sat/op": {
+  "updated": "2026-12-01",
+  "note": "星座运营商分两条路：卖“宽带到终端（天线 / 碟）”的（Starlink、Amazon Leo、Telesat、Viasat）和卖“直连普通手机”的（AST SpaceMobile、Globalstar、Iridium 物联网版）。2026 年的主线是整合：亚马逊收购 Globalstar、EchoStar 把频谱卖给 AT&T 与 SpaceX，独立运营商在频谱和发射能力上越来越难与 SpaceX 竞争（判断）。",
+  "companies": {
+   "ASTS": {
+    "products": "BlueBird 系列大面积相控阵卫星（新一代 Block 2），SpaceMobile 直连手机宽带服务",
+    "what": "让普通手机不换机、不装天线，直接通过卫星打电话和上网；卫星相当于“太空基站”，与地面运营商分账。",
+    "diff": "单星天线面积极大，主打宽带级直连而非只发短信；FCC 已授权在美国提供 SCS 商用服务、规划最多 248 颗星。2026 年 BlueBird 7 发射失败、后续改用 Falcon 9 发射 8~10 号星，年底目标“服务就绪 + 重点市场间歇覆盖”，分析师关注能否达到 45~60 颗在轨目标。",
+    "ties": "美国地面运营商（FCC 授权的 SCS 合作模式）；发射依赖 Blue Origin 与 SpaceX",
+    "src": [
+     [
+      "AST SpaceMobile 8-K 附件（2026 年季度更新）",
+      "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_1.htm"
+     ],
+     [
+      "AST SpaceMobile：Our Journey",
+      "https://ast-science.com/our-journey/"
+     ],
+     [
+      "SatNews：AST SpaceMobile Pivots to SpaceX for Mid-June Launch",
+      "https://satnews.com/2026/05/07/ast-spacemobile-pivots-to-spacex-for-mid-june-launch-of-three-bluebird-satellites/"
+     ]
+    ]
+   },
+   "GSAT": {
+    "products": "Globalstar 低轨星座、Band 53/n53 频谱、HIBLEO-4 替换星座",
+    "what": "iPhone 和 Apple Watch 的卫星紧急求救、卫星短信背后就是这家的卫星网络。",
+    "diff": "2026-04-14 亚马逊宣布以每股 90 美元（现金或 0.3210 股亚马逊股票，约 116 亿美元）收购，预计 2027 年完成，条件包括监管批准和 HIBLEO-4 替换卫星的里程碑；亚马逊同时与苹果达成协议，由 Amazon Leo 继续支撑 iPhone 卫星功能。",
+    "ties": "苹果（最大客户）；亚马逊（收购方）",
+    "src": [
+     [
+      "Amazon：Amazon to acquire Globalstar and expand Amazon Leo satellite network",
+      "https://press.aboutamazon.com/2026/4/amazon-to-acquire-globalstar-and-expand-amazon-leo-satellite-network"
+     ],
+     [
+      "Fierce Network：Amazon to acquire Globalstar for $11.57 billion",
+      "https://www.fierce-network.com/wireless/amazon-acquire-globalstar-1157-billion"
+     ]
+    ]
+   },
+   "IRDM": {
+    "products": "66 颗 L 波段低轨星座、NTN Direct（3GPP 标准的窄带物联网直连服务）",
+    "what": "全球覆盖的卫星电话与物联网网络；NTN Direct 让符合 3GPP 标准的物联网芯片（追踪器、可穿戴设备）直接连卫星。",
+    "diff": "走“标准化窄带物联网”路线，而非手机宽带直连；据报 NTN Direct 已到商用里程碑。",
+    "ties": "芯片 / 模组厂商与物联网设备商（未逐一核实）",
+    "src": [
+     [
+      "Telecom Review：Milestone 3GPP Standards Bring D2D Satellite Connectivity into Commercial Operation",
+      "https://www.telecomreview.com/articles/technology-pick/31151-milestone-3gpp-standards-bring-d2d-satellite-connectivity-into-commercial-operation/"
+     ]
+    ],
+    "unverified": true
+   },
+   "VSAT": {
+    "products": "ViaSat-3 高通量地球同步卫星、Inmarsat L 波段网络、Equatys 直连合资",
+    "what": "给飞机、船舶、政府和偏远地区提供卫星宽带；也在用 L 波段频谱做手机 / 物联网直连。",
+    "diff": "高轨大容量 + L 波段频谱，与低轨星座走不同路线；与 Space42 合作 Equatys 共享频谱平台（据报最多可支撑 2,800 颗卫星），并在阿联酋做直连演示。",
+    "ties": "Space42（Equatys 合作方）；航空公司机上 Wi-Fi 客户",
+    "src": [
+     [
+      "TeckNexus：Top 10 Satellite Connectivity Companies in 2026",
+      "https://tecknexus.com/top-satellite-connectivity-companies/"
+     ],
+     [
+      "Viasat：Direct-to-Device demonstration in UAE",
+      "https://www.nasdaq.com/press-release/message-received-viasat-continues-direct-device-showcase-first-demonstration-united"
+     ]
+    ],
+    "unverified": true
+   },
+   "ECHO": {
+    "products": "频谱资产（AWS-4、H-block 等）、Hughes 卫星宽带、Boost 移动",
+    "what": "原本手握大量可用于卫星直连的频谱，现在主要角色变成“频谱卖方 + SpaceX 股东”。",
+    "diff": "已把地面与卫星频谱分别卖给 AT&T 和 SpaceX，并获得 SpaceX 股权，自建直连星座的路线基本放弃（据行业综述）。",
+    "ties": "AT&T、SpaceX（频谱买方）",
+    "src": [
+     [
+      "TeckNexus：Top 10 Satellite Connectivity Companies in 2026",
+      "https://tecknexus.com/top-satellite-connectivity-companies/"
+     ],
+     [
+      "Light Reading：Will Apple's satellite ambitions push it into EchoStar's arms?",
+      "https://www.lightreading.com/satellite/will-apple-s-satellite-ambitions-push-it-into-echostar-s-arms-"
+     ]
+    ],
+    "unverified": true
+   },
+   "AMZN": {
+    "products": "Amazon Leo（原 Project Kuiper）低轨宽带星座",
+    "what": "亚马逊自己的“星链”：用几千颗低轨卫星给家庭、企业、政府提供卫星宽带，并将通过收购 Globalstar 进入手机直连。",
+    "diff": "2026 年 4 月进入企业 beta，据 KeepTrack 统计在轨约 392~396 颗；据单一来源报道 11 月中旬一次 Vulcan 发射失败、损失 40 颗卫星（未独立核实）。计划约 2028 年起提供直连手机服务。",
+    "ties": "苹果（iPhone 卫星功能协议）；ULA、Blue Origin 等发射商",
+    "src": [
+     [
+      "Amazon：Amazon to acquire Globalstar and expand Amazon Leo satellite network",
+      "https://press.aboutamazon.com/2026/4/amazon-to-acquire-globalstar-and-expand-amazon-leo-satellite-network"
+     ],
+     [
+      "KeepTrack：10 Satellite Constellations Being Built Right Now (2026)",
+      "https://keeptrack.space/top-10/10-satellite-constellations-being-built-right-now"
+     ]
+    ]
+   },
+   "TSAT": {
+    "products": "Telesat Lightspeed 低轨企业 / 政府宽带星座（初始 225 颗，MDA 制造）",
+    "what": "不做消费者宽带，专卖给电信运营商、航空、海事和政府的低轨骨干网连接。",
+    "diff": "初始星座从 156 颗扩到 225 颗（新增 69 颗已落实资金），签有约 23 亿美元服务合同；首两颗量产星计划 2026 年 12 月发射、2027 年高频发射，全球商用约 2028 年一季度；目前在轨运营星为 0。",
+    "ties": "MDA Space（卫星制造）",
+    "src": [
+     [
+      "Telesat 6-K（2026）",
+      "https://www.sec.gov/Archives/edgar/data/0001845840/000121390026113528/ea030974901ex99-1.htm"
+     ],
+     [
+      "KeepTrack：10 Satellite Constellations Being Built Right Now (2026)",
+      "https://keeptrack.space/top-10/10-satellite-constellations-being-built-right-now"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "AMZN",
+    "b": "GSAT",
+    "type": "收购",
+    "desc": "亚马逊以每股 90 美元（约 116 亿美元）收购 Globalstar，预计 2027 年完成，需监管批准和 HIBLEO-4 里程碑。",
+    "src": [
+     "Amazon：Amazon to acquire Globalstar and expand Amazon Leo satellite network",
+     "https://press.aboutamazon.com/2026/4/amazon-to-acquire-globalstar-and-expand-amazon-leo-satellite-network"
+    ]
+   },
+   {
+    "a": "GSAT",
+    "b": "AAPL",
+    "type": "客户",
+    "desc": "Globalstar 网络支撑 iPhone / Apple Watch 卫星功能；收购后由 Amazon Leo 继续服务苹果。",
+    "src": [
+     "The Next Web：Amazon agrees to acquire Globalstar in an $11.6B deal",
+     "https://thenextweb.com/news/amazon-agrees-to-acquire-globalstar-in-an-11-6b-deal"
+    ]
+   },
+   {
+    "a": "ASTS",
+    "b": "SpaceX Starlink",
+    "type": "竞争",
+    "desc": "两者都在做直连手机，行业文章认为直连成了增长最快的批发市场之一，但两家都面临容量上限。",
+    "src": [
+     "Foreign Policy Journal：Satellite Direct-To-Device Becomes One Of Tech's Fastest-Expanding Wholesale Markets",
+     "https://www.foreignpolicyjournal.com/2026/12/01/satellite-direct-to-device-becomes-one-of-techs-fastest-expanding-wholesale-markets-but-capacity-limits-loom-for-spacex-spcx-and-ast-spacemobile-nasdaq-asts/"
+    ]
+   },
+   {
+    "a": "ASTS",
+    "b": "SpaceX",
+    "type": "客户",
+    "desc": "BlueBird 7 失利后，AST 改用 SpaceX Falcon 9 发射 BlueBird 8~10。",
+    "src": [
+     "SatNews：AST SpaceMobile Pivots to SpaceX",
+     "https://satnews.com/2026/05/07/ast-spacemobile-pivots-to-spacex-for-mid-june-launch-of-three-bluebird-satellites/"
+    ]
+   },
+   {
+    "a": "MDA Space",
+    "b": "TSAT",
+    "type": "供应",
+    "desc": "MDA 制造全部 225 颗 Lightspeed 卫星。",
+    "src": [
+     "Telesat 6-K（2026）",
+     "https://www.sec.gov/Archives/edgar/data/0001845840/000121390026113528/ea030974901ex99-1.htm"
+    ]
+   },
+   {
+    "a": "VSAT",
+    "b": "Space42",
+    "type": "合作",
+    "desc": "合作成立 Equatys 共享频谱直连平台。",
+    "src": [
+     "TeckNexus：Top 10 Satellite Connectivity Companies in 2026",
+     "https://tecknexus.com/top-satellite-connectivity-companies/"
+    ]
+   },
+   {
+    "a": "ECHO",
+    "b": "SpaceX",
+    "type": "收购",
+    "desc": "EchoStar 把卫星频谱卖给 SpaceX 并换得 SpaceX 股权（据行业综述）。",
+    "src": [
+     "TeckNexus：Top 10 Satellite Connectivity Companies in 2026",
+     "https://tecknexus.com/top-satellite-connectivity-companies/"
+    ]
+   }
+  ]
+ },
+ "aerospace/defense/int": {
+  "updated": "2026-12-01",
+  "note": "拦截弹进入多年期扩产：五角大楼用 5~7 年框架合同换产能（PAC-3 MSE 目标每年 2,000 枚以上、SM-6 每年 500 枚以上），Golden Dome 再叠加新需求。分歧在产能瓶颈（固体火箭发动机、导引头）和高超音速拦截这类仍在研发的下一代产品。",
+  "companies": {
+   "LMT": {
+    "products": "PAC-3 MSE（爱国者导弹的拦截弹）、THAAD 末段高空拦截弹",
+    "what": "爱国者系统发射的“导弹打导弹”用的就是 PAC-3 MSE；THAAD 拦截更高空的弹道导弹。",
+    "diff": "2026 年 1 月与五角大楼签 7 年框架，把 PAC-3 MSE 年产量提到 2,000 枚以上（2025 年交付 620 枚）；7 月获最高约 538.6 亿美元多年生产合同（公司口径含其他项目为 586.2 亿，来源数字有分歧），产能到 2030 年底提高到 3 倍。此前还有约 350 亿美元的 THAAD 加速生产合同。",
+    "ties": "美国陆军；L3Harris（约 47 亿美元推进系统分包）",
+    "src": [
+     [
+      "Lockheed Martin：Department of War Awards Lockheed Martin $58.62B for Multiyear PAC-3 MSE Production",
+      "https://news.lockheedmartin.com/2026-07-29-Department-of-War-Awards-Lockheed-Martin-58-62B-for-Multiyear-PAC-3-MSE-Production-to-Strengthen-the-Arsenal-of-Freedom"
+     ],
+     [
+      "Defense News：Lockheed to triple production of interceptor missiles in Pentagon deal",
+      "https://www.defensenews.com/newsletters/2026/01/06/lockheed-to-triple-production-of-interceptor-missiles-in-pentagon-deal/"
+     ],
+     [
+      "The Defense Post：Lockheed Martin Wins $53.9B US Deal to Expand PAC-3 MSE Production",
+      "https://thedefensepost.com/2026/07/31/lockheed-pac3-mse-production-us/"
+     ]
+    ]
+   },
+   "RTX": {
+    "products": "SM-6、SM-3 Block IB / IIA（舰载拦截弹），爱国者雷达与发射系统",
+    "what": "SM-3 在大气层外拦截弹道导弹，SM-6 是舰队防空和末段反导的多用途导弹，主要装在驱逐舰上。",
+    "diff": "2026 年 2 月框架协议把 SM-6 年产量提到 500 枚以上（5+2 年，公司称总值约 244 亿美元）、SM-3 IB 最高 63 亿；8 月获 7.45 亿美元 SM-3 IIA 合同（含对日军售），3 月 SM-3 合同上限增加 84.1 亿至约 117.4 亿。",
+    "ties": "美国海军、导弹防御局；日本（SM-3 IIA 联合研制）",
+    "src": [
+     [
+      "RTX：Fast track: Critical munitions",
+      "https://www.rtx.com/news/2026/02/04/munitions-agreements"
+     ],
+     [
+      "RTX：Raytheon awarded $745 million contract for SM-3 IIA interceptors",
+      "https://www.rtx.com/news/news-center/2026/08/10/rtxs-raytheon-awarded-745-million-contract-for-sm-3-iia-interceptors"
+     ],
+     [
+      "USNI News：Raytheon to Bolster Tomahawk and SM-6 Production",
+      "https://news.usni.org/2026/02/04/raytheon-to-bolster-tomahawk-and-sm-6-production-in-critical-munition-deal"
+     ]
+    ]
+   },
+   "NOC": {
+    "products": "滑翔段拦截弹（GPI）、陆基中段防御相关系统",
+    "what": "GPI 是专门在高超音速滑翔弹“滑翔段”把它打下来的下一代拦截弹，目前在研发阶段。",
+    "diff": "2026-04-03 导弹防御局追加 4.75 亿美元，GPI 原型合同总额达 13 亿美元，加速工作到 2028 年 6 月，含关键飞行试验；属于研发收入，量产尚远。",
+    "ties": "美国导弹防御局",
+    "src": [
+     [
+      "Northrop Grumman：Awarded Glide Phase Interceptor Development Modification Contract",
+      "https://news.northropgrumman.com/gpi/northrop-grumman-awarded-glide-phase-interceptor-development-modification-contract"
+     ],
+     [
+      "Defence Blog：Northrop gets $475M to speed up development",
+      "https://defence-blog.com/northrop-gets-475m-to-speed-up-development-of-new-u-s-hypersonic-missile-killer/"
+     ]
+    ]
+   },
+   "KRMN": {
+    "products": "导弹、高超音速、发射载具与卫星用的结构件、分离系统和有效载荷保护件",
+    "what": "给导弹和火箭做关键子系统（外壳、分离机构等）的二级供应商，主承包商扩产时它跟着放量。",
+    "diff": "自称纯粹的航天与导弹防御子系统供应商；本次未查到它与 GPI 或具体拦截弹项目的公开绑定。",
+    "ties": "导弹主承包商（未逐一核实）",
+    "src": [
+     [
+      "Why Hypersonic Programs Are Running Out of Test Time（PR Newswire，经 Nasdaq）",
+      "https://www.nasdaq.com/press-release/why-hypersonic-programs-are-running-out-test-time-2026-10-08"
+     ]
+    ],
+    "unverified": true
+   },
+   "KTOS": {
+    "products": "高超音速试验平台（MACH-TB）、靶弹、火箭发动机、无人机",
+    "what": "给高超音速武器和拦截弹提供“被打的靶”和试验飞行服务，也做低成本火箭和无人机。",
+    "diff": "2026 年二季度收入 4.588 亿美元（+30.5%）；高超音速与火箭系统业务支撑 MACH-TB 试验台，受益于“试验产能不足”的瓶颈（据行业稿件）。",
+    "ties": "美国国防部试验项目（MACH-TB）",
+    "src": [
+     [
+      "Why Hypersonic Programs Are Running Out of Test Time（PR Newswire，经 Nasdaq）",
+      "https://www.nasdaq.com/press-release/why-hypersonic-programs-are-running-out-test-time-2026-10-08"
+     ]
+    ],
+    "unverified": true
+   }
+  },
+  "relations": [
+   {
+    "a": "LHX",
+    "b": "LMT",
+    "type": "供应",
+    "desc": "L3Harris 获洛马约 47 亿美元 PAC-3 MSE 固体火箭发动机分包。",
+    "src": [
+     "L3Harris：Powering the New Golden Dome for America",
+     "https://www.l3harris.com/innovation/powering-new-golden-dome-america"
+    ]
+   },
+   {
+    "a": "LMT",
+    "b": "美国陆军",
+    "type": "客户",
+    "desc": "陆军以多年合同采购 2026~2032 财年的 PAC-3 MSE。",
+    "src": [
+     "U.S. Army：Accelerated PAC-3 MSE production through contract action",
+     "https://www.army.mil/article-amp/291670/u_s_army_advances_accelerated_pac_3_mse_production_through_contract_action"
+    ]
+   },
+   {
+    "a": "RTX",
+    "b": "日本",
+    "type": "客户",
+    "desc": "SM-3 IIA 7.45 亿美元合同包含对外军售需求。",
+    "src": [
+     "The Defense Post：Raytheon Lands $745M Contract to Produce SM-3 Block IIA Missiles for US, Japan",
+     "https://thedefensepost.com/2026/08/10/raytheon-sm3-missile-us-japan/"
+    ]
+   },
+   {
+    "a": "NOC",
+    "b": "导弹防御局",
+    "type": "客户",
+    "desc": "GPI 原型合同总额 13 亿美元，到 2028 年 6 月。",
+    "src": [
+     "Northrop Grumman：GPI Development Modification Contract",
+     "https://news.northropgrumman.com/gpi/northrop-grumman-awarded-glide-phase-interceptor-development-modification-contract"
+    ]
+   },
+   {
+    "a": "LMT",
+    "b": "RTX",
+    "type": "竞争",
+    "desc": "陆基 PAC-3（洛马）与舰载 SM-3 / SM-6（雷神）在反导预算中互补也竞争；同时雷神做爱国者系统雷达与发射车，洛马做拦截弹，两者在爱国者系统上又是合作关系（判断）。",
+    "src": [
+     "RTX：Fast track: Critical munitions",
+     "https://www.rtx.com/news/2026/02/04/munitions-agreements"
+    ]
+   }
+  ]
  }
 }
