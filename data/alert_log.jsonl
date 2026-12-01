@@ -1558,3 +1558,17 @@
 {"ts": "2026-11-30T23:12:35+00:00", "title": "🚀 BE 单日 +18.0%", "body": "Bloom Energy Corporation 收于 192.42。信号：趋势中。", "priority": "low", "sent": true}
 {"ts": "2026-11-30T23:12:35+00:00", "title": "🚀 CLS 单日 +8.4%", "body": "Celestica, Inc. 收于 220.35。信号：关注买点。", "priority": "low", "sent": true}
 {"ts": "2026-11-30T23:12:36+00:00", "title": "还有 10 条更新", "body": "🚀 COHR 单日 +8.4%\n🚀 CORZ 单日 +8.4%\n🚀 CRWD 单日 +8.3%\n🚀 CRWV 单日 +8.6%\n🚀 DRSHF 单日 +8.8%\n🚀 EOSE 单日 +13.8%\n🚀 LSCC 单日 +10.4%\n🚀 QNT 单日 +8.6%\n🚀 SIMO 单日 +10.3%\n🚀 ZS 单日 +8.8%", "priority": "low", "sent": true}
+{"ts": "2026-12-01T02:16:30+00:00", "title": "🟢 BE 进入「关注买点」", "body": "Bloom Energy Corporation：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 42；处于52周区间的 32% 位置；偏离200日线 -27%", "priority": "high", "sent": true}
+{"ts": "2026-12-01T02:16:30+00:00", "title": "🟢 DELL 进入「关注买点」", "body": "Dell Technologies Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 41；处于52周区间的 43% 位置；偏离200日线 -10%", "priority": "high", "sent": true}
+{"ts": "2026-12-01T02:16:31+00:00", "title": "🟢 HUBB 进入「关注买点」", "body": "Hubbell Inc：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 49；处于52周区间的 20% 位置；偏离200日线 -10%", "priority": "high", "sent": true}
+{"ts": "2026-12-01T02:16:31+00:00", "title": "🟢 KEYS 进入「关注买点」", "body": "Keysight Technologies Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 43；处于52周区间的 43% 位置；偏离200日线 -14%", "priority": "high", "sent": true}
+{"ts": "2026-12-01T02:16:32+00:00", "title": "🟢 LUMN 进入「关注买点」", "body": "Lumen Technologies, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：观察）\nRSI 43；处于52周区间的 5% 位置；偏离200日线 -42%", "priority": "high", "sent": true}
+{"ts": "2026-12-01T02:16:33+00:00", "title": "🟢 SYM 进入「关注买点」", "body": "Symbotic Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 56；处于52周区间的 14% 位置；偏离200日线 -16%", "priority": "high", "sent": true}
+{"ts": "2026-12-01T02:16:33+00:00", "title": "🟢 TEM 进入「关注买点」", "body": "Tempus AI, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 37；处于52周区间的 33% 位置；偏离200日线 -3%", "priority": "high", "sent": true}
+{"ts": "2026-12-01T02:16:33+00:00", "title": "🔴 BSY 进入「回调风险」", "body": "Bentley Systems, Incorporated：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 60；处于52周区间的 88% 位置；偏离200日线 +24%", "priority": "normal", "sent": true}
+{"ts": "2026-12-01T02:16:33+00:00", "title": "🔴 DOCU 进入「回调风险」", "body": "DocuSign, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 58；处于52周区间的 90% 位置；偏离200日线 +41%", "priority": "normal", "sent": true}
+{"ts": "2026-12-01T02:16:34+00:00", "title": "🔴 GEHC 进入「回调风险」", "body": "GE HealthCare Technologies Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 66；处于52周区间的 88% 位置；偏离200日线 +21%", "priority": "normal", "sent": true}
+{"ts": "2026-12-01T02:16:34+00:00", "title": "🔴 SAIC 进入「回调风险」", "body": "Science Applications Internatio：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 61；处于52周区间的 98% 位置；偏离200日线 +32%", "priority": "normal", "sent": true}
+{"ts": "2026-12-01T02:16:34+00:00", "title": "📅 SIDU 2 天后发财报", "body": "Sidus Space, Inc. 2026-12-02。当前信号：弱势，情绪热度 21。", "priority": "normal", "sent": true}
+{"ts": "2026-12-01T02:16:35+00:00", "title": "还有 15 条更新", "body": "🚀 AAOI 单日 +10.5%\n🚀 ALAB 单日 +8.7%\n🚀 BKSY 单日 +8.9%\n🚀 CRDO 单日 +8.2%\n🚀 ENVX 单日 +13.5%\n🚀 FLNC 单日 +10.0%\n🚀 INFQ 单日 +8.6%\n🚀 INVZ 单日 +16.4%\n🚀 OUST 单日 +9.6%\n🚀 QBTS 单日 +8.3%\n🚀 RDW 单日 +9.2%\n🚀 RGTI 单日 +8.7%\n🚀 RKLB 单日 +8.2%\n🚀 TMC 单日 +8.8%\n🚀 YSS 单日 +15.6%", "priority": "low", "sent": true}
+{"ts": "2026-12-01T02:20:04+00:00", "title": "🌊 AI 二浪：尚未启动", "body": "此前：财报已改善，价格未反映。已满足：收入增速、RPO（长期大单）", "priority": "high", "sent": true}
