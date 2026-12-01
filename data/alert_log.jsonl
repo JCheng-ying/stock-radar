@@ -1707,3 +1707,20 @@
 {"ts": "2026-12-01T20:12:09+00:00", "title": "🚀 ANET 单日 +8.4%", "body": "Arista Networks, Inc. 收于 197.47。信号：趋势中。", "priority": "low", "sent": true}
 {"ts": "2026-12-01T20:12:10+00:00", "title": "🚀 DDOG 单日 +8.4%", "body": "Datadog, Inc. 收于 185.26。信号：趋势中。", "priority": "low", "sent": true}
 {"ts": "2026-12-01T20:12:29+00:00", "title": "🌊 航空航天 二浪：财报已改善，价格未反映", "body": "此前：尚未启动。已满足：毛利率（产品力）、EBITDA 利润率（经营效率）、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-01T20:41:15+00:00", "title": "🔴 BB 进入「回调风险」", "body": "BlackBerry Limited：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 62；处于52周区间的 70% 位置；偏离200日线 +34%", "priority": "normal", "sent": true}
+{"ts": "2026-12-01T20:41:16+00:00", "title": "🔴 NDSN 进入「回调风险」", "body": "Nordson Corporation：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 60；处于52周区间的 100% 位置；偏离200日线 +12%", "priority": "normal", "sent": true}
+{"ts": "2026-12-01T20:41:16+00:00", "title": "🔴 SAIC 进入「回调风险」", "body": "Science Applications Internatio：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 54；处于52周区间的 93% 位置；偏离200日线 +28%", "priority": "normal", "sent": true}
+{"ts": "2026-12-01T20:41:16+00:00", "title": "🚀 CMTL 单日 +9.9%", "body": "Comtech Telecommunications Corp 收于 1.05。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T20:41:17+00:00", "title": "🚀 FIVN 单日 +8.1%", "body": "Five9, Inc. 收于 24.76。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T20:41:17+00:00", "title": "🚀 MYRG 单日 +8.1%", "body": "MYR Group, Inc. 收于 302.22。信号：趋势中。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T20:41:17+00:00", "title": "🚀 RKLB 单日 +8.1%", "body": "Rocket Lab Corporation 收于 58.65。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T20:41:18+00:00", "title": "🚀 SIMO 单日 +8.0%", "body": "Silicon Motion Technology Corpo 收于 178.71。信号：趋势中。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T20:41:18+00:00", "title": "🚀 TSAT 单日 +8.1%", "body": "Telesat Corporation 收于 48.61。信号：谨慎。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T21:11:33+00:00", "title": "🟢 ALAB 进入「关注买点」", "body": "Astera Labs, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 49；处于52周区间的 33% 位置；偏离200日线 -13%", "priority": "high", "sent": true}
+{"ts": "2026-12-01T21:11:34+00:00", "title": "🟢 ETN 进入「关注买点」", "body": "Eaton Corporation, PLC：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 50；处于52周区间的 27% 位置；偏离200日线 -11%", "priority": "high", "sent": true}
+{"ts": "2026-12-01T21:11:34+00:00", "title": "🟢 ISRG 进入「关注买点」", "body": "Intuitive Surgical, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 44；处于52周区间的 32% 位置；偏离200日线 -2%", "priority": "high", "sent": true}
+{"ts": "2026-12-01T21:11:34+00:00", "title": "🟢 SIMO 进入「关注买点」", "body": "Silicon Motion Technology Corpo：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 51；处于52周区间的 37% 位置；偏离200日线 -19%", "priority": "high", "sent": true}
+{"ts": "2026-12-01T21:11:35+00:00", "title": "🟢 SITM 进入「关注买点」", "body": "SiTime Corporation：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 52；处于52周区间的 29% 位置；偏离200日线 -16%", "priority": "high", "sent": true}
+{"ts": "2026-12-01T21:11:35+00:00", "title": "🟢 VST 进入「关注买点」", "body": "Vistra Corp.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 50；处于52周区间的 27% 位置；偏离200日线 -13%", "priority": "high", "sent": true}
+{"ts": "2026-12-01T21:11:35+00:00", "title": "🚀 SLDP 单日 +8.2%", "body": "Solid Power, Inc. 收于 1.59。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T21:11:35+00:00", "title": "🚀 SOUN 单日 +8.1%", "body": "SoundHound AI, Inc. 收于 3.06。信号：观察。", "priority": "low", "sent": true}
