@@ -1578,3 +1578,7 @@
 {"ts": "2026-12-01T04:07:39+00:00", "title": "🔴 NET 进入「回调风险」", "body": "Cloudflare, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：中性）\nRSI 59；处于52周区间的 85% 位置；偏离200日线 +28%", "priority": "normal", "sent": true}
 {"ts": "2026-12-01T04:07:39+00:00", "title": "🔴 PANW 进入「回调风险」", "body": "Palo Alto Networks, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 65；处于52周区间的 94% 位置；偏离200日线 +41%", "priority": "normal", "sent": true}
 {"ts": "2026-12-01T04:07:40+00:00", "title": "🚀 GETY 单日 +100.0%", "body": "Getty Images Holdings, Inc. 收于 0.01。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-01T09:18:24+00:00", "title": "🌊 量子计算 二浪：尚未启动", "body": "此前：财报已改善，价格未反映。已满足：收入增速、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-01T10:17:11+00:00", "title": "🌊 AI 二浪：财报已改善，价格未反映", "body": "此前：尚未启动。已满足：收入增速、EBITDA 利润率（经营效率）、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-01T11:20:26+00:00", "title": "🌊 AI 二浪：尚未启动", "body": "此前：财报已改善，价格未反映。已满足：收入增速、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-01T11:20:26+00:00", "title": "🌊 量子计算 二浪：财报已改善，价格未反映", "body": "此前：尚未启动。已满足：收入增速、EBITDA 利润率（经营效率）、RPO（长期大单）", "priority": "high", "sent": true}
