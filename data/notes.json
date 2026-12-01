@@ -148,6 +148,11 @@
   ],
   "AMZN": [
    {
+    "date": "2026-12-01",
+    "text": "产业面：AWS 预览 Greenlight，用自动推理在模型外部执行 agent 行为约束、配合开源沙箱 Strands Box，定位 agent 落地的治理层（厂商自述，未见独立验证）。",
+    "url": "https://siliconangle.com/2026/12/01/exclusive-aws-ceo-matt-garman-reveals-the-next-cloud-platform-shift-ai-agents-become-the-new-customers/"
+   },
+   {
     "date": "2026-11-30",
     "text": "产业面小幅向上：re:Invent 发布 Project C2（LLM + Lean 形式化验证，早期访问，AWS 自述在 22 个开源项目发现多个缺陷）、Kiro Crews 和面向 agent 的新版 Amplify，把 AI 编程从“生成”延伸到“验证与部署”，并用于加固 Aurora / DynamoDB / EBS；无收入数字，基本面不变。",
     "url": "https://siliconangle.com/2026/11/30/at-reinvent-aws-accelerates-agentic-coding-with-mathematical-bug-hunting-tools-and-self-learning-agents/"
@@ -165,11 +170,6 @@
    {
     "date": "2026-11-23",
     "text": "产业面：据 Seeking Alpha 标题已收购 Decart 的芯片优化技术（细节未查证，此前为约 70 亿美元谈判），Trainium 效率与跨硬件迁移能力增强。",
-    "url": "https://www.techrepublic.com/article/news-amazon-decart-ai-acquisition-talks/"
-   },
-   {
-    "date": "2026-11-21",
-    "text": "产业面：据报以约 70 亿~75 亿美元洽购 Decart（由 Annapurna 负责人牵头，提升 Trainium 效率与跨硬件迁移），未官宣；股价 11-20 仅 −4.1%，相对抗跌。",
     "url": "https://www.techrepublic.com/article/news-amazon-decart-ai-acquisition-talks/"
    }
   ],
@@ -206,6 +206,11 @@
   ],
   "CRWV": [
    {
+    "date": "2026-12-01",
+    "text": "资金面 / 情绪面：当日 +8.5% 至 52.02（2027 前瞻下沿~中值）；据 CNBC 标题 AI 融资转向结构化交易（细节未查证），合同抵押式融资通道仍开着。",
+    "url": ""
+   },
+   {
     "date": "2026-11-25",
     "text": "资金面：早盘跌超 10%、收盘仅 −1.6%，波动反映融资面情绪；以大客户合同作抵押融资的模式还能走通，但成本上升。",
     "url": "https://www.marketwatch.com/story/oracles-stock-sinks-toward-a-3-year-low-as-the-ai-trade-continues-to-unravel-d4698d77?mod=mw_rss_topstories"
@@ -224,11 +229,6 @@
     "date": "2026-11-25",
     "text": "资金面偏负：据 Seeking Alpha 标题，CRWV 与 ORCL 的 CDS 利差创纪录，AI 融资链信用压力上升（细节未查证）。",
     "url": ""
-   },
-   {
-    "date": "2026-11-18",
-    "text": "资金面延续偏负：英伟达财报后新云股继续走低（CNBC 标题），快照 47.83（−4.1%），位于 2027 前瞻区间下沿~中值。",
-    "url": "https://www.cnbc.com/"
    }
   ],
   "RKLB": [
@@ -496,6 +496,11 @@
   ],
   "NBIS": [
    {
+    "date": "2026-12-01",
+    "text": "产业面 / 情绪面向上：参与英伟达以色列 20 万+ GPU 计划（未给数量与时间表），当日 +12.0% 至 106.80（2027 前瞻下沿~中值）；约束在以色列 200MW 单项目电网上限与保证金。",
+    "url": "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-crusoe-highrise-ai-nebius-and-sds-ai-to-support-ai-infrastructure-buildout-across-israel/"
+   },
+   {
     "date": "2026-11-21",
     "text": "情绪面 / 资金面：11-20 −16.1% 收 81.31，卖方多篇下调评级聚焦融资能力；海外数据中心征税提议对其海外扩张是新的合规变量（细节未定）。",
     "url": "https://www.cnbc.com/2026/11/20/trump-data-centers-ai-companies-tax.html"
@@ -514,11 +519,6 @@
     "date": "2026-11-18",
     "text": "资金面：据 CNBC 标题与 CoreWeave 一同在英伟达财报后下跌（细节未查证），但快照为 +2.9%，来源与快照不一致。",
     "url": "https://www.cnbc.com/"
-   },
-   {
-    "date": "2026-11-13",
-    "text": "资金面：英伟达 5000 亿美元 AI 融资平台据报无贷款落地、至少一家贷方讨论退出（纽约时报转述），叠加利率上行，新云借债扩张的资金面进一步偏负。",
-    "url": "https://fourweekmba.com/ai-nvidia-ceo-exit-500b-ai-lending-plan-has-closed-no-loans/"
    }
   ],
   "AMAT": [
@@ -1575,9 +1575,9 @@
  "daily": [
   {
    "date": "2026-12-01",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:29 更新，含 Summizer 新增的 16 篇】早间新闻集中在英伟达，五面方向相反：政策面——据 Semafor / Bloomberg，特朗普政府在考虑入股英伟达，官员称应认真对待，但尚未与公司讨论、规模和条款均未披露（此前财长贝森特曾称“不在考虑范围”，两种说法有分歧）；合规面——Reuters 独家称已被美国列入黑名单的新加坡 Megaspeed 内部记录显示 2024~2025 年共 110 份、约 133 亿美元的英伟达 AI 硬件合同（含阿里旗下 Apex），Reuters 明确说这是合同审批额、无法确认交付与许可，阿里否认违规；产业面——GTC 华盛顿发布与 SpaceX 合作的太空版 Vera Rubin NVL72（Kyber Galaxy），并展示 Groq 3 LPX 跑量子纠错解码（公司称提速近 14 倍）。另据 Seeking Alpha 标题，英伟达未售出服务器增加、GPU 租金下滑（细节未查证），这是对预期面的负面提示。本站快照（06:18）：NVDA 152.55（+1.4%），处在 2027 前瞻区间下沿 103.5~中值 186.8 之间，信号“关注买点”。资金面（钱贵）和浪位（一浪“财报已改善，价格未反映”、AI 二浪与量子二浪在临界值来回摆动）都没变，整体结论不变：今天的关键验证仍是盘后 MRVL / CRDO / NTAP 财报和黄仁勋国会闭门问询。【07:28 更新，含 Summizer 新增的 1 篇】产业面：据 DataCenterDynamics，英伟达与 Cerebras 达成多年合作，GB300 NVL72 负责 prefill、Cerebras CS-3 负责 decode，由 Dynamo 编排，2027 年扩展到 Vera Rubin 与 CS-4/CS-5；性能说法均为公司自述、无基准数字，且 Cerebras 7 月已与 AMD 做过同类分离式推理方案，并非独占。本站快照（15:13 UTC）CBRS 123.07（+23.6%），已在 2027 前瞻中值 101.4~上沿 200.9 之间、信号“中性”，情绪面急升；NVDA 157.39（+3.2%），仍在下沿 106.8~中值 192.8 之间。另据 WSJ 标题 SpaceX 与特斯拉合并临近（未宣布，特斯拉 12-03 股东会议程未列此项）、据 Seeking Alpha 标题英伟达 CFO 称未见 AI 支出见顶（细节未查证）。五面中产业面 / 情绪面偏正，资金面与浪位不变，整体结论不变。【08:28 更新，含 Summizer 新增的 6 篇】政策 / 合规面：据 TechCrunch，黄仁勋在闭门问询前提交五页书面证词，称英伟达遵守了所有出口管制法律、就他所知 Megaspeed 没有转运芯片到中国，否认向 Alice Huang 提供过敏感信息；措辞首次承认“国家安全必须设定边界”、美国应最先获得最先进芯片，相当于接受管制框架、只争取框架内的销售空间（判断）。“就他所知”的限定意味着若后续证实转运，问题会转向尽职调查是否充分，SEC 与加州总检察长两条调查线仍未了结；问询内容本身未公开，市场反应要看后续报道。本站快照（16:17 UTC）NVDA 158.30（+3.8%），仍在 2027 前瞻下沿 107.4~中值 193.9 之间、信号“关注买点”。另：航空航天三浪由“尚未启动”升至“价格先行，财报待验证”（满足上涨广度）；BE 222.69（+15.7%），据 Seeking Alpha 观点文章标题与 SpaceX 合作（细节未查证）。资金面不变，整体结论不变。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:29 更新，含 Summizer 新增的 16 篇】早间新闻集中在英伟达，五面方向相反：政策面——据 Semafor / Bloomberg，特朗普政府在考虑入股英伟达，官员称应认真对待，但尚未与公司讨论、规模和条款均未披露（此前财长贝森特曾称“不在考虑范围”，两种说法有分歧）；合规面——Reuters 独家称已被美国列入黑名单的新加坡 Megaspeed 内部记录显示 2024~2025 年共 110 份、约 133 亿美元的英伟达 AI 硬件合同（含阿里旗下 Apex），Reuters 明确说这是合同审批额、无法确认交付与许可，阿里否认违规；产业面——GTC 华盛顿发布与 SpaceX 合作的太空版 Vera Rubin NVL72（Kyber Galaxy），并展示 Groq 3 LPX 跑量子纠错解码（公司称提速近 14 倍）。另据 Seeking Alpha 标题，英伟达未售出服务器增加、GPU 租金下滑（细节未查证），这是对预期面的负面提示。本站快照（06:18）：NVDA 152.55（+1.4%），处在 2027 前瞻区间下沿 103.5~中值 186.8 之间，信号“关注买点”。资金面（钱贵）和浪位（一浪“财报已改善，价格未反映”、AI 二浪与量子二浪在临界值来回摆动）都没变，整体结论不变：今天的关键验证仍是盘后 MRVL / CRDO / NTAP 财报和黄仁勋国会闭门问询。【07:28 更新，含 Summizer 新增的 1 篇】产业面：据 DataCenterDynamics，英伟达与 Cerebras 达成多年合作，GB300 NVL72 负责 prefill、Cerebras CS-3 负责 decode，由 Dynamo 编排，2027 年扩展到 Vera Rubin 与 CS-4/CS-5；性能说法均为公司自述、无基准数字，且 Cerebras 7 月已与 AMD 做过同类分离式推理方案，并非独占。本站快照（15:13 UTC）CBRS 123.07（+23.6%），已在 2027 前瞻中值 101.4~上沿 200.9 之间、信号“中性”，情绪面急升；NVDA 157.39（+3.2%），仍在下沿 106.8~中值 192.8 之间。另据 WSJ 标题 SpaceX 与特斯拉合并临近（未宣布，特斯拉 12-03 股东会议程未列此项）、据 Seeking Alpha 标题英伟达 CFO 称未见 AI 支出见顶（细节未查证）。五面中产业面 / 情绪面偏正，资金面与浪位不变，整体结论不变。【08:28 更新，含 Summizer 新增的 6 篇】政策 / 合规面：据 TechCrunch，黄仁勋在闭门问询前提交五页书面证词，称英伟达遵守了所有出口管制法律、就他所知 Megaspeed 没有转运芯片到中国，否认向 Alice Huang 提供过敏感信息；措辞首次承认“国家安全必须设定边界”、美国应最先获得最先进芯片，相当于接受管制框架、只争取框架内的销售空间（判断）。“就他所知”的限定意味着若后续证实转运，问题会转向尽职调查是否充分，SEC 与加州总检察长两条调查线仍未了结；问询内容本身未公开，市场反应要看后续报道。本站快照（16:17 UTC）NVDA 158.30（+3.8%），仍在 2027 前瞻下沿 107.4~中值 193.9 之间、信号“关注买点”。另：航空航天三浪由“尚未启动”升至“价格先行，财报待验证”（满足上涨广度）；BE 222.69（+15.7%），据 Seeking Alpha 观点文章标题与 SpaceX 合作（细节未查证）。资金面不变，整体结论不变。【09:28 更新，含 Summizer 新增的 3 篇】产业面：据 DataCenterDynamics，英伟达联合 Crusoe、Highrise AI、Nebius、SDS AI 计划在本十年内分阶段在以色列部署 20 万块以上 GPU（DSX 全栈，只有 SDS AI 给出 2027 年 30,240 块 Rubin 的具体数字，其余为“数万块”），但以色列 10 月已把新数据中心单项目容量上限定为 200MW 并要求每 MW 约 64.3 万美元保证金——需求在、约束在电网（判断）。AWS 预览 Greenlight（用自动推理在模型外部执行 agent 行为约束），属 agent 落地的信任 / 治理层，为厂商自述。资金面：neocloud 当日反弹，本站快照（17:18 UTC）NBIS 106.80（+12.0%）、CRWV 52.02（+8.5%），均在 2027 前瞻下沿~中值之间；具体上涨原因未查到单独报道，另据 CNBC 标题 SpaceX、CoreWeave 转向结构化融资（细节未查证，与此前 CoreWeave 以 Meta 合同作抵押的 85 亿美元 GPU 贷款同一路径）。五面中产业面、情绪面偏正，资金面（钱贵）与浪位不变（AI / 航空航天二浪仍在临界值来回摆动），整体结论不变。",
    "sectors": {
-    "ai": "【06:29】政策 / 合规双向：政府考虑入股英伟达（未与公司讨论）vs Megaspeed 133 亿美元合同记录（合同审批额、未确认交付）；产业面：AWS 首次让 Claude 在客户自有机房运行（AI Factories + Nitro v7 隔离），Cerebras 与英伟达合作加速 agent（Reuters 标题），电力侧 TVA 将 Colossus 2 并网、众议院提出 FERC 统一管辖 50MW 以上数据中心电价的法案（H.R. 8033）——后者若推进，数据中心电价成本全额自担，预期面偏负。【07:28】英伟达—Cerebras 分离式推理合作确认（prefill 用 GPU、decode 用晶圆级 SRAM、Dynamo 编排）：英伟达把替代芯片收编为系统一部分，编排层与集群内 KV 传输网络（交换芯片 / 光模块）价值上升（判断）；CBRS 单日 +23.6%，但合作非独占（AMD 7 月已有同类方案）。【08:28】黄仁勋书面证词：否认违规与泄密，同时接受“国家安全设边界”的管制框架（TechCrunch）；对中国收入天花板是政策面的边际确认而非新利空（判断）。BE +15.7%（电力侧，据 SA 标题与 SpaceX 合作，未查证）。",
+    "ai": "【06:29】政策 / 合规双向：政府考虑入股英伟达（未与公司讨论）vs Megaspeed 133 亿美元合同记录（合同审批额、未确认交付）；产业面：AWS 首次让 Claude 在客户自有机房运行（AI Factories + Nitro v7 隔离），Cerebras 与英伟达合作加速 agent（Reuters 标题），电力侧 TVA 将 Colossus 2 并网、众议院提出 FERC 统一管辖 50MW 以上数据中心电价的法案（H.R. 8033）——后者若推进，数据中心电价成本全额自担，预期面偏负。【07:28】英伟达—Cerebras 分离式推理合作确认（prefill 用 GPU、decode 用晶圆级 SRAM、Dynamo 编排）：英伟达把替代芯片收编为系统一部分，编排层与集群内 KV 传输网络（交换芯片 / 光模块）价值上升（判断）；CBRS 单日 +23.6%，但合作非独占（AMD 7 月已有同类方案）。【08:28】黄仁勋书面证词：否认违规与泄密，同时接受“国家安全设边界”的管制框架（TechCrunch）；对中国收入天花板是政策面的边际确认而非新利空（判断）。BE +15.7%（电力侧，据 SA 标题与 SpaceX 合作，未查证）。【09:28】以色列 20 万+ GPU 主权算力计划（英伟达 + 四家 neocloud，SDS AI 2027 年 30,240 块 Rubin）撞上 200MW 单项目上限，部署大概率拆园区分期接电（判断）；NBIS +12.0%、CRWV +8.5% 情绪修复，融资仍走合同抵押 / 结构化路径；AWS Greenlight 预览（agent 规则外置验证）。",
     "quantum": "【06:29】产业面偏正但多为一级市场与公司自述：英伟达称 Groq 3 LPX 量子纠错解码提速近 14 倍、可省 20% 以上物理比特，Infleqtion（INFQ）将在英伟达研究中心安装中性原子机；MIT 等 SOGRAND 解码器仿真逻辑错误率降 100 倍以上；Quandela 融资 1.4 亿美元扩产光量子芯片、Q-CTRL 推出容错编译软件。共同指向“纠错解码 / 编译”层的价值在上升，且部分价值落回经典算力公司（判断）。【08:28】Pasqal 用中性原子 QPU 生成分子“量子指纹”作为 AI 特征，在 MUTAG 188 个分子上六种架构中五种超过经典基线（公司新闻稿、NeurIPS 2026 接收、未声称量子优势）；另有客座评论借 Anthropic 格算法研究为 QKD 背书，但 NSA / NCSC 仍不推荐 QKD，属观点不改结论。",
     "robotics": "无重要新信息（英伟达 GTC 华盛顿提及 Agility 等机器人合作，均为公司自述）。",
     "aerospace": "【06:29】产业面：英伟达与 SpaceX 发布太空版 Vera Rubin NVL72（Kyber Galaxy，72 个 Rubin GPU，体积约为地面版 1/3），据报 2027 年入轨，并建立太空算力参考架构；洛马风投与 In-Q-Tel 投资航天器自动化设计公司 Proteus Space（金额未披露）。轨道算力叙事继续获大厂背书，但无订单金额。【08:28】三浪升至“价格先行，财报待验证”（上涨广度满足）。据 NASASpaceflight，Starship V3 单船堆叠稳定在 3~4 周、助推器建造从 85 天缩至 36 天，瓶颈从“造”转到“测 / 修”——发射节拍改善的产业面证据，但无订单 / 财报验证。",
@@ -1615,6 +1615,10 @@
     {
      "t": "TSLA",
      "why": "据 WSJ 标题 SpaceX 与特斯拉合并临近（未宣布），现价 418.85 位于 2027 前瞻中值 342.8~上沿 850.7 之间、高于中值约 22%，信号“谨慎”；12-03 股东会议程未列合并。"
+    },
+    {
+     "t": "NBIS",
+     "why": "12-01 +12.0% 至 106.80，处在 2027 前瞻下沿 85.9~中值 138.3 之间；以色列英伟达 20 万+ GPU 计划的参与方之一（只说“数万块”、无时间表），受 200MW 单项目电网上限约束。"
     }
    ],
    "sources": [
@@ -1677,6 +1681,18 @@
     [
      "Pasqal Uses Neutral-Atom Quantum Processor to Improve Molecular AI Models (TQI)",
      "https://thequantuminsider.com/2026/12/01/pasqal-quantum-enhanced-features-machine-learning-molecules/"
+    ],
+    [
+     "Nvidia partners with Crusoe, Highrise AI, Nebius, and SDS AI ... across Israel (DCD)",
+     "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-crusoe-highrise-ai-nebius-and-sds-ai-to-support-ai-infrastructure-buildout-across-israel/"
+    ],
+    [
+     "AWS CEO Matt Garman: AI agents become the new customers (SiliconANGLE)",
+     "https://siliconangle.com/2026/12/01/exclusive-aws-ceo-matt-garman-reveals-the-next-cloud-platform-shift-ai-agents-become-the-new-customers/"
+    ],
+    [
+     "CoreWeave Closes $8.5 Billion GPU Loan Backed by Meta (Yahoo Finance)",
+     "https://finance.yahoo.com/markets/stocks/articles/coreweave-closes-8-5-billion-155028785.html"
     ]
    ]
   },
@@ -3728,7 +3744,7 @@
    ]
   }
  ],
- "updated": "2026-12-01T08:28",
+ "updated": "2026-12-01T09:28",
  "trend": {
   "NVDA": {
    "date": "2026-11-30",
