@@ -1844,3 +1844,5 @@
 {"ts": "2026-12-02T21:07:32+00:00", "title": "🚀 CRNC 单日 +9.1%", "body": "Cerence Inc. 收于 7.81。信号：趋势中。", "priority": "low", "sent": true}
 {"ts": "2026-12-02T21:07:32+00:00", "title": "💥 KVHI 单日 -8.7%", "body": "KVH Industries, Inc. 收于 6.7。信号：观察。", "priority": "low", "sent": true}
 {"ts": "2026-12-02T21:07:33+00:00", "title": "💥 VUZI 单日 -9.9%", "body": "Vuzix Corporation 收于 1.28。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-02T21:28:27+00:00", "title": "📝 研判更新 13:28", "body": "Salesforce 四季度指引低于预期，盘后约 -10%；Snowflake 产品收入 +45% 并上调全年指引，AI 应用层（席位制）与数据层（用量制）分化。涉及：CRM SNOW", "priority": "normal", "sent": true}
+{"ts": "2026-12-02T21:41:29+00:00", "title": "🔴 NET 进入「回调风险」", "body": "Cloudflare, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 58；处于52周区间的 85% 位置；偏离200日线 +27%", "priority": "normal", "sent": true}

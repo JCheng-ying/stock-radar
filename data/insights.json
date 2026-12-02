@@ -7083,5 +7083,239 @@
     ]
    }
   ]
+ },
+ "aerospace/rocket/pump": {
+  "updated": "2026-12-02",
+  "note": "涡轮泵和发动机里形状复杂的部件越来越多用金属 3D 打印。分歧在“谁来打”：SpaceX 等头部火箭公司自建打印产线，Velo3D、Colibrium 这类设备商主要卖打印机和代工服务，Xometry 这类平台做零散件撮合；固体发动机一侧 Ursa Major 用增材工艺做药柱壳体，订单来自海军而不是发射市场。上市公司里纯粹做火箭涡轮泵的几乎没有，多数只是部分业务相关。",
+  "companies": {
+   "VELO": {
+    "products": "Sapphire 系列金属打印机、快速生产服务（RPS，代工打印）",
+    "what": "用激光把金属粉末一层层熔成零件，能打出传统加工做不了的内部流道，比如发动机涡轮泵和喷注器里的复杂通道。它既卖打印机，也直接替客户打零件。",
+    "diff": "2026 年业务重心转向国防：拿到美国国防部 3,260 万美元 Project FORGE 合同、1,150 万美元多年期 RPS 量产合同；二季度把 2026 年收入指引上调到 6,500 万~7,500 万美元，并在建 Livermore 园区，称产能将扩大到三倍。前三大客户占上半年收入 33.9%，且和上年前三大客户不同，客户集中、波动大。",
+    "ties": "美国国防部、国防后勤局；据第三方分析 SpaceX 曾是最大客户（未经公司文件确认）",
+    "src": [
+     [
+      "Velo3D 2026 年 8-K（业绩材料）",
+      "https://www.sec.gov/Archives/edgar/data/1825079/000119312526121871/velo-ex99_1.htm"
+     ],
+     [
+      "Velo3D 2026 年二季度 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/0001825079/000119312526344560/velo-20260630.htm"
+     ]
+    ]
+   },
+   "GE": {
+    "products": "Colibrium Additive（原 GE Additive，含 Concept Laser、Arcam EBM）M Line、M2 金属打印机",
+    "what": "GE 航空航天旗下的金属 3D 打印设备和工艺部门，主要给航空发动机打零件，也卖打印机给国防和其他制造商。",
+    "diff": "2026 年 4 月获 NAVAIR 3,100 万美元合同，加速金属打印件的测试与认证；量产应用在航空发动机（GE9X 钛铝叶片）。本次没有查到它直接给火箭涡轮泵供货的公开信息，对本零件属于“设备与工艺能力相关”。",
+    "ties": "美国海军 NAVAIR；Avio Aero（同属 GE）",
+    "src": [
+     [
+      "GE Aerospace：Colibrium Additive 获 NAVAIR 合同",
+      "https://www.geaerospace.com/news/press-releases/colibrium-additive-awarded-naval-air-systems-command-contract-advance-metal-additive"
+     ]
+    ]
+   },
+   "XMTR": {
+    "products": "按需制造平台（CNC、3D 打印、钣金等外包撮合）",
+    "what": "一个在线下单的“零件代工市场”：工程师上传图纸，平台报价并派单给合作工厂，适合小批量、交期急的零件。",
+    "diff": "不自己造零件，靠撮合和质量管控；强调 ITAR 注册和 CMMC 2 级认证以承接国防航天订单。公开案例是 NASA 探空火箭（新罕布什尔大学）和 Intuitive Machines 着陆器零件，没有查到具名的火箭发动机客户。",
+    "ties": "新罕布什尔大学 / NASA 探空火箭项目；Intuitive Machines（案例）",
+    "src": [
+     [
+      "Xometry 案例：UNH NASA 探空火箭",
+      "https://www.xometry.com/resources/case-studies/unh-nasa-sounding-rockets/"
+     ],
+     [
+      "Xometry 案例：Intuitive Machines",
+      "https://www.xometry.com/resources/case-studies/intuitive-machines/"
+     ]
+    ]
+   },
+   "CRS": {
+    "products": "高温合金、钛合金和增材制造用金属粉末",
+    "what": "给打印机和锻造厂供应原材料：耐高温、耐腐蚀的特种合金，涡轮泵这类部件离不开。",
+    "diff": "本零件里属于材料上游；本次未查到当日来源。",
+    "ties": "航空发动机与国防客户",
+    "src": [],
+    "unverified": true
+   },
+   "ATI": {
+    "products": "镍基高温合金、钛合金锻件与板材",
+    "what": "做航空航天级特种金属材料和锻件，火箭发动机、喷气发动机都用。",
+    "diff": "材料与锻件上游，与 3D 打印路线互补；本次未查到当日来源。",
+    "ties": "航空发动机厂",
+    "src": [],
+    "unverified": true
+   },
+   "NNDM": {
+    "products": "增材制造设备（含收购的 Desktop Metal、Markforged）",
+    "what": "做 3D 打印机的公司，金属和复合材料都有。",
+    "diff": "本次未查到与火箭部件直接相关的当日来源。",
+    "ties": "—",
+    "src": [],
+    "unverified": true
+   },
+   "Ursa Major": {
+    "products": "Lynx 固体火箭发动机制造工艺；液体发动机（Hadley、Draper）",
+    "what": "未上市的美国推进公司，用增材制造加快固体和液体火箭发动机的生产，目前订单主要是导弹用固体发动机。",
+    "diff": "2026 年 10 月获美国海军两份合同共约 1.37 亿美元，研制紧凑型空空导弹（CAAM）用 7 英寸发动机和海军模块化导弹用 10 英寸发动机（两份来源对金额拆分不一：公司稿称 CAAM 9,100 万，USNI 称 9,080 万 + 4,000 万）；2 月完成与海军、战略资本办公室 2,500 万美元成本分担的固体发动机制造探路项目。",
+    "ties": "美国海军、战略资本办公室（OSC）",
+    "src": [
+     [
+      "Ursa Major：海军授予 1.37 亿美元合同",
+      "https://ursamajor.com/media/press-release/us-navy-awards-ursa-major-137m-for-srm-caam-nmm/"
+     ],
+     [
+      "USNI News：海军与 Ursa Major 签约研制导弹发动机",
+      "https://news.usni.org/2026/10/14/navy-contracts-ursa-major-to-develop-rocket-motors-for-next-gen-missile-programs"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "VELO",
+    "b": "美国国防部",
+    "type": "客户",
+    "desc": "Velo3D 获国防部 3,260 万美元 Project FORGE 合同和 1,150 万美元多年期 RPS 量产合同。",
+    "src": [
+     "Velo3D 2026 年 8-K",
+     "https://www.sec.gov/Archives/edgar/data/1825079/000119312526121871/velo-ex99_1.htm"
+    ]
+   },
+   {
+    "a": "GE",
+    "b": "美国海军 NAVAIR",
+    "type": "客户",
+    "desc": "Colibrium Additive 获 3,100 万美元合同，交付打印设备并加速金属打印件认证。",
+    "src": [
+     "GE Aerospace 新闻稿",
+     "https://www.geaerospace.com/news/press-releases/colibrium-additive-awarded-naval-air-systems-command-contract-advance-metal-additive"
+    ]
+   },
+   {
+    "a": "Ursa Major",
+    "b": "美国海军",
+    "type": "客户",
+    "desc": "海军出资约 1.37 亿美元，由 Ursa Major 研制 CAAM 与海军模块化导弹的固体发动机。",
+    "src": [
+     "USNI News",
+     "https://news.usni.org/2026/10/14/navy-contracts-ursa-major-to-develop-rocket-motors-for-next-gen-missile-programs"
+    ]
+   },
+   {
+    "a": "XMTR",
+    "b": "Intuitive Machines",
+    "type": "供应",
+    "desc": "Xometry 为 Intuitive Machines 的月球着陆器项目代工零件（Xometry 案例，公司自述）。",
+    "src": [
+     "Xometry 案例",
+     "https://www.xometry.com/resources/case-studies/intuitive-machines/"
+    ]
+   }
+  ]
+ },
+ "aerospace/rocket/pad": {
+  "updated": "2026-12-02",
+  "note": "发射场的地面服务主要是政府外包：太空军靶场（卡纳维拉尔角、范登堡）和 NASA 肯尼迪航天中心各有一份长期大合同。发射次数快速增加（卡角 2020 年 16 次、2024 年 93 次），瓶颈从“有没有火箭”转到“靶场能不能更快周转”。分歧点在于这些合同多为成本加成型，发射量上升带来的是任务单增加，而不是利润率提升（判断）。",
+  "companies": {
+   "AMTM": {
+    "products": "太空军靶场合同（SFRC）：卡纳维拉尔角、范登堡的靶场运营维护与现代化",
+    "what": "火箭发射时需要的跟踪雷达、遥测、通信、安全系统和日常维护，由它替太空军运营。",
+    "diff": "2025 年 8 月由旗下 Jacobs Technology 拿到 10 年期、最高 40 亿美元的 IDIQ 合同，覆盖卡角、范登堡和帕特里克基地，目标是提高发射频率、缩短任务间隔；保留原合同约 1,200 名员工。来源对开始日期说法不一（2025 年 6 月 1 日或 12 月 1 日）。Jacobs Technology 原属 Jacobs，2024 年 9 月随政府业务分拆并入 Amentum。",
+    "ties": "美国太空军太空系统司令部",
+    "src": [
+     [
+      "Amentum 公告：Jacobs Technology 获 40 亿美元太空军靶场合同",
+      "https://ir.amentum.com/news/news-details/2025/Amentums-Jacobs-Technology-Inc--Selected-for-4B-Space-Force-Range-Contract/default.aspx"
+     ],
+     [
+      "Defense News：Amentum 现代化发射运营",
+      "https://www.defensenews.com/space/2025/08/22/amentum-to-modernize-launch-operations-through-4b-space-force-contract/"
+     ]
+    ]
+   },
+   "J": {
+    "products": "（历史）NASA 肯尼迪航天中心 TOSC、COMET 合同",
+    "what": "肯尼迪航天中心的火箭总装、加注、发射和回收地面作业外包合同。",
+    "diff": "NASA 2023 年把约 32 亿美元、到 2033 年的 COMET 合同授予 Jacobs Technology（负责 Artemis 的总装、发射与回收）；但 Jacobs 已于 2024 年 9 月把关键任务解决方案业务分拆并入 Amentum，本次没有查到 COMET 是否随之转入 Amentum 的确认，因此现在的 Jacobs（J）与本零件的关系存疑。",
+    "ties": "NASA 肯尼迪航天中心",
+    "src": [
+     [
+      "NASA：授予 COMET 合同",
+      "https://www.nasa.gov/news-release/nasa-awards-consolidated-operations-management-engineering-contract/"
+     ],
+     [
+      "Jacobs：完成分拆并与 Amentum 合并",
+      "https://s205.q4cdn.com/384284279/files/doc_news/Jacobs-Advances-Strategic-Transformation-with-Completion-of-Previously-Announced-Spin-off-and-Merger-2024.pdf"
+     ]
+    ]
+   },
+   "KBR": {
+    "products": "NASA 与国防航天的工程和任务支持服务",
+    "what": "给航天机构提供工程、测试和任务运营方面的技术服务。",
+    "diff": "本次未查到与发射场直接相关的当日来源。",
+    "ties": "NASA",
+    "src": [],
+    "unverified": true
+   },
+   "PSN": {
+    "products": "国防与基础设施工程服务",
+    "what": "做政府工程、系统集成和设施建设。",
+    "diff": "本次未查到与发射场直接相关的当日来源。",
+    "ties": "—",
+    "src": [],
+    "unverified": true
+   },
+   "LDOS": {
+    "products": "政府 IT、工程与航天任务支持",
+    "what": "大型政府技术服务商，部分业务涉及航天任务系统。",
+    "diff": "本次未查到与发射场直接相关的当日来源。",
+    "ties": "—",
+    "src": [],
+    "unverified": true
+   },
+   "VSEC": {
+    "products": "航空与政府装备维修服务",
+    "what": "做飞机和政府装备的维修与零部件分销。",
+    "diff": "本次未查到与发射场直接相关的当日来源。",
+    "ties": "—",
+    "src": [],
+    "unverified": true
+   }
+  },
+  "relations": [
+   {
+    "a": "AMTM",
+    "b": "美国太空军",
+    "type": "客户",
+    "desc": "Amentum 旗下 Jacobs Technology 运营卡角、范登堡靶场，10 年期最高 40 亿美元 SFRC 合同。",
+    "src": [
+     "Amentum 公告",
+     "https://ir.amentum.com/news/news-details/2025/Amentums-Jacobs-Technology-Inc--Selected-for-4B-Space-Force-Range-Contract/default.aspx"
+    ]
+   },
+   {
+    "a": "J",
+    "b": "NASA",
+    "type": "客户",
+    "desc": "NASA 2023 年把约 32 亿美元 COMET 合同授予 Jacobs Technology，负责肯尼迪的 Artemis 总装、发射与回收；该子公司 2024 年随分拆并入 Amentum（COMET 归属未查到确认）。",
+    "src": [
+     "NASA 新闻稿",
+     "https://www.nasa.gov/news-release/nasa-awards-consolidated-operations-management-engineering-contract/"
+    ]
+   },
+   {
+    "a": "J",
+    "b": "AMTM",
+    "type": "收购",
+    "desc": "Jacobs 2024 年 9 月把关键任务解决方案和网络情报业务分拆并与 Amentum 合并，Jacobs 保留约 7.5% 股份。",
+    "src": [
+     "Jacobs 公告",
+     "https://s205.q4cdn.com/384284279/files/doc_news/Jacobs-Advances-Strategic-Transformation-with-Completion-of-Previously-Announced-Spin-off-and-Merger-2024.pdf"
+    ]
+   }
+  ]
  }
 }
