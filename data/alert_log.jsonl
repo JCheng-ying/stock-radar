@@ -1835,3 +1835,12 @@
 {"ts": "2026-12-02T20:14:34+00:00", "title": "🌊 AI 二浪：尚未启动", "body": "此前：财报已改善，价格未反映。已满足：收入增速、RPO（长期大单）", "priority": "high", "sent": true}
 {"ts": "2026-12-02T20:14:34+00:00", "title": "🔴 BSY 进入「回调风险」", "body": "Bentley Systems, Incorporated：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 58；处于52周区间的 89% 位置；偏离200日线 +24%", "priority": "normal", "sent": true}
 {"ts": "2026-12-02T20:14:34+00:00", "title": "🚀 SLDP 单日 +8.2%", "body": "Solid Power, Inc. 收于 1.72。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-02T20:38:22+00:00", "title": "🟢 FIX 进入「关注买点」", "body": "Comfort Systems USA, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 54；处于52周区间的 31% 位置；偏离200日线 -22%", "priority": "high", "sent": true}
+{"ts": "2026-12-02T20:38:22+00:00", "title": "🟢 NRG 进入「关注买点」", "body": "NRG Energy, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 58；处于52周区间的 21% 位置；偏离200日线 -20%", "priority": "high", "sent": true}
+{"ts": "2026-12-02T20:38:22+00:00", "title": "🟢 PKE 进入「关注买点」", "body": "Park Aerospace Corp.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 52；处于52周区间的 33% 位置；偏离200日线 -18%", "priority": "high", "sent": true}
+{"ts": "2026-12-02T20:38:23+00:00", "title": "🌊 AI 二浪：价格先行，财报待验证", "body": "此前：尚未启动。已满足：相对强度、收入增速、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-02T20:38:23+00:00", "title": "🔴 GEHC 进入「回调风险」", "body": "GE HealthCare Technologies Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 62；处于52周区间的 85% 位置；偏离200日线 +20%", "priority": "normal", "sent": true}
+{"ts": "2026-12-02T21:07:32+00:00", "title": "🟢 CVGI 进入「关注买点」", "body": "Commercial Vehicle Group, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 45；处于52周区间的 38% 位置；偏离200日线 -17%", "priority": "high", "sent": true}
+{"ts": "2026-12-02T21:07:32+00:00", "title": "🚀 CRNC 单日 +9.1%", "body": "Cerence Inc. 收于 7.81。信号：趋势中。", "priority": "low", "sent": true}
+{"ts": "2026-12-02T21:07:32+00:00", "title": "💥 KVHI 单日 -8.7%", "body": "KVH Industries, Inc. 收于 6.7。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-02T21:07:33+00:00", "title": "💥 VUZI 单日 -9.9%", "body": "Vuzix Corporation 收于 1.28。信号：弱势。", "priority": "low", "sent": true}
