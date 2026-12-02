@@ -1817,3 +1817,21 @@
 {"ts": "2026-12-02T19:10:58+00:00", "title": "🚀 BTQ 单日 +17.6%", "body": "BTQ Technologies Corp. 收于 2.43。信号：中性。", "priority": "low", "sent": true}
 {"ts": "2026-12-02T19:10:58+00:00", "title": "🚀 KDK 单日 +9.3%", "body": "Kodiak AI, Inc. 收于 1.65。信号：观察。", "priority": "low", "sent": true}
 {"ts": "2026-12-02T19:10:58+00:00", "title": "🚀 MVIS 单日 +8.5%", "body": "Microvision, Inc. 收于 1.15。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-02T19:39:23+00:00", "title": "🟢 CEG 进入「关注买点」", "body": "Constellation Energy Corporatio：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 52；处于52周区间的 18% 位置；偏离200日线 -6%", "priority": "high", "sent": true}
+{"ts": "2026-12-02T19:39:24+00:00", "title": "🟢 CRNC 进入「关注买点」", "body": "Cerence Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 52；处于52周区间的 23% 位置；偏离200日线 -13%", "priority": "high", "sent": true}
+{"ts": "2026-12-02T19:39:24+00:00", "title": "🟢 CVGI 进入「关注买点」", "body": "Commercial Vehicle Group, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 48；处于52周区间的 39% 位置；偏离200日线 -15%", "priority": "high", "sent": true}
+{"ts": "2026-12-02T19:39:24+00:00", "title": "🌊 AI 二浪：尚未启动", "body": "此前：财报已改善，价格未反映。已满足：收入增速、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-02T19:39:25+00:00", "title": "🌊 自动驾驶 三浪：尚未启动", "body": "此前：财报已改善，价格未反映。已满足：毛利率（产品力）", "priority": "high", "sent": true}
+{"ts": "2026-12-02T19:39:25+00:00", "title": "🔴 HEI 进入「回调风险」", "body": "Heico Corporation：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 67；处于52周区间的 83% 位置；偏离200日线 +11%", "priority": "normal", "sent": true}
+{"ts": "2026-12-02T19:39:25+00:00", "title": "🔴 STE 进入「回调风险」", "body": "STERIS plc (Ireland)：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 62；处于52周区间的 91% 位置；偏离200日线 +16%", "priority": "normal", "sent": true}
+{"ts": "2026-12-02T19:39:25+00:00", "title": "🚀 CMTL 单日 +8.0%", "body": "Comtech Telecommunications Corp 收于 1.14。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-02T19:39:26+00:00", "title": "🚀 INFQ 单日 +9.0%", "body": "Infleqtion, Inc. 收于 8.78。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-02T19:39:26+00:00", "title": "🚀 QNT 单日 +9.7%", "body": "Quantinuum Inc. 收于 43.0。信号：趋势中。", "priority": "low", "sent": true}
+{"ts": "2026-12-02T19:39:26+00:00", "title": "🚀 XNDU 单日 +8.8%", "body": "Xanadu Quantum Technologies Lim 收于 2.79。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-02T20:09:22+00:00", "title": "🌊 AI 二浪：财报已改善，价格未反映", "body": "此前：尚未启动。已满足：收入增速、EBITDA 利润率（经营效率）、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-02T20:09:23+00:00", "title": "🌊 航空航天 二浪：启动初期", "body": "此前：财报已改善，价格未反映。已满足：上涨广度、毛利率（产品力）、EBITDA 利润率（经营效率）、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-02T20:09:23+00:00", "title": "🔴 SO 进入「回调风险」", "body": "Southern Company (The)：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 65；处于52周区间的 96% 位置；偏离200日线 +5%", "priority": "normal", "sent": true}
+{"ts": "2026-12-02T20:09:23+00:00", "title": "🚀 ARQQ 单日 +10.6%", "body": "Arqit Quantum Inc. 收于 17.26。信号：中性。", "priority": "low", "sent": true}
+{"ts": "2026-12-02T20:14:34+00:00", "title": "🌊 AI 二浪：尚未启动", "body": "此前：财报已改善，价格未反映。已满足：收入增速、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-02T20:14:34+00:00", "title": "🔴 BSY 进入「回调风险」", "body": "Bentley Systems, Incorporated：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 58；处于52周区间的 89% 位置；偏离200日线 +24%", "priority": "normal", "sent": true}
+{"ts": "2026-12-02T20:14:34+00:00", "title": "🚀 SLDP 单日 +8.2%", "body": "Solid Power, Inc. 收于 1.72。信号：弱势。", "priority": "low", "sent": true}
