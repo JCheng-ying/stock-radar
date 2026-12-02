@@ -1795,3 +1795,10 @@
 {"ts": "2026-12-02T17:10:39+00:00", "title": "💥 CHPT 单日 -8.5%", "body": "ChargePoint Holdings, Inc. 收于 8.76。信号：趋势中。", "priority": "low", "sent": true}
 {"ts": "2026-12-02T17:10:39+00:00", "title": "🚀 STXS 单日 +8.5%", "body": "Stereotaxis, Inc. 收于 1.09。信号：弱势。", "priority": "low", "sent": true}
 {"ts": "2026-12-02T17:17:35+00:00", "title": "🌊 AI 二浪：启动初期", "body": "此前：尚未启动。已满足：相对强度、收入增速、EBITDA 利润率（经营效率）、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-02T17:28:15+00:00", "title": "📝 研判更新 09:27", "body": "黄仁勋宣誓承认部分芯片转运中国，与 2025 年证词矛盾；周四参议院公开作证，联邦传票仅见标题。需求侧不变，结论不变。涉及：NVDA", "priority": "normal", "sent": true}
+{"ts": "2026-12-02T17:40:40+00:00", "title": "🌊 AI 二浪：尚未启动", "body": "此前：启动初期。已满足：收入增速、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-02T17:40:40+00:00", "title": "💥 SWKS 单日 -8.5%", "body": "Skyworks Solutions, Inc. 收于 77.17。信号：中性。", "priority": "low", "sent": true}
+{"ts": "2026-12-02T18:10:13+00:00", "title": "🟢 SANM 进入「关注买点」", "body": "Sanmina Corporation：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 53；处于52周区间的 26% 位置；偏离200日线 -14%", "priority": "high", "sent": true}
+{"ts": "2026-12-02T18:10:13+00:00", "title": "🔴 CR 进入「回调风险」", "body": "Crane Company：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 62；处于52周区间的 94% 位置；偏离200日线 +12%", "priority": "normal", "sent": true}
+{"ts": "2026-12-02T18:10:13+00:00", "title": "🔴 HEI 进入「回调风险」", "body": "Heico Corporation：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 67；处于52周区间的 84% 位置；偏离200日线 +12%", "priority": "normal", "sent": true}
+{"ts": "2026-12-02T18:10:14+00:00", "title": "💥 INVZ 单日 -8.5%", "body": "Innoviz Technologies Ltd. 收于 0.13。信号：弱势。", "priority": "low", "sent": true}
