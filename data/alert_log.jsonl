@@ -1916,3 +1916,17 @@
 {"ts": "2026-12-03T16:17:58+00:00", "title": "🌊 航空航天 二浪：财报已改善，价格未反映", "body": "此前：启动初期。已满足：收入增速、毛利率（产品力）、EBITDA 利润率（经营效率）、RPO（长期大单）", "priority": "high", "sent": true}
 {"ts": "2026-12-03T16:17:59+00:00", "title": "🚀 CSCO 单日 +8.1%", "body": "Cisco Systems, Inc. 收于 109.67。信号：趋势中。", "priority": "low", "sent": true}
 {"ts": "2026-12-03T16:17:59+00:00", "title": "🚀 RR 单日 +8.7%", "body": "Richtech Robotics Inc. 收于 0.79。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-03T16:39:20+00:00", "title": "🟢 COO 进入「关注买点」", "body": "The Cooper Companies, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：观察）\nRSI 39；处于52周区间的 13% 位置；偏离200日线 -14%", "priority": "high", "sent": true}
+{"ts": "2026-12-03T16:39:20+00:00", "title": "🟢 CVGI 进入「关注买点」", "body": "Commercial Vehicle Group, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 48；处于52周区间的 39% 位置；偏离200日线 -15%", "priority": "high", "sent": true}
+{"ts": "2026-12-03T16:39:20+00:00", "title": "🌊 AI 二浪：价格先行，财报待验证", "body": "此前：财报已改善，价格未反映。已满足：相对强度、收入增速、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-03T16:39:20+00:00", "title": "🌊 航空航天 二浪：启动初期", "body": "此前：财报已改善，价格未反映。已满足：上涨广度、毛利率（产品力）、EBITDA 利润率（经营效率）、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-03T16:39:21+00:00", "title": "🔴 RBRK 进入「回调风险」", "body": "Rubrik, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 54；处于52周区间的 80% 位置；偏离200日线 +42%", "priority": "normal", "sent": true}
+{"ts": "2026-12-03T16:39:21+00:00", "title": "🚀 IBM 单日 +8.1%", "body": "International Business Machines 收于 273.17。信号：谨慎。", "priority": "low", "sent": true}
+{"ts": "2026-12-03T16:39:21+00:00", "title": "🚀 TTEC 单日 +8.5%", "body": "TTEC Holdings, Inc. 收于 4.22。信号：回调风险。", "priority": "low", "sent": true}
+{"ts": "2026-12-03T17:11:30+00:00", "title": "🟢 WDC 进入「关注买点」", "body": "Western Digital Corporation：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 54；处于52周区间的 31% 位置；偏离200日线 -21%", "priority": "high", "sent": true}
+{"ts": "2026-12-03T17:11:30+00:00", "title": "🌊 量子计算 一浪：尚未启动", "body": "此前：价格先行，财报待验证。已满足：收入增速", "priority": "high", "sent": true}
+{"ts": "2026-12-03T17:11:30+00:00", "title": "🌊 航空航天 二浪：财报已改善，价格未反映", "body": "此前：启动初期。已满足：毛利率（产品力）、EBITDA 利润率（经营效率）、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-03T17:11:31+00:00", "title": "🚀 CRWV 单日 +8.8%", "body": "CoreWeave, Inc. 收于 56.69。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-03T17:16:15+00:00", "title": "🌊 量子计算 一浪：价格先行，财报待验证", "body": "此前：尚未启动。已满足：上涨广度、收入增速", "priority": "high", "sent": true}
+{"ts": "2026-12-03T17:16:15+00:00", "title": "🌊 航空航天 二浪：启动初期", "body": "此前：财报已改善，价格未反映。已满足：上涨广度、毛利率（产品力）、EBITDA 利润率（经营效率）、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-03T17:16:15+00:00", "title": "🚀 KRMN 单日 +8.5%", "body": "Karman Holdings Inc. 收于 34.33。信号：关注买点。", "priority": "low", "sent": true}
