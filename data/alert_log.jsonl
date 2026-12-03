@@ -1946,3 +1946,12 @@
 {"ts": "2026-12-03T18:09:55+00:00", "title": "🚀 UMAC 单日 +9.1%", "body": "Unusual Machines, Inc. 收于 13.9。信号：观察。", "priority": "low", "sent": true}
 {"ts": "2026-12-03T18:14:43+00:00", "title": "🌊 自动驾驶 一浪：财报已改善，价格未反映", "body": "此前：尚未启动。已满足：收入增速、毛利率（产品力）、EBITDA 利润率（经营效率）", "priority": "high", "sent": true}
 {"ts": "2026-12-03T18:14:44+00:00", "title": "🔴 ECL 进入「回调风险」", "body": "Ecolab Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 61；处于52周区间的 96% 位置；偏离200日线 +13%", "priority": "normal", "sent": true}
+{"ts": "2026-12-03T18:37:34+00:00", "title": "🟢 WDC 进入「关注买点」", "body": "Western Digital Corporation：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 54；处于52周区间的 30% 位置；偏离200日线 -21%", "priority": "high", "sent": true}
+{"ts": "2026-12-03T19:08:11+00:00", "title": "🟢 AEIS 进入「关注买点」", "body": "Advanced Energy Industries, Inc：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 55；处于52周区间的 25% 位置；偏离200日线 -21%", "priority": "high", "sent": true}
+{"ts": "2026-12-03T19:08:12+00:00", "title": "🟢 ISRG 进入「关注买点」", "body": "Intuitive Surgical, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 44；处于52周区间的 32% 位置；偏离200日线 -2%", "priority": "high", "sent": true}
+{"ts": "2026-12-03T19:08:12+00:00", "title": "🟢 JBL 进入「关注买点」", "body": "Jabil Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 52；处于52周区间的 27% 位置；偏离200日线 -16%", "priority": "high", "sent": true}
+{"ts": "2026-12-03T19:08:12+00:00", "title": "🟢 VECO 进入「关注买点」", "body": "Veeco Instruments Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 54；处于52周区间的 23% 位置；偏离200日线 -14%", "priority": "high", "sent": true}
+{"ts": "2026-12-03T19:08:12+00:00", "title": "🔴 DUK 进入「回调风险」", "body": "Duke Energy Corporation (Holdin：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 64；处于52周区间的 97% 位置；偏离200日线 +6%", "priority": "normal", "sent": true}
+{"ts": "2026-12-03T19:08:13+00:00", "title": "🔴 PRCT 进入「回调风险」", "body": "PROCEPT BioRobotics Corporation：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 76；处于52周区间的 61% 位置；偏离200日线 +26%", "priority": "normal", "sent": true}
+{"ts": "2026-12-03T19:08:13+00:00", "title": "🔴 SO 进入「回调风险」", "body": "Southern Company (The)：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 65；处于52周区间的 96% 位置；偏离200日线 +5%", "priority": "normal", "sent": true}
+{"ts": "2026-12-03T19:08:13+00:00", "title": "🚀 VOYG 单日 +8.7%", "body": "Voyager Technologies, Inc. 收于 22.7。信号：观察。", "priority": "low", "sent": true}
