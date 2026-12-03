@@ -2,6 +2,11 @@
  "companies": {
   "NVDA": [
    {
+    "date": "2026-12-03",
+    "text": "预期面（政策）再偏负：据 CNBC 标题，英伟达芯片曾被用于训练一颗中资卫星的 AI、该卫星后被伊朗用于针对美军基地（细节未查证），发生在今天参议院出口管制听证前；产业面：Meta / OpenAI 增量算力向 TPU、ASIC 分流属份额层面的边际压力。",
+    "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
+   },
+   {
     "date": "2026-12-02",
     "text": "预期面（政策）：参议院银行委员会出口管制公开听证确认于 12-03 10:00 举行，黄仁勋为唯一证人，开场陈述已公布（正文未查证）；Blanche 重申英伟达不是调查对象。听证前程序信息，不涉需求数据。",
     "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
@@ -20,11 +25,6 @@
     "date": "2026-12-02",
     "text": "预期面（政策 / 治理，偏负）：Mast 称总法律顾问 Teter 闭门证词与黄仁勋前一天说法多处矛盾、Teter 是出口合规决策者；公司称是补充说明，具体矛盾点未公开，周四参议院公开听证不确定性上升。",
     "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"
-   },
-   {
-    "date": "2026-12-02",
-    "text": "预期面（政策）：宣誓承认部分芯片转运、与 2025 年证词矛盾；司法部长称英伟达不是调查对象，刑事风险缓和，周四参议院公开听证是下一节点。",
-    "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
    }
   ],
   "ANET": [
@@ -63,6 +63,11 @@
   ],
   "MU": [
    {
+    "date": "2026-12-03",
+    "text": "预期面转正（卖方）：据 MarketWatch 标题，高盛把 MU 上调为“买入”（目标价未查证），与 11 月下旬“存储见顶”的定价方向相反。",
+    "url": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories"
+   },
+   {
     "date": "2026-11-25",
     "text": "预期面偏负延续：与 SNDK 同步下跌 5.2%，市场在提前定价存储价格见顶，基本面数据尚未下修。",
     "url": "https://www.gurufocus.com/news/9220416/sandisk-sndk-shares-plunge-over-12-amid-tech-sector-selloff-on-november-25-2026"
@@ -80,11 +85,6 @@
    {
     "date": "2026-11-23",
     "text": "产业面向上：整机厂因内存短缺加价最多 45%，短缺缓解时间被推迟到 2030 年（SK 海力士），存储厂议价力继续上升。",
-    "url": "https://www.datacenterdynamics.com/en/news/ai-server-oems-hiking-prices-by-45-as-memory-shortage-bites-report/"
-   },
-   {
-    "date": "2026-11-23",
-    "text": "产业面向上：FT 称内存短缺使服务器厂商交付时加价最多 45%、CPU 节点涨两倍，SK 海力士把缓解时间推迟到 2030 年，存储涨价周期被拉长。",
     "url": "https://www.datacenterdynamics.com/en/news/ai-server-oems-hiking-prices-by-45-as-memory-shortage-bites-report/"
    }
   ],
@@ -116,6 +116,11 @@
    }
   ],
   "IONQ": [
+   {
+    "date": "2026-12-03",
+    "text": "产业面小幅正向：与印度 C-DAC 签 MoU，探索接入 Qniverse 平台与 HPC 混合工作流，无金额与时间表（公司新闻稿）。",
+    "url": "https://thequantuminsider.com/2026/12/03/ionq-cdac-mou-quantum-computing-india/"
+   },
    {
     "date": "2026-11-17",
     "text": "情绪面负向：量子股集体 −6%~−7%（快照），未查到公司层面原因，属高波动板块在风险偏好下降时的同步回撤（判断）。",
@@ -153,6 +158,11 @@
   ],
   "AMZN": [
    {
+    "date": "2026-12-03",
+    "text": "产业面（航天）偏正：据 Seeking Alpha 标题，从 Blue Origin 再锁定 120 次发射（细节未查证），Leo 部署的发射瓶颈若属实将缓解。",
+    "url": "https://seekingalpha.com/symbol/AMZN/news?source=feed_symbol_AMZN"
+   },
+   {
     "date": "2026-12-02",
     "text": "产业面偏正：Leo 在华盛顿州投入近 20 亿美元，港口新工厂 2028 年投产、卫星产能扩大三倍以上；运力瓶颈未变。",
     "url": "https://aboutamazon.com/news/amazon-leo/amazon-leo-satellite-factory-seattle-bellevue"
@@ -171,11 +181,6 @@
     "date": "2026-12-01",
     "text": "产业面 / 预期面：Bedrock 推出 Gateway（按身份与模型设推理预算）和智能路由（称最多省 50%，限量预览），AWS 在推理层做成本治理，对推理用量是支撑、对前沿模型单价是压力（判断）。",
     "url": "https://siliconangle.com/2026/12/01/aws-debuts-new-amazon-bedrock-tools-for-reducing-inference-costs/"
-   },
-   {
-    "date": "2026-12-01",
-    "text": "产业面偏正：AWS 同时扩张英伟达 GPU（2027~2028 年新增约 200 万块）与自研 Trainium，并扩大与 OpenAI 合作（Bedrock 同日发布、联合前线部署工程）；资本开支压力随之上升，需下季度云收入验证。",
-    "url": "https://siliconangle.com/2026/12/01/aws-and-openai-collaborate-to-help-customers-build-and-scale-ai-apps/"
    }
   ],
   "WULF": [
@@ -198,6 +203,11 @@
    }
   ],
   "AVGO": [
+   {
+    "date": "2026-12-03",
+    "text": "产业面偏正：OpenAI 与 Broadcom 合作设计的 Jalapeño 据报在德州 Freebird 园区部署约 300MW，定制 ASIC 进入百兆瓦级落地（DCD 转述 The Information）。",
+    "url": "https://www.datacenterdynamics.com/en/news/openai-in-talks-with-sb-energy-for-300mw-jalape%C3%B1o-chip-deployment-at-freebird-data-center-in-texas-report/"
+   },
    {
     "date": "2026-11-13",
     "text": "预期面向上、情绪面偏负：DCD 分析指出 OpenAI 与博通合作的推理芯片已发布，推理时代定制芯片需求扩大；但当日随英伟达拖累芯片股走弱约 −5%。",
@@ -326,6 +336,11 @@
   ],
   "GOOGL": [
    {
+    "date": "2026-12-03",
+    "text": "产业面偏正：Meta 据报经 neocloud 租赁 TPU，TPU 从自用芯片走向外部可租用算力（DCD 转述 Bloomberg，未独立查证）。",
+    "url": "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/"
+   },
+   {
     "date": "2026-12-02",
     "text": "产业面小幅偏正：发布 Gemini 4 Live / Live Translate，公司称语音处理速度三倍、首次回复延迟 0.39 秒（未经第三方验证），衔接 12 月 10 日上市的智能眼镜，模型竞争延伸到低延迟场景。",
     "url": "https://siliconangle.com/2026/12/02/googles-gemini-4-live-and-gemini-4-live-translate-models-are-much-faster-and-smarter/"
@@ -344,11 +359,6 @@
     "date": "2026-11-18",
     "text": "产业面 / 预期面：Gemini 4 Neon 发布，厂商自测速度约为 Carbon 的 3 倍、成本低约 60%，独立指数 61 排第三；七周四个模型，靠发布节奏和性价比矩阵抢位，定价未打价格战（每百万 token 输入 3 / 输出 15 美元）。",
     "url": "https://siliconangle.com/2026/11/18/googles-latest-midtier-model-gemini-4-neon-is-three-times-faster-than-carbon-and-wins-on-some-metrics/"
-   },
-   {
-    "date": "2026-11-18",
-    "text": "政策面再偏负：据 Axios 标题，Waymo 继加州禁令后也撤出亚利桑那高速（细节未查证），Robotaxi 高速场景兑现后移；对母公司估值影响有限，Anthropic 持股价值是更大的预期面支撑。",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTG1oOHVJRzFJbmVLbjllNldoaVd5ZWtqcVc5ODJoTUFFLTJEQXo4ZVZMSGhaUlpvZmFjMzYyRXBZV0tQc1d5NjVwLVdsM2N4M2dHVlg1a3dDMTVkSnRtellKdm5MdlVuVkliMGUxM1VQLWpzRmlUZEhTeTFUeWFZSkx4cGY4eng4cVN1eUdZbEhWZHJYeTJla19JbTZVSldOdERnb0NIbEh5NDIzb1JreVVudGs?oc=5"
    }
   ],
   "TSLA": [
@@ -1196,6 +1206,11 @@
   ],
   "META": [
    {
+    "date": "2026-12-03",
+    "text": "产业面 / 基本面（成本结构）：据报谈判五年期租赁约 375MW Google TPU 产能（Crux AI）及另一笔相近规模的 Google Cloud 协议，算力采购向非英伟达芯片多元化（DCD 转述 Bloomberg，未独立查证）。",
+    "url": "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/"
+   },
+   {
     "date": "2026-11-19",
     "text": "监管面边际向下：据 Reuters 所见内部员工帖子，Meta 的 AI Agent Muse 跨账户串话、暴露他人银行余额等私人数据（TechCrunch 转述），消费级 Agent 的数据隔离成隐私监管风险点。",
     "url": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/"
@@ -1594,6 +1609,10 @@
  "sectors": {
   "ai": [
    {
+    "date": "2026-12-03",
+    "text": "算力需求没有减速，但增量开始向 TPU / 定制 ASIC 分流：Meta 据报经 Crux AI 租赁约 375MW TPU，OpenAI 据报部署约 300MW 自研 Jalapeño（均为报道，条款未定）。"
+   },
+   {
     "date": "2026-12-02",
     "text": "软件股按收费模式分化：MDB（净新增客户放缓，−19%）、CRM（指引偏弱，盘后 −10%）受压，GTLB（+13%）、SNOW（产品收入 +45%）受益——AI 正在改写开发者获客和席位需求，应用层基本面不再同涨同跌（判断）。"
    },
@@ -1608,13 +1627,13 @@
    {
     "date": "2026-11-30",
     "text": "11-30 收盘：SpaceX 计划用约 4.3GW Bloom 燃料电池为 Starbase 超算供电（许可文件），现场发电路线获大客户背书；英伟达合规岗位改为向 CEO 汇报，治理独立性存疑；12-01 MRVL / CRDO / NTAP 财报验证一浪三条线。 收盘快照：AI 二浪由“尚未启动”回到“财报已改善，价格未反映”（EBITDA 利润率改善占比 56%，刚越过 55% 门槛），与 11-28 的回落互为临界摆动，价格两项仍不满足。"
-   },
-   {
-    "date": "2026-11-28",
-    "text": "AI 二浪信号由“财报已改善”回落到“尚未启动”（EBITDA 利润率项不再满足）；被禁的 Blackwell 整机出现在中国（标题，未查证），合规面继续偏负，产业面（资本开支管线）不变。"
    }
   ],
   "quantum": [
+   {
+    "date": "2026-12-03",
+    "text": "后量子密码迁移升级为“八家头部科技公司 + 美国三机构”联合表态，触发点是 AI 加速密码分析而非量子硬件突破；比特币据报因此跌 13%（标题）。对量子硬件公司是关注度上升、不是基本面变化。"
+   },
    {
     "date": "2026-12-02",
     "text": "NSA 要求加速后量子密码迁移，PQC 进入政策驱动的更新周期；同日 PQC 与量子小盘股普涨（LAES +35.6%、INFQ +13.9%），情绪面升温。"
@@ -1630,10 +1649,6 @@
    {
     "date": "2026-11-29",
     "text": "后量子迁移进入监管和工程排期（英格兰银行、以太坊），先受益的是安全厂商的存量产品升级（PANW、ZS、FTNT 已支持 ML-KEM），量子云收入仍很小（D-Wave 三季度 QCaaS 220 万美元）。"
-   },
-   {
-    "date": "2026-11-19",
-    "text": "Google 在《Science》用 Willow 做量子语境性实验：魔方阵游戏胜率 98.3%（经典上限 88.9%），71 名玩家的 GHZ 游戏仍超经典上限、确认 45 比特整体纠缠——用经典上限数学上写死的任务做基准，硬件验证更扎实，但仍非商业应用。"
    }
   ],
   "robotics": [
@@ -1707,6 +1722,89 @@
  },
  "margin_debt": null,
  "daily": [
+  {
+   "date": "2026-12-03",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 14 篇】产业面（算力供给多元化）偏正：据 DCD 转述 Bloomberg，Meta 正与 Blackstone 支持的 neocloud Crux AI 谈判，以五年期租赁约 375MW 的 Google TPU 产能，另一笔规模相近的 Google Cloud 产能协议也在谈，两笔据称各值数百亿美元，条款未定、各方未置评（本站未能独立查证）；同时据 DCD 转述 The Information，OpenAI 正与 SB Energy 洽谈在德州 Freebird 园区部署约 300MW 与 Broadcom 合作设计的自研芯片 Jalapeño。两条都说明算力总需求没有减速，但增量正在向 TPU / 定制 ASIC 分流——对 GOOGL、AVGO 偏正，对 NVDA 是份额层面的边际压力而非需求压力（判断）。预期面：今天 10:00 参议院银行委员会出口管制听证照常进行，黄仁勋为唯一证人；据 CNBC 标题，英伟达芯片曾被用于训练一颗中资卫星的 AI、该卫星后被伊朗用于针对美军基地（细节未查证），这会加重听证的政策压力。情绪面（量子 / 密码线）：据 CNBC 标题，比特币因量子安全担忧下跌 13%（细节未查证，搜索未找到正文）；与 12 月 2 日八家科技公司联名支持加快后量子密码迁移、ONCD / NSA / CISA 联合声明称美国 AI 公司已披露影响部分现役密码的发现（The Quantum Insider）同一条线——这是“AI 加速密码分析”的风险叙事，不是量子硬件取得了破解能力。另据 MarketWatch 标题，高盛把 MU 上调为“买入”（具体目标价未查证），与 11 月下旬市场定价“存储见顶”的方向相反。浪位：03:15~04:12 推送显示 AI 二浪在“启动初期”与“价格先行，财报待验证”之间来回，量子二浪在“尚未启动”与“财报已改善，价格未反映”之间来回，属阈值附近抖动，沿用昨晚结论。五面中产业面（算力需求）偏正、预期面（NVDA 政策线）偏负，整体结论不变。",
+   "sectors": {
+    "ai": "【06:28】Meta 据报与 Crux AI 谈判租赁约 375MW Google TPU 产能（DCD 转述 Bloomberg，未独立查证）；OpenAI 据报在德州部署约 300MW 自研 Jalapeño（与 Broadcom 合作，单颗 700W，DCD 转述 The Information）。前 Google Cloud 网络负责人 Sachin Gupta 出任 Groq CEO，Groq 2027 年扩产将使用英伟达 Vera Rubin / LPX（DCD）。算力需求不变、增量向 TPU / ASIC 分流。据 MarketWatch 标题，高盛上调 MU 至买入（细节未查证）。不改结论。",
+    "quantum": "【06:28】八家科技公司（含 Amazon、Google、Microsoft、OpenAI、Anthropic 等）12-02 联名支持尽快迁移 NIST 后量子标准，ONCD / NSA / CISA 同日联合声明称 AI 公司披露了影响部分现役密码的发现、但不构成迫在眉睫的大范围威胁（The Quantum Insider）；据 CNBC 标题，比特币因量子安全担忧跌 13%（未查证）。IonQ 与印度 C-DAC 签 MoU（无金额，公司新闻稿）；Bluefors 获 DevCo 11 亿欧元延续基金支持、年收入约 2.4 亿欧元（公司自述）——低温供应链层先赚钱。不改结论。",
+    "robotics": "无重要新信息。",
+    "aerospace": "【06:28】据 Seeking Alpha 标题，Amazon 从 Blue Origin 再锁定 120 次发射（细节未查证，此前 Amazon 公开的 Leo 发射清单为 100 余次）；若属实，Leo 星座部署节奏的发射瓶颈缓解。今天特斯拉股东大会，SpaceX-特斯拉合并是否有新细节待看（CNBC、Barron's 标题）。不改结论。",
+    "autonomous": "【06:28】特斯拉股东大会今天举行，市场关注 SpaceX 合并细节（Barron's、CNBC 标题），合并仍未宣布。不改结论。"
+   },
+   "watch": [
+    {
+     "t": "META",
+     "why": "据报谈判五年期租赁约 375MW Google TPU（Crux AI）及另一笔相近规模 Google Cloud 产能，各值数百亿美元（未独立查证）；欧盟加码调查平台 AI 诈骗（Bloomberg 标题）。快照 646.3，处 2027 前瞻下沿 501.15~中值 788.74 之间。"
+    },
+    {
+     "t": "GOOGL",
+     "why": "TPU 通过 neocloud 外租给 Meta 的报道若落地，TPU 成为可交易算力商品。快照 291.63（−2.8%），处 2027 前瞻中值 238.71~上沿 380.88 之间。"
+    },
+    {
+     "t": "AVGO",
+     "why": "OpenAI Jalapeño（与 Broadcom 合作设计）据报在德州 Freebird 部署约 300MW，定制 ASIC 首次有百兆瓦级落地地点。快照 340.36，处 2027 前瞻下沿 282.85~中值 416.85 之间。"
+    },
+    {
+     "t": "NVDA",
+     "why": "今天 10:00 参议院银行委员会出口管制听证；据 CNBC 标题其芯片曾被用于训练后被伊朗使用的中资卫星 AI（未查证）。快照 151.72，处 2027 前瞻下沿 102.98~中值 185.82 之间。"
+    },
+    {
+     "t": "MU",
+     "why": "据 MarketWatch 标题高盛上调至买入（细节未查证）。快照 719.51，处 2027 前瞻下沿 503.83~中值 755.26 之间、接近中值。"
+    },
+    {
+     "t": "IONQ",
+     "why": "与印度 C-DAC 签 MoU（无金额）；PQC / 比特币量子担忧推高板块关注度。快照 28.79（+3.2%），处 2027 前瞻中值 23.93~上沿 34.02 之间。"
+    },
+    {
+     "t": "AMZN",
+     "why": "据 Seeking Alpha 标题从 Blue Origin 再锁定 120 次发射（未查证）。快照 262.47，处 2027 前瞻中值 214.84~上沿 338.92 之间。"
+    }
+   ],
+   "sources": [
+    [
+     "Meta negotiating deal with Crux AI to lease 375MW of TPU capacity – DCD",
+     "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/"
+    ],
+    [
+     "OpenAI in talks with SB Energy for 300MW Jalapeño deployment – DCD",
+     "https://www.datacenterdynamics.com/en/news/openai-in-talks-with-sb-energy-for-300mw-jalape%C3%B1o-chip-deployment-at-freebird-data-center-in-texas-report/"
+    ],
+    [
+     "Former Google Cloud networking lead named Groq CEO – DCD",
+     "https://www.datacenterdynamics.com/en/news/former-google-cloud-networking-lead-named-groq-ceo-amid-post-nvidia-rebuilding/"
+    ],
+    [
+     "Leading Tech Companies Back Faster Shift to PQC – The Quantum Insider",
+     "https://thequantuminsider.com/2026/12/03/leading-tech-companies-back-faster-shift-to-post-quantum-cryptography/"
+    ],
+    [
+     "IonQ and C-DAC Sign MoU – The Quantum Insider",
+     "https://thequantuminsider.com/2026/12/03/ionq-cdac-mou-quantum-computing-india/"
+    ],
+    [
+     "DevCo Raises €1.1 Billion for Bluefors – The Quantum Insider",
+     "https://thequantuminsider.com/2026/12/03/devco-raises-e1-1-billion-to-support-bluefors-next-phase-of-growth/"
+    ],
+    [
+     "Bitcoin plunges 13% as quantum security worries grow – CNBC（标题）",
+     "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbDN1a2pLRnBWaTRtOFlabEg3ZlFZdEVwT21tcGk5ajZSX1lVbjdpaG0tOFBrbjlNWHRaR2w4SkhXMmZkNDVxWEVXUDQtWm9Lb3RaMUYtREk5Z0lHUTFiV3h4akFkODFPQ2k5cTBaRXZxdGpTSlhwQlJHM0FMdTIzaUlQenjSAYoBQVVfeXFMTTR0Nm5HYkZxc0dlNHNTRWV4Y0I3UkNnbkNaS2lod2pXZGQzWWFpVkdnX0FZMy15RklZZTdpUWxOMk5XSFBsbkRGdk1IS0RjTkhzeTVaSHFoSFg2U2FCWmhaZ3owZjZweVk3MXFFY3YyZlhKMmlTdWZuY3ktODg5aFg3Y2Y1WU41bF93?oc=5"
+    ],
+    [
+     "Micron’s stock is now a ‘buy’ – MarketWatch（标题）",
+     "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories"
+    ],
+    [
+     "Amazon secures 120 additional launches from Blue Origin – Seeking Alpha（标题）",
+     "https://seekingalpha.com/symbol/AMZN/news?source=feed_symbol_AMZN"
+    ],
+    [
+     "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it – CNBC（标题）",
+     "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
+    ]
+   ]
+  },
   {
    "date": "2026-12-02",
    "market": "【收盘完整研判，含上次研判后 Summizer 新增的 2 篇】资金面继续偏紧：本站快照 10 年期美债 5.08%（前一日 5.05%）、3 个月美债 4.22%，资金面得分 18，仍是“钱贵”。情绪面持平偏谨慎：情绪热度 45（中性），VIX 18.4、CNN 恐贪 32（恐惧，一周前 21）；据 Bloomberg、Reuters 标题，美股收盘涨跌互现，芯片股停下此前的连涨、英伟达拖累纳指——本站快照 NVDA 151.72（−3.2%）、ALAB −8.3%、AMKR −6.2%。浪位：AI 二浪由“尚未启动”变为“价格先行，财报待验证”，自动驾驶二浪回落为“尚未启动”，量子二浪“财报已改善，价格未反映”，都是在阈值附近的自动判定，没有形成新趋势。今天的主线是“AI 对软件公司的分化”：MDB 超预期并上调指引，但净新增客户只有约 1,300 家、管理层称开发者越来越让 AI 助手选数据库，收跌 19.4%；GTLB 收入 2.936 亿（+20%）、全年指引上调，收涨 12.9%（盘前一度 +29%）；盘后 CRM 因四季度指引偏弱约 −10%、SNOW 产品收入 +45% 加速并上调全年指引而上涨——按席位 / 按开发者获客的模式受压，按用量收费、AI 负载直接拉动的模式受益（判断）。NVDA 的预期面压力来自国会线而非需求：黄仁勋宣誓承认部分芯片被转运、与 2025 年证词矛盾（TechCrunch），司法部长称英伟达不是调查对象（Bloomberg），下一个节点是周四参议院银行委员会公开听证。宏观博主（美投，2026-10-31）认为 2027 年个人 Agent 竞争会先利好算力和半导体、应用层短期现金流难看；今天软件股“用量制上、席位制下”的分化与他对应用层的谨慎一致，不一致在于今天恰恰是半导体回调、本站资金面仍是“钱贵”，基础层的受益还要等利率压力缓和。整体结论不变：资金面偏紧、情绪中性偏恐惧，基本面在软件内部分化。\n\n【当天增量记录】（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 15 篇】政策面（预期面）：据 CNBC、Quartz，黄仁勋 12 月 1 日在众议院闭门作证，议员 Meeks 称他认同“部分英伟达芯片被转运到中国”，Moolenaar 称他不再把走私说成“假新闻”；但这是议员转述，黄仁勋书面陈述仍称英伟达没有在知情情况下向会转运中国的买家出售受限芯片，未见完整文字记录。据 StockAnalysis，NVDA 盘前约 −2.3%。另据 Reuters 标题（经 Seeking Alpha），腾讯、阿里、字节把 2027 年英伟达预算转向国产芯片（细节未查证）；这与 10 月 Reuters 报道的三家合计超 350 亿美元 RTX PRO 5500 订单方向相反，两者口径可能不同（工作站卡 vs 数据中心预算），需等正文。合看：NVDA 合规线从“听证待开”变为“转运被承认、调查继续”，中国需求预期边际下修，但中国收入在本站 2027 前瞻里占比本就不高（判断）。产业面（电力约束）：众议院以 249:176 通过联邦许可改革法案，要求合格数据中心承担发电与输电成本，总统已表示会签署（DCD）；微软评估墨西哥油气资产为数据中心供电、GridAI 全股票约 1.4 亿美元收购天然气公司——“表后电源”继续上移到上游燃料。本站快照（昨收）NVDA 156.67 在 2027 前瞻下沿 106.3~中值 191.9 之间。五面中预期面（政策 / 中国需求）偏负、产业面不变，浪位不变，整体结论不变。【07:27 更新】预期面（政策）：英伟达总法律顾问 Tim Teter 今日按计划在众议院外交、情报、中国特设委员会接受闭门问询（Axios 11 月 17 日公布日程），议题为芯片走私与出口管制调查；据 Seeking Alpha 标题，议员 Meeks 称听证将延续到 2027 年（细节未查证）。这意味着 NVDA 合规风险不会在近期了结，预期面偏负的状态延续，但没有新增事实。另：本站浪位推送显示自动驾驶板块二浪进入“财报已改善、价格未反映”，航空航天板块一浪、二浪回落为“尚未启动”（系统按最新快照自动判定）。整体结论不变。【08:27 更新，含 Summizer 新增的 4 篇】产业面（AI 算力需求）：据 SiliconANGLE 对 AWS re:Invent 主题演讲的点评，Garman 台上称 AWS 计划未来两年新增 200 万块 NVIDIA GPU、Bedrock 大部分用量已跑在自研 Trainium 上、本地服务器成本涨近三倍（均为 AWS 自述，未经独立验证），与此前内存涨价、网络设备交期拉长是同一条“瓶颈扩散”线，算力需求侧继续偏正。资金面：本站快照 NVDA 151.98（−3.0%），处 2027 前瞻下沿 103.2~中值 186.1 之间，反映的是作证 / 转运事件的预期面压力而非需求变化。量子：Quantinuum 称在 Helios 上用 NVIDIA GPU 实时解码完成容错逻辑计算（公司新闻稿 + 未评审预印本）。另：航空航天板块二浪推送在 08:11~08:15 之间来回切换，最终为“启动初期”，属阈值附近的自动判定抖动。五面中产业面小幅偏正，其余不变，整体结论不变。【09:27 更新，含 Summizer 新增的 2 篇】预期面（政策 / 治理）：据 TechCrunch，黄仁勋周二闭门作证近 12 小时，宣誓承认部分芯片被转运到中国，而他 2025 年曾宣誓称没有转运证据；被追问时没有收回旧说法。他对卖给 Megaspeed 多少芯片、做过什么尽职调查等问题多次答“不记得”。Reuters 报道 Megaspeed 有 133 亿美元受管制的英伟达硬件合同。他还承认副总统 Vance 曾致电董事会推动他复任。周四他将在参议院银行委员会公开作证。另据 Seeking Alpha 标题，美国政府在芯片走私调查中向英伟达发出传票（细节未查证，此前已确认的是加州总检察长传票）；据 CNBC 标题，Lutnick 将于 12 月 17 日在参议院银行委员会接受“记录在案的问询”（此前报道日期为 12 月 10 日，细节未查证）。本站快照 NVDA 151.54（−3.3%），处 2027 前瞻下沿 102.9~中值 185.6 之间。合看：前后两份宣誓证词说法矛盾，可能把 SEC、加州调查和股东诉讼连在一起，预期面、治理面继续偏负；需求侧没有新的负面数据，产业面不变。浪位不变，整体结论不变。【10:28 更新，含 Summizer 新增的 3 篇】预期面 / 治理面：据 Seeking Alpha 标题，英伟达医疗业务副总裁因与黄仁勋相关的指控休假（细节未查证；此前公开可查的只是她取消了一场峰会露面）；Lutnick 12 月 17 日在参议院银行委员会接受问询得到 CNBC 标题再次确认。都是已知治理线的延续，没有新的需求侧事实。本站快照 NVDA 152.48（−2.7%），处 2027 前瞻下沿 103.5~中值 186.8 之间。产业面（电力）：Vistra、Diamondback 与 KKR 支持的 Helix 合资最多投 23 亿美元，在德州 Midland 建 486MW 燃气 + 储能“过渡到并网”电源，已与一家未具名前沿 AI 实验室签首期 15 年 PPA，2027 年四季度投运（DCD）——“先自建、后并网”继续扩散，算力需求侧偏正。量子：NSA 要求国家安全系统立即加速后量子密码迁移（NSA 新闻稿经 The Quantum Insider），PQC 从远期话题变为采购驱动的更新周期。另：浪位推送 09:40 显示 AI 板块二浪由“启动初期”回落为“尚未启动”（系统按最新快照自动判定，与 NVDA 回落同步）。五面中产业面小幅偏正、预期面维持偏负，整体结论不变。【11:27 更新】预期面 / 治理面：据 CNBC 标题，参议员 Warren、Wyden 质疑英伟达是否改变会计处理来掩盖可疑芯片销售（细节未查证；此前可查的是 Warren 曾致函英伟达审计委员会，问它是否把产品被非法转运列为重大法律 / 监管风险）。这让质疑从“出口合规”延伸到“收入口径”，正是本站 NVDA 趋势判断里“没有反映的信任折价”那一项。同时据 CNBC、MarketWatch，黄仁勋在 GTC DC 意外登台，自嘲“离开英伟达两周左右”，是管理层释放信心的姿态，没有新的需求数据。本站快照 NVDA 152.72（−2.5%），处 2027 前瞻下沿 103.7~中值 187.0 之间。预期面继续偏负，其余四面不变，浪位不变，整体结论不变。【12:27 更新，含 Summizer 新增的 1 篇】预期面（政策）边际回暖：据 Bloomberg、NBC，司法部长 Blanche 称司法部有多起非法芯片销售调查，但英伟达不是调查对象，收到传票也不代表有不当行为，并称英伟达“配合调查”；不过他没有回答英伟达或黄仁勋是否知情，也没回答 Megaspeed 相关问题。所以刑事风险边际下降，国会线（周四参议院公开作证、Lutnick 12 月 17 日问询、Warren/Wyden 质疑会计处理）仍在。本站快照 NVDA 152.91（−2.4%），处 2027 前瞻下沿 103.8~中值 187.3 之间，盘中跌幅略有收窄。另：Summizer 新增的是 Perplexity 抵御 AI 自主攻击的复盘（TechCrunch）：攻击目标是劫持能调用前沿模型的 Bedrock 账户，说明推理额度本身已经变成攻击面，属 AI 安全支出的产业面线索。预期面由偏负转为“偏负但刑事风险缓和”，其余四面不变，整体结论不变。【13:28 更新，含 Summizer 新增的 2 篇】基本面 / 预期面（AI 应用层分化）：Salesforce 三季度营收 116.3 亿美元（+13%，含 Informatica 4.7 亿）、调整后 EPS 4.14 双超预期，但四季度营收指引 121.4~122.9 亿（隐含增速约 8~10%）、EPS 3.39~3.41 均低于一致预期，自由现金流 14.7 亿也低于预期，盘后跌约 10%（Benzinga、CNBC；各家报道跌幅 10.2%~11.5% 不一）。同晚 Snowflake 产品收入 16.8 亿（+45%，加速），全年产品收入指引由 60.7 亿上调到 62.3 亿，但 EPS 0.57 略低于预期，且 AI 负载拉低产品毛利率指引至约 74%（公司公告），盘后上涨。合看：按席位收费的应用层增速继续放缓，按用量收费的数据层随 AI 负载加速——这与本站“AI Agent 侵蚀席位制”的判断一致，AI 板块内部分化加深，但算力需求侧不变。政策面：据 TechCrunch，参议员 Sanders 在参议院发言称 AI 是“国家紧急状态”，将推动“暂停先进 AI、禁止超级智能”立法；该立场目前看不到通过的路径（判断），作为预期面的远期尾部风险记录。五面中应用层基本面 / 预期面偏负、数据层偏正，整体结论不变。【15:27 更新，含 Summizer 新增的 1 篇】预期面（政策）：据 CNBC、Reuters 标题，英伟达总法律顾问 Tim Teter 今天在国会作证、黄仁勋再度赴国会山；按 Axios 此前公布的日程，Teter 是与众议院中国特设委员会、情报委员会主席的闭门会面，内容未公开（细节未查证），司法部长 Blanche“英伟达不是调查对象”的表态已在 12:27 记录。本站快照 NVDA 151.72（−3.2%），处 2027 前瞻下沿~中值之间。产业面（量子应用层）：据 The Quantum Insider，巴黎量子药物发现初创公司 Qubit Pharmaceuticals 成立六年后宣布关闭（约 60 人、7 个自有管线，未说明原因），它的“量子方法”实际跑在经典超算上——说明在容错量子到来前，药物发现这一最常被引用的用例还撑不起独立公司，偏负的是应用层纯量子叙事，不是硬件头部（判断）。五面中预期面维持“偏负但刑事风险缓和”，量子板块产业面应用层小幅偏负，整体结论不变。【16:28 更新】预期面（政策 / 治理）再偏负：众议院外委会主席 Mast 称，英伟达总法律顾问 Teter 今天的闭门证词在“多处”与黄仁勋前一天的说法矛盾，并称 Teter 才是出口合规的“决策者”；英伟达回应称 Teter 的证词是在黄仁勋证词基础上的补充，民主党首席议员 Meeks 的解读不同（CNBC、NBC；具体矛盾点未公开）。这让周四参议院银行委员会公开听证的不确定性上升，但需求侧仍无新的负面数据。本站快照 NVDA 151.72（−3.2%），处 2027 前瞻下沿 103.0~中值 185.8 之间。AI 应用层再添一例分化：C3.ai 二季度营收 5320 万美元（落在指引内），但以转向 C3 Code 单一产品、近期可预测性下降为由撤回全年指引，三季度营收指引 4700 万~5700 万（公司公告）。五面中预期面维持偏负（国会线加重），应用层基本面偏负，整体结论不变。【17:28 更新，含 Summizer 新增的 2 篇】预期面（政策 / 治理）：据 CNBC 标题，众议院外委会民主党首席议员 Meeks 称，英伟达总法律顾问 Teter 在闭门证词中说，一名疑似中国情报人员曾向黄仁勋求职（细节未查证）；此前《纽约时报》报道美方认定新加坡云公司 Megaspeed 前高管、被怀疑为中方收集情报的 Alice Huang 曾接触黄仁勋，英伟达称与客户会面“并不寻常”之外无其他（Fox Business 转述 NYT）。这是周四参议院公开听证前的又一条舆论压力，不涉需求数据。本站最新快照 NVDA 156.67（+2.7%，较 16:28 记录的 151.72 回升），处 2027 前瞻下沿 106.3~中值 191.9 之间。基本面补充：Salesforce 四季度 cRPO 指引 +9%，低于预期 11%（SiliconANGLE），比 EPS 更直接说明订单动能放缓，并同时发布 ChatGPT 接入 CRM 数据的插件。产业面：前 Google 首席科学家 Jeff Dean 创办的 Discovery Loop 完成 12 亿美元种子轮（Radical、Khosla 领投，Alphabet 参投），方向是“AI 自动开发 AI 再加速科研”，成立三个月先自建了 Agent 文件系统、版本控制和集群调度器（SiliconANGLE；“10 倍效率”为公司自述）——自动化实验的算力需求又多一个大额买家，算力需求侧偏正。五面中预期面维持偏负、产业面（算力需求）小幅偏正，整体结论不变。【18:28 更新，含 Summizer 新增的 1 篇】基本面补充（AI 数据层）：据 SiliconANGLE，Snowflake 三季度剩余履约义务（RPO）95.7 亿美元，同比 +21%，低于一致预期 101.9 亿美元。也就是说，收入加速主要来自现有客户用得更多，而不是新签了更大的长期合同。另外，CFO Brian Robins 因个人原因离任，由财务高级副总裁 Brad Floering 接任；公司还承诺约五年内在 Azure 上支出数十亿美元，并把 Cortex AI 接入 Microsoft Foundry（以上细节来自该文，公司公告正文未查到，未独立查证）。数据层基本面仍然偏正，但订单可见度这一项要打折；Azure 承诺说明数据层的消耗最终会转化为云厂商的算力采购，与“算力需求侧不变”一致。整体结论不变。【20:28 更新，含 Summizer 新增的 1 篇】浪位（资金面 / 情绪面的价格信号）：20:02 浪位推送显示，AI 板块二浪由“启动初期”变为“价格先行，财报待验证”（相对强度、收入增速、RPO 三项满足），即价格已走在财报验证前面，后续要看新一季财报能否跟上；量子计算二浪由“尚未启动”升为“财报已改善，价格未反映”（收入增速、EBITDA 利润率、RPO 三项满足）。产业面（AI 模型层）：据 SiliconANGLE，Google 发布 Gemini 4 Live 和 Gemini 4 Live Translate 语音模型，公司称语音指令处理速度为上一代三倍、首次回复延迟 0.39 秒（公司自述指标，未经第三方验证），并与 12 月 10 日上市的 Google 智能眼镜衔接——模型竞争从“谁更聪明”延伸到“谁更快”，低延迟推理对算力需求偏正。本站快照 GOOGL 291.63（−2.8%），处 2027 前瞻中值 238.71~上沿 380.88 之间。五面中产业面小幅偏正，AI 板块浪位提示价格领先基本面，整体结论不变。【21:28 更新】预期面（政策）：据 Seeking Alpha 标题，商务部长 Lutnick 就 12 月 17 日的芯片公开听证表态“没有什么可隐瞒的”（细节未查证）；此前 CBS 等报道的日期是 12 月 10 日，本站 NVDA 观察项里的“12-10 或 12-17”仍未统一，以听证正式日程为准。这条线影响的是出口管制执行和 Megaspeed 调查的问责方向，而不是英伟达的需求数据。另外，视野环球财经今天的笔记已整理到「博主观点」（标普约 7400、7500 多一点是下跌段 61.8% 反弹位，系统性资金仓位极低、突破后才可能有挤压），与本站资金面“仓位低、等待突破”一致。五面中预期面维持偏负，整体结论不变。【23:28 更新，含 Summizer 新增的 1 篇】预期面（政策 / 治理）：参议院银行委员会官网列出“保护美国 AI 优势：出口管制监督”听证，定于 12 月 3 日（周四）上午 10:00，黄仁勋为唯一证人；据 Seeking Alpha 标题，英伟达已公布他的开场陈述（正文未查证）。同一来源的标题还提到，Meeks 称 Alice Huang 在黄仁勋访华期间曾求职英伟达政府关系岗位，这是对 17:28 记录那条线索的补充（细节未查证）；司法部长 Blanche 再次表示英伟达不是调查对象，与 12:27 的记录一致。这些仍是听证前的舆论和程序信息，不涉需求数据。Summizer 新增的是华为鸿蒙的赞助稿（数据全部来自华为），与美股五个板块没有直接关系，不纳入研判。五面中预期面维持“偏负、刑事风险缓和”，整体结论不变，下一节点是明天的公开听证。",
@@ -3797,292 +3895,9 @@
      "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA"
     ]
    ]
-  },
-  {
-   "date": "2026-11-18",
-   "market": "【收盘完整研判，含今日盘中 8 次增量与此后 Summizer 新增 3 篇】资金面继续收紧：得分 22（昨 23），10 年期美债 5.07%（近一年 90% 分位、一年 +93bp），美元指数 103.8，高收益债相对长债近 3 个月由 +0.6% 转为 −0.8%，信用端开始避险；新增变量是 10 月 FOMC 纪要——几乎所有与会者认为后续加息可能合适，“许多与会者”把 AI 建设视为实质性通胀风险，CME 定价 12 月加息概率近 95%（CNBC / Quartz）。情绪面仍“偏悲观”但较昨天回升（热度 38，昨 31）：VIX 24.6（92% 分位、期限结构倒挂）、CNN 恐贪 25、本页只有 31% 站上 200 日线，三倍杠杆 ETF 成交占比仍在 85% 分位。当天两条主线：一是英伟达财报后连续回吐（收 150.96，−2.9%），新云同跌，而 Anthropic 以每股 83 美元定价（高于 70~78 区间，按 8.25 亿股约募资 685 亿美元，11-19 以 ANT 在纳斯达克交易，CNBC），AMZN +3.8%、AMD +5.3%——资金从芯片 / 新云向模型层及其股东轮动；二是网络安全股大涨（PANW +9.9%、OKTA +12.1%、CRWD +8.0%），由国土安全部长关于 AI 驱动攻击的国会证词和近期一连串宕机（官方称源于 AI 加速漏洞发现后的密集打补丁）触发，PANW 盘后一季报 NGS ARR +66% 并上调全年指引。浪位：AI 三浪今天都在“财报已改善，价格未反映”（昨天二浪在“尚未启动”），机器人、自动驾驶一浪同样在阈值附近，视为噪声。整体结论：需求面确定（英伟达指引、Anthropic 定价），压力从英伟达治理面扩展到资金面——联储纪要把 AI 资本开支点名为通胀来源，“AI 越热、利率越难降”的反身性开始进入官方叙事。\n\n【盘中增量记录】\n（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 13 篇】隔夜主线仍是英伟达财报后的再定价：Reuters / Bloomberg 标题称英伟达指引缓和了 AI 需求担忧、纳指期货走高，NVDA 快照 155.46（2027 前瞻区间 106.66/190.40/292.47 的下沿~中值）——需求面确认、情绪面边际修复。资金面出现两个相反信号：英伟达澄清贷款担保只在客户自筹资金并完成采购安装后才生效（TechCrunch），说明它承担的是“建成后还款”而非“建设”风险，对早期新云偏负；同时北弗吉尼亚 Loudoun 县正式通过 12 个月数据中心与变电站审批暂停（DCD），产业面约束从电力扩展到“社会许可”。治理面仍有噪声：据 Tom's Hardware / Semafor 标题，部分董事仍在推动黄仁勋回任，与董事长 11-17 的表态相反（细节未查证）。今天的关键事件是 Anthropic 定价（多家媒体标题称今天定价）。整体结论不变：需求面确定，压力在资金面与治理面。\n【07:28 更新，含 Summizer 新增的 3 篇】开盘后资金面出现分化：据 CNBC 标题，CoreWeave、IREN、Nebius 在英伟达财报后走低（细节未查证；快照 CRWV 48.36、−3.1%，IREN −1.3%，NBIS 反而 +2.9%，来源与快照不完全一致），说明英伟达“只担保建成后”的口径正在被市场转化为新云的融资折价——需求面确认、资金面向新云偏负。据 CNBC 标题，Anthropic 因认购踊跃考虑扩大发行（细节未查证），情绪面对 AI 模型层偏正。产业面有一正一负：德州 TCEQ 11-16 恢复数据中心许可审批（与 Loudoun 暂停形成对照），但候任州长主张暂停新项目，政策风险延后到 2027-01。整体结论不变：需求面确定，压力在资金面与治理面。\n【08:28 更新，含 Summizer 新增的 6 篇】盘中英伟达财报后的反弹回吐：快照 NVDA 152.29（−2.0%，2027 前瞻区间 103.76/186.52/275.35 的下沿~中值），CNBC 标题称英伟达走低并拖累新云，快照 CRWV 47.42（−5.0%）、IREN −2.9%——情绪面由修复转为回落，资金面对新云的折价在加深。产业面出现第一个“减速”数据点：Cleanview 统计美国 Q3 新开工数据中心 8.4GW，低于 Q2 创纪录的 11.2GW，是 2025 年 Q1 以来首次环比下降；但 10 月新开工 4.6GW 为 6 月以来最高，年初至今 38GW 约为去年两倍，在建 58GW 接近现有运营的 65GW（DCD），属一个季度的回落而非拐点。整体结论不变：需求面确定，压力在资金面与情绪面。\n【09:28 更新，含 Summizer 新增的 3 篇】治理面再添一层：据 Seeking Alpha 标题，国会要求英伟达临时 CEO（Kress）就 Megaspeed 事件做简报（细节未查证）——此前三位众院主席邀请的是黄仁勋本人、原定 11-18 闭门简报，问询对象扩展到现任管理层，治理面压力未见缓解；快照 NVDA 151.39（−2.6%，2027 前瞻区间 103.15/185.41/273.72 的下沿~中值）。产业面两条增量：小马智行重申年底 Robotaxi 3,500 辆、20 城目标（SEC 6-K），Robotruck 明年向港口扩展（据 Seeking Alpha 标题）；据 The Robot Report 标题，Rockwell（ROK）收购移动机器人公司 AGILOX（细节未查证），工业自动化龙头继 2023 年收购 Clearpath 后再补 AMR。Summizer 新增 Dell / AMD 访谈称 Agent 负载重新抬高服务器 CPU 地位（厂商自述）。整体结论不变：需求面确定，压力在资金面与治理面。\n【10:27 更新，含 Summizer 新增的 3 篇】情绪面在模型层与芯片层之间分化：Anthropic IPO 仍是今天最大事件，Bloomberg 标题称需求为“历史性上市”铺路、并与 SpaceX 纪录比较（最终定价细节未查证；此前公布的区间为每股 70~78 美元，Renaissance Capital 称目标募资约 610 亿美元、市值约 1.2 万亿美元）；Reuters 标题称纳指在消化英伟达指引与 Anthropic IPO 中震荡上行。英伟达治理面继续发酵：据 Seeking Alpha 标题，Bill Ackman 称英伟达董事会“未以股东最佳利益行事”（细节未查证；此前他公开支持黄仁勋），CNBC 标题称员工在临时 CEO Kress 与黄仁勋回任之间分裂；快照 NVDA 151.30（−2.7%，2027 前瞻区间 103.09/185.30/273.56 的下沿~中值）。推理边缘云出现正面信号：据 Seeking Alpha 标题，Akamai 因管理层乐观的 AI 展望上涨约 9%（快照 AKAM 92.71，+9.5%，区间 70.49/106.14/153.93 的下沿~中值，细节未查证）。整体结论不变：需求面确定，压力在治理面与新云的资金面。\n【11:28 更新，含 Summizer 新增的 1 篇】英伟达治理面开始转向“稳住团队”：据 CNBC 标题，临时 CEO Kress 在黄仁勋离任后的首次全员会上对员工说“继续向前”；据 Tom's Hardware 标题，公司承诺 12 月前给员工加薪并发放股权，以平息内部不满（细节未查证，网络检索未找到正文）。这对人才流失是缓冲，但会抬高运营费用和股权稀释——治理面压力从对外问询转到内部留人成本。据 Bloomberg 标题，美股因英伟达财报后的反弹熄火而下跌；快照 NVDA 151.77（−2.4%，2027 前瞻区间 103.41/185.88/274.41 的下沿~中值），情绪面延续回落。整体结论不变：需求面确定，压力在治理面与新云的资金面。\n【12:28 更新】自动驾驶政策面压力从加州外溢：据 Axios 标题，Waymo 在加州高速禁令后也从亚利桑那高速撤出（细节未查证，未确认是监管要求还是公司主动收缩）——政策面继续偏负，Robotaxi 高速场景的兑现时间进一步后移；快照 GOOGL 284.17（+1.4%，2027 前瞻区间 150.29/232.60/370.67 的中值~上沿），Anthropic 持股价值仍是主要支撑。英伟达财报后新云股走弱（CNBC 标题）已在前几次更新覆盖。整体结论不变：需求面确定，压力在治理面与新云的资金面。\n【13:28 更新，含 Summizer 新增的 1 篇】模型层情绪面继续走强：据 Bloomberg 标题，Anthropic 正考虑把 IPO 定价提高到每股最高 85 美元（细节未查证），高于此前公布的 70~78 美元区间；此前 Bloomberg 援引 FT 称承销商预计定价高于区间、隐含估值 1.5 万亿美元以上（stockanalysis 转载）。芯片层情绪面仍在回落：MarketWatch / Reuters 标题称英伟达强劲指引“被市场耸肩以对”，快照 NVDA 150.96（−2.9%，2027 前瞻区间 102.85/184.89/272.94 的下沿~中值），CRWV 47.83（−4.1%）、IREN −3.6%。产业面对存储偏正：据 Seeking Alpha 标题，美光重申 2027~28 年供给比 2026 年更紧、并继续与英伟达合作（与 9 月财报会口径一致，属重申）。整体结论不变：需求面确定，资金正从芯片 / 新云向模型层 IPO 轮动，压力在治理面与新云的资金面。\n【15:28 更新，含 Summizer 新增的 3 篇】政策面新增一项不确定性：据 Reuters 标题，美国议员要求微软就其与字节跳动 AI 合作谈判的报道做简报（细节未查证，未找到正文，谈判内容与规模不明）——今年 7 月国会已针对中国公司经 Azure 使用美国模型的“云端漏洞”提出立法，此事若属实，会把微软的对华云 / AI 业务放到政策面压力之下；快照 MSFT 508.29（+0.4%，2027 前瞻区间 377.23/514.91/689.99 的下沿~中值）。Summizer 补充 Anthropic 定价细节：83 美元对应完全稀释估值约 1.5 万亿美元，周四在纳斯达克上市（代码 ANT），AMD、博通、谷歌、美光、微软、英伟达、台积电通过同步私募认购 260 亿美元无投票权股份（TechCrunch）——芯片 / 云厂商同时是 Anthropic 的供应商和股东，模型层估值与上游订单的绑定进一步加深。PANW 一季报与收购 Applied Compute 已在前次覆盖；纳德拉关于 Agent 重塑网络变现的发言属观点，不改变判断。整体结论不变：需求面确定，压力在治理面与新云的资金面。\n【19:28 更新，含 Summizer 新增的 2 篇】存储环节基本面再获验证：据 SiliconANGLE，Everpure（原 Pure Storage，NYSE: P，不在本站股票池）三季度营收同比 +51% 至 15 亿美元（预期 13.3 亿），产品收入 +77%，连续五季增速 16%→20%→35%→38%→51%，全年指引第三次上调至 52~52.1 亿美元，并拿下一家前五大超大规模云厂商的设计合同，盘后涨约 4%（Q3 数字仅此一个来源，Q2 的 38% 与此前指引 50.3~50.7 亿可与其他来源对上）。分析师指出增长部分来自闪存涨价转嫁——“量”是结构性的、“价”是周期性的，与美光重申 2027~28 年供给更紧的口径一致。模型层：Google 发布中端模型 Gemini 4 Neon，按厂商自测速度约为 Carbon 的 3 倍、成本低约 60%；独立的 Artificial Analysis 智能指数 61 排第三，前三名只差 1~4 分，七周内第四个模型，竞争继续转向单位任务成本。整体结论不变：需求面确定，AI 资本开支向存储扩散，压力在治理面与新云的资金面。\n【23:28 更新】模型层预期面再上一档：据 Bloomberg 标题，Anthropic IPO 募资额达创纪录的 1,073 亿美元、超过 SpaceX 今年 6 月的 857 亿美元（细节未查证；此前 Renaissance Capital 口径约 610 亿美元，差额是否含 260 亿美元同步私募或超额配售尚不清楚，两者口径有分歧）。芯片层资金面有一个新质疑：据 Seeking Alpha 标题，Michael Burry 质疑华尔街为英伟达客户搭建的大规模融资安排的进展（细节未查证），与新云资金面压力同向；快照 NVDA 150.96（−2.9%，2027 前瞻区间 102.85/184.89/272.94 的下沿~中值）。据 Bloomberg 标题，联想因 AI 硬件需求强劲销售超预期，服务器整机产业面延续偏正。整体结论不变：需求面确定，资金向模型层轮动，压力在治理面与新云的资金面。",
-   "sectors": {
-    "ai": "【收盘】预期面：Anthropic 定价 83 美元、高于区间（CNBC），模型层估值锚上移，亚马逊 / 谷歌持股的账面价值是 AMZN 当天走强的直接原因（Investing.com / Benzinga）。治理面：英伟达未按惯例在财报当天提交 10-Q，UBS 称延迟与是否需要就黄仁勋相关调查新增风险因素有关，目标价 240→220 美元、维持买入（TechCrunch）——10-Q 成为下一个信息窗口；据 Bloomberg 标题，董事会聘请的猎头已接触 Arm CEO Haas（此前 FT 报道，公司称尚未正式接触候选人）。资金面：FOMC 纪要把 AI 建设列为通胀风险，利率端对 AI 资本开支的约束被官方点名；AAOI 宣布最多 5.5 亿美元 ATM（此前数周已完成约 6 亿美元融资），光模块扩产继续靠股权稀释。安全子链：AI 加速漏洞发现 → 补丁频率上升 → 运维故障（国家情报总监称已排除网络攻击，SiliconANGLE / Reuters 标题），叠加国土安全部长证词，网络安全股集体上涨；PANW 一季报收入约 34.4 亿美元（+39%）、NGS ARR 97.3 亿美元（+66%），全年收入指引上调到 145.2 亿~145.7 亿美元，并以约 45 亿美元全股票收购 Applied Compute（公司新闻稿 / BigGo）。\n\n【盘中增量记录】\n【06:28】资金面：英伟达澄清担保触发条件——客户须先通过股权或债务筹足建设资金、完成英伟达产品采购和安装后担保才生效，项目此前延误则担保“不存在”；土地、电力、机房外壳是今后支持的优先项（TechCrunch）。产业面：Loudoun 县 7:1:1 通过最长 12 个月的新数据中心 / 变电站审批暂停（追溯至 9-15），该县 245 个运营 / 在建数据中心、2027 年预算 40% 来自数据中心，33 个申请待审（DCD）；NASA 考虑以租赁方式开放 Ames 土地建数据中心（DCD）。新机房瓶颈让风冷推理方案（SambaNova SN50 + Intel 预填充）寻找老机房空间（厂商访谈，未验证）。据 Seeking Alpha 标题，AAOI 宣布约 5.5 亿美元增发、股价下跌（细节未查证），光模块公司继续用股权融资扩产；据 Reuters 标题英伟达停止向中国发运已获美国许可的芯片（细节未查证），与此前停售 H200 的表态一致。据 The Information 标题，微软接近与字节跳动达成约 5 亿美元 AI 销售协议（细节未查证）。\n【07:28】资金面：据 CNBC 标题新云股在英伟达财报后下跌（细节未查证），快照 CRWV 48.36（2027 前瞻区间 23.35/84.17/170.90 的下沿~中值）。产业面：德州 TCEQ 在 ERCOT 完成社区影响摸底（465 个项目、93% 回复，正式报告 12 月）后于 11-16 恢复数据中心许可，并给 SpaceX 系 240 亿美元燃气发电 + 超算项目发放空气许可；但 ERCOT 并网排队超 474GW（约 90% 来自数据中心），候任州长 Hinojosa 竞选时主张暂停新项目，2027-01 上任（DCD）。技术面：Marvell 在 SC26 称 scale-up 网络里超 80% 流量是内存事务，光互联共享 HBM 池每比特能耗可降到铜缆的约 1/4（赞助访谈、厂商自述），支持“光进铜退”延伸到内存池的叙事。\n【08:28】产业面：Cleanview 数据显示 Q3 美国数据中心新开工环比首次下降（8.4GW vs Q2 11.2GW），10 月回升到 4.6GW；过去 12 个月德州 9.8GW 居首，Amazon / Google / Meta 分别 4.6 / 4.1 / 3.9GW（DCD）。存量机房被新云重新利用：Argentum AI 与 Kyndryl（KD）签 20 年、6.3 亿美元协议，租用博尔德原 IBM 机房 10MW 部署 B300（DCD）。散热：Ecolab（ECL）旗下 CoolIT 发布 3MW CDU CHx 3000，面向 Vera Rubin 级机柜（厂商自述）。网络：FAA 11-13 全国停飞被追溯到两台新装 Juniper 路由器冲垮老旧网络，FAA 已在约 60 台 Juniper 设备上关闭相关功能；HPE 称设备“按安装方配置运行”，安装方为 L3Harris，调查未结（多家媒体报道，责任归属有分歧）。\n【09:28】治理面：据 Seeking Alpha 标题，国会要求英伟达临时 CEO 就 Megaspeed 事件做简报（细节未查证），问询从前任 CEO 扩展到现任管理层。技术面：SC26 上 AMD / Dell 赞助访谈称 Agent 负载既要低延迟又要高并发、更吃 CPU，一台 EPYC 9006 服务器可替换 13 台旧机、散热功耗降 80%（厂商自述，未独立验证），快照 AMD 511.18（+1.5%）、DELL 313.18（−3.0%），均在 2027 前瞻区间下沿~中值；VodafoneThree 与诺基亚、英伟达在英国试验 AI-RAN（继 VMO2、EE 之后第三家英国运营商，DCD），边缘推理叙事向基站延伸。产业面：加州 CEQA 审批被视为数据中心建设的时间瓶颈（DCD 观点文章），与 Loudoun 暂停、德州政策风险同属“审批即瓶颈”。\n【10:27】治理面：Ackman 批评英伟达董事会（据 Seeking Alpha 标题，细节未查证），大股东压力从 Altimeter / Atreides 的联名信扩展到更多知名投资人。预期面：Akamai 因 AI 推理云展望 +9.5%（快照），推理需求向边缘 / CDN 外溢的叙事获得价格确认。模型层：Anthropic IPO 需求强劲的标题持续（Bloomberg），对 AI 资本开支的“最终付费方”预期偏正。\n【11:28】治理面：Kress 首次全员会，以及 12 月前加薪 / 发股权的承诺（据 CNBC / Tom's Hardware 标题，细节未查证），短期留人、长期费用上升；Bloomberg 标题称英伟达财报后的反弹熄火、拖累大盘。\n【13:28】预期面：Anthropic 或把 IPO 定价提至最高 85 美元（Bloomberg 标题，细节未查证），模型层估值锚继续上移；英伟达财报后连续回落（快照 −2.9%），新云 CRWV −4.1%、IREN −3.6%，资金面向模型层轮动。美光重申 2027~28 年供给更紧（Seeking Alpha 标题），存储产业面不变偏正，快照 MU 705.27（−1.0%，2027 前瞻区间 502.02/733.82/1160.42 的下沿~中值）。\n【15:28】政策面：据 Reuters 标题，美国议员要求微软就与字节跳动 AI 合作谈判的报道做简报（细节未查证），微软对华云 / AI 业务的政策风险抬头。Anthropic 同步私募 260 亿美元由 AMD、博通、谷歌、美光、微软、英伟达、台积电认购（TechCrunch），上游厂商与模型层的股权绑定加深。\n【19:28】Everpure 三季度营收 +51%、产品收入 +77%、拿下前五大云厂商设计合同（SiliconANGLE），产业面上 AI 资本开支从 GPU 向“喂数据”的存储层扩散，但部分增长来自闪存涨价；Google Gemini 4 Neon 发布，独立指数前三名差距仅 1~4 分，模型层价格竞争加剧。\n【23:28】预期面：Anthropic IPO 募资据 Bloomberg 标题达 1,073 亿美元、创纪录（细节未查证，与此前约 610 亿美元口径有分歧）；资金面：Burry 质疑英伟达相关融资安排进展（Seeking Alpha 标题，细节未查证）；产业面：联想 AI 硬件需求带动销售超预期（Bloomberg 标题）。",
-    "quantum": "【收盘】无重要新信息。量子股继续回落（IONQ −5.5%、QBTS −4.8%，快照），属风险偏好下降下的高波动板块同步回撤；LAES 在收购意向书后 +10.6%（1.20），股票支付的稀释问题仍在。\n\n【盘中增量记录】\n【06:28】SEALSQ（LAES）与澳大利亚 QuintessenceLabs 签署非约束性收购意向书（现金 + 股票，60 天排他期，目标 2027 上半年完成），把芯片端安全与量子随机数 / 密钥管理打包（公司新闻稿）；Alice & Bob 路线图把 2030 年目标提高到 200 个逻辑比特（3,600 物理猫比特），属厂商自述；AMD 与 PsiQuantum 宣布合作设计混合计算基础设施（DCD 标题）。产业面偏正但均为早期，不改变浪位。\n【07:28】Quantinuum CEO 在 SC26 赞助访谈中称 Helios 逻辑层错误率约百万分之五（两年前目标为千分之一），已有两家云厂商签约，客户以制药、能源、化工、金融为主（公司自述，未独立验证）；与 11-05 披露的 99.9995% 逻辑保真度一致，产业面偏正，不改变浪位。\n【08:28】IQM 与土耳其 TÜBİTAK 签约部署 54 比特 Radiance R3（2027 年集成，机器与数据 / IP 归本地）；巴西从中国电科采购的两台量子计算机零部件运抵（约 1,420 万美元，The Quantum Insider）。产业面：国家科研机构的“主权量子”采购是当前最现实的需求来源，均为非美股公司，不改变浪位。\n【10:27】QuEra 与伯克利实验室 NERSC 在 Nature 发表研究：用模拟中性原子机 Aquila（经 Amazon Braket 访问）在最多 180 个比特上研究量子动力学，经典超算先在小尺度验证、再推到经典难以覆盖的规模（同行评审，定位为厂商自述）；巴西 Bradesco 银行与 evolutionQ 在模拟环境开始量子通信测试（尚无性能数据）。产业面偏正但均为非上市 / 早期，不改变浪位。\n【11:28】NIST 与国际合作者在 Nature 发表首个完整的量子位置验证（QPV）实验：在 Boulder 园区用两个相距 195 米的验证站，靠纠缠光子 + 计时随机数来证明“被验证方确实在声称的位置”，补上了此前方案的漏洞（NIST 新闻稿，经 The Quantum Insider 转载）。属于量子安全应用的基础研究，离商用较远，不改变浪位。",
-    "robotics": "【收盘】产业面：据 Seoul Economic Daily，波士顿动力 Atlas 将在格芯（GFS）美国晶圆厂做现场测试、学习搬运晶圆（行业消息，两家公司未正式确认范围），人形机器人应用从汽车厂外溢到半导体厂；现代汽车集团已从软银收回波士顿动力 9.65% 股权。资金面：Hyster-Yale（HY）宣布 1.25 亿美元 2031 年到期可转债（用于偿还部分定期贷款、最多 1,500 万美元回购），快照收 15.44（−41.1%；Investing.com 盘中报道约 −28%，口径不一），三季报利润不及预期后传统叉车厂的融资压力暴露。\n\n【盘中增量记录】\n【06:28】产业面：印度 Humyn Labs 完成 4,700 万美元 A 轮（Accel 领投，含 2,100 万美元风险债），为美国机器人公司采集人类示范数据，称 4~10 月收入 1,000 万美元、约 90% 来自美国（创始人口径，TechCrunch）——“数据层”先于本体变现的叙事加强；不改变美股机器人一浪的阈值噪声状态。\n【09:28】据 The Robot Report 标题，Rockwell Automation（ROK）收购移动机器人公司 AGILOX（细节未查证，价格未披露于标题）；ROK 快照 397.68（+1.6%），位于 2027 前瞻区间（254.09/354.33/475.39）中值~上沿。工业自动化龙头用并购补齐 AMR，产业面偏正，不改变机器人板块一浪判断。",
-    "aerospace": "【收盘】竞争面：太空军 NSSL 第三阶段 Lane 2 合同修改最高 9.85 亿美元授予 SpaceX、ULA、Blue Origin，Rocket Lab 不在其中、且授予时未分配具体任务（Defense Daily / GovConWire），Neutron 首飞前拿不到大型国安发射；ULA 称 11-15 Vulcan 失败与发动机无关（Via Satellite 标题）。太空股普遍回落：RKLB 53.07（−3.6%）、ASTS −7.6%、LUNR −8.4%（快照）。Summizer：Flexell Space 与 ALATYR 签 MoU 评估轨道数据中心用薄膜太阳能（新闻稿，无金额），轨道算力叙事里“供电寿命长于计算硬件”的问题浮出，属早期。\n\n【盘中增量记录】\n【13:28】据 SpaceNews 转载的新闻稿，All Points Logistics 与 Expeditors（EXPD）合作，在肯尼迪航天中心建 26.6 万平方英尺的发射前物流中心（计划 2027 年底前开业），新闻稿顺带提到为 hyperscaler 探索太空数据中心（公司自述，无合同细节）。产业面：发射频率上升带来的需求向发射场地面环节外溢，属早期信号，不改变浪位。",
-    "autonomous": "【收盘】政策面延续偏负：Waymo 高速暂停已覆盖全美（Fortune 标题），旧金山暴雨中 Waymo 暂停服务（SF Chronicle 标题）。有标题称 Waymo 因菲尼克斯撞电线杆发起年内第二次软件召回，但检索只找到 2024 年的同类召回，疑为旧闻，未采信。PONY 收 3.70（−7.3%），三季报兑现但价格继续走弱，位于 2027 前瞻区间（3.30/3.97/4.88）下沿~中值。\n\n【盘中增量记录】\n【06:28】小马智行（PONY）三季报：Robotaxi 服务收入 1,780 万美元，同比 +165.4%，总收入同比 +75.2%，主要来自 Robotaxi 与 Robotruck（SEC 6-K）；Bloomberg 标题称销售超预期。基本面向上，但规模仍小，PONY 快照 3.99（前一日 −5%），位于 2027 前瞻区间（3.49/4.32/5.46）下沿~中值。与 Waymo 高速禁令的政策面压力形成中美分化。\n【09:28】小马智行三季报确认年底车队 3,500 辆、覆盖 20 城的目标不变（SEC 6-K），并据 Seeking Alpha 标题计划明年把港口 Robotruck 扩到数百辆（细节未查证）；快照 PONY 3.77（−5.5%），2027 前瞻区间 3.35/4.05/5.02 的下沿~中值——基本面兑现，但情绪面与价格仍弱。\n【12:28】政策面：据 Axios 标题，Waymo 继加州高速禁令后也撤出亚利桑那高速（细节未查证）。若属实，影响从单州监管扩展为公司层面的高速运营收缩，美国 Robotaxi 高速场景的时间表后移，与小马智行三季报兑现形成中美分化。"
-   },
-   "watch": [
-    {
-     "t": "NVDA",
-     "why": "收 150.96（−2.9%），财报后连续回吐；未按惯例当天提交 10-Q，UBS 称与是否新增调查相关风险因素有关、目标价 240→220（TechCrunch）。现价位于 2027 前瞻区间（102.85/184.89/272.94）下沿~中值，距中值约 +22%。 23:28：Burry 质疑华尔街为英伟达客户搭建的融资安排进展（Seeking Alpha 标题，细节未查证），资金面再添一项质疑。"
-    },
-    {
-     "t": "PANW",
-     "why": "盘中 +9.9% 收 339.92（安全板块因国土安全部长证词大涨）；盘后一季报收入约 34.4 亿美元（+39%）、NGS ARR 97.3 亿美元（+66%，高于自身 95.4~95.6 亿指引），全年收入指引上调至 145.2~145.7 亿美元，另以约 45 亿美元全股票收购 Applied Compute；GAAP 经营利润 9,600 万美元（上年 3.09 亿）。现价低于 2027 前瞻区间下沿（407.32/546.92/721.33）。"
-    },
-    {
-     "t": "AMZN",
-     "why": "Anthropic 以 83 美元定价、高于区间，市场重估亚马逊持股（上市后约 14.7%），收 267.74（+3.8%），位于 2027 前瞻区间（139.27/219.15/346.19）中值~上沿、已高于中值约 22%——涨幅更多在定价持股而非零售 / AWS 本身。"
-    },
-    {
-     "t": "OKTA",
-     "why": "+12.1% 收 195.61，安全板块领涨；Agent 身份是叙事核心，但管理层此前表示 AI agent 安全对 2027 财年收入影响尚小（Zacks）。位于 2027 前瞻区间（112.45/160.11/280.49）中值~上沿，12-01 财报。"
-    },
-    {
-     "t": "CRWD",
-     "why": "+8.0% 收 237.03（Seeking Alpha 称安全板块普涨），位于 2027 前瞻区间（135.47/194.02/319.34）中值~上沿、高于中值约 22%；12-01 财报看净新增 ARR。"
-    },
-    {
-     "t": "AAOI",
-     "why": "宣布最多 5.5 亿美元 ATM（佣金最高 2%），收 40.79（−9.8%），近一月约 −47%（快照）；三季报 800G 因大客户更快转向 1.6T 低于预期，年底 800G/1.6T 产能目标从 65 万下调至 50 万只 / 月。位于 2027 前瞻区间（27.99/49.96/98.59）下沿~中值。"
-    },
-    {
-     "t": "HY",
-     "why": "宣布 1.25 亿美元可转债，快照收 15.44（−41.1%；盘中报道约 −28%），位于 2027 前瞻区间（10.38/23.31/40.01）下沿~中值，可转债对冲卖压是公司自己提示的风险。"
-    },
-    {
-     "t": "RKLB",
-     "why": "NSSL 9.85 亿美元合同修改只给 SpaceX / ULA / Blue Origin，收 53.07（−3.6%），仍高于 2027 前瞻中值（32.40/44.63/63.28）约 19%，价格已为 Neutron 成功定价。"
-    }
-   ],
-   "sources": [
-    [
-     "CNBC：Anthropic IPO 定价 83 美元、高于区间",
-     "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html"
-    ],
-    [
-     "TechCrunch：英伟达未按惯例提交 10-Q",
-     "https://techcrunch.com/2026/11/18/nvidia-created-a-weird-bit-of-intrigue-by-not-filing-a-routine-sec-report/"
-    ],
-    [
-     "CNBC：FOMC 10 月会议纪要",
-     "https://www.cnbc.com/2026/11/18/fed-minutes-october-2026.html"
-    ],
-    [
-     "Quartz：纪要显示官员倾向继续加息、关注 AI 通胀风险",
-     "https://qz.com/fed-minutes-officials-further-rate-hikes-appropriate-111826"
-    ],
-    [
-     "Palo Alto Networks：2027 财年一季报新闻稿",
-     "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-reports-fiscal-first-quarter-2027-financial"
-    ],
-    [
-     "BigGo：PANW 上调指引、全股票收购 Applied Compute",
-     "https://finance.biggo.com/news/a7523c3b-8062-46b8-b559-85915d2ef929"
-    ],
-    [
-     "Seeking Alpha：国土安全部长警告 AI 攻击，安全股走高",
-     "https://seekingalpha.com/news/4674237-palo-alto-leads-cyber-stocks-higher-after-dhs-secretary-warns-of-ai-powered-attacks"
-    ],
-    [
-     "SiliconANGLE：近期宕机归因于 AI 加速漏洞发现后的密集修补",
-     "https://siliconangle.com/2026/11/18/recent-spate-of-outages-attributed-to-technical-issues-amid-accelerated-ai-bug-discovery/"
-    ],
-    [
-     "StreetInsider：AAOI 启动 5.5 亿美元 ATM",
-     "https://www.streetinsider.com/Corporate+News/Applied+Optoelectronics+launches+$550M+at-the-market+stock+offering/27363732.html"
-    ],
-    [
-     "Investing.com：Hyster-Yale 因 1.25 亿美元可转债计划大跌",
-     "https://www.investing.com/news/stock-market-news/hysteryale-stock-plunges-on-125m-debt-offering-plan-5036643"
-    ],
-    [
-     "Defense Daily：太空军 9.85 亿美元发射合同授予 SpaceX、ULA、Blue Origin",
-     "https://www.defensedaily.com/985-million-for-launches-awarded-by-space-force-to-spacex-ula-and-blue-origin/space/"
-    ],
-    [
-     "Seoul Economic Daily：Atlas 将赴美国晶圆厂测试",
-     "https://en.sedaily.com/economy/2026/11/18/hyundais-atlas-robot-heads-to-us-chip-plant-for-field-test"
-    ],
-    [
-     "SpaceNews：Flexell Space 与 ALATYR 签署轨道数据中心供电 MoU",
-     "https://spacenews.com/flexell-space-and-alatyr-sign-mou-to-explore-solar-power-solutions-for-orbital-d/"
-    ],
-    [
-     "Benzinga：亚马逊股价因 Anthropic 持股走高",
-     "https://www.benzinga.com/trading-ideas/movers/26/11/63395442/amazon-stock-moves-higher-whats-going-on-2"
-    ],
-    [
-     "Zacks / Globe and Mail：Okta 的 Agent 身份平台",
-     "https://www.theglobeandmail.com/investing/markets/stocks/CRWD/pressreleases/8532259/can-oktas-agent-identity-platform-capture-the-ai-security-opportunity/"
-    ],
-    [
-     "Nvidia clarifies when it will — and won’t — keep financing neoclouds（TechCrunch）",
-     "https://techcrunch.com/2026/11/18/nvidia-clarifies-when-it-will-and-wont-keep-financing-neoclouds/"
-    ],
-    [
-     "Loudoun County adopts 12-month moratorium on data center development（DCD）",
-     "https://www.datacenterdynamics.com/en/news/virginias-loudoun-county-officially-adopts-12-month-moratorium-on-data-center-development/"
-    ],
-    [
-     "NASA considers opening up Ames land for data centers（DCD）",
-     "https://www.datacenterdynamics.com/en/news/nasa-considers-opening-up-ames-research-center-land-for-private-data-centers/"
-    ],
-    [
-     "Pony AI Q3 2026 6-K（SEC）",
-     "https://www.sec.gov/Archives/edgar/data/0001969302/000110465926129308/tm2629888d1_ex99-1.htm"
-    ],
-    [
-     "SEALSQ Signs LOI to Acquire QuintessenceLabs（The Quantum Insider）",
-     "https://thequantuminsider.com/2026/11/18/sealsq-letter-of-intent-acquire-quintessencelabs/"
-    ],
-    [
-     "Alice & Bob updated roadmap（The Quantum Insider）",
-     "https://thequantuminsider.com/2026/11/18/alice-bobs-updated-roadmap-targets-200-logical-qubits-from-3600-physical-qubits-by-2030/"
-    ],
-    [
-     "Humyn Labs raises $47M（TechCrunch）",
-     "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/"
-    ],
-    [
-     "Stalled data center buildouts send inference chips hunting for space（SiliconANGLE）",
-     "https://siliconangle.com/2026/11/18/ai-data-centers-delays-push-inference-chips-existing-sites-sc26/"
-    ],
-    [
-     "CNBC：Coreweave, Iren, Nebius shares sink following Nvidia earnings（标题）",
-     "https://www.cnbc.com/"
-    ],
-    [
-     "DCD：Texas environmental regulator resumes data center permitting following ERCOT review",
-     "https://www.datacenterdynamics.com/en/news/texas-environmental-regulator-resumes-data-center-permitting-following-ercot-review/"
-    ],
-    [
-     "SiliconANGLE：AI's hidden energy tax（SC26 访谈）",
-     "https://siliconangle.com/2026/11/18/memory-bottlenecks-ai-how-photonics-shared-pools-help-sc26/"
-    ],
-    [
-     "SiliconANGLE：Quantum error correction ushers data center（SC26 访谈）",
-     "https://siliconangle.com/2026/11/18/quantum-error-correction-ushers-data-center-sc26/"
-    ],
-    [
-     "Cleanview: US data center construction slows in Q3 2026 (DCD)",
-     "https://www.datacenterdynamics.com/en/news/cleanview-us-data-center-construction-slows-in-q3-2026-following-record-breaking-q2/"
-    ],
-    [
-     "Argentum AI and Kyndryl ink $630m AI infrastructure deal (DCD)",
-     "https://www.datacenterdynamics.com/en/news/argentum-ai-and-kyndryl-ink-630m-ai-infrastructure-deal/"
-    ],
-    [
-     "FAA ground stop: HPE bats away Juniper blame (SDxCentral)",
-     "https://www.sdxcentral.com/news/faa-ground-stop-saga-lumen-highlights-legacy-network-rut-as-hpe-bats-away-juniper-blame/"
-    ],
-    [
-     "IQM and TÜBİTAK sign deal for 54-qubit quantum computer (DCD)",
-     "https://www.datacenterdynamics.com/en/news/iqm-and-turkey-s-t%C3%BCbitak-sign-deal-for-54-qubit-quantum-computer/"
-    ],
-    [
-     "Pony AI Q3 2026 results (SEC 6-K)",
-     "https://www.sec.gov/Archives/edgar/data/0001969302/000110465926129308/tm2629888d1_ex99-1.htm"
-    ],
-    [
-     "Congress calls on Nvidia's interim CEO to provide briefing on Megaspeed situation (Seeking Alpha 标题)",
-     "https://seekingalpha.com/"
-    ],
-    [
-     "Rockwell Automation acquiring mobile robot maker AGILOX (The Robot Report 标题)",
-     "https://www.therobotreport.com/"
-    ],
-    [
-     "Agentic AI puts the CPU back at center stage (SiliconANGLE)",
-     "https://siliconangle.com/2026/11/18/business-development-agentic-ai-era-puts-cpus-first-dellatsc26/"
-    ],
-    [
-     "VodafoneThree pairs with Nokia, Nvidia to trial AI-RAN in UK (DCD)",
-     "https://www.datacenterdynamics.com/en/news/vodafonethree-pairs-with-nokia-nvidia-to-trial-ai-ran-in-uk/"
-    ],
-    [
-     "Navigating CEQA (DCD)",
-     "https://www.datacenterdynamics.com/en/opinions/navigating-ceqa-what-data-center-developers-need-to-know-before-investing-in-california/"
-    ],
-    [
-     "Bloomberg：Anthropic's IPO by the Numbers",
-     "https://www.bloomberg.com/"
-    ],
-    [
-     "Renaissance Capital：Anthropic sets terms for $61 billion IPO",
-     "https://www.renaissancecapital.com/IPO-Center/News/122657/anthropic-sets-terms-for-61-billion-ipo-targeting-a-1.2-trillion-market-cap"
-    ],
-    [
-     "Seeking Alpha：Akamai rallies 9% on management's optimistic AI outlook",
-     "https://seekingalpha.com/"
-    ],
-    [
-     "Seeking Alpha：Ackman says Nvidia's board not acting in shareholders' best interest",
-     "https://seekingalpha.com/"
-    ],
-    [
-     "The Quantum Insider：QuEra 与 Berkeley Lab 在 Nature 发表 180 比特量子动力学研究",
-     "https://thequantuminsider.com/2026/11/18/quera-berkeley-lab-study-quantum-dynamics-aquila/"
-    ],
-    [
-     "The Quantum Insider：Bradesco 与 evolutionQ 开始量子通信测试",
-     "https://thequantuminsider.com/2026/11/18/bradesco-and-evolutionq-begin-quantum-communication-tests-to-assess-new-data-protection-models/"
-    ],
-    [
-     "CNBC：Nvidia interim CEO Kress tells employees 'let's move forward' at first all-hands",
-     "https://www.cnbc.com/"
-    ],
-    [
-     "Tom's Hardware：Nvidia promises employee pay raises, equity before December",
-     "https://www.tomshardware.com/"
-    ],
-    [
-     "Bloomberg：Stocks Fall as Nvidia's Earnings Rally Sputters",
-     "https://www.bloomberg.com/"
-    ],
-    [
-     "The Quantum Insider：Quantum Physics Can Verify a Person's Location, NIST Researchers Show",
-     "https://thequantuminsider.com/2026/11/18/quantum-physics-can-verify-a-persons-location-nist-researchers-show/"
-    ],
-    [
-     "Waymo pulled from Arizona highways after California ban（Axios，经 Google 新闻）",
-     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTG1oOHVJRzFJbmVLbjllNldoaVd5ZWtqcVc5ODJoTUFFLTJEQXo4ZVZMSGhaUlpvZmFjMzYyRXBZV0tQc1d5NjVwLVdsM2N4M2dHVlg1a3dDMTVkSnRtellKdm5MdlVuVkliMGUxM1VQLWpzRmlUZEhTeTFUeWFZSkx4cGY4eng4cVN1eUdZbEhWZHJYeTJla19JbTZVSldOdERnb0NIbEh5NDIzb1JreVVudGs?oc=5"
-    ],
-    [
-     "Bloomberg（标题）：Anthropic 考虑 IPO 定价最高 85 美元",
-     "https://www.bloomberg.com/"
-    ],
-    [
-     "StockAnalysis：Anthropic IPO 多倍超额认购（70~78 美元区间）",
-     "https://stockanalysis.com/news/anthropic-ipo-multiple-times-oversubscribed/"
-    ],
-    [
-     "MarketWatch：英伟达强劲业绩遭冷遇后 AI 交易的下一步",
-     "https://www.marketwatch.com/"
-    ],
-    [
-     "Tech Insider：美光称 2027~28 年供给更紧",
-     "https://tech-insider.org/micron-memory-crunch-20-percent-supply-growth-2026/"
-    ],
-    [
-     "SpaceNews：All Points Logistics 与 Expeditors 合作",
-     "https://spacenews.com/all-points-logistics-announces-partnership-with-expeditors-for-space-prep-logistics-center-at-kennedy-space-center/"
-    ],
-    [
-     "Reuters（标题）：US lawmakers seek Microsoft briefing on reported AI deal talks with ByteDance",
-     "https://news.google.com/"
-    ],
-    [
-     "TechCrunch：Anthropic reportedly prices IPO at $83 a share, above projected range",
-     "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/"
-    ],
-    [
-     "Everpure beats expectations as AI accelerates revenue growth for ninth straight quarter (SiliconANGLE)",
-     "https://siliconangle.com/2026/11/18/everpure-beats-expectations-as-ai-accelerates-revenue-growth-for-a-ninth-straight-quarter/"
-    ],
-    [
-     "Google's latest midtier model Gemini 4 Neon is three times faster than Carbon (SiliconANGLE)",
-     "https://siliconangle.com/2026/11/18/googles-latest-midtier-model-gemini-4-neon-is-three-times-faster-than-carbon-and-wins-on-some-metrics/"
-    ],
-    [
-     "Bloomberg: Anthropic Raises Record $107.3 Billion IPO Surpassing SpaceX（标题）",
-     "https://www.bloomberg.com/"
-    ],
-    [
-     "Seeking Alpha: Michael Burry questions progress on Wall Street’s massive Nvidia financing initiative（标题）",
-     "https://seekingalpha.com/"
-    ]
-   ]
   }
  ],
- "updated": "2026-12-02T23:29",
+ "updated": "2026-12-03T06:28",
  "trend": {
   "NVDA": {
    "date": "2026-11-30",
