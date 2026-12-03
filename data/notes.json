@@ -3,6 +3,11 @@
   "NVDA": [
    {
     "date": "2026-12-03",
+    "text": "预期面（偏负，未恶化）：参议院听证结束收于 150.57（−0.8%），议员批评扩展到治理与声誉，无监管动作；资金今天轮动到安全 / 量子主题。",
+    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
+   },
+   {
+    "date": "2026-12-03",
     "text": "预期面（治理 / 声誉）偏负：听证结束，据 Reuters、CNBC 标题两党议员就黄仁勋婚外情事件提出批评、调查加码，另有众议员指控对华 GPU 出口收费安排违宪（细节未查证）；股价收 −0.8%，市场反应温和，仍无监管动作。",
     "url": "https://news.google.com/search?q=Nvidia+CEO+faces+ridicule+and+rebuke+from+both+parties"
    },
@@ -20,11 +25,6 @@
     "date": "2026-12-03",
     "text": "预期面（政策）续偏负：参议院听证 Warren 指控黄仁勋对华芯片问题失实，并将出口政策与政治献金挂钩、拟推动重新立法（一方指控，非监管动作）。",
     "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
-   },
-   {
-    "date": "2026-12-03",
-    "text": "预期面（政策）续偏负：据 Tom's Hardware 标题，众议院中国特别委员会指称英伟达与中方有“秘密协议”；据 Seeking Alpha 标题，Warren 称拆分英伟达可能是答案（均未查证）。属政治表态，尚无监管动作。",
-    "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more"
    }
   ],
   "ANET": [
@@ -118,6 +118,11 @@
   "IONQ": [
    {
     "date": "2026-12-03",
+    "text": "情绪面（偏正）：后量子密码警示带动量子股，IonQ 盘前即在 CNBC 涨幅名单，收盘 +20.3%；基本面无新数据。",
+    "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+   },
+   {
+    "date": "2026-12-03",
     "text": "产业面小幅正向：与印度 C-DAC 签 MoU，探索接入 Qniverse 平台与 HPC 混合工作流，无金额与时间表（公司新闻稿）。",
     "url": "https://thequantuminsider.com/2026/12/03/ionq-cdac-mou-quantum-computing-india/"
    },
@@ -135,14 +140,14 @@
     "date": "2026-11-16",
     "text": "管理层：任命 Gary Merrill 为 CFO、Thomas Austin 为首席会计官（The Quantum Insider），常规调整，基本面无变化。",
     "url": "https://thequantuminsider.com/2026/11/16/ionq-announces-executive-leadership-evolution/"
-   },
-   {
-    "date": "2026-11-08",
-    "text": "三季度收入 1.738 亿美元（+336%），全年指引上调至 5.05~5.15 亿美元；其中 IonQ 平台收入 9030 万美元，其余主要来自 SkyWater 代工。",
-    "url": "https://thequantuminsider.com/2026/11/05/ionq-raises-revenue-forecast-as-quarterly-sales-climb-to-173-8-million/"
    }
   ],
   "QNT": [
+   {
+    "date": "2026-12-03",
+    "text": "情绪面（偏正）：+27.6%，量子二浪推送升为“主升浪进行中”；涨幅来自后量子叙事外溢而非公司里程碑（判断）。",
+    "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+   },
    {
     "date": "2026-11-08",
     "text": "三季度收入 910 万美元（+233%），全年指引上调至 3100~3400 万美元；净亏损扩大到 1.18 亿美元，期末现金 19.4 亿美元。",
@@ -550,6 +555,11 @@
   ],
   "IBM": [
    {
+    "date": "2026-12-03",
+    "text": "预期面（偏正）：CNBC 盘前名单中与 CRWD、PANW、IonQ 并列上涨，收盘 +8.7%；兼具量子路线与安全 / 迁移服务两条叙事（判断）。",
+    "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+   },
+   {
     "date": "2026-11-19",
     "text": "产业面偏正（厂商自述）：BMO 称在 IBM 量子计算机（含 Nighthawk r2）上实现机器学习特征选择的“量子效用”，样本量少一到两个数量级，经 IBM 审阅、非独立同行评审。",
     "url": "https://thequantuminsider.com/2026/11/19/bmo-reports-quantum-utility-in-machine-learning-application-using-ibm-quantum-computers/"
@@ -689,6 +699,11 @@
   ],
   "PANW": [
    {
+    "date": "2026-12-03",
+    "text": "情绪面 / 预期面（偏正）：Anthropic 格密码发现 + NSA 与八家科技公司催促后量子迁移，安全股普涨，PANW +14.2%；CNBC 引 Unit 42 案件量增四倍，是需求侧证据，但 ARR 数据未变。",
+    "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+   },
+   {
     "date": "2026-11-30",
     "text": "情绪面向上：Anthropic 后量子加密“理论攻击”传闻带动安全股，PANW +10.1%；传闻本身未证实可实用，基本面未变，股价仍低于 2027 前瞻下沿。",
     "url": "https://stockanalysis.com/news/cybersecurity-stocks-rally-anthropic-encryption-finding/"
@@ -706,11 +721,6 @@
    {
     "date": "2026-11-19",
     "text": "预期面修复：财报次日 +6.4% 至 361.73，大盘下跌中逆势，但仍低于 2027 前瞻下沿 448.59。",
-    "url": "https://www.cnbc.com/2026/11/19/palo-alto-networks-earnings-applied-compute.html"
-   },
-   {
-    "date": "2026-11-19",
-    "text": "情绪面向上：财报次日 +6.4%（快照 361.73），据 CNBC 标题市场认可季报超预期与“开源权重模型安全”方向；价格仍低于 2027 前瞻区间下沿 448.59，修复尚未确认新一浪。",
     "url": "https://www.cnbc.com/2026/11/19/palo-alto-networks-earnings-applied-compute.html"
    }
   ],
@@ -961,6 +971,11 @@
   "CRM": [
    {
     "date": "2026-12-03",
+    "text": "预期面（中性偏负）：财报后第二天再跌 4.9% 至 182.88，略低于 2027 前瞻中值；Agent Identity / Memory 为公司自述的产品回应。",
+    "url": "https://siliconangle.com/2026/12/03/salesforce-gives-ai-agents-identities-of-their-own-and-a-collective-memory/"
+   },
+   {
+    "date": "2026-12-03",
     "text": "产业面 / 预期面小幅偏正：发布 Agent Identity（独立身份与权限）和 Agent Memory（跨 Agent 共享业务记忆，计划开放给 Bedrock、Codex 等外部 Agent），尝试从席位软件转向多 Agent 管理层；信息来自公司，短期不改指引。",
     "url": "https://siliconangle.com/2026/12/03/salesforce-gives-ai-agents-identities-of-their-own-and-a-collective-memory/"
    },
@@ -978,11 +993,6 @@
     "date": "2026-12-02",
     "text": "预期面偏负：四季度营收指引隐含增速约 8~10%、EPS 指引低于一致预期，盘后约 −10%，席位制应用层增速放缓得到确认。",
     "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
-   },
-   {
-    "date": "2026-12-02",
-    "text": "基本面 / 预期面（偏负）：三季度营收 116.3 亿（+13%，含 Informatica 4.7 亿）、EPS 4.14 双超，但四季度营收指引隐含增速约 8~10%、EPS 3.39~3.41 低于一致预期 3.55，自由现金流 14.7 亿低于预期，盘后约 −10%。席位制增速放缓的担忧被指引证实一部分。",
-    "url": "https://www.benzinga.com/markets/earnings/26/12/63815066/salesforce-stock-sinks-as-soft-outlook-overshadows-q3-double-beat"
    }
   ],
   "NOW": [
@@ -1116,6 +1126,11 @@
    }
   ],
   "CRWD": [
+   {
+    "date": "2026-12-03",
+    "text": "产业面 / 情绪面（偏正）：CEO 称今年发现约 1.7 万个漏洞、去年约 4000，近半近期漏洞有 AI 参与（CNBC）；股价 +13.5% 已高于 2027 前瞻中值。",
+    "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+   },
    {
     "date": "2026-11-30",
     "text": "情绪面向上：同一加密传闻带动 +8.3%；12-01 财报是合并 ZS 后的首份，验证净新增 ARR 与整合节奏。",
@@ -1351,6 +1366,11 @@
    }
   ],
   "ZS": [
+   {
+    "date": "2026-12-03",
+    "text": "情绪面（偏正）：随安全股普涨 +14.3%，创 52 周新高（CNBC）；作为被 CRWD 全股票收购标的，主要变量仍是交割与换股比价差。",
+    "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+   },
    {
     "date": "2026-11-23",
     "text": "预期面：被 CRWD 以 1.135 倍换股收购，股价 +17.7%，相对隐含对价折让约 3.4%，此后股价主要跟随 CRWD 与交割进度。",
@@ -1606,6 +1626,11 @@
   "AI": [
    {
     "date": "2026-12-03",
+    "text": "预期面（偏负）：收盘 −34.5% 至 7.19；前瞻区间仍基于撤回前的一致预期，有继续下移的风险（判断）。",
+    "url": "https://ir.c3.ai/news-releases/news-release-details/c3-ai-announces-fiscal-second-quarter-2027-results"
+   },
+   {
+    "date": "2026-12-03",
     "text": "情绪面 / 资金面（偏负）：撤回全年指引后股价单日 −33.4% 至 7.30，市场对“转向 C3 Code 单一产品”的可预测性下降给出重估；Seeking Alpha 标题称“双重下调”（评论，未查证）。",
     "url": "https://ir.c3.ai/news-releases/news-release-details/c3-ai-announces-fiscal-second-quarter-2027-results"
    },
@@ -1614,10 +1639,21 @@
     "text": "基本面 / 预期面（偏负）：二季度营收 5320 万美元（指引内），以转向 C3 Code 单一产品、可预测性下降为由撤回全年指引；三季度营收指引 4700 万~5700 万、非 GAAP 经营亏损 3200 万~4200 万，现金 6.37 亿。",
     "url": "https://ir.c3.ai/news-releases/news-release-details/c3-ai-announces-fiscal-second-quarter-2027-results"
    }
+  ],
+  "NET": [
+   {
+    "date": "2026-12-03",
+    "text": "产业面（偏正）：Cloudflare 把全面后量子迁移期限从 2029 提前到 2027，CEO 称“不要忽视”；股价 +13.2%，创 52 周新高（CNBC）。",
+    "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+   }
   ]
  },
  "sectors": {
   "ai": [
+   {
+    "date": "2026-12-03",
+    "text": "网络安全产业面转正：AI 加速漏洞发现与利用，NSA 与八家科技公司催促后量子迁移，安全股单日普涨 11%~18%；基本面待下季 ARR 验证。AI 二浪推送退回“尚未启动”。"
+   },
    {
     "date": "2026-12-03",
     "text": "算力需求没有减速，但增量开始向 TPU / 定制 ASIC 分流：Meta 据报经 Crux AI 租赁约 375MW TPU，OpenAI 据报部署约 300MW 自研 Jalapeño（均为报道，条款未定）。"
@@ -1633,13 +1669,13 @@
    {
     "date": "2026-12-01",
     "text": "12-01 早间：英伟达政策面双向（政府考虑入股 vs Megaspeed 133 亿美元合同记录）；AWS 首次让 Claude 本地部署；众议院法案拟由 FERC 统一管辖 50MW 以上数据中心电价、成本全额自担。 分离式推理成形：英伟达先后接入 d-Matrix、Cerebras 负责 decode，自己保留 prefill 与 Dynamo 编排层；推理约束转向“每兆瓦 token 数”，网络与内存受益（判断）；Moody's 2027 展望：五大云厂商 + CoreWeave 资本开支超 1 万亿美元，现金流约 6440 亿美元，表外承诺约 2.8 万亿美元——约束从需求转向融资成本；推理硬件转向 prefill/decode 分离（AWS Trainium3SR、英伟达—Cerebras），已并网兆瓦成为最稀缺资源（Hut 8 租约、Edged 评级下调）。 10 年期美债升破 5%（JOLTS 超预期），五家 AI 相关公司财报全部超预期但盘后全部走低：资金面收紧正在压缩“兑现期”的估值，AI 软件内部数据层（NTAP / MDB）加速、身份与数据保护（OKTA / RBRK）放缓。"
-   },
-   {
-    "date": "2026-11-30",
-    "text": "11-30 收盘：SpaceX 计划用约 4.3GW Bloom 燃料电池为 Starbase 超算供电（许可文件），现场发电路线获大客户背书；英伟达合规岗位改为向 CEO 汇报，治理独立性存疑；12-01 MRVL / CRDO / NTAP 财报验证一浪三条线。 收盘快照：AI 二浪由“尚未启动”回到“财报已改善，价格未反映”（EBITDA 利润率改善占比 56%，刚越过 55% 门槛），与 11-28 的回落互为临界摆动，价格两项仍不满足。"
    }
   ],
   "quantum": [
+   {
+    "date": "2026-12-03",
+    "text": "量子二浪推送升为“主升浪进行中”，触发点是 AI 密码分析引发的后量子迁移紧迫感（CNBC），量子硬件无新里程碑；单日涨幅需持续数日确认。"
+   },
    {
     "date": "2026-12-03",
     "text": "后量子密码迁移升级为“八家头部科技公司 + 美国三机构”联合表态，触发点是 AI 加速密码分析而非量子硬件突破；比特币据报因此跌 13%（标题）。对量子硬件公司是关注度上升、不是基本面变化。"
@@ -1655,10 +1691,6 @@
    {
     "date": "2026-11-30",
     "text": "11-30：Anthropic 后量子加密“理论攻击”传闻（据称针对格密码、远不可实用、与 RSA-2048 无关）推动安全股大涨；后量子迁移讨论升温，量子硬件产业面不变（判断）。 晚间正式评估：新量子攻击对 NIST 实际参数无现实威胁（>2^1000 次量子操作），后量子小盘的“标准被攻破”叙事被否定，迁移需求本身不变。"
-   },
-   {
-    "date": "2026-11-29",
-    "text": "后量子迁移进入监管和工程排期（英格兰银行、以太坊），先受益的是安全厂商的存量产品升级（PANW、ZS、FTNT 已支持 ML-KEM），量子云收入仍很小（D-Wave 三季度 QCaaS 220 万美元）。"
    }
   ],
   "robotics": [
@@ -1734,53 +1766,85 @@
  "daily": [
   {
    "date": "2026-12-03",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 14 篇】产业面（算力供给多元化）偏正：据 DCD 转述 Bloomberg，Meta 正与 Blackstone 支持的 neocloud Crux AI 谈判，以五年期租赁约 375MW 的 Google TPU 产能，另一笔规模相近的 Google Cloud 产能协议也在谈，两笔据称各值数百亿美元，条款未定、各方未置评（本站未能独立查证）；同时据 DCD 转述 The Information，OpenAI 正与 SB Energy 洽谈在德州 Freebird 园区部署约 300MW 与 Broadcom 合作设计的自研芯片 Jalapeño。两条都说明算力总需求没有减速，但增量正在向 TPU / 定制 ASIC 分流——对 GOOGL、AVGO 偏正，对 NVDA 是份额层面的边际压力而非需求压力（判断）。预期面：今天 10:00 参议院银行委员会出口管制听证照常进行，黄仁勋为唯一证人；据 CNBC 标题，英伟达芯片曾被用于训练一颗中资卫星的 AI、该卫星后被伊朗用于针对美军基地（细节未查证），这会加重听证的政策压力。情绪面（量子 / 密码线）：据 CNBC 标题，比特币因量子安全担忧下跌 13%（细节未查证，搜索未找到正文）；与 12 月 2 日八家科技公司联名支持加快后量子密码迁移、ONCD / NSA / CISA 联合声明称美国 AI 公司已披露影响部分现役密码的发现（The Quantum Insider）同一条线——这是“AI 加速密码分析”的风险叙事，不是量子硬件取得了破解能力。另据 MarketWatch 标题，高盛把 MU 上调为“买入”（具体目标价未查证），与 11 月下旬市场定价“存储见顶”的方向相反。浪位：03:15~04:12 推送显示 AI 二浪在“启动初期”与“价格先行，财报待验证”之间来回，量子二浪在“尚未启动”与“财报已改善，价格未反映”之间来回，属阈值附近抖动，沿用昨晚结论。五面中产业面（算力需求）偏正、预期面（NVDA 政策线）偏负，整体结论不变。 【07:28 更新】预期面（NVDA 政策线）继续偏负：据 Tom's Hardware 标题，众议院中国特别委员会称英伟达与中方有“秘密协议”，并批评黄仁勋对台湾相关间谍风险了解不足（细节未查证，搜索未找到委员会原文）；据 Seeking Alpha 标题，参议员 Warren 称拆分英伟达“可能是答案”（细节未查证）。这些是 10:00 参议院听证前后的政治表态，不是监管动作，也不涉需求数据。NVDA 现价 148.98（−1.8%），处 2027 前瞻区间下沿 101 至中值 182 之间。CRM 正股收盘后反应落地，今天 −10.4% 至 172.26，略低于 2027 前瞻中值 182，与昨晚“逆风”判断一致。五面中仅预期面（政策）继续偏负，整体结论不变；量子、航天浪位推送仍属阈值附近抖动。 【08:28 更新，含 Summizer 新增的 5 篇】产业面（芯片供给侧）中性偏正：据 DCD 转述 The Information，马斯克希望在本十年末前为德州 TeraFab 拿到约 100 台 ASML EUV（按每台约 3.7 亿美元约合 400 亿美元），但 ASML 尚未把这部分需求纳入内部预测，原定 2026Q4 交付的一台 EUV 已推迟至 2027 年初；特斯拉同时以 Intel Foundry 代工 AI5 作为备选（本站搜索未找到 The Information 原文，Tom's Hardware 此前报道首台 EUV 约 2027 年中到位）。这对 ASML 是远期订单期权而非当期收入，对 INTC 强化“代工 + 14A 工艺来源”角色。预期面（NVDA 政策线）：参议院银行委员会听证已开场，据 TechCrunch，Warren 指控黄仁勋在对华芯片问题上多次失实，并把出口政策与政治献金挂钩、表示将推动重新立法限制对华出口——叙事从“合规漏洞”升级为“政策是否被左右”，仍属一方指控，非监管动作。SpaceX-特斯拉合并：据 CNBC 标题双方特别委员会希望圣诞前定稿，此前 FT 报道目标为年底、尚未接近达成，合并仍未宣布。五面中预期面（NVDA 政策）继续偏负，整体结论不变。 【09:28 更新，含 Summizer 新增的 3 篇】预期面（NVDA 政策线）由“指控”转向“证词细节”：据 TechCrunch，黄仁勋在听证中称英伟达 2025 年 6 月已因 Megaspeed 拒绝开箱检查而停止供货，决定由总法律顾问作出，但说不清是否通知过商务部、承诺事后补报——合规执行靠卖方自律的漏洞仍是焦点，听证本身未带来监管动作；据 Reuters 标题，半导体带动纳指震荡走高，NVDA 现价 151.10（−0.4%），在 2027 前瞻区间下沿 103 至中值 185 之间，市场对听证的反应温和。情绪面（AI 应用 / 模型层）偏正：据 Reuters、Barron's 标题，Anthropic 股价创上市以来新高、连涨 6 天，“IPO 破发”叙事消退（细节未查证；11 月 19 日上市首日收于 97.17 美元、发行价 83 美元，据 CBS）。产业面（算力选址）小幅偏负：据 DCD，昆士兰州推迟评估为 Anthropic 规划的 1.44GW Western Downs 数据中心，并将把审批权收归州政府——海外扩容的“审批时间”约束上升。五面中预期面仍偏负但未恶化、情绪面略改善，整体结论不变。 【10:28 更新，含 Summizer 新增的 1 篇】基本面（AI 应用层）中性偏正：据 SiliconANGLE，Salesforce 发布 Agent Identity（给每个 Agent 独立身份和可单独设定的权限，例如可起草但不能直接发送邮件）和 Agent Memory（把 Agent 与员工、客户互动中新产生的信息变成全企业 Agent 共享的知识，并计划通过“context packs”开放给 Amazon Bedrock、OpenAI Codex 等外部 Agent）——信息基本来自公司方面，效果未经独立验证。这是 CRM 试图从“按席位卖软件”转向“管理一群 Agent 的权限与记忆层”，正好回应昨晚财报后的“席位被 Agent 侵蚀”逆风，但短期不改变指引；CRM 现价 179.13（−6.9%），较早盘 −10.4% 收窄，处 2027 前瞻区间下沿 127 至中值 186 之间。浪位：10:14 推送自动驾驶一浪由“尚未启动”变为“财报已改善，价格未反映”（满足收入增速、毛利率、EBITDA 利润率三项），比 12-02 三浪的来回抖动多满足一项，先记为观察，待收盘确认是否稳定。SpaceX-特斯拉合并：据 Bloomberg、Barron's 标题，评论集中在“特斯拉股价偏贵、SpaceX 可能多付”（评论，细节未查证），合并仍未宣布。五面无方向性变化，整体结论不变。 【12:28 更新，含 Summizer 新增的 2 篇】基本面（算力需求的边际价格）偏正：据 TechCrunch，几家算力价格指数显示 GPU 现货租金未松动反而上涨——Ornn 口径 B200 每小时 8.92 美元（三个月前 6.38），SemiAnalysis 口径 5.52→6.62 美元，S&P Platts 新指数 8.24 美元，指数间差异说明市场仍碎片化、主要反映 neocloud 而非超大云长约；对华远程访问禁令只造成一次性小幅回落。同文也列出两个隐忧：租金涨而 token 价格降、使用者盈亏平衡门槛抬高，以及 OpenRouter、Ramp 观察到 token 用量增速放缓、支出停滞；并提到英伟达已为数据中心租约提供最高 1180 亿美元担保、最多回购 320 亿美元算力，风险敞口与下游租金直接挂钩。这与上午“需求没有减速”的判断一致，但把 NVDA 的下行风险从“政策”扩展到“客户融资链”。C3.ai（AI）在 12-02 撤回全年指引后今天 −33.4% 至 7.30（仍在 2027 前瞻中值 6.64 与上沿 7.90 之间），属个股基本面问题，不代表应用层整体。浪位推送 AI、航天二浪仍在阈值附近来回，沿用此前结论。五面中基本面（算力需求）偏正、预期面（NVDA 政策）偏负，整体结论不变。 【13:28 更新，含 Summizer 新增的 1 篇】预期面（NVDA 政策线）定性不变：参议院听证结束，据 Reuters 标题美股收盘涨跌互现，NVDA 收于 150.57（−0.8%），处 2027 前瞻区间下沿 102 至中值 184 之间，市场反应温和；据 Reuters、CNBC 标题，两党议员在听证中就黄仁勋婚外情事件提出批评，CNBC 称调查在加码，另有众议员指控出口对华 GPU 收费安排违宪（Tom's Hardware 标题，细节均未查证）——这是治理 / 声誉层面的新风险，仍无监管动作。航天产业面偏正：据 CNBC 标题，Amazon 向 Blue Origin 购买 120 次卫星发射以应对运力紧张（本站未查到正文，Blue Origin 官网此前公开的 Leo 合同为 12 次加最多 15 次选择权，差异待核）。产业面（AI 基础设施）：Summizer 新增 SiliconANGLE 对 ScaleOps 的访谈指出 Agent 突发负载使短缺从 GPU 扩散到 CPU / 内存，调度软件可提高利用率（数字为公司自报）。浪位推送 AI、量子、航天二浪仍在阈值附近来回，沿用此前结论。五面中预期面（NVDA）偏负未恶化、航天产业面略偏正，整体结论不变。",
+   "market": "（收盘后完整研判，含白天各小时增量与前一晚以来 Summizer 新增的 2 篇）今天的主线是“AI 加速密码分析”：据 CNBC，Anthropic 12-01 宣布其模型解决了与格密码相关的数学问题，NSA 随后要求加快升级，Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 八家联名支持 NIST 后量子标准；NSA 同时表示不构成“迫在眉睫的大范围威胁”。市场按“采购理由”定价：网络安全股集体大涨（快照 ZS +14.3%、PANW +14.2%、CRWD +13.5%、NET +13.2%、FTNT +11.3%、FFIV +18.1%），量子股同步拉升（QNT +27.6%、IONQ +20.3%、RGTI +16.1%、IBM +8.7%），比特币据 CNBC 跌至约 5.2 万美元、MSTR 单日跌 15%~17%（两篇 CNBC 口径不同）——这是情绪面 / 预期面的重估，不是量子硬件取得破解能力。资金面不变：资金面得分 17（钱贵），10 年期美债 5.08%、一年 +99bp，美元指数 105.05；情绪面中性（热度 49），CNN 恐贪 47、一周前 21，恐慌已明显退潮，但三倍杠杆 ETF 成交占比 73% 分位、偏热。浪位：21:40 UTC 推送 AI 二浪由“启动初期”回到“尚未启动”（只满足收入增速、RPO），量子二浪升为“主升浪进行中”（相对强度、上涨广度、收入增速、经营效率、RPO 五项满足）——量子二浪的价格条件是今天单日暴涨推上去的，需看能否持续数日再确认。NVDA 方面，参议院听证结束收于 150.57（−0.8%），政策 / 声誉风险加重但无监管动作。宏观博主（美投，2026-10-17）认为通胀推动的温和加息已被定价、唯一尾部风险是激进加息冲击 AI 融资链；与本站资金面“钱贵”读数一致，但 10 年期此后又上行到 5.08%，尾部风险没有消退。整体结论：资金面偏紧不变，情绪面从恐慌回到中性，资金正从算力龙头轮动到安全 / 后量子主题。",
    "sectors": {
-    "ai": "【06:28】Meta 据报与 Crux AI 谈判租赁约 375MW Google TPU 产能（DCD 转述 Bloomberg，未独立查证）；OpenAI 据报在德州部署约 300MW 自研 Jalapeño（与 Broadcom 合作，单颗 700W，DCD 转述 The Information）。前 Google Cloud 网络负责人 Sachin Gupta 出任 Groq CEO，Groq 2027 年扩产将使用英伟达 Vera Rubin / LPX（DCD）。算力需求不变、增量向 TPU / ASIC 分流。据 MarketWatch 标题，高盛上调 MU 至买入（细节未查证）。不改结论。 【07:28】NVDA 政策噪音增多（众议院特别委员会“秘密协议”指控、Warren 拆分言论，均为标题，未查证）；CRM 正股 −10.4%，应用层“席位被 Agent 侵蚀”的逆风叙事继续被定价。不改结论。 【08:28】TeraFab 据报寻求约 100 台 EUV、Intel 14A 为工艺来源（DCD 转述 The Information，未独立查证），ASML 尚未计入预测；Warren 听证开场指控升级为“献金左右出口政策”（TechCrunch）。前 Google 首席科学家 Dean 据 Seeking Alpha 标题为新 AI 创业公司融资 12 亿美元（细节未查证）。不改结论。 【09:28】黄仁勋证词：2025-06 已因 Megaspeed 拒绝检查而断供，是否通知商务部待补报（TechCrunch）；Anthropic 股价据标题创上市新高（未查证）；昆士兰推迟 1.44GW Anthropic 数据中心评估、审批权拟收归州级（DCD）；Munters 收购冷水机优化软件商 Exergenics（金额未披露，年收入约 99 万美元，DCD），散热层整合延伸到软件。不改结论。 【10:28】Salesforce 发布 Agent Identity / Agent Memory，向“多 Agent 权限与共享记忆层”延伸（SiliconANGLE，信息来自公司）；CRM −6.9%，跌幅较早盘收窄。不改结论。 【12:28】GPU 现货租金指数稳中有升（B200 约 6.6~8.9 美元/小时，TechCrunch 汇总 Ornn / SemiAnalysis / Platts），隐忧在 token 价格下行与用量增速放缓；C3.ai 撤回指引后 −33%；Salesforce 发布开放权重端到端语音 Agent 模型 SOV-Omni-1-Mini（基于 Gemma 4，成绩为公司自报，SiliconANGLE）。不改结论。 【13:28】听证收盘 NVDA −0.8%，婚外情事件与“出口收费违宪”指控仅为标题（未查证），无监管动作；ScaleOps 访谈：Agent 突发负载推高 CPU / 内存需求、分数 GPU 提升利用率（SiliconANGLE，数字为公司自报）。不改结论。",
-    "quantum": "【06:28】八家科技公司（含 Amazon、Google、Microsoft、OpenAI、Anthropic 等）12-02 联名支持尽快迁移 NIST 后量子标准，ONCD / NSA / CISA 同日联合声明称 AI 公司披露了影响部分现役密码的发现、但不构成迫在眉睫的大范围威胁（The Quantum Insider）；据 CNBC 标题，比特币因量子安全担忧跌 13%（未查证）。IonQ 与印度 C-DAC 签 MoU（无金额，公司新闻稿）；Bluefors 获 DevCo 11 亿欧元延续基金支持、年收入约 2.4 亿欧元（公司自述）——低温供应链层先赚钱。不改结论。",
+    "ai": "网络安全（AI 应用的防守侧）产业面转正：AI 让漏洞发现和利用都提速——CNBC 引 CrowdStrike CEO 称今年发现约 1.7 万个漏洞（去年约 4000），近半近期漏洞有 AI 参与，Palo Alto Unit 42 案件量增四倍；Summizer 新增两篇 re:Invent 访谈（Miggo、IBM，均为厂商自述）也指向“补丁跟不上、先做缓解”的需求。这改变的是产业面和预期面（安全支出优先级上升），基本面要到下一季 ARR 才能验证。算力侧：Meta 据报租 Google TPU、OpenAI 自研芯片落地德州（DCD，未独立查证），GPU 租金指数稳中有升（TechCrunch）；NVDA 听证后政策 / 声誉风险上升；C3.ai 撤回指引后 −34.5%，属个股问题。AI 二浪退回“尚未启动”。",
+    "quantum": "情绪面大幅偏正、基本面未变：后量子迁移从“远期合规”变成“NSA + 八家科技公司公开催促”，Cloudflare 把后量子期限从 2029 提前到 2027（CNBC），量子股集体大涨，二浪推送升为“主升浪进行中”。但触发点是 AI 做密码分析，量子硬件本身没有新里程碑，受益更直接的是后量子密码与安全软件，量子整机公司是叙事外溢（判断）。IonQ 与印度 C-DAC 签 MoU（无金额）、Bluefors 获 11 亿欧元延续基金（The Quantum Insider）。",
     "robotics": "无重要新信息。",
-    "aerospace": "【06:28】据 Seeking Alpha 标题，Amazon 从 Blue Origin 再锁定 120 次发射（细节未查证，此前 Amazon 公开的 Leo 发射清单为 100 余次）；若属实，Leo 星座部署节奏的发射瓶颈缓解。今天特斯拉股东大会，SpaceX-特斯拉合并是否有新细节待看（CNBC、Barron's 标题）。不改结论。 【08:28】SpaceX-特斯拉合并据 CNBC 标题力争圣诞前定稿，未宣布。不改结论。 【13:28】据 CNBC 标题，Amazon 向 Blue Origin 购买 120 次发射应对运力紧张（未查到正文，与官网 12+15 次合同口径差异待核）。不改结论。",
-    "autonomous": "【06:28】特斯拉股东大会今天举行，市场关注 SpaceX 合并细节（Barron's、CNBC 标题），合并仍未宣布。不改结论。 【08:28】据 CNBC 标题，SpaceX、特斯拉特别委员会希望圣诞前敲定合并（此前报道为年底目标，未宣布）；特斯拉已放弃车用 AI4.5、考虑 AI5/AI6 低功耗版（DCD 转述 The Information）。不改结论。 【10:28】自动驾驶一浪推送变为“财报已改善，价格未反映”（满足收入增速、毛利率、EBITDA 利润率），待收盘确认；合并评论集中在 SpaceX 是否多付（Bloomberg、Barron's 标题，未查证）。不改结论。 【13:28】特斯拉股东大会前瞻集中在 SpaceX 合并（Barron's 标题），TSLA 424.76 持平，合并仍未宣布。不改结论。"
+    "aerospace": "产业面偏正：据 CNBC / Seeking Alpha 标题，Amazon 向 Blue Origin 购买 120 次发射以缓解运力紧张（本站未查到正文，与 Blue Origin 官网此前公布的 12 次 + 最多 15 次选择权口径差异待核）。SpaceX-特斯拉合并据 CNBC 标题力争圣诞前定稿，仍未宣布。",
+    "autonomous": "无方向性新信息：特斯拉股东大会前瞻集中在 SpaceX 合并（未宣布），据 Seeking Alpha 标题特斯拉重组运营以扩大 Cybercab / Robotaxi 业务、Waymo 据 Bloomberg 标题在谈约 1400 亿美元估值的老股转让（均未查证）。自动驾驶一浪 10:14 推送升为“财报已改善，价格未反映”，收盘快照维持该状态。"
    },
    "watch": [
     {
-     "t": "META",
-     "why": "据报谈判五年期租赁约 375MW Google TPU（Crux AI）及另一笔相近规模 Google Cloud 产能，各值数百亿美元（未独立查证）；欧盟加码调查平台 AI 诈骗（Bloomberg 标题）。快照 646.3，处 2027 前瞻下沿 501.15~中值 788.74 之间。"
+     "t": "PANW",
+     "why": "安全股普涨中 +14.2% 至 461.91，仍是唯二低于 2027 前瞻下沿（555）的人工确认公司之一，到中值 751 约 +62%；CNBC 引 Unit 42 案件量增四倍。区间低位的原因是连续全股票收购的稀释，今天的上涨是情绪面，ARR 未变。"
     },
     {
-     "t": "GOOGL",
-     "why": "TPU 通过 neocloud 外租给 Meta 的报道若落地，TPU 成为可交易算力商品。快照 291.63（−2.8%），处 2027 前瞻中值 238.71~上沿 380.88 之间。"
+     "t": "CRWD",
+     "why": "+13.5% 至 271.62，已高于 2027 前瞻中值 222、低于上沿 352；CEO 称今年漏洞数约 1.7 万（去年约 4000，CNBC）。与 ZS 的全股票合并仍在交割前，信号为「回调风险」。"
     },
     {
-     "t": "AVGO",
-     "why": "OpenAI Jalapeño（与 Broadcom 合作设计）据报在德州 Freebird 部署约 300MW，定制 ASIC 首次有百兆瓦级落地地点。快照 340.36，处 2027 前瞻下沿 282.85~中值 416.85 之间。"
+     "t": "NET",
+     "why": "+13.2% 至 373.65，处 2027 前瞻中值 306~上沿 525 之间；Cloudflare 把全面后量子迁移期限从 2029 提前到 2027，CEO 公开呼吁“不要忽视”（CNBC）。"
     },
     {
-     "t": "NVDA",
-     "why": "今天 10:00 参议院银行委员会出口管制听证；据 CNBC 标题其芯片曾被用于训练后被伊朗使用的中资卫星 AI（未查证）。快照 151.72，处 2027 前瞻下沿 102.98~中值 185.82 之间。 07:28：众议院特别委员会、Warren 相继施压（标题，未查证），现价 148.98 仍在 2027 前瞻下沿~中值之间。 08:28：参议院听证 Warren 指控升级至献金与出口政策挂钩（TechCrunch），现价 150.32 仍在 2027 前瞻下沿 102.03~中值 184.1 之间。 09:28：听证中黄仁勋称 2025-06 已断供 Megaspeed，市场反应温和，现价 151.10（−0.4%），位于 2027 前瞻下沿 103~中值 185 之间。 GPU 租金指数稳中有升（Ornn B200 8.92 美元/小时，三个月前 6.38），但英伟达对租约最高 1180 亿美元担保使其敞口与下游租金挂钩（TechCrunch）；现价 149.98，处 2027 前瞻下沿 101.8 至中值 183.7 之间。 听证结束收于 150.57（−0.8%），仍在 2027 前瞻下沿 102~中值 184 之间，婚外情 / 出口收费指控为声誉风险，未见监管动作。"
-    },
-    {
-     "t": "MU",
-     "why": "据 MarketWatch 标题高盛上调至买入（细节未查证）。快照 719.51，处 2027 前瞻下沿 503.83~中值 755.26 之间、接近中值。"
+     "t": "ZS",
+     "why": "+14.3% 至 302.75，接近 2027 前瞻上沿 306；作为被 CRWD 以 1.135 股换 1 股收购的标的，单体估值区间已不适用，主要看与 CRWD 的换股比价差。"
     },
     {
      "t": "IONQ",
-     "why": "与印度 C-DAC 签 MoU（无金额）；PQC / 比特币量子担忧推高板块关注度。快照 28.79（+3.2%），处 2027 前瞻中值 23.93~上沿 34.02 之间。"
+     "why": "+20.3% 至 34.64，处 2027 前瞻中值 28.74~上沿 41.00 之间；与印度 C-DAC 签 MoU（无金额）。今天涨幅来自后量子密码叙事外溢，收入结构中约一半来自收购的代工业务这一点未变。"
     },
     {
-     "t": "AMZN",
-     "why": "据 Seeking Alpha 标题从 Blue Origin 再锁定 120 次发射（未查证）。快照 262.47，处 2027 前瞻中值 214.84~上沿 338.92 之间。 据 CNBC 标题向 Blue Origin 购买 120 次发射（未查证），现价 258.78，位于 2027 前瞻中值 212 与上沿 334 之间。"
+     "t": "QNT",
+     "why": "+27.6% 至 56.15，处 2027 前瞻中值 47.46~上沿 70.01 之间；量子二浪推送升为“主升浪进行中”，需看能否持续。"
+    },
+    {
+     "t": "IBM",
+     "why": "+8.7% 至 274.67，略高于 2027 前瞻中值 260、低于上沿 350；CNBC 盘前名单中与 CRWD、PANW、IonQ 并列，同时受益于量子路线与安全 / 后量子迁移服务（判断）。"
+    },
+    {
+     "t": "NVDA",
+     "why": "参议院听证结束收于 150.57（−0.8%），处 2027 前瞻下沿 102~中值 184 之间，信号「关注买点」；风险从出口政策扩展到治理声誉和对数据中心租约的担保敞口（TechCrunch 称最高 1180 亿美元）。"
     },
     {
      "t": "CRM",
-     "why": "12-02 四季度指引偏弱后正股 −10.4% 至 172.26，低于 2027 前瞻中值 182、高于下沿 126；关注 FY2028 首次指引与 Agentforce 按用量收费披露。 10:28：发布 Agent Identity / Agent Memory，现价 179.13（−6.9%），处 2027 前瞻区间下沿 127 至中值 186 之间。"
+     "why": "财报后两天 182.88（今日 −4.9%），处 2027 前瞻下沿 128~中值 188 之间、略低于中值；发布 Agent Identity / Memory 回应“席位被 Agent 侵蚀”的逆风。"
     },
     {
-     "t": "ASML",
-     "why": "TeraFab 据报寻求约 100 台 EUV（约 400 亿美元，ASML 未计入预测，DCD 转述 The Information）。现价 1375.21（+4.9%），处 2027 前瞻下沿 829.78~中值 1684.28 之间。"
+     "t": "AI",
+     "why": "撤回全年指引后 −34.5% 至 7.19，仍在 2027 前瞻中值 6.54~上沿 7.78 之间——区间基于撤回前的一致预期，若分析师下修，区间会继续下移。"
     }
    ],
    "sources": [
+    [
+     "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake' (CNBC)",
+     "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+    ],
+    [
+     "'Do not ignore this': Tech giants urge post-quantum encryption after NSA cybersecurity warning (CNBC)",
+     "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+    ],
+    [
+     "Strategy plummets as security scare sends bitcoin far below purchase levels (CNBC)",
+     "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html"
+    ],
+    [
+     "AI-accelerated attacks shrink a company takeover to four hours (SiliconANGLE)",
+     "https://siliconangle.com/2026/12/03/ai-accelerated-attacks-shrink-company-takeover-four-hours-awsreinvent/"
+    ],
+    [
+     "AI attackers now strike in minutes, making safe patching at speed critical (SiliconANGLE)",
+     "https://siliconangle.com/2026/12/03/ai-attackers-strike-minutes-safe-patching-awsreinvent/"
+    ],
+    [
+     "SAIC 8-K：三季度业绩（2026-12-03）",
+     "https://www.sec.gov/Archives/edgar/data/1571123/000157112326000154/saic-20261203.htm"
+    ],
+    [
+     "美投讲美股宏观笔记 2026-10-17（YouTube）",
+     "https://www.youtube.com/watch?v=xu8g7ZhavUc"
+    ],
     [
      "Meta negotiating deal with Crux AI to lease 375MW of TPU capacity – DCD",
      "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/"
@@ -3979,7 +4043,7 @@
    ]
   }
  ],
- "updated": "2026-12-03T13:28",
+ "updated": "2026-12-03T14:25",
  "trend": {
   "NVDA": {
    "date": "2026-11-30",
@@ -4397,12 +4461,20 @@
    ]
   },
   "IONQ": {
-   "date": "2026-11-08",
+   "date": "2026-12-03",
    "dir": "分化",
-   "text": "收入大增、全年指引上调到 5.05~5.15 亿美元，但约一半来自收购的 SkyWater 晶圆代工，纯量子收入的增长没有总数看起来那么快。",
-   "miss": "市场按“量子公司”给倍数，但收入结构里有相当一部分是传统代工业务；代工部分应该给低得多的倍数。",
+   "text": "收入大增、全年指引上调到 5.05~5.15 亿美元，但约一半来自收购的 SkyWater 晶圆代工，纯量子收入的增长没有总数看起来那么快。 12-03 重审：后量子密码警示带动量子股，IONQ +20.3% 至 34.64，处 2027 前瞻中值 28.74~上沿 41.00 之间。触发点是 AI 做密码分析而非量子硬件突破，IonQ 本身只有与印度 C-DAC 的无金额 MoU；收入一半来自代工这一结构性问题未变。",
+   "miss": "市场按“量子公司”给倍数，但收入结构里有相当一部分是传统代工业务；今天的上涨是对后量子主题的情绪外溢，若主题降温，估值回落幅度会大于基本面变化（判断）。",
    "watch": "量子平台收入占比、代工客户数、纠错里程碑。",
    "src": [
+    [
+     "CNBC：Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+     "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+    ],
+    [
+     "The Quantum Insider：IonQ 与 C-DAC 签 MoU",
+     "https://thequantuminsider.com/2026/12/03/ionq-cdac-mou-quantum-computing-india/"
+    ],
     [
      "The Quantum Insider：IonQ 上调收入指引",
      "https://thequantuminsider.com/2026/11/05/ionq-raises-revenue-forecast-as-quarterly-sales-climb-to-173-8-million/"
@@ -4574,12 +4646,16 @@
    ]
   },
   "PANW": {
-   "date": "2026-11-30",
+   "date": "2026-12-03",
    "dir": "分化",
-   "text": "顺风：AI 带来的攻击面扩大正变成采购理由——国土安全部长在国会警告 AI 驱动攻击后安全股集体上涨；一季度收入约 34.4 亿美元（+39%）、NGS ARR 97.3 亿美元（+66%，高于自身指引），全年收入指引从 141~142 亿上调到 145.2~145.7 亿美元。逆风：高增速很大部分来自 CyberArk 等并表，全年 NGS ARR 指引只有 +26%~27%（TradingKey 指出 66% 不可持续）；GAAP 经营利润从 3.09 亿降到 9,600 万美元，又以约 45 亿美元全股票收购 Applied Compute，股本继续扩张。 11-23：CRWD 宣布全股票收购 ZS，SiliconANGLE 分析师认为这是对平台化的投票、长期威胁 PANW——竞争者从“单品类联盟”变成“直接对标的平台”，产业面逆风加大（判断）。 11-30：Anthropic 后量子加密“理论攻击”传闻带动安全股，PANW +10.1%（CIBR +3.6%）；传闻指向格密码的理论弱点，若属实是加速后量子迁移的采购理由，但当天涨幅属情绪面，基本面数据未变（判断）。",
-   "miss": "11-30 收 403.96仍低于 2027 前瞻下沿 440.71；前瞻区间没有反映连续全股票收购的稀释与整合费用、CRWD+ZS 平台竞争对定价的压力；反过来也没有反映 AI agent 安全与后量子迁移若成为强制采购时的有机增长上修（判断）。",
+   "text": "顺风：AI 带来的攻击面扩大正变成采购理由——国土安全部长在国会警告 AI 驱动攻击后安全股集体上涨；一季度收入约 34.4 亿美元（+39%）、NGS ARR 97.3 亿美元（+66%，高于自身指引），全年收入指引从 141~142 亿上调到 145.2~145.7 亿美元。逆风：高增速很大部分来自 CyberArk 等并表，全年 NGS ARR 指引只有 +26%~27%（TradingKey 指出 66% 不可持续）；GAAP 经营利润从 3.09 亿降到 9,600 万美元，又以约 45 亿美元全股票收购 Applied Compute，股本继续扩张。 11-23：CRWD 宣布全股票收购 ZS，SiliconANGLE 分析师认为这是对平台化的投票、长期威胁 PANW——竞争者从“单品类联盟”变成“直接对标的平台”，产业面逆风加大（判断）。 11-30：Anthropic 后量子加密“理论攻击”传闻带动安全股，PANW +10.1%（CIBR +3.6%）；传闻指向格密码的理论弱点，若属实是加速后量子迁移的采购理由，但当天涨幅属情绪面，基本面数据未变（判断）。 12-03：再涨 14.2% 至 461.91，仍低于 2027 前瞻下沿 555；Unit 42 案件量增四倍（CNBC）是需求侧证据。两次单日暴涨都由“AI 破解密码”叙事触发，基本面数据尚未跟上（判断）。",
+   "miss": "12-03 收 461.91 仍低于 2027 前瞻下沿 555；区间没有反映连续全股票收购的稀释与整合费用、CRWD+ZS 平台竞争对定价的压力；反过来也没有反映后量子迁移若成为强制采购时的有机增长上修（判断）。",
    "watch": "二季度 NGS ARR 指引 102.0~102.2 亿美元能否兑现、有机增速（剔除 CyberArk）、GAAP 经营利润率、Applied Compute 收购完成后的股本数。 Anthropic 研究正式发布后的独立评估（是否可实用）、PQC 相关订单是否出现在指引里。",
    "src": [
+    [
+     "CNBC：AI is fueling a cyberattack explosion, the cryptography finding is a 'major earthquake'",
+     "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+    ],
     [
      "StockAnalysis：Cybersecurity stocks surged on reports Anthropic found a flaw in quantum-proof encryption",
      "https://stockanalysis.com/news/cybersecurity-stocks-rally-anthropic-encryption-finding/"
@@ -5231,12 +5307,16 @@
    ]
   },
   "CRWD": {
-   "date": "2026-11-30",
+   "date": "2026-12-03",
    "dir": "分化",
-   "text": "顺风：AI agent 让攻击以机器速度发生，安全支出优先级上升；三季度净新增 ARR 4.19 亿美元创纪录，并以全股票约 439 亿美元收购 ZS，合并 ARR 超 100 亿美元，端点 + 网络覆盖 agent 行为的两端，公司预计 30 个月内约 10 亿美元年化收入协同。逆风：全股票收购稀释股本，宣布当日股价 −8.9%；SiliconANGLE 分析师认为按“一个数据集、一个策略引擎”的标准，CrowdStrike 目前还不算真正的平台，整合执行是主要风险。 11-30：加密传闻带动 +8.3%，属情绪面；12-01 财报是宣布收购 ZS 后的首份，验证净新增 ARR 能否延续 4 亿美元以上。",
+   "text": "顺风：AI agent 让攻击以机器速度发生，安全支出优先级上升；三季度净新增 ARR 4.19 亿美元创纪录，并以全股票约 439 亿美元收购 ZS，合并 ARR 超 100 亿美元，端点 + 网络覆盖 agent 行为的两端，公司预计 30 个月内约 10 亿美元年化收入协同。逆风：全股票收购稀释股本，宣布当日股价 −8.9%；SiliconANGLE 分析师认为按“一个数据集、一个策略引擎”的标准，CrowdStrike 目前还不算真正的平台，整合执行是主要风险。 11-30：加密传闻带动 +8.3%，属情绪面；12-01 财报是宣布收购 ZS 后的首份，验证净新增 ARR 能否延续 4 亿美元以上。 12-03：Anthropic 格密码发现与 NSA 催促后量子迁移后安全股第二轮普涨，CRWD +13.5% 至 271.62、已高于 2027 前瞻中值 222；CEO 称今年漏洞约 1.7 万个、去年约 4000（CNBC）——需求侧叙事更强，但涨幅先于 ARR 验证（判断）。",
    "miss": "前瞻区间按单体一致预期计算，没有反映合并后的股本扩张、整合费用和交叉销售协同的兑现节奏；端点厂商自身发布流程出事故的尾部风险也不在区间内（判断）。",
    "watch": "交割进度与监管审查、Zscaler 客户转入 Falcon Flex 的数量、合并后净新增 ARR、GAAP 经营利润率。",
    "src": [
+    [
+     "CNBC：AI is fueling a cyberattack explosion, the cryptography finding is a 'major earthquake'",
+     "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+    ],
     [
      "StockAnalysis：Cybersecurity stocks surged on reports Anthropic found a flaw in quantum-proof encryption",
      "https://stockanalysis.com/news/cybersecurity-stocks-rally-anthropic-encryption-finding/"
@@ -5940,6 +6020,79 @@
      "https://finviz.com/news/420742/satellogic-beats-on-revenue-but-misses-on-eps-as-q2s-profit-inflection-fades-and-backlog-draws-down"
     ]
    ]
+  },
+  "NET": {
+   "dir": "顺风",
+   "text": "顺风：作为全球大比例 HTTPS 流量的中间层，Cloudflare 是后量子迁移最直接的执行者之一——把全面后量子期限从 2029 提前到 2027，并计划用后量子安全的 Merkle Tree 证书替换 TLS 证书（CNBC、Tom's Hardware 标题）；AI 爬虫与 Agent 流量增长同样抬高边缘安全需求。逆风：12-03 单日 +13.2% 至 373.65，已处 2027 前瞻中值 306~上沿 525 之间，估值先行。",
+   "miss": "前瞻区间按现有一致预期计算，没有反映后量子迁移是否能单独收费——如果作为免费默认能力提供，它强化的是份额而不是单价（判断）。",
+   "watch": "大客户（年付 >10 万美元）数量增速、净留存率、后量子相关产品是否单独计价。",
+   "src": [
+    [
+     "CNBC：AI is fueling a cyberattack explosion, the cryptography finding is a 'major earthquake'",
+     "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+    ]
+   ],
+   "date": "2026-12-03"
+  },
+  "FTNT": {
+   "dir": "分化",
+   "text": "顺风：AI 加速攻击让防火墙 / SASE 更新换代的理由更充分，12-03 随安全股 +11.3% 至 164.58。逆风：硬件防火墙周期性强，且 CRWD+ZS、PANW 都在向平台整合，Fortinet 以自研 ASIC 的性价比路线竞争，增长更依赖换机周期（判断）。现价处 2027 前瞻中值 135~上沿 198 之间。",
+   "miss": "区间没有反映防火墙换机周期的高低点：若本轮需求主要是提前换机，2028 年可能出现增速回落（判断）。",
+   "watch": "产品收入增速（硬件换机）、SASE / 统一 SASE 账单增速、服务递延收入。",
+   "src": [
+    [
+     "CNBC：AI is fueling a cyberattack explosion, the cryptography finding is a 'major earthquake'",
+     "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+    ]
+   ],
+   "date": "2026-12-03"
+  },
+  "IBM": {
+   "dir": "分化",
+   "text": "顺风：同时站在量子（Nighthawk、与英伟达 / Fermilab 合作）和安全 / 后量子迁移服务两条叙事上，12-03 被 CNBC 列入盘前上涨名单，收盘 +8.7% 至 274.67；IBM 也是 NIST 后量子标准算法的主要贡献方之一（判断，基于公开资料）。逆风：主体收入仍是软件、咨询和大型机，量子收入很小，股价对量子消息的弹性主要是估值倍数变化。",
+   "miss": "前瞻区间按整体盈利计算，量子期权价值不在里面；反过来，咨询业务被 AI 替代的风险也没有体现在一致预期里（判断）。",
+   "watch": "软件收入增速（Red Hat、HashiCorp）、咨询订单、量子业务签约额。",
+   "src": [
+    [
+     "CNBC：Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+     "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+    ],
+    [
+     "The Quantum Insider：IBM、英伟达、Fermilab 模块化量子平台",
+     "https://thequantuminsider.com/2026/11/16/ibm-nvidia-fermilab-modular-quantum-computing-platform/"
+    ]
+   ],
+   "date": "2026-12-03"
+  },
+  "QNT": {
+   "dir": "分化",
+   "text": "顺风：三季度收入 910 万美元（+233%），全年指引上调至 3100~3400 万美元，期末现金 19.4 亿美元，融资能力强；12-03 后量子叙事带动 +27.6% 至 56.15。逆风：净亏损扩大到 1.18 亿美元/季，收入规模相对市值很小，今天的涨幅来自主题外溢而非公司里程碑（判断）。",
+   "miss": "前瞻区间基于很少的分析师和极小的收入基数，对收入预期的微小变化非常敏感；量子主题情绪一旦降温，估值回撤会远大于基本面变化（判断）。",
+   "watch": "季度收入与云合同、现金消耗速度、逻辑量子比特 / 纠错里程碑。",
+   "src": [
+    [
+     "The Quantum Insider：Quantinuum 上调收入指引",
+     "https://thequantuminsider.com/2026/11/05/quantinuum-raises-revenue-outlook-after-landing-its-largest-cloud-agreement/"
+    ],
+    [
+     "CNBC：Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+     "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+    ]
+   ],
+   "date": "2026-12-03"
+  },
+  "AI": {
+   "dir": "逆风",
+   "text": "逆风：二季度营收 5320 万美元，以转向 C3 Code 单一产品、可预测性下降为由撤回全年指引；三季度营收指引 4700 万~5700 万、非 GAAP 经营亏损 3200 万~4200 万，股价 12-03 −34.5% 至 7.19。顺风有限：现金 6.37 亿美元，短期没有融资压力。",
+   "miss": "现价仍在 2027 前瞻中值 6.54~上沿 7.78 之间，但区间基于撤回指引前的一致预期；企业 AI 应用层正被大模型厂商自带的 Agent 平台挤压，产品转型期的收入断档也不在区间内（判断）。",
+   "watch": "分析师下修后的 2027 预期、C3 Code 订阅数与平均合同额、季度经营亏损。",
+   "src": [
+    [
+     "C3.ai 二季度财报",
+     "https://ir.c3.ai/news-releases/news-release-details/c3-ai-announces-fiscal-second-quarter-2027-results"
+    ]
+   ],
+   "date": "2026-12-03"
   }
  }
 }

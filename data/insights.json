@@ -7317,5 +7317,233 @@
     ]
    }
   ]
+ },
+ "quantum/pqc/chip": {
+  "updated": "2026-12-03",
+  "note": "路线分歧在“谁把后量子算法放进硬件信任根”：老牌安全芯片厂（英飞凌、意法、恩智浦、Microchip）在现有安全元件 / TPM / 车规 MCU 上叠加 ML-KEM / ML-DSA 并争取认证；SEALSQ 押注专用 PQC 芯片；Rambus 卖 IP 让别人自己做。12-03 NSA 与八家科技公司催促迁移，需求时间表可能前移，但认证周期（Common Criteria 通常以年计）仍是瓶颈（判断）。",
+  "companies": {
+   "IFNNY": {
+    "products": "TEGRION 安全控制器（ML-KEM 实现获 BSI Common Criteria EAL6 认证，2025-01）；OPTIGA TPM SLB 9672（PQC 保护的固件更新）；面向英伟达 Jetson Thor 的 TPM（下一代内置 ML-KEM / ML-DSA，路线图）",
+    "what": "安全控制器 / TPM 是主板或设备上一颗独立的小芯片，专门保管密钥、验证固件没被篡改。后量子版本就是把能抵抗量子（和 AI 密码分析）攻击的新算法做进这颗芯片里。",
+    "diff": "首家在安全控制器上拿到 PQC 算法 Common Criteria 认证；TPM 存量份额大，升级路径是“先让固件更新可切换算法，再换芯片”",
+    "ties": "英伟达（Jetson Thor 机器人平台 TPM）；德国 BSI",
+    "src": [
+     [
+      "Infineon 与 BSI：首个 PQC 算法 Common Criteria 认证",
+      "https://www.eejournal.com/industry_news/infineon-and-the-bsi-pave-the-way-for-a-quantum-resilient-future-worlds-first-common-criteria-certification-for-post-quantum-cryptography-algorithm-on-a-security-controller/"
+     ],
+     [
+      "The Quantum Insider：Infineon 为机器人应用推进后量子安全（2026-06）",
+      "https://thequantuminsider.com/2026/06/03/infineon-advances-post-quantum-security-for-robotics-applications/"
+     ]
+    ]
+   },
+   "STM": {
+    "products": "ST54M 手机安全芯片（NFC + 安全元件 + eSIM + ML-KEM / ML-DSA 硬件加速，2026-06 发布）；NesLib-PQML 后量子密码库",
+    "what": "ST54M 是手机里负责刷卡支付、eSIM 和保管密钥的那颗芯片，这一代加了后量子算法的硬件加速，让手机支付和身份验证能换成新算法。",
+    "diff": "把 PQC 做进手机 NFC / eSIM 一体芯片；公司称 EUCC 与 EMVCo 认证测试已完成、目标 2026-07 正式认证（本站未查到认证已授予的确认）",
+    "ties": "手机厂商与支付网络（EMVCo 体系）",
+    "src": [
+     [
+      "The Quantum Insider：ST 发布 ST54M 后量子手机安全芯片",
+      "https://thequantuminsider.com/2026/06/24/stmicroelectronics-unveils-worlds-first-st54m-secure-mobile-chip-with-post-quantum-cryptography-for-next-generation-connected-services/"
+     ],
+     [
+      "ST：PQC 认证安全库",
+      "https://www.st.com/content/st_com/en/campaigns/pqc-certified-secure-libraries-z26.html"
+     ]
+    ]
+   },
+   "NXPI": {
+    "products": "EdgeLock 安全元件 / EdgeLock 2GO 密钥服务（预置 ML-DSA 公钥材料）；S32 车规处理器 ML-DSA 安全启动（据报道 17ms 内完成）",
+    "what": "恩智浦的安全元件和车用处理器负责“开机时确认软件是正版、没被改过”。它把后量子签名算法 ML-DSA 写进芯片不可改的存储里，让汽车和工业设备开机校验也能抗量子。",
+    "diff": "重点在汽车、工业 IoT、身份证件三类长寿命设备；采用经典 + 后量子的混合信任根；已部署安全元件可通过 applet 更新迁移",
+    "ties": "汽车 Tier1 与整车厂、证件 / 身份卡发行方",
+    "src": [
+     [
+      "Computing：芯片商的后量子策略（2026）",
+      "https://www.computing.co.uk/news/2026/security/chipmaker-targets-automotive-and-industrial-systems-with-post-quantum-cryptography"
+     ],
+     [
+      "NXP：Securing Tomorrow PQC 策略",
+      "https://www.nxp.com/company/about-nxp/smarter-world-blog/BL-SECURING-TOMORROW-PQC-STRATEGY"
+     ]
+    ]
+   },
+   "MCHP": {
+    "products": "MEC175xB 嵌入式控制器（ML-KEM、ML-DSA、LMS，安全启动可选 CNSA 1.0 / 2.0 / 混合签名）",
+    "what": "嵌入式控制器是笔记本和台式机主板上管开机、电源、键盘的小芯片，也是开机时第一个运行的东西。Microchip 让它用后量子算法校验 BIOS 固件，防止开机阶段被植入恶意代码。",
+    "diff": "切入点是 PC / 服务器主板的“第一颗启动芯片”，对标美国 CNSA 2.0 时间表；2025-05 发布时仅面向早期客户",
+    "ties": "PC 与服务器主板厂商（未披露具体客户）",
+    "src": [
+     [
+      "Microchip：为嵌入式控制器带来硬件抗量子能力",
+      "https://ir.microchip.com/news-events/press-releases/detail/1312/microchip-brings-hardware-quantum-resistance-to-embedded-controllers"
+     ]
+    ]
+   },
+   "LAES": {
+    "products": "QS7001 后量子安全芯片；QVault TPM",
+    "what": "SEALSQ 做的是专门为后量子算法设计的安全芯片，放进 IoT 设备、电表、工业设备里保管密钥和签名。",
+    "diff": "纯 PQC 标的、规模小：2026 年前 9 个月收入约 1630 万美元（+65%），全年指引 2700~3600 万美元；QS7001 已获 NIST SP 800-90B 熵源验证，Common Criteria EAL5+ 预计 2027 年推进；公司称 PQC 产品要到 2027 年后才成为主要收入",
+    "ties": "管理层称 2029 年前管线超 2.25 亿美元、其中超 1 亿与 PQC 项目相关（公司口径，不同时间披露数字不一）",
+    "src": [
+     [
+      "The Quantum Insider：SEALSQ 前九个月收入增长 65%",
+      "https://thequantuminsider.com/2026/10/15/sealsq-revenue-growth-nine-months-2026/"
+     ],
+     [
+      "The Quantum Insider：SEALSQ 上半年业绩与指引",
+      "https://thequantuminsider.com/2026/09/11/sealsq-h1-2026-results-fy2026-guidance/"
+     ]
+    ]
+   },
+   "RMBS": {
+    "products": "Quantum Safe Engine（QSE）IP（ML-KEM、ML-DSA、SHA-3，含抗功耗分析 DPA 版本）；Root of Trust 核 RT-634 / 654 / 664（支持 LMS、XMSS 安全启动）",
+    "what": "Rambus 不卖芯片，而是卖“设计图块”：芯片公司把它的 QSE 模块放进自己的 SoC 或 FPGA，就能获得后量子加解密能力，省去自己开发和认证的时间。",
+    "diff": "IP 授权模式，客户是其他芯片设计公司；QSE 实现已列入 NIST CAVP 验证（2025-03，在 AMD FPGA 板上）",
+    "ties": "ASIC / SoC / FPGA 设计客户（未逐一披露）",
+    "src": [
+     [
+      "Rambus：Quantum Safe Cryptography IP",
+      "https://rambus.com/security/quantum-safe-cryptography"
+     ],
+     [
+      "NIST CAVP：Rambus QSE 验证记录",
+      "https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/details?product=19387"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "IFNNY",
+    "b": "NVDA",
+    "type": "供应",
+    "desc": "英飞凌为英伟达 Jetson Thor 机器人平台提供经认证的独立 TPM，下一代 TPM 计划内置 ML-KEM / ML-DSA。",
+    "src": [
+     "Infineon：为 NVIDIA Jetson Thor 提供认证 TPM（2026-06）",
+     "https://www.aap.com.au/aapreleases/cision20260603ae74211/"
+    ]
+   },
+   {
+    "a": "IFNNY",
+    "b": "STM",
+    "type": "竞争",
+    "desc": "两家都在安全控制器 / 安全元件上争取第一批 PQC 认证：英飞凌已获 ML-KEM 的 CC EAL6，意法 ST54M 目标 2026 年中获 EUCC / EMVCo 认证。",
+    "src": [
+     "The Quantum Insider：ST54M",
+     "https://thequantuminsider.com/2026/06/24/stmicroelectronics-unveils-worlds-first-st54m-secure-mobile-chip-with-post-quantum-cryptography-for-next-generation-connected-services/"
+    ]
+   }
+  ]
+ },
+ "quantum/sc/sw": {
+  "updated": "2026-12-03",
+  "note": "量子软件层由硬件厂商的开源 SDK 主导：IBM Qiskit、Google Cirq 各自绑定自家硬件，英伟达 CUDA-Q 走“跨硬件 + GPU 混合计算”路线争当中立层；独立量子软件公司（Zapata 已退市、QCi 的 Qatalyst）难以单独变现。软件本身几乎不直接收费，价值体现在锁定开发者和硬件 / 云算力销售（判断）。",
+  "companies": {
+   "IBM": {
+    "products": "Qiskit SDK（开源）+ Qiskit Runtime / Functions（IBM Quantum 云服务）",
+    "what": "Qiskit 是写量子程序的工具包，相当于量子计算机的“编程语言 + 编译器”：把算法翻译成某台量子计算机能执行的指令，并优化线路让错误更少。",
+    "diff": "用户群最大的量子 SDK 之一；IBM 自测称 Qiskit 能完成的基准测试多于其它 SDK（厂商自测）；2026 年独立基准显示 23 比特以上的状态向量模拟 Qiskit 快于 Cirq",
+    "ties": "IBM Quantum Network 企业与研究机构；与英伟达、Fermilab 共建量子-经典协同设计平台",
+    "src": [
+     [
+      "IBM：Qiskit 性能",
+      "https://www.ibm.com/quantum/blog/qiskit-performance"
+     ],
+     [
+      "arXiv：量子状态向量模拟器基准（2026-11）",
+      "https://arxiv.org/pdf/2611.01176"
+     ]
+    ]
+   },
+   "GOOGL": {
+    "products": "Cirq（开源量子编程框架）及配套 qsim 模拟器",
+    "unverified": true,
+    "what": "Cirq 是 Google 的量子编程工具，偏向“贴着硬件写程序”：研究人员用它直接按某颗量子芯片的原生门和布线来设计实验。",
+    "diff": "面向近期硬件的实验与编译，按学术综述评价适合硬件感知的线路构建；独立基准显示 23 比特以下状态向量模拟最快；本站未查到 2026 年 Cirq 版本更新的来源",
+    "ties": "Google Quantum AI 自家处理器与学术用户",
+    "src": [
+     [
+      "arXiv：量子编程语言综述（2026-06）",
+      "https://arxiv.org/pdf/2606.26254"
+     ],
+     [
+      "arXiv：量子状态向量模拟器基准（2026-11）",
+      "https://arxiv.org/pdf/2611.01176"
+     ]
+    ]
+   },
+   "NVDA": {
+    "products": "CUDA-Q（开源，含 CUDA-Q QEC 纠错库与 2026-09 新增的 CUDA-Q Logical 容错应用编排层）；NVQLink（GPU 与量子处理器的低延迟互联）",
+    "what": "CUDA-Q 让一个程序同时调度 GPU 和量子处理器：量子部分交给量子芯片，纠错解码和经典计算交给 GPU；没有量子硬件时也能用 GPU 高速模拟量子线路。",
+    "diff": "不绑定任何一种量子比特路线，定位为所有量子硬件的“中立操作层”；优势在 GPU 加速模拟和实时纠错，独立基准显示其 CPU 后端在小规模下性能一般",
+    "ties": "Infleqtion、IQM、Quantum Motion、Fermilab、Sandia 等使用 CUDA-Q Logical；IQM、Quandela、Anyon 等接入 NVQLink；Qedma、QCentroid 集成",
+    "src": [
+     [
+      "英伟达：扩展开源 CUDA-Q 平台用于容错量子计算（2026-09）",
+      "https://nvidianews.nvidia.com/news/nvidia-expands-open-source-cuda-q-platform-for-fault-tolerant-quantum-computing"
+     ],
+     [
+      "The Quantum Insider：NVIDIA Expands Open Source CUDA-Q Platform",
+      "https://thequantuminsider.com/2026/09/14/nvidia-expands-open-source-cuda-q-platform/"
+     ]
+    ]
+   },
+   "QUBT": {
+    "products": "Qatalyst 量子优化软件；配套 QPhoton 光子硬件与薄膜铌酸锂代工",
+    "unverified": true,
+    "what": "Qatalyst 是一套“开箱即用”的优化求解软件，号称能在不同量子处理器和普通 CPU 上运行，用来解物流、排程之类的组合优化问题。",
+    "diff": "公司官网称无硬件 / 厂商锁定；本站未查到 2026 年关于 Qatalyst 的新披露，产品细节主要来自 2021~2022 年文件，软件收入规模不明",
+    "ties": "未披露主要客户",
+    "src": [
+     [
+      "QCi 官网：投资者关系",
+      "https://quantumcomputinginc.com/investor-relations"
+     ]
+    ]
+   },
+   "ZPTA": {
+    "products": "原 Orquestra 量子 / 生成式 AI 软件平台（公司已退市）",
+    "unverified": true,
+    "what": "Zapata 原本做的是在量子和经典计算机上跑工业 AI 与优化算法的软件平台。",
+    "diff": "本站未查到当前经营状态的可靠来源，按网页已有备注视为已退市，仅作历史参照",
+    "ties": "未查到",
+    "src": []
+   }
+  },
+  "relations": [
+   {
+    "a": "NVDA",
+    "b": "IBM",
+    "type": "合作",
+    "desc": "英伟达与 IBM、Fermilab 合作推出量子-经典协同设计平台，CUDA-Q 与 Qiskit 生态在混合计算上对接。",
+    "src": [
+     "英伟达：与 IBM、Fermilab 合作的协同设计平台",
+     "https://nvidianews.nvidia.com/news/nvidia-announces-collaboration-with-ibm-and-fermi-national-accelerator-laboratory-to-launch-quantum-classical-codesign-platform-plus-error-correction-breakthrough-to-advance-practical-quantum-computing"
+    ]
+   },
+   {
+    "a": "NVDA",
+    "b": "INFQ",
+    "type": "合作",
+    "desc": "Infleqtion 是首批使用 CUDA-Q Logical 设计容错量子应用的硬件厂商之一。",
+    "src": [
+     "英伟达：扩展开源 CUDA-Q 平台",
+     "https://nvidianews.nvidia.com/news/nvidia-expands-open-source-cuda-q-platform-for-fault-tolerant-quantum-computing"
+    ]
+   },
+   {
+    "a": "IBM",
+    "b": "NVDA",
+    "type": "竞争",
+    "desc": "Qiskit 与 CUDA-Q 都在争当量子开发者的默认工具链；研究指出从 Qiskit 迁移到 CUDA-Q 不只是语法翻译，迁移成本构成锁定。",
+    "src": [
+     "arXiv：Qiskit 到 CUDA-Q 翻译研究（2026-11）",
+     "https://arxiv.org/pdf/2611.29793"
+    ]
+   }
+  ]
  }
 }
