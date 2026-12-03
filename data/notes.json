@@ -3,6 +3,11 @@
   "NVDA": [
    {
     "date": "2026-12-03",
+    "text": "预期面（政策）续偏负：据 Tom's Hardware 标题，众议院中国特别委员会指称英伟达与中方有“秘密协议”；据 Seeking Alpha 标题，Warren 称拆分英伟达可能是答案（均未查证）。属政治表态，尚无监管动作。",
+    "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more"
+   },
+   {
+    "date": "2026-12-03",
     "text": "预期面（政策）再偏负：据 CNBC 标题，英伟达芯片曾被用于训练一颗中资卫星的 AI、该卫星后被伊朗用于针对美军基地（细节未查证），发生在今天参议院出口管制听证前；产业面：Meta / OpenAI 增量算力向 TPU、ASIC 分流属份额层面的边际压力。",
     "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
    },
@@ -20,11 +25,6 @@
     "date": "2026-12-02",
     "text": "预期面（政策 / 治理，偏负）：据 CNBC 标题，Meeks 称 Teter 证词提到疑似中国情报人员曾向黄仁勋求职（细节未查证），延续 Megaspeed / Alice Huang 一线；周四参议院公开听证前舆论压力加重，无需求侧数据变化。",
     "url": "https://www.foxbusiness.com/business-leaders/suspected-chinese-intelligence-asset-gained-access-nvidia-ceo-jensen-huang-report"
-   },
-   {
-    "date": "2026-12-02",
-    "text": "预期面（政策 / 治理，偏负）：Mast 称总法律顾问 Teter 闭门证词与黄仁勋前一天说法多处矛盾、Teter 是出口合规决策者；公司称是补充说明，具体矛盾点未公开，周四参议院公开听证不确定性上升。",
-    "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"
    }
   ],
   "ANET": [
@@ -955,6 +955,11 @@
   ],
   "CRM": [
    {
+    "date": "2026-12-03",
+    "text": "资金面 / 情绪面偏负：财报后首个正股交易日 −10.4% 至 172.26，跌破 2027 前瞻中值 182，弱指引被市场全面定价，与“逆风”趋势判断一致。",
+    "url": "https://www.benzinga.com/markets/earnings/26/12/63815066/salesforce-stock-sinks-as-soft-outlook-overshadows-q3-double-beat"
+   },
+   {
     "date": "2026-12-02",
     "text": "基本面补充（偏负）：四季度 cRPO 指引 +9%，低于预期 11%，自由现金流 14.7 亿低于预期 19.4 亿；同时发布 ChatGPT 接入 CRM 数据的插件，并宣布收购 Braze（约 56 亿）、Cresta（27 亿）。",
     "url": "https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/"
@@ -973,11 +978,6 @@
     "date": "2026-11-29",
     "text": "预期面：12-02 财报被看作软件股应对 AI 冲击的检验，IGV 近一月 −12.9%，价格略高于 2027 中值。",
     "url": "https://finance.yahoo.com/quote/CRM"
-   },
-   {
-    "date": "2026-11-17",
-    "text": "产业面（中性偏正）：与微软合作 Copilotforce，Fabric 与 Data 360 双向零拷贝，把 Salesforce 客户数据带进 Copilot / Teams，附 38 个预置技能——Agentforce 之外多一个分销渠道，但有把客户界面让给微软的风险。今日 −9.45% 收 194.52，约在 2027 前瞻中值 193.35。",
-    "url": "https://siliconangle.com/2026/11/18/at-ignite-2026-microsoft-reinvents-copilot-as-the-autonomous-engine-of-enterprise-work/"
    }
   ],
   "NOW": [
@@ -1724,9 +1724,9 @@
  "daily": [
   {
    "date": "2026-12-03",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 14 篇】产业面（算力供给多元化）偏正：据 DCD 转述 Bloomberg，Meta 正与 Blackstone 支持的 neocloud Crux AI 谈判，以五年期租赁约 375MW 的 Google TPU 产能，另一笔规模相近的 Google Cloud 产能协议也在谈，两笔据称各值数百亿美元，条款未定、各方未置评（本站未能独立查证）；同时据 DCD 转述 The Information，OpenAI 正与 SB Energy 洽谈在德州 Freebird 园区部署约 300MW 与 Broadcom 合作设计的自研芯片 Jalapeño。两条都说明算力总需求没有减速，但增量正在向 TPU / 定制 ASIC 分流——对 GOOGL、AVGO 偏正，对 NVDA 是份额层面的边际压力而非需求压力（判断）。预期面：今天 10:00 参议院银行委员会出口管制听证照常进行，黄仁勋为唯一证人；据 CNBC 标题，英伟达芯片曾被用于训练一颗中资卫星的 AI、该卫星后被伊朗用于针对美军基地（细节未查证），这会加重听证的政策压力。情绪面（量子 / 密码线）：据 CNBC 标题，比特币因量子安全担忧下跌 13%（细节未查证，搜索未找到正文）；与 12 月 2 日八家科技公司联名支持加快后量子密码迁移、ONCD / NSA / CISA 联合声明称美国 AI 公司已披露影响部分现役密码的发现（The Quantum Insider）同一条线——这是“AI 加速密码分析”的风险叙事，不是量子硬件取得了破解能力。另据 MarketWatch 标题，高盛把 MU 上调为“买入”（具体目标价未查证），与 11 月下旬市场定价“存储见顶”的方向相反。浪位：03:15~04:12 推送显示 AI 二浪在“启动初期”与“价格先行，财报待验证”之间来回，量子二浪在“尚未启动”与“财报已改善，价格未反映”之间来回，属阈值附近抖动，沿用昨晚结论。五面中产业面（算力需求）偏正、预期面（NVDA 政策线）偏负，整体结论不变。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 14 篇】产业面（算力供给多元化）偏正：据 DCD 转述 Bloomberg，Meta 正与 Blackstone 支持的 neocloud Crux AI 谈判，以五年期租赁约 375MW 的 Google TPU 产能，另一笔规模相近的 Google Cloud 产能协议也在谈，两笔据称各值数百亿美元，条款未定、各方未置评（本站未能独立查证）；同时据 DCD 转述 The Information，OpenAI 正与 SB Energy 洽谈在德州 Freebird 园区部署约 300MW 与 Broadcom 合作设计的自研芯片 Jalapeño。两条都说明算力总需求没有减速，但增量正在向 TPU / 定制 ASIC 分流——对 GOOGL、AVGO 偏正，对 NVDA 是份额层面的边际压力而非需求压力（判断）。预期面：今天 10:00 参议院银行委员会出口管制听证照常进行，黄仁勋为唯一证人；据 CNBC 标题，英伟达芯片曾被用于训练一颗中资卫星的 AI、该卫星后被伊朗用于针对美军基地（细节未查证），这会加重听证的政策压力。情绪面（量子 / 密码线）：据 CNBC 标题，比特币因量子安全担忧下跌 13%（细节未查证，搜索未找到正文）；与 12 月 2 日八家科技公司联名支持加快后量子密码迁移、ONCD / NSA / CISA 联合声明称美国 AI 公司已披露影响部分现役密码的发现（The Quantum Insider）同一条线——这是“AI 加速密码分析”的风险叙事，不是量子硬件取得了破解能力。另据 MarketWatch 标题，高盛把 MU 上调为“买入”（具体目标价未查证），与 11 月下旬市场定价“存储见顶”的方向相反。浪位：03:15~04:12 推送显示 AI 二浪在“启动初期”与“价格先行，财报待验证”之间来回，量子二浪在“尚未启动”与“财报已改善，价格未反映”之间来回，属阈值附近抖动，沿用昨晚结论。五面中产业面（算力需求）偏正、预期面（NVDA 政策线）偏负，整体结论不变。 【07:28 更新】预期面（NVDA 政策线）继续偏负：据 Tom's Hardware 标题，众议院中国特别委员会称英伟达与中方有“秘密协议”，并批评黄仁勋对台湾相关间谍风险了解不足（细节未查证，搜索未找到委员会原文）；据 Seeking Alpha 标题，参议员 Warren 称拆分英伟达“可能是答案”（细节未查证）。这些是 10:00 参议院听证前后的政治表态，不是监管动作，也不涉需求数据。NVDA 现价 148.98（−1.8%），处 2027 前瞻区间下沿 101 至中值 182 之间。CRM 正股收盘后反应落地，今天 −10.4% 至 172.26，略低于 2027 前瞻中值 182，与昨晚“逆风”判断一致。五面中仅预期面（政策）继续偏负，整体结论不变；量子、航天浪位推送仍属阈值附近抖动。",
    "sectors": {
-    "ai": "【06:28】Meta 据报与 Crux AI 谈判租赁约 375MW Google TPU 产能（DCD 转述 Bloomberg，未独立查证）；OpenAI 据报在德州部署约 300MW 自研 Jalapeño（与 Broadcom 合作，单颗 700W，DCD 转述 The Information）。前 Google Cloud 网络负责人 Sachin Gupta 出任 Groq CEO，Groq 2027 年扩产将使用英伟达 Vera Rubin / LPX（DCD）。算力需求不变、增量向 TPU / ASIC 分流。据 MarketWatch 标题，高盛上调 MU 至买入（细节未查证）。不改结论。",
+    "ai": "【06:28】Meta 据报与 Crux AI 谈判租赁约 375MW Google TPU 产能（DCD 转述 Bloomberg，未独立查证）；OpenAI 据报在德州部署约 300MW 自研 Jalapeño（与 Broadcom 合作，单颗 700W，DCD 转述 The Information）。前 Google Cloud 网络负责人 Sachin Gupta 出任 Groq CEO，Groq 2027 年扩产将使用英伟达 Vera Rubin / LPX（DCD）。算力需求不变、增量向 TPU / ASIC 分流。据 MarketWatch 标题，高盛上调 MU 至买入（细节未查证）。不改结论。 【07:28】NVDA 政策噪音增多（众议院特别委员会“秘密协议”指控、Warren 拆分言论，均为标题，未查证）；CRM 正股 −10.4%，应用层“席位被 Agent 侵蚀”的逆风叙事继续被定价。不改结论。",
     "quantum": "【06:28】八家科技公司（含 Amazon、Google、Microsoft、OpenAI、Anthropic 等）12-02 联名支持尽快迁移 NIST 后量子标准，ONCD / NSA / CISA 同日联合声明称 AI 公司披露了影响部分现役密码的发现、但不构成迫在眉睫的大范围威胁（The Quantum Insider）；据 CNBC 标题，比特币因量子安全担忧跌 13%（未查证）。IonQ 与印度 C-DAC 签 MoU（无金额，公司新闻稿）；Bluefors 获 DevCo 11 亿欧元延续基金支持、年收入约 2.4 亿欧元（公司自述）——低温供应链层先赚钱。不改结论。",
     "robotics": "无重要新信息。",
     "aerospace": "【06:28】据 Seeking Alpha 标题，Amazon 从 Blue Origin 再锁定 120 次发射（细节未查证，此前 Amazon 公开的 Leo 发射清单为 100 余次）；若属实，Leo 星座部署节奏的发射瓶颈缓解。今天特斯拉股东大会，SpaceX-特斯拉合并是否有新细节待看（CNBC、Barron's 标题）。不改结论。",
@@ -1747,7 +1747,7 @@
     },
     {
      "t": "NVDA",
-     "why": "今天 10:00 参议院银行委员会出口管制听证；据 CNBC 标题其芯片曾被用于训练后被伊朗使用的中资卫星 AI（未查证）。快照 151.72，处 2027 前瞻下沿 102.98~中值 185.82 之间。"
+     "why": "今天 10:00 参议院银行委员会出口管制听证；据 CNBC 标题其芯片曾被用于训练后被伊朗使用的中资卫星 AI（未查证）。快照 151.72，处 2027 前瞻下沿 102.98~中值 185.82 之间。 07:28：众议院特别委员会、Warren 相继施压（标题，未查证），现价 148.98 仍在 2027 前瞻下沿~中值之间。"
     },
     {
      "t": "MU",
@@ -1760,6 +1760,10 @@
     {
      "t": "AMZN",
      "why": "据 Seeking Alpha 标题从 Blue Origin 再锁定 120 次发射（未查证）。快照 262.47，处 2027 前瞻中值 214.84~上沿 338.92 之间。"
+    },
+    {
+     "t": "CRM",
+     "why": "12-02 四季度指引偏弱后正股 −10.4% 至 172.26，低于 2027 前瞻中值 182、高于下沿 126；关注 FY2028 首次指引与 Agentforce 按用量收费披露。"
     }
    ],
    "sources": [
@@ -1802,6 +1806,14 @@
     [
      "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it – CNBC（标题）",
      "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
+    ],
+    [
+     "Nvidia made a secret agreement with the CCP, House Select claims – Tom's Hardware（标题）",
+     "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more"
+    ],
+    [
+     "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips – CNBC",
+     "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html"
     ]
    ]
   },
@@ -3897,7 +3909,7 @@
    ]
   }
  ],
- "updated": "2026-12-03T06:28",
+ "updated": "2026-12-03T07:28",
  "trend": {
   "NVDA": {
    "date": "2026-11-30",
