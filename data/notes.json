@@ -369,6 +369,11 @@
   "TSLA": [
    {
     "date": "2026-12-03",
+    "text": "预期面（合并溢价）分歧：CLSA 假设特斯拉股东获 35% 溢价、1 换 4 股 SpaceX，目标价 520；WSJ / RBC / JPM 口径约 20%~35%，尚无谈定条款，12-08 SpaceX 锁定期结束后或出条款。",
+    "url": "https://stocktwits.com/news-articles/markets/equity/tesla-and-space-x-are-speeding-towards-a-merger-says-clsa-analyst-sees-35-premium-for-tsla-holders/cNR4ftVR9Fm"
+   },
+   {
+    "date": "2026-12-03",
     "text": "产业面（自研芯片）偏负：据报已放弃车用 AI4.5（内存带宽问题），考虑 AI5/AI6 低功耗版；TeraFab EUV 交付推迟至 2027 年初。预期面：合并据 CNBC 标题力争圣诞前定稿，未宣布。",
     "url": "https://www.datacenterdynamics.com/en/news/elon-musk-wants-100-asml-euv-lithography-machines-at-texas-terafab-by-end-of-decade-report/"
    },
@@ -386,11 +391,6 @@
     "date": "2026-12-01",
     "text": "情绪面：SpaceX 合并传闻推动股价到 5 个月新高，基本面与预期面没有新信息。",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU3Z2SlNIY3ZtVDBkQXAxM19namlmczBXeFUxanNrX290OVVud1BfY3NQazJ2TV9mb19KOTVNcXdsSGFoZDZWeTVDa3RIY3pfMnMwWk9qOVdEbV9fNEFGMV9sc2JzNW1iY1hSSGdiYkJ0UDhBUDhtVVd2U3JkbTdIYkp2ZXl3dkxPTzU5cDYzUlNYTmlibzRLb2w3OTBLZ1A2anF2VktJZjRkOFlybFNvaHlXc1k4N1UyTDctWld2RHc3dGxYNFE?oc=5"
-   },
-   {
-    "date": "2026-11-30",
-    "text": "预期面 / 情绪面：11-30 收 413.73（+3.4%），合并据报临近仍未宣布，现价高于 2027 前瞻中值约 26%。",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-tesla-shares-rise-tech-170044425.html"
    }
   ],
   "MSFT": [
@@ -1766,13 +1766,13 @@
  "daily": [
   {
    "date": "2026-12-03",
-   "market": "（收盘后完整研判，含白天各小时增量与前一晚以来 Summizer 新增的 2 篇）今天的主线是“AI 加速密码分析”：据 CNBC，Anthropic 12-01 宣布其模型解决了与格密码相关的数学问题，NSA 随后要求加快升级，Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 八家联名支持 NIST 后量子标准；NSA 同时表示不构成“迫在眉睫的大范围威胁”。市场按“采购理由”定价：网络安全股集体大涨（快照 ZS +14.3%、PANW +14.2%、CRWD +13.5%、NET +13.2%、FTNT +11.3%、FFIV +18.1%），量子股同步拉升（QNT +27.6%、IONQ +20.3%、RGTI +16.1%、IBM +8.7%），比特币据 CNBC 跌至约 5.2 万美元、MSTR 单日跌 15%~17%（两篇 CNBC 口径不同）——这是情绪面 / 预期面的重估，不是量子硬件取得破解能力。资金面不变：资金面得分 17（钱贵），10 年期美债 5.08%、一年 +99bp，美元指数 105.05；情绪面中性（热度 49），CNN 恐贪 47、一周前 21，恐慌已明显退潮，但三倍杠杆 ETF 成交占比 73% 分位、偏热。浪位：21:40 UTC 推送 AI 二浪由“启动初期”回到“尚未启动”（只满足收入增速、RPO），量子二浪升为“主升浪进行中”（相对强度、上涨广度、收入增速、经营效率、RPO 五项满足）——量子二浪的价格条件是今天单日暴涨推上去的，需看能否持续数日再确认。NVDA 方面，参议院听证结束收于 150.57（−0.8%），政策 / 声誉风险加重但无监管动作。宏观博主（美投，2026-10-17）认为通胀推动的温和加息已被定价、唯一尾部风险是激进加息冲击 AI 融资链；与本站资金面“钱贵”读数一致，但 10 年期此后又上行到 5.08%，尾部风险没有消退。整体结论：资金面偏紧不变，情绪面从恐慌回到中性，资金正从算力龙头轮动到安全 / 后量子主题。【16:27 更新，含 Summizer 新增的 1 篇】据 SiliconANGLE，AI 编程公司 Cognition（未上市）完成逾 30 亿美元融资、估值 780 亿美元，自称三个月内 ARR 增加 5 亿至 14 亿美元（公司口径，未独立核实）；同日 CNBC 报道 Amazon 发布开放权重模型、NVDA 更新 Nemotron。这只强化 AI 应用层（企业级 AI 编程）的产业面与一级市场预期面，不涉及上市公司基本面；NVDA 听证相关新闻已在上文覆盖。五面结论不变。【17:28 更新，含 Summizer 新增的 1 篇】NVDA 听证复盘出现两点新信息（TechCrunch）：参议员指出 Nvidia 在仍向 Megaspeed 供货的最后一季新加坡营收占比 22%、全年 +81%，随后公司改了地区营收披露口径；会后据《纽约时报》报道 Trump 表示放手让共和党调查、如有新信息会撤回支持，Warren 称黄仁勋对国会撒谎、将讨论移交司法部（具体证词未点明，1 月前难成行）。这把事件从“出口合规 / 声誉”推向“财务披露”，NVDA 预期面进一步偏负、政治保护伞松动；但盘后快照 151.72，仍在 2027 前瞻区间下沿~中值，基本面与算力需求无变化，整体结论不变。另据 Bloomberg 标题，一笔有 Nvidia 担保的 31 亿美元 AI 芯片贷款停滞（细节未查证）；据 CNBC 标题马斯克提示 Cybercab 风险（细节未查证）。【18:28 更新，含 Summizer 新增的 1 篇】据 Reuters 标题，Anthropic 已确定进入纳斯达克 100 指数；此前 Bloomberg、IBD 等报道其按“快速纳入”规则预计 12 月 21 日前后生效（部分来源写 12 月 18 日，日期有分歧），J.P. Morgan 估算跟踪指数的资金需买入约 127 亿美元（策略师估算）。这影响的是资金面：被动资金需同比例减持其他成分股，短期对大权重科技股是小幅的结构性卖压（判断），与 11 月 Trefis“Anthropic 分流 AI 敞口资金”的观点同向。另据 SiliconANGLE，推理调度平台 Baseten（未上市）完成 30 亿美元 G 轮、估值最高 300 亿美元，Nvidia 与 CapitalG 跟投，只强化“推理层”的产业面和一级市场预期面；Nvidia 就黄仁勋听证发表声明，没有新事实。五面整体结论不变。",
+   "market": "（收盘后完整研判，含白天各小时增量与前一晚以来 Summizer 新增的 2 篇）今天的主线是“AI 加速密码分析”：据 CNBC，Anthropic 12-01 宣布其模型解决了与格密码相关的数学问题，NSA 随后要求加快升级，Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 八家联名支持 NIST 后量子标准；NSA 同时表示不构成“迫在眉睫的大范围威胁”。市场按“采购理由”定价：网络安全股集体大涨（快照 ZS +14.3%、PANW +14.2%、CRWD +13.5%、NET +13.2%、FTNT +11.3%、FFIV +18.1%），量子股同步拉升（QNT +27.6%、IONQ +20.3%、RGTI +16.1%、IBM +8.7%），比特币据 CNBC 跌至约 5.2 万美元、MSTR 单日跌 15%~17%（两篇 CNBC 口径不同）——这是情绪面 / 预期面的重估，不是量子硬件取得破解能力。资金面不变：资金面得分 17（钱贵），10 年期美债 5.08%、一年 +99bp，美元指数 105.05；情绪面中性（热度 49），CNN 恐贪 47、一周前 21，恐慌已明显退潮，但三倍杠杆 ETF 成交占比 73% 分位、偏热。浪位：21:40 UTC 推送 AI 二浪由“启动初期”回到“尚未启动”（只满足收入增速、RPO），量子二浪升为“主升浪进行中”（相对强度、上涨广度、收入增速、经营效率、RPO 五项满足）——量子二浪的价格条件是今天单日暴涨推上去的，需看能否持续数日再确认。NVDA 方面，参议院听证结束收于 150.57（−0.8%），政策 / 声誉风险加重但无监管动作。宏观博主（美投，2026-10-17）认为通胀推动的温和加息已被定价、唯一尾部风险是激进加息冲击 AI 融资链；与本站资金面“钱贵”读数一致，但 10 年期此后又上行到 5.08%，尾部风险没有消退。整体结论：资金面偏紧不变，情绪面从恐慌回到中性，资金正从算力龙头轮动到安全 / 后量子主题。【16:27 更新，含 Summizer 新增的 1 篇】据 SiliconANGLE，AI 编程公司 Cognition（未上市）完成逾 30 亿美元融资、估值 780 亿美元，自称三个月内 ARR 增加 5 亿至 14 亿美元（公司口径，未独立核实）；同日 CNBC 报道 Amazon 发布开放权重模型、NVDA 更新 Nemotron。这只强化 AI 应用层（企业级 AI 编程）的产业面与一级市场预期面，不涉及上市公司基本面；NVDA 听证相关新闻已在上文覆盖。五面结论不变。【17:28 更新，含 Summizer 新增的 1 篇】NVDA 听证复盘出现两点新信息（TechCrunch）：参议员指出 Nvidia 在仍向 Megaspeed 供货的最后一季新加坡营收占比 22%、全年 +81%，随后公司改了地区营收披露口径；会后据《纽约时报》报道 Trump 表示放手让共和党调查、如有新信息会撤回支持，Warren 称黄仁勋对国会撒谎、将讨论移交司法部（具体证词未点明，1 月前难成行）。这把事件从“出口合规 / 声誉”推向“财务披露”，NVDA 预期面进一步偏负、政治保护伞松动；但盘后快照 151.72，仍在 2027 前瞻区间下沿~中值，基本面与算力需求无变化，整体结论不变。另据 Bloomberg 标题，一笔有 Nvidia 担保的 31 亿美元 AI 芯片贷款停滞（细节未查证）；据 CNBC 标题马斯克提示 Cybercab 风险（细节未查证）。【18:28 更新，含 Summizer 新增的 1 篇】据 Reuters 标题，Anthropic 已确定进入纳斯达克 100 指数；此前 Bloomberg、IBD 等报道其按“快速纳入”规则预计 12 月 21 日前后生效（部分来源写 12 月 18 日，日期有分歧），J.P. Morgan 估算跟踪指数的资金需买入约 127 亿美元（策略师估算）。这影响的是资金面：被动资金需同比例减持其他成分股，短期对大权重科技股是小幅的结构性卖压（判断），与 11 月 Trefis“Anthropic 分流 AI 敞口资金”的观点同向。另据 SiliconANGLE，推理调度平台 Baseten（未上市）完成 30 亿美元 G 轮、估值最高 300 亿美元，Nvidia 与 CapitalG 跟投，只强化“推理层”的产业面和一级市场预期面；Nvidia 就黄仁勋听证发表声明，没有新事实。五面整体结论不变。【21:28 更新】两条增量，均不改变五面结论：①特斯拉-SpaceX 合并的预期面——CLSA 11-30 上调特斯拉至跑赢大盘、目标价 520 美元，模型假设特斯拉股东获 35% 溢价、每股换 4 股 SpaceX（分析师假设，非协议条款）；WSJ 口径是股东可能要求约 20% 以上溢价，RBC、JPM 估 20%~35%，也有人认为没有溢价；SpaceX IPO 锁定期 12-08 结束后可能出现首批条款。TSLA 快照 424.76，在 2027 前瞻区间中值（347.68）~上沿之间，溢价仍是事件定价（判断）。②据 Reuters 标题，Nvidia 律师称中国科技巨头就对华芯片销售的限制条件向美国政府提交过意见（细节未查证）；此前 Lutnick 表示 Nvidia 必须接受 H200 对华许可条款，属 NVDA 政策面的延续，不是新的监管动作。",
    "sectors": {
-    "ai": "网络安全（AI 应用的防守侧）产业面转正：AI 让漏洞发现和利用都提速——CNBC 引 CrowdStrike CEO 称今年发现约 1.7 万个漏洞（去年约 4000），近半近期漏洞有 AI 参与，Palo Alto Unit 42 案件量增四倍；Summizer 新增两篇 re:Invent 访谈（Miggo、IBM，均为厂商自述）也指向“补丁跟不上、先做缓解”的需求。这改变的是产业面和预期面（安全支出优先级上升），基本面要到下一季 ARR 才能验证。算力侧：Meta 据报租 Google TPU、OpenAI 自研芯片落地德州（DCD，未独立查证），GPU 租金指数稳中有升（TechCrunch）；NVDA 听证后政策 / 声誉风险上升；C3.ai 撤回指引后 −34.5%，属个股问题。AI 二浪退回“尚未启动”。【16:27】AI 编程赛道分化：Cognition 估值 780 亿美元、ARR 自称 14 亿美元，而消费级 vibe-coding 公司转向广告、个别竞品关停（Summizer 综合 SiliconANGLE）；价值向能控推理成本、接企业项目的少数玩家集中，算力需求侧继续得到一级市场资金支撑（判断）。【17:28】NVDA 风险性质变化：新加坡营收口径问题使听证从出口合规延伸到财务披露（可与 SEC 调查、集体诉讼相连），Trump 表态放手调查、Warren 拟推动移交司法部；12-17 商务部长 Lutnick 出席听证是否公开出口许可申请是下一个观察点。另据 Bloomberg 标题，一笔有 Nvidia 担保的 31 亿美元芯片贷款停滞（细节未查证），若属实说明担保链开始影响 neocloud 融资（判断）。【18:28】Anthropic 预计月内进入纳指 100（JPM 估被动买入约 127 亿美元），对 AI 敞口资金的分流从“主动选择”变为“被动再平衡”，软件 / 大型科技成分股承受小幅卖压（判断）；Baseten 以不自建机房、跨 20 多家云调度 GPU 的模式拿到 300 亿美元估值，说明推理调度和 agent 运行环境这层软件开始被资本单独定价（公司自述的 99.99% 可用性未独立核实）。",
+    "ai": "网络安全（AI 应用的防守侧）产业面转正：AI 让漏洞发现和利用都提速——CNBC 引 CrowdStrike CEO 称今年发现约 1.7 万个漏洞（去年约 4000），近半近期漏洞有 AI 参与，Palo Alto Unit 42 案件量增四倍；Summizer 新增两篇 re:Invent 访谈（Miggo、IBM，均为厂商自述）也指向“补丁跟不上、先做缓解”的需求。这改变的是产业面和预期面（安全支出优先级上升），基本面要到下一季 ARR 才能验证。算力侧：Meta 据报租 Google TPU、OpenAI 自研芯片落地德州（DCD，未独立查证），GPU 租金指数稳中有升（TechCrunch）；NVDA 听证后政策 / 声誉风险上升；C3.ai 撤回指引后 −34.5%，属个股问题。AI 二浪退回“尚未启动”。【16:27】AI 编程赛道分化：Cognition 估值 780 亿美元、ARR 自称 14 亿美元，而消费级 vibe-coding 公司转向广告、个别竞品关停（Summizer 综合 SiliconANGLE）；价值向能控推理成本、接企业项目的少数玩家集中，算力需求侧继续得到一级市场资金支撑（判断）。【17:28】NVDA 风险性质变化：新加坡营收口径问题使听证从出口合规延伸到财务披露（可与 SEC 调查、集体诉讼相连），Trump 表态放手调查、Warren 拟推动移交司法部；12-17 商务部长 Lutnick 出席听证是否公开出口许可申请是下一个观察点。另据 Bloomberg 标题，一笔有 Nvidia 担保的 31 亿美元芯片贷款停滞（细节未查证），若属实说明担保链开始影响 neocloud 融资（判断）。【18:28】Anthropic 预计月内进入纳指 100（JPM 估被动买入约 127 亿美元），对 AI 敞口资金的分流从“主动选择”变为“被动再平衡”，软件 / 大型科技成分股承受小幅卖压（判断）；Baseten 以不自建机房、跨 20 多家云调度 GPU 的模式拿到 300 亿美元估值，说明推理调度和 agent 运行环境这层软件开始被资本单独定价（公司自述的 99.99% 可用性未独立核实）。【21:28】据 Reuters 标题，中国科技巨头就 Nvidia 对华芯片销售的限制条件向美政府提交意见（细节未查证），对华 H200 仍是“已获批、条件未落地”的状态。",
     "quantum": "情绪面大幅偏正、基本面未变：后量子迁移从“远期合规”变成“NSA + 八家科技公司公开催促”，Cloudflare 把后量子期限从 2029 提前到 2027（CNBC），量子股集体大涨，二浪推送升为“主升浪进行中”。但触发点是 AI 做密码分析，量子硬件本身没有新里程碑，受益更直接的是后量子密码与安全软件，量子整机公司是叙事外溢（判断）。IonQ 与印度 C-DAC 签 MoU（无金额）、Bluefors 获 11 亿欧元延续基金（The Quantum Insider）。",
     "robotics": "无重要新信息。",
     "aerospace": "产业面偏正：据 CNBC / Seeking Alpha 标题，Amazon 向 Blue Origin 购买 120 次发射以缓解运力紧张（本站未查到正文，与 Blue Origin 官网此前公布的 12 次 + 最多 15 次选择权口径差异待核）。SpaceX-特斯拉合并据 CNBC 标题力争圣诞前定稿，仍未宣布。",
-    "autonomous": "无方向性新信息：特斯拉股东大会前瞻集中在 SpaceX 合并（未宣布），据 Seeking Alpha 标题特斯拉重组运营以扩大 Cybercab / Robotaxi 业务、Waymo 据 Bloomberg 标题在谈约 1400 亿美元估值的老股转让（均未查证）。自动驾驶一浪 10:14 推送升为“财报已改善，价格未反映”，收盘快照维持该状态。【17:28】据 CNBC 标题，马斯克公开提示 Cybercab 运营风险（细节未查证），属预期面的表态，无新数据。"
+    "autonomous": "无方向性新信息：特斯拉股东大会前瞻集中在 SpaceX 合并（未宣布），据 Seeking Alpha 标题特斯拉重组运营以扩大 Cybercab / Robotaxi 业务、Waymo 据 Bloomberg 标题在谈约 1400 亿美元估值的老股转让（均未查证）。自动驾驶一浪 10:14 推送升为“财报已改善，价格未反映”，收盘快照维持该状态。【17:28】据 CNBC 标题，马斯克公开提示 Cybercab 运营风险（细节未查证），属预期面的表态，无新数据。【21:28】合并溢价分歧：CLSA 模型假设 35% 溢价、1 换 4，WSJ / RBC / JPM 口径 20%~35%，尚无谈定的换股比例；12-08 SpaceX 锁定期结束是下一个时间点。"
    },
    "watch": [
     {
@@ -1814,6 +1814,10 @@
     {
      "t": "AI",
      "why": "撤回全年指引后 −34.5% 至 7.19，仍在 2027 前瞻中值 6.54~上沿 7.78 之间——区间基于撤回前的一致预期，若分析师下修，区间会继续下移。"
+    },
+    {
+     "t": "TSLA",
+     "why": "合并溢价分歧（CLSA 假设 35%、WSJ 口径 20% 以上），现价 424.76 在 2027 前瞻区间中值 347.68~上沿 862.7 之间，高于中值约 22%，溢价属事件定价。"
     }
    ],
    "sources": [
@@ -1972,6 +1976,18 @@
     [
      "AI cloud provider Baseten raises $3B more in funding（SiliconANGLE）",
      "https://siliconangle.com/2026/12/03/ai-cloud-provider-baseten-raises-3b-more-in-funding/"
+    ],
+    [
+     "TIKR：CLSA 称特斯拉与 SpaceX 正加速走向合并",
+     "https://www.tikr.com/blog/tesla-rises-2-on-spacex-deal-report-as-clsa-says-pair-is-speeding-towards-a-merger"
+    ],
+    [
+     "Stocktwits：CLSA 假设特斯拉股东获 35% 溢价",
+     "https://stocktwits.com/news-articles/markets/equity/tesla-and-space-x-are-speeding-towards-a-merger-says-clsa-analyst-sees-35-premium-for-tsla-holders/cNR4ftVR9Fm"
+    ],
+    [
+     "Reuters（经 AOL）：Lutnick 称 Nvidia 须接受对华销售限制",
+     "https://www.aol.com/articles/nvidia-must-live-guardrails-around-170814197.html"
     ]
    ]
   },
@@ -4067,7 +4083,7 @@
    ]
   }
  ],
- "updated": "2026-12-03T18:28",
+ "updated": "2026-12-03T21:28",
  "trend": {
   "NVDA": {
    "date": "2026-11-30",
