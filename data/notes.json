@@ -3,6 +3,11 @@
   "NVDA": [
    {
     "date": "2026-12-04",
+    "text": "预期面（财务披露）偏负：据 Semafor，三季度 10-Q 可能延迟，CFO 称需对调查相关风险披露做更多尽调；是否已逾期来源有分歧，未见重述。盘中约 −8.3%，情绪面偏负。",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-delayed-cfo-141317187.html"
+   },
+   {
+    "date": "2026-12-04",
     "text": "预期面 / 情绪面偏负：WSJ 称 OpenAI 11 月末年化收入约 500 亿美元、比内部目标低近 20%，算力需求链第一次出现客户收入端的负面数据；叠加听证后续，据 CNBC 盘前跌超 4%。",
     "url": "https://cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
    },
@@ -20,11 +25,6 @@
     "date": "2026-12-03",
     "text": "预期面（治理 / 声誉）偏负：听证结束，据 Reuters、CNBC 标题两党议员就黄仁勋婚外情事件提出批评、调查加码，另有众议员指控对华 GPU 出口收费安排违宪（细节未查证）；股价收 −0.8%，市场反应温和，仍无监管动作。",
     "url": "https://news.google.com/search?q=Nvidia+CEO+faces+ridicule+and+rebuke+from+both+parties"
-   },
-   {
-    "date": "2026-12-03",
-    "text": "基本面（下游需求）偏正、风险结构变化：GPU 现货租金指数未松动（Ornn B200 三个月 6.38→8.92 美元/小时），但英伟达对数据中心租约最高 1180 亿美元担保、最多 320 亿美元算力回购承诺，使其与 neocloud 租金和融资链直接挂钩；token 用量增速放缓是待观察的隐忧。",
-    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
    }
   ],
   "ANET": [
@@ -226,6 +226,11 @@
   ],
   "CRWV": [
    {
+    "date": "2026-12-04",
+    "text": "预期面 / 情绪面偏负：OpenAI 收入落后目标的报道后被视为敞口最大的 neocloud 之一，盘中约 −12.7%。",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTZNanNLemQyclFaY2xJOXJCWFc5M2txYS11Z01EdzNjNWdQSG5iWFRaRWNlenFOWkVnbTl2cXRVRnUweEVmR1RickZKU041TzljWmZVRlUtX1V2NWRzM2NyeGJ1ZjFoSXBMSDVwVERFbDZfSGZNV1VqT0EySG5iM1hWUQ?oc=5"
+   },
+   {
     "date": "2026-12-01",
     "text": "资金面偏负：Edged 芝加哥 72MW 园区（CoreWeave 16 年租约）因 ComEd 供电延迟推迟至约 2028Q2，S&P 下调票据评级；CoreWeave 获租金抵扣、再延迟约 8 个月可终止——电力延迟影响其 2027 上线容量。Moody's 同日将 CoreWeave 列入 2027 资本开支超 1 万亿美元、依赖举债的六家之一。",
     "url": "https://www.datacenterdynamics.com/en/news/edged-sees-credit-ratings-downgraded-due-to-challenges-at-chicago-data-center-project/"
@@ -244,11 +249,6 @@
     "date": "2026-11-25",
     "text": "资金面：据 Seeking Alpha 转引报道标题，拟以 Meta 算力合同支撑出售 45 亿美元贷款（细节未查证）；合同抵押式融资通道仍开着，但信用利差高位下融资成本偏高。",
     "url": ""
-   },
-   {
-    "date": "2026-11-25",
-    "text": "TechCrunch 播客指出 Nvidia 担保只覆盖接近可运行的项目，neocloud 建设期风险回到开发商和贷款方；与 CDS 利差创纪录同向，资金面 / 融资面偏负。",
-    "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/"
    }
   ],
   "RKLB": [
@@ -368,6 +368,11 @@
   ],
   "TSLA": [
    {
+    "date": "2026-12-04",
+    "text": "预期面：中国 FSD 批准据 Electrek 仅为“部分”批准、旧版 v14，早间正面影响打折（细节未查证）。",
+    "url": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/"
+   },
+   {
     "date": "2026-12-03",
     "text": "预期面（合并溢价）分歧：CLSA 假设特斯拉股东获 35% 溢价、1 换 4 股 SpaceX，目标价 520；WSJ / RBC / JPM 口径约 20%~35%，尚无谈定条款，12-08 SpaceX 锁定期结束后或出条款。",
     "url": "https://stocktwits.com/news-articles/markets/equity/tesla-and-space-x-are-speeding-towards-a-merger-says-clsa-analyst-sees-35-premium-for-tsla-holders/cNR4ftVR9Fm"
@@ -386,11 +391,6 @@
     "date": "2026-12-01",
     "text": "情绪面 / 预期面：据 WSJ 标题，董事会交叉任职使 SpaceX 合并复杂化（细节未查证），合并仍未宣布，基本面无新信息。",
     "url": "https://news.google.com/search?q=The+Board+Ties+Complicating+a+Potential+SpaceX-Tesla+Merger"
-   },
-   {
-    "date": "2026-12-01",
-    "text": "情绪面：SpaceX 合并传闻推动股价到 5 个月新高，基本面与预期面没有新信息。",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU3Z2SlNIY3ZtVDBkQXAxM19namlmczBXeFUxanNrX290OVVud1BfY3NQazJ2TV9mb19KOTVNcXdsSGFoZDZWeTVDa3RIY3pfMnMwWk9qOVdEbV9fNEFGMV9sc2JzNW1iY1hSSGdiYkJ0UDhBUDhtVVd2U3JkbTdIYkp2ZXl3dkxPTzU5cDYzUlNYTmlibzRLb2w3OTBLZ1A2anF2VktJZjRkOFlybFNvaHlXc1k4N1UyTDctWld2RHc3dGxYNFE?oc=5"
    }
   ],
   "MSFT": [
@@ -1662,7 +1662,7 @@
   "ai": [
    {
     "date": "2026-12-04",
-    "text": "需求侧出现第一个疑点：WSJ 报道 OpenAI 四季度收入落后内部目标近 20%，neocloud / 芯片股盘前大跌；同时北欧三国均已暂停或收紧数据中心大负荷并网，电力约束与客户收入兑现成为算力链的两大变量（判断）。"
+    "text": "需求侧出现第一个疑点：WSJ 报道 OpenAI 四季度收入落后内部目标近 20%，neocloud / 芯片股盘前大跌；同时北欧三国均已暂停或收紧数据中心大负荷并网，电力约束与客户收入兑现成为算力链的两大变量（判断）。 开盘后又出现龙头 NVDA 10-Q 可能延迟的披露风险（Semafor），算力链跌幅扩大。"
    },
    {
     "date": "2026-12-03",
@@ -1776,18 +1776,18 @@
  "daily": [
   {
    "date": "2026-12-04",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 16 篇】今早的主线是 AI 需求侧第一次出现负面数据：据 WSJ（CNBC、Reuters 转述），OpenAI 11 月末年化收入约 500 亿美元，与两个月前持平、比内部目标低近 20%，报道把原因归于 GPT-6.2 反响偏弱，并称可能影响其 2027 年 IPO。盘前 neocloud 和芯片股领跌（据 CNBC，CoreWeave 跌近 8%、Arm 跌近 9%，Nvidia 叠加听证后续跌超 4%），纳指期货约 −1.6%。这改变的是预期面（AI 收入兑现节奏）和情绪面，往负面方向；产业面的数据中心投资仍在扩张（AirTrunk 日本 200 亿美元、Microsoft Aurora 园区），但电力约束继续收紧（瑞典暂停 50MW 以上新并网至 2027-06-30，约 2.75GW 申请受影响）。资金面昨日“钱贵”读数不变，今天还有非农数据。整体结论：AI 板块从“资金面偏紧、需求无忧”变为“资金面偏紧 + 需求侧出现第一个疑点”，算力链的估值支撑转弱（判断），需看 OpenAI 是否回应、云厂商是否调整资本开支口径；AI 二浪本就处于“尚未启动”，此事不改变浪位，但会推迟启动条件。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 16 篇】今早的主线是 AI 需求侧第一次出现负面数据：据 WSJ（CNBC、Reuters 转述），OpenAI 11 月末年化收入约 500 亿美元，与两个月前持平、比内部目标低近 20%，报道把原因归于 GPT-6.2 反响偏弱，并称可能影响其 2027 年 IPO。盘前 neocloud 和芯片股领跌（据 CNBC，CoreWeave 跌近 8%、Arm 跌近 9%，Nvidia 叠加听证后续跌超 4%），纳指期货约 −1.6%。这改变的是预期面（AI 收入兑现节奏）和情绪面，往负面方向；产业面的数据中心投资仍在扩张（AirTrunk 日本 200 亿美元、Microsoft Aurora 园区），但电力约束继续收紧（瑞典暂停 50MW 以上新并网至 2027-06-30，约 2.75GW 申请受影响）。资金面昨日“钱贵”读数不变，今天还有非农数据。整体结论：AI 板块从“资金面偏紧、需求无忧”变为“资金面偏紧 + 需求侧出现第一个疑点”，算力链的估值支撑转弱（判断），需看 OpenAI 是否回应、云厂商是否调整资本开支口径；AI 二浪本就处于“尚未启动”，此事不改变浪位，但会推迟启动条件。【07:28 更新，含 Summizer 新增的 1 篇】开盘后跌幅扩大：NVDA 盘中约 −8.3%、CRWV 约 −12.7%、MRVL 约 −7.6%、ORCL 约 −6.8%（本站快照）。NVDA 叠加新事件：据 Semafor（经 Yahoo Finance、roic.ai 转述），英伟达三季度 10-Q（12-04 到期）可能延迟，CFO Kress 称需要对与在查调查相关的风险披露做“更多尽调”；各来源对是否已实际逾期说法不一（Particle 称未按时提交，另有报道称公司仍预计赶上截止日），也没有查到 12b-25 延期通知或任何重述。这把 NVDA 的问题从合规 / 治理推进到财务披露层面，属预期面（信任折价）和情绪面进一步偏负；基本面数据本身未变。整体结论不变：AI 板块“资金面偏紧 + 需求侧疑点”，今天再加上龙头披露风险，二浪启动条件继续推迟（判断）。",
    "sectors": {
-    "ai": "【06:28】WSJ：OpenAI 四季度收入落后内部目标近 20%（年化约 500 亿美元、两个月未增长），neocloud 与芯片股盘前大跌；这是算力需求链上游客户的收入数据，直接影响 ORCL / CRWV / NVDA 等对 OpenAI 订单的折现（判断）。NVDA 还叠加听证后续：据 CNBC 标题参议员 Cramer 批评黄仁勋“与中国走得太近”、据 Reuters 标题两党议员就私生活丑闻嘲讽与谴责（细节未查证）。产业面：AirTrunk 计划在日本投资约 200 亿美元新增约 900MW（DCD）；瑞典电网暂停大负荷并网至 2027 年 6 月底，北欧三国都已对数据中心并网踩刹车，电力仍是硬瓶颈。据 Tom's Hardware 标题，Marvell 取消原生 UALink 交换芯片、部分厂商放弃 UALink（细节未查证，本站检索未查到正文）。",
-    "quantum": "【06:28】后量子安全主线延续：IBM 公开支持 NSA 加速后量子迁移（The Quantum Insider）；SEALSQ 更新收购 QuintessenceLabs 条款：前期对价约 1.00~1.05 亿美元（现金约 5500 万、股票 4500~5000 万），另有最多约 4000 万美元股票 earn-out，仍是不具约束力的意向书（公司新闻稿）。产业面：Atom Computing（未上市）在 Boulder 扩厂、五年约 2 亿美元；芬兰 VTT 建 5 亿欧元芯片与量子中试中心——行业瓶颈从“做出机器”转向“可重复制造”（判断）。",
+    "ai": "【06:28】WSJ：OpenAI 四季度收入落后内部目标近 20%（年化约 500 亿美元、两个月未增长），neocloud 与芯片股盘前大跌；这是算力需求链上游客户的收入数据，直接影响 ORCL / CRWV / NVDA 等对 OpenAI 订单的折现（判断）。NVDA 还叠加听证后续：据 CNBC 标题参议员 Cramer 批评黄仁勋“与中国走得太近”、据 Reuters 标题两党议员就私生活丑闻嘲讽与谴责（细节未查证）。产业面：AirTrunk 计划在日本投资约 200 亿美元新增约 900MW（DCD）；瑞典电网暂停大负荷并网至 2027 年 6 月底，北欧三国都已对数据中心并网踩刹车，电力仍是硬瓶颈。据 Tom's Hardware 标题，Marvell 取消原生 UALink 交换芯片、部分厂商放弃 UALink（细节未查证，本站检索未查到正文）。【07:28】开盘后算力链跌幅扩大（NVDA 约 −8%、CRWV 约 −13%）。NVDA 10-Q 可能延迟（Semafor 报道，CFO 称风险披露需更多尽调；是否已逾期来源有分歧，未见重述）。Barron's 标题点名 CoreWeave 与 Oracle 对 OpenAI 担忧敞口最大（细节未查证）。",
+    "quantum": "【06:28】后量子安全主线延续：IBM 公开支持 NSA 加速后量子迁移（The Quantum Insider）；SEALSQ 更新收购 QuintessenceLabs 条款：前期对价约 1.00~1.05 亿美元（现金约 5500 万、股票 4500~5000 万），另有最多约 4000 万美元股票 earn-out，仍是不具约束力的意向书（公司新闻稿）。产业面：Atom Computing（未上市）在 Boulder 扩厂、五年约 2 亿美元；芬兰 VTT 建 5 亿欧元芯片与量子中试中心——行业瓶颈从“做出机器”转向“可重复制造”（判断）。【07:28】Summizer 新增 1 篇：普渡大学在超薄 hBN 中实现室温电子自旋-核自旋纠缠，电子自旋相干时间从约 148 纳秒延长到 38 微秒（Nature Materials，团队自述数字），属量子传感方向的基础研究弱信号，不涉及上市公司。",
     "robotics": "无重要新信息。",
     "aerospace": "无重要新信息（SpaceX-特斯拉合并仍未宣布，12-08 锁定期结束是下一个时间点）。",
-    "autonomous": "【06:28】据 Reuters / Seeking Alpha 标题，特斯拉在中国推送辅助驾驶升级、获得部分监管批准（细节未查证，批准范围不明）；若属实是中国 FSD 推进多年后的监管突破，属产业面 / 预期面偏正。ARK 的 Tasha Keeney 公开支持特斯拉-SpaceX 合并（CNBC 标题）。"
+    "autonomous": "【06:28】据 Reuters / Seeking Alpha 标题，特斯拉在中国推送辅助驾驶升级、获得部分监管批准（细节未查证，批准范围不明）；若属实是中国 FSD 推进多年后的监管突破，属产业面 / 预期面偏正。ARK 的 Tasha Keeney 公开支持特斯拉-SpaceX 合并（CNBC 标题）。【07:28】据 Electrek 标题，特斯拉在中国获得的是“部分”批准：推送的是较旧的 FSD v14 且需手扶方向盘，标题提及价格 9,600 美元（细节未查证）；监管突破的成色低于早间标题所暗示，预期面正面影响打折（判断）。"
    },
    "watch": [
     {
      "t": "NVDA",
-     "why": "WSJ 报道 OpenAI 收入落后目标 + 听证后续，据 CNBC 盘前跌超 4%；昨收 150.57，在 2027 前瞻区间下沿 102.2 ~ 中值 184.41 之间，需求侧出现疑点后前瞻中值的可信度下降（判断）。"
+     "why": "WSJ 报道 OpenAI 收入落后目标 + 听证后续，据 CNBC 盘前跌超 4%；昨收 150.57，在 2027 前瞻区间下沿 102.2 ~ 中值 184.41 之间，需求侧出现疑点后前瞻中值的可信度下降（判断）。 07:28：10-Q 可能延迟（Semafor），盘中约 −8.3% 至 138.11，处 2027 前瞻区间下沿 93.74 与中值 169.15 之间。"
     },
     {
      "t": "ORCL",
@@ -1795,7 +1795,7 @@
     },
     {
      "t": "TSLA",
-     "why": "据 Reuters 标题中国辅助驾驶升级获部分批准（未查证）；昨收 424.76，在 2027 前瞻区间中值 347.68 ~ 上沿 862.7 之间，合并溢价仍是事件定价。"
+     "why": "据 Reuters 标题中国辅助驾驶升级获部分批准（未查证）；昨收 424.76，在 2027 前瞻区间中值 347.68 ~ 上沿 862.7 之间，合并溢价仍是事件定价。 07:28：Electrek 称中国批准仅为“部分”、旧版 FSD v14（细节未查证）。"
     },
     {
      "t": "LAES",
@@ -1804,6 +1804,10 @@
     {
      "t": "MRVL",
      "why": "据 Tom's Hardware 标题取消原生 UALink 交换芯片（未查证）；昨收 161.45，在 2027 前瞻区间下沿 126 ~ 中值 197.74 之间。"
+    },
+    {
+     "t": "CRWV",
+     "why": "OpenAI 收入落后目标后被 Barron's 点名为敞口最大之一，盘中约 −12.7% 至 47.66，处 2027 前瞻区间下沿 22.12 与中值 83.37 之间、更靠近下沿。"
     }
    ],
    "sources": [
@@ -1830,6 +1834,26 @@
     [
      "The Quantum Insider：SEALSQ updates proposed QuintessenceLabs acquisition",
      "https://thequantuminsider.com/2026/12/04/sealsq-updates-proposed-quintessencelabs-acquisition/"
+    ],
+    [
+     "Yahoo Finance：Nvidia’s 10-Q Is Delayed. CFO Colette Kress Just Explained Why",
+     "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-delayed-cfo-141317187.html"
+    ],
+    [
+     "Particle：Nvidia Misses SEC 10-Q Deadline as Review of Risk Disclosures Continues",
+     "https://particle.news/story/nvidia-misses-sec-10-q-deadline-as-review-of-risk-disclosures-continues"
+    ],
+    [
+     "roic.ai：Nvidia Expected to Delay 10-Q Filing, Semafor Reports",
+     "https://www.roic.ai/news/nvidia-expected-to-delay-10-q-filing-semafor-reports-12-04-2026"
+    ],
+    [
+     "Barron's：Why CoreWeave and Oracle Are Most Exposed From OpenAI Worries",
+     "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTZNanNLemQyclFaY2xJOXJCWFc5M2txYS11Z01EdzNjNWdQSG5iWFRaRWNlenFOWkVnbTl2cXRVRnUweEVmR1RickZKU041TzljWmZVRlUtX1V2NWRzM2NyeGJ1ZjFoSXBMSDVwVERFbDZfSGZNV1VqT0EySG5iM1hWUQ?oc=5"
+    ],
+    [
+     "Electrek：Tesla’s ‘partial’ China approval",
+     "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/"
     ]
    ]
   },
@@ -3949,15 +3973,23 @@
    ]
   }
  ],
- "updated": "2026-12-04T06:28",
+ "updated": "2026-12-04T07:28",
  "trend": {
   "NVDA": {
-   "date": "2026-11-30",
+   "date": "2026-12-04",
    "dir": "分化",
-   "text": "顺风是需求：三季度收入 1,158 亿美元（+103%）、数据中心 1,076 亿美元（+110%），四季度指引 1,300 亿美元 ±3% 且不含中国，云厂商与新云的资本开支仍在扩张，需求侧没有负面数据。逆风集中在治理与合规：11-23 董事会复任黄仁勋，“CEO 悬空”折价解除（当日 +31.5%）；但 S&P 11-25 把 AA 评级列入负面观察、理由是董事会监督；11-30 公司又把新首席合规官、首席安全官、全球情报副总裁都改为向黄仁勋汇报（11-23 原计划合规官向董事会委员会汇报），Reuters 称董事会目前不打算大改，与 Semafor“考虑重组董事会”的报道相反。渠道层面 Megaspeed 实体清单、RiCloud 等美国本土伙伴的中国关联仍在发酵（判断：剩余折价取决于调查结论和治理结构，而不是需求）。",
-   "miss": "前瞻区间假设毛利率 70% 以上、份额大体不变、合规不影响出货；没有反映 SEC / 加州 / Megaspeed 调查若涉及收入口径带来的信任折价、出口管制“管使用者”对东南亚新云需求的影响、亚马逊 Trainium 等自研芯片对外销售对定价权的长期压力，以及合规岗位缺乏独立性可能招致的评级下调（判断）。",
-   "watch": "12-03 参议院银行委员会公开听证（是否给出 Megaspeed 出货数字）；联邦传票是否得到确认；Lutnick 问询（报道日期 12-10 或 12-17 不一）；S&P 观察期结论；四季度毛利率与 Rubin 出货节奏。",
+   "text": "顺风是需求：三季度收入 1,158 亿美元（+103%）、数据中心 1,076 亿美元（+110%），四季度指引 1,300 亿美元 ±3% 且不含中国，云厂商与新云的资本开支仍在扩张，需求侧此前没有负面数据（12-04 WSJ 称最大客户之一 OpenAI 收入落后内部目标近 20%，出现第一个疑点）。逆风集中在治理与合规：11-23 董事会复任黄仁勋，“CEO 悬空”折价解除（当日 +31.5%）；但 S&P 11-25 把 AA 评级列入负面观察、理由是董事会监督；11-30 公司又把新首席合规官、首席安全官、全球情报副总裁都改为向黄仁勋汇报（11-23 原计划合规官向董事会委员会汇报），Reuters 称董事会目前不打算大改，与 Semafor“考虑重组董事会”的报道相反。渠道层面 Megaspeed 实体清单、RiCloud 等美国本土伙伴的中国关联仍在发酵（判断：剩余折价取决于调查结论和治理结构，而不是需求）。 12-04 新增：据 Semafor，三季度 10-Q 可能延迟，CFO 称需对调查相关风险披露做更多尽调，问题从合规治理延伸到财务披露（是否已逾期来源有分歧，未见重述）。",
+   "miss": "前瞻区间假设毛利率 70% 以上、份额大体不变、合规不影响出货；没有反映 SEC / 加州 / Megaspeed 调查若涉及收入口径带来的信任折价、出口管制“管使用者”对东南亚新云需求的影响、亚马逊 Trainium 等自研芯片对外销售对定价权的长期压力，以及合规岗位缺乏独立性可能招致的评级下调（判断）。 也没有反映 10-Q 延迟若演变为重述或审计意见问题的风险。",
+   "watch": "10-Q 实际提交日期与是否提交 12b-25 延期通知、是否有重述；SEC 调查与独立委员会结论；OpenAI 收入与云厂商资本开支口径；Lutnick 问询；S&P 观察期结论；四季度毛利率与 Rubin 出货节奏。",
    "src": [
+    [
+     "Yahoo Finance：Nvidia’s 10-Q Is Delayed",
+     "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-delayed-cfo-141317187.html"
+    ],
+    [
+     "Particle：Nvidia Misses SEC 10-Q Deadline",
+     "https://particle.news/story/nvidia-misses-sec-10-q-deadline-as-review-of-risk-disclosures-continues"
+    ],
     [
      "Reuters（经 GV Wire）：Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
      "https://gvwire.com/2026/11/30/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-concerns/"
@@ -3973,10 +4005,6 @@
     [
      "Semafor：商务部将把 Megaspeed 列入实体清单",
      "https://www.semafor.com/article/11/23/2026/commerce-to-add-megaspeed-to-trade-blacklist"
-    ],
-    [
-     "Proactive Investors：Nvidia weighs sweeping board changes",
-     "https://www.proactiveinvestors.com/companies/news/1102673/nvidia-weighs-sweeping-board-changes-after-criticism-over-jensen-huang-saga-1102673.html"
     ]
    ]
   },
