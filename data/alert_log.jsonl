@@ -2024,3 +2024,13 @@
 {"ts": "2026-12-04T16:08:00+00:00", "title": "🌊 量子计算 二浪：启动初期", "body": "此前：财报已改善，价格未反映。已满足：上涨广度、收入增速、EBITDA 利润率（经营效率）、RPO（长期大单）", "priority": "high", "sent": true}
 {"ts": "2026-12-04T16:08:01+00:00", "title": "🔴 SONO 进入「回调风险」", "body": "Sonos, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 60；处于52周区间的 93% 位置；偏离200日线 +21%", "priority": "normal", "sent": true}
 {"ts": "2026-12-04T16:13:09+00:00", "title": "🟢 GWRE 进入「关注买点」", "body": "Guidewire Software, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 42；处于52周区间的 39% 位置；偏离200日线 -3%", "priority": "high", "sent": true}
+{"ts": "2026-12-04T16:38:36+00:00", "title": "🌊 量子计算 二浪：主升浪进行中", "body": "此前：启动初期。已满足：相对强度、上涨广度、收入增速、EBITDA 利润率（经营效率）、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-04T16:38:36+00:00", "title": "🔴 CHPT 进入「回调风险」", "body": "ChargePoint Holdings, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 56；处于52周区间的 74% 位置；偏离200日线 +46%", "priority": "normal", "sent": true}
+{"ts": "2026-12-04T16:38:37+00:00", "title": "💥 CCOI 单日 -8.7%", "body": "Cogent Communications Holdings, 收于 2.79。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-04T17:07:00+00:00", "title": "🟢 GWRE 进入「关注买点」", "body": "Guidewire Software, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 41；处于52周区间的 38% 位置；偏离200日线 -4%", "priority": "high", "sent": true}
+{"ts": "2026-12-04T17:07:00+00:00", "title": "🔴 NDSN 进入「回调风险」", "body": "Nordson Corporation：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 61；处于52周区间的 99% 位置；偏离200日线 +13%", "priority": "normal", "sent": true}
+{"ts": "2026-12-04T17:07:00+00:00", "title": "🔴 QNT 进入「回调风险」", "body": "Quantinuum Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 77；处于52周区间的 61% 位置；距52周高点回撤 -26%", "priority": "normal", "sent": true}
+{"ts": "2026-12-04T17:07:00+00:00", "title": "🔴 TTC 进入「回调风险」", "body": "Toro Company (The)：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 62；处于52周区间的 97% 位置；偏离200日线 +12%", "priority": "normal", "sent": true}
+{"ts": "2026-12-04T17:07:01+00:00", "title": "🚀 QNT 单日 +9.5%", "body": "Quantinuum Inc. 收于 61.49。信号：回调风险。", "priority": "low", "sent": true}
+{"ts": "2026-12-04T17:15:39+00:00", "title": "🔴 SO 进入「回调风险」", "body": "Southern Company (The)：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 65；处于52周区间的 96% 位置；偏离200日线 +5%", "priority": "normal", "sent": true}
+{"ts": "2026-12-04T17:15:39+00:00", "title": "🚀 KSCP 单日 +10.3%", "body": "Knightscope, Inc. 收于 0.62。信号：观察。", "priority": "low", "sent": true}
