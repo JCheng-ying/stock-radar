@@ -164,6 +164,11 @@
   "AMZN": [
    {
     "date": "2026-12-04",
+    "text": "产业面偏正：签马来西亚 20 年期光伏 + 储能 PPA（114MWac，2029 年底供电），与当地在建数据中心园区配套，电力锁定继续推进。",
+    "url": "https://www.datacenterdynamics.com/en/news/amazon-inks-20-year-malaysian-solar-and-storage-ppa-with-solarvest-and-brookfield/"
+   },
+   {
+    "date": "2026-12-04",
     "text": "产业面偏正：AWS 每季度上线超过 1GW，称 2026 年底数据中心规模较 2024 年底翻倍，约 50% 的机电工作在工厂预制（DCD 复盘 Re:Invent）；供给扩张节奏没有受到 OpenAI 收入报道影响。",
     "url": "https://www.datacenterdynamics.com/en/analysis/aws-reinvent-2026-amazon-ai-cloud-data-center/"
    },
@@ -181,11 +186,6 @@
     "date": "2026-12-02",
     "text": "产业面偏正：Leo 在华盛顿州投入近 20 亿美元，港口新工厂 2028 年投产、卫星产能扩大三倍以上；运力瓶颈未变。",
     "url": "https://aboutamazon.com/news/amazon-leo/amazon-leo-satellite-factory-seattle-bellevue"
-   },
-   {
-    "date": "2026-12-02",
-    "text": "产业面偏正：re:Invent 上称两年新增 200 万块 NVIDIA GPU、Bedrock 多数负载已在自研 Trainium 上（AWS 自述，未独立验证）。",
-    "url": "https://siliconangle.com/2026/12/02/proof-beats-promises-five-takeaways-from-matt-garmans-aws-reinvent-keynote/"
    }
   ],
   "WULF": [
@@ -280,6 +280,11 @@
   ],
   "ASTS": [
    {
+    "date": "2026-12-04",
+    "text": "产业面边际偏正：AT&T 等向 FCC 反对 SpaceX 的 Grain 频谱收购，若审批拉长，Starlink Mobile 的地面 + 卫星组合推迟，D2D 竞争压力边际缓和（判断）。",
+    "url": "https://www.datacenterdynamics.com/en/news/att-ukrainian-american-groups-seek-to-halt-spacexs-grain-spectrum-deal/"
+   },
+   {
     "date": "2026-11-24",
     "text": "产业面小幅向上：与 Vodafone 在马拉加启用欧洲首个 D2D 地球—太空站，运营商网络对接与终端验证推进。",
     "url": "https://www.datacenterdynamics.com/en/news/vodafone-ast-spacemobile-switches-on-earth-space-station-in-m%C3%A1laga-spain/"
@@ -298,11 +303,6 @@
     "date": "2026-11-09",
     "text": "基本面：Q3 收入 4230 万美元（+187%）低于预期，维持全年指引 1.5~2 亿美元；现金 32 亿美元，资本开支降到 3.1 亿美元。",
     "url": "https://www.gurufocus.com/news/9186263/ast-spacemobile-inc-reports-q3-2026-loss-of-044-per-share-on-revenue-of-423-million-missing-estimates"
-   },
-   {
-    "date": "2026-11-09",
-    "text": "产业面正向：与乐天成立日本合资公司，日本政府最多出资 1480 亿日元建手机直连卫星网络，目标 2029 年 3 月开通。",
-    "url": "https://global.rakuten.com/corp/news/press/2026/1109_01.html"
    }
   ],
   "LUNR": [
@@ -1668,6 +1668,13 @@
     "text": "产业面偏正：收购葡萄牙光子公司 PICadvanced（金额未披露、预计 2026 年底前完成），补齐硅光引擎从设计到量产的验证和原型能力，向光互联“一站式”供应商靠拢；规模小，对基本面短期影响有限。",
     "url": "https://www.datacenterdynamics.com/en/news/stmicroelectronics-acquires-portuguese-photonics-company-picadvanced/"
    }
+  ],
+  "T": [
+   {
+    "date": "2026-12-04",
+    "text": "产业面 / 竞争：向 FCC 反对 SpaceX 收购 Grain 800MHz 频谱，试图延缓 Starlink Mobile 进入地面移动网络。",
+    "url": "https://www.datacenterdynamics.com/en/news/att-ukrainian-american-groups-seek-to-halt-spacexs-grain-spectrum-deal/"
+   }
   ]
  },
  "sectors": {
@@ -1788,12 +1795,12 @@
  "daily": [
   {
    "date": "2026-12-04",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 16 篇】今早的主线是 AI 需求侧第一次出现负面数据：据 WSJ（CNBC、Reuters 转述），OpenAI 11 月末年化收入约 500 亿美元，与两个月前持平、比内部目标低近 20%，报道把原因归于 GPT-6.2 反响偏弱，并称可能影响其 2027 年 IPO。盘前 neocloud 和芯片股领跌（据 CNBC，CoreWeave 跌近 8%、Arm 跌近 9%，Nvidia 叠加听证后续跌超 4%），纳指期货约 −1.6%。这改变的是预期面（AI 收入兑现节奏）和情绪面，往负面方向；产业面的数据中心投资仍在扩张（AirTrunk 日本 200 亿美元、Microsoft Aurora 园区），但电力约束继续收紧（瑞典暂停 50MW 以上新并网至 2027-06-30，约 2.75GW 申请受影响）。资金面昨日“钱贵”读数不变，今天还有非农数据。整体结论：AI 板块从“资金面偏紧、需求无忧”变为“资金面偏紧 + 需求侧出现第一个疑点”，算力链的估值支撑转弱（判断），需看 OpenAI 是否回应、云厂商是否调整资本开支口径；AI 二浪本就处于“尚未启动”，此事不改变浪位，但会推迟启动条件。【07:28 更新，含 Summizer 新增的 1 篇】开盘后跌幅扩大：NVDA 盘中约 −8.3%、CRWV 约 −12.7%、MRVL 约 −7.6%、ORCL 约 −6.8%（本站快照）。NVDA 叠加新事件：据 Semafor（经 Yahoo Finance、roic.ai 转述），英伟达三季度 10-Q（12-04 到期）可能延迟，CFO Kress 称需要对与在查调查相关的风险披露做“更多尽调”；各来源对是否已实际逾期说法不一（Particle 称未按时提交，另有报道称公司仍预计赶上截止日），也没有查到 12b-25 延期通知或任何重述。这把 NVDA 的问题从合规 / 治理推进到财务披露层面，属预期面（信任折价）和情绪面进一步偏负；基本面数据本身未变。整体结论不变：AI 板块“资金面偏紧 + 需求侧疑点”，今天再加上龙头披露风险，二浪启动条件继续推迟（判断）。【08:28 更新，含 Summizer 新增的 2 篇】新增信息分量不大。据 Tom's Hardware 标题，英特尔 CFO 称代工客户正考虑股权投资、也在讨论预付款，同时表示公司“不需要融资”（细节未查证）；这是产业面（代工客户承诺）偏正的信号，但 INTC 今天随芯片股回落约 −7.5%（本站快照），情绪面压过了这条消息。量子计算二浪推送从“主升浪进行中”回落到“启动初期”，掉的是相对强度条件——这与 AI 抛售带动的高 beta 板块走弱一致，基本面条件（收入增速、利润率、RPO）未变。软银在德州 Rockdale 前 Alcoa 冶炼厂旧址申请建数据中心园区，属于“带电旧工业地块”选址逻辑的又一例。整体结论不变：AI 板块“资金面偏紧 + 需求侧疑点”。【09:28 更新，含 Summizer 新增的 3 篇】新增的都是产业面信息，不改变整体结论。DCD 复盘 Re:Invent：AWS 每季度上线超过 1GW 容量，称 2026 年底数据中心规模将是 2024 年底的两倍，约 50% 的电气和机械工作已经移到工厂预制。这说明大云厂商的供给侧建设没有因为 OpenAI 收入报道而减速，算力链的产业面仍然偏正；但今天主导定价的是预期面和情绪面（Reuters 标题：AI 疑虑拖累美股）。ST 收购葡萄牙光子设计公司 PICadvanced（金额未披露），光互联的设计和验证能力在继续整合。整体结论不变：AI 板块“资金面偏紧 + 需求侧疑点”，二浪启动条件推迟。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 16 篇】今早的主线是 AI 需求侧第一次出现负面数据：据 WSJ（CNBC、Reuters 转述），OpenAI 11 月末年化收入约 500 亿美元，与两个月前持平、比内部目标低近 20%，报道把原因归于 GPT-6.2 反响偏弱，并称可能影响其 2027 年 IPO。盘前 neocloud 和芯片股领跌（据 CNBC，CoreWeave 跌近 8%、Arm 跌近 9%，Nvidia 叠加听证后续跌超 4%），纳指期货约 −1.6%。这改变的是预期面（AI 收入兑现节奏）和情绪面，往负面方向；产业面的数据中心投资仍在扩张（AirTrunk 日本 200 亿美元、Microsoft Aurora 园区），但电力约束继续收紧（瑞典暂停 50MW 以上新并网至 2027-06-30，约 2.75GW 申请受影响）。资金面昨日“钱贵”读数不变，今天还有非农数据。整体结论：AI 板块从“资金面偏紧、需求无忧”变为“资金面偏紧 + 需求侧出现第一个疑点”，算力链的估值支撑转弱（判断），需看 OpenAI 是否回应、云厂商是否调整资本开支口径；AI 二浪本就处于“尚未启动”，此事不改变浪位，但会推迟启动条件。【07:28 更新，含 Summizer 新增的 1 篇】开盘后跌幅扩大：NVDA 盘中约 −8.3%、CRWV 约 −12.7%、MRVL 约 −7.6%、ORCL 约 −6.8%（本站快照）。NVDA 叠加新事件：据 Semafor（经 Yahoo Finance、roic.ai 转述），英伟达三季度 10-Q（12-04 到期）可能延迟，CFO Kress 称需要对与在查调查相关的风险披露做“更多尽调”；各来源对是否已实际逾期说法不一（Particle 称未按时提交，另有报道称公司仍预计赶上截止日），也没有查到 12b-25 延期通知或任何重述。这把 NVDA 的问题从合规 / 治理推进到财务披露层面，属预期面（信任折价）和情绪面进一步偏负；基本面数据本身未变。整体结论不变：AI 板块“资金面偏紧 + 需求侧疑点”，今天再加上龙头披露风险，二浪启动条件继续推迟（判断）。【08:28 更新，含 Summizer 新增的 2 篇】新增信息分量不大。据 Tom's Hardware 标题，英特尔 CFO 称代工客户正考虑股权投资、也在讨论预付款，同时表示公司“不需要融资”（细节未查证）；这是产业面（代工客户承诺）偏正的信号，但 INTC 今天随芯片股回落约 −7.5%（本站快照），情绪面压过了这条消息。量子计算二浪推送从“主升浪进行中”回落到“启动初期”，掉的是相对强度条件——这与 AI 抛售带动的高 beta 板块走弱一致，基本面条件（收入增速、利润率、RPO）未变。软银在德州 Rockdale 前 Alcoa 冶炼厂旧址申请建数据中心园区，属于“带电旧工业地块”选址逻辑的又一例。整体结论不变：AI 板块“资金面偏紧 + 需求侧疑点”。【09:28 更新，含 Summizer 新增的 3 篇】新增的都是产业面信息，不改变整体结论。DCD 复盘 Re:Invent：AWS 每季度上线超过 1GW 容量，称 2026 年底数据中心规模将是 2024 年底的两倍，约 50% 的电气和机械工作已经移到工厂预制。这说明大云厂商的供给侧建设没有因为 OpenAI 收入报道而减速，算力链的产业面仍然偏正；但今天主导定价的是预期面和情绪面（Reuters 标题：AI 疑虑拖累美股）。ST 收购葡萄牙光子设计公司 PICadvanced（金额未披露），光互联的设计和验证能力在继续整合。整体结论不变：AI 板块“资金面偏紧 + 需求侧疑点”，二浪启动条件推迟。【10:28 更新，含 Summizer 新增的 2 篇】新增信息以产业面和监管面为主，不改变整体结论。Amazon 在马来西亚签下 20 年期光伏 + 储能 PPA（114MWac，Solarvest / Brookfield 合资，2029 年底起供电，DCD），Google 在佐治亚 Rincon 购地建数据中心（DCD 标题，细节未查证）——云厂商的供给侧和电力锁定仍在扩张。航天：AT&T 和乌克兰裔美国人团体向 FCC 反对 SpaceX 约 80 亿美元收购 Grain 800MHz 频谱，属监管面偏负但更可能导致附加条件而非否决（判断）。据 Reuters 标题，中国在太空测试中用卫星武器打击导弹（细节未查证；此前 Reuters 12-01 报道过 10 月在轨测试动能武器、Pentagon 确认知情），太空军事化叙事继续强化国防航天的预期面。据 Reuters 标题，美国上诉法院恢复了新闻机构针对 OpenAI 的 AI 训练诉讼（细节未查证，此前查到的是第二巡回法院口头辩论阶段），为 OpenAI 叠加一项法律层面的预期面负担。整体结论不变：AI 板块“资金面偏紧 + 需求侧疑点”。",
    "sectors": {
-    "ai": "【06:28】WSJ：OpenAI 四季度收入落后内部目标近 20%（年化约 500 亿美元、两个月未增长），neocloud 与芯片股盘前大跌；这是算力需求链上游客户的收入数据，直接影响 ORCL / CRWV / NVDA 等对 OpenAI 订单的折现（判断）。NVDA 还叠加听证后续：据 CNBC 标题参议员 Cramer 批评黄仁勋“与中国走得太近”、据 Reuters 标题两党议员就私生活丑闻嘲讽与谴责（细节未查证）。产业面：AirTrunk 计划在日本投资约 200 亿美元新增约 900MW（DCD）；瑞典电网暂停大负荷并网至 2027 年 6 月底，北欧三国都已对数据中心并网踩刹车，电力仍是硬瓶颈。据 Tom's Hardware 标题，Marvell 取消原生 UALink 交换芯片、部分厂商放弃 UALink（细节未查证，本站检索未查到正文）。【07:28】开盘后算力链跌幅扩大（NVDA 约 −8%、CRWV 约 −13%）。NVDA 10-Q 可能延迟（Semafor 报道，CFO 称风险披露需更多尽调；是否已逾期来源有分歧，未见重述）。Barron's 标题点名 CoreWeave 与 Oracle 对 OpenAI 担忧敞口最大（细节未查证）。【08:28】据 Tom's Hardware 标题，英特尔代工客户考虑股权投资 / 预付款（细节未查证），INTC 盘中约 −7.5%，位于 2027 前瞻区间中值附近（约 58 美元，中值 58.12）。软银在德州 Rockdale 前 Alcoa 冶炼厂旧址推进 Southridge 数据中心，可能配套规划中的 1.2GW 燃气电厂（DCD），电力仍是选址的第一约束。【09:28】AWS：每季度上线超过 1GW，2026 年底规模较 2024 年底翻倍，模块化和工厂预制在缩短交付周期（DCD）；产业面的供给扩张没有受到需求侧疑虑影响。STM 收购 PICadvanced，补硅光引擎的设计、验证和原型能力，预计 2026 年底前完成（DCD），STM 现价约 43.5 美元，位于 2027 前瞻区间下沿到中值之间（30.91 / 53.28 / 85.36）。据 Barron's 标题，Akamai 因 Anthropic 合同被市场归为 AI 股，“加密恐慌”被视为买入理由（细节未查证；Anthropic 合同为 7 年 116 亿美元、可增加至多 90 亿美元，见公司公告）；AKAM 今天逆势约 +4.7%。",
+    "ai": "【06:28】WSJ：OpenAI 四季度收入落后内部目标近 20%（年化约 500 亿美元、两个月未增长），neocloud 与芯片股盘前大跌；这是算力需求链上游客户的收入数据，直接影响 ORCL / CRWV / NVDA 等对 OpenAI 订单的折现（判断）。NVDA 还叠加听证后续：据 CNBC 标题参议员 Cramer 批评黄仁勋“与中国走得太近”、据 Reuters 标题两党议员就私生活丑闻嘲讽与谴责（细节未查证）。产业面：AirTrunk 计划在日本投资约 200 亿美元新增约 900MW（DCD）；瑞典电网暂停大负荷并网至 2027 年 6 月底，北欧三国都已对数据中心并网踩刹车，电力仍是硬瓶颈。据 Tom's Hardware 标题，Marvell 取消原生 UALink 交换芯片、部分厂商放弃 UALink（细节未查证，本站检索未查到正文）。【07:28】开盘后算力链跌幅扩大（NVDA 约 −8%、CRWV 约 −13%）。NVDA 10-Q 可能延迟（Semafor 报道，CFO 称风险披露需更多尽调；是否已逾期来源有分歧，未见重述）。Barron's 标题点名 CoreWeave 与 Oracle 对 OpenAI 担忧敞口最大（细节未查证）。【08:28】据 Tom's Hardware 标题，英特尔代工客户考虑股权投资 / 预付款（细节未查证），INTC 盘中约 −7.5%，位于 2027 前瞻区间中值附近（约 58 美元，中值 58.12）。软银在德州 Rockdale 前 Alcoa 冶炼厂旧址推进 Southridge 数据中心，可能配套规划中的 1.2GW 燃气电厂（DCD），电力仍是选址的第一约束。【09:28】AWS：每季度上线超过 1GW，2026 年底规模较 2024 年底翻倍，模块化和工厂预制在缩短交付周期（DCD）；产业面的供给扩张没有受到需求侧疑虑影响。STM 收购 PICadvanced，补硅光引擎的设计、验证和原型能力，预计 2026 年底前完成（DCD），STM 现价约 43.5 美元，位于 2027 前瞻区间下沿到中值之间（30.91 / 53.28 / 85.36）。据 Barron's 标题，Akamai 因 Anthropic 合同被市场归为 AI 股，“加密恐慌”被视为买入理由（细节未查证；Anthropic 合同为 7 年 116 亿美元、可增加至多 90 亿美元，见公司公告）；AKAM 今天逆势约 +4.7%。【10:28】Amazon 马来西亚 20 年期光伏 + 储能 PPA（114MWac，2029 年底商运，金额未披露，DCD），与两天前 Google–TNB MoU 同一框架（CRESS），东南亚“光伏 + 储能 + 长约”拿电模式在固化；AMZN 现价约 252.5 美元，位于 2027 前瞻区间中值到上沿之间（131.18 / 206.68 / 326.08）。Google 在佐治亚 Rincon 购地建数据中心（DCD 标题，细节未查证）。据 Reuters 标题，上诉法院恢复新闻机构对 OpenAI 的训练数据诉讼（细节未查证）。",
     "quantum": "【06:28】后量子安全主线延续：IBM 公开支持 NSA 加速后量子迁移（The Quantum Insider）；SEALSQ 更新收购 QuintessenceLabs 条款：前期对价约 1.00~1.05 亿美元（现金约 5500 万、股票 4500~5000 万），另有最多约 4000 万美元股票 earn-out，仍是不具约束力的意向书（公司新闻稿）。产业面：Atom Computing（未上市）在 Boulder 扩厂、五年约 2 亿美元；芬兰 VTT 建 5 亿欧元芯片与量子中试中心——行业瓶颈从“做出机器”转向“可重复制造”（判断）。【07:28】Summizer 新增 1 篇：普渡大学在超薄 hBN 中实现室温电子自旋-核自旋纠缠，电子自旋相干时间从约 148 纳秒延长到 38 微秒（Nature Materials，团队自述数字），属量子传感方向的基础研究弱信号，不涉及上市公司。【08:28】二浪推送回落到“启动初期”：相对强度条件丢失（跟随今天科技股抛售），收入增速 / 利润率 / RPO 条件仍满足；昨天的“主升浪”信号在一天内反复多次，此前已注明需持续数日确认，目前未确认。",
     "robotics": "无重要新信息。",
-    "aerospace": "无重要新信息（SpaceX-特斯拉合并仍未宣布，12-08 锁定期结束是下一个时间点）。",
+    "aerospace": "【10:28】AT&T 与乌克兰裔美国人团体向 FCC 反对 SpaceX 约 80 亿美元收购 Grain 14MHz 800MHz 频谱：AT&T 质疑部署承诺与“囤积频谱”，后者质疑马斯克资质（请愿方指控，未经独立核实，DCD）；最现实的结果是附加建设里程碑而非否决（判断），但会拉长 Starlink Mobile 地面网络时间表，对 D2D 竞争者 ASTS 属竞争压力边际缓和。据 Reuters 标题，中国在太空测试中以卫星武器打击导弹（细节未查证），太空军事化叙事继续升温。SpaceX-特斯拉合并仍未宣布，12-08 锁定期结束是下一个时间点。",
     "autonomous": "【06:28】据 Reuters / Seeking Alpha 标题，特斯拉在中国推送辅助驾驶升级、获得部分监管批准（细节未查证，批准范围不明）；若属实是中国 FSD 推进多年后的监管突破，属产业面 / 预期面偏正。ARK 的 Tasha Keeney 公开支持特斯拉-SpaceX 合并（CNBC 标题）。【07:28】据 Electrek 标题，特斯拉在中国获得的是“部分”批准：推送的是较旧的 FSD v14 且需手扶方向盘，标题提及价格 9,600 美元（细节未查证）；监管突破的成色低于早间标题所暗示，预期面正面影响打折（判断）。"
    },
    "watch": [
@@ -1890,6 +1897,18 @@
     [
      "Akamai announces $11.6B agreement with Anthropic – Akamai",
      "https://www.akamai.com/newsroom/press-release/2026/akamai-announces-11-6-billion-multi-year-agreement-with-anthropic-to-support-growing-demand"
+    ],
+    [
+     "Amazon inks 20-year Malaysian solar and storage PPA (DCD)",
+     "https://www.datacenterdynamics.com/en/news/amazon-inks-20-year-malaysian-solar-and-storage-ppa-with-solarvest-and-brookfield/"
+    ],
+    [
+     "AT&T, Ukrainian-American groups seek to halt SpaceX's Grain spectrum deal (DCD)",
+     "https://www.datacenterdynamics.com/en/news/att-ukrainian-american-groups-seek-to-halt-spacexs-grain-spectrum-deal/"
+    ],
+    [
+     "Reuters: China tested new space weapon in orbit (via ThePrint)",
+     "https://theprint.in/world/exclusive-china-tested-new-space-weapon-in-orbit-in-october-sources-say/3114792/"
     ]
    ]
   },
@@ -4009,7 +4028,7 @@
    ]
   }
  ],
- "updated": "2026-12-04T09:30",
+ "updated": "2026-12-04T10:30",
  "trend": {
   "NVDA": {
    "date": "2026-12-04",
