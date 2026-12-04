@@ -90,6 +90,11 @@
   ],
   "INTC": [
    {
+    "date": "2026-12-04",
+    "text": "产业面偏正（细节未查证）：据 Tom's Hardware 标题，CFO 称代工客户在考虑股权投资和预付款，公司称不需要融资；当天股价随芯片股回落，情绪面压过此消息。",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered"
+   },
+   {
     "date": "2026-12-03",
     "text": "产业面偏正：据报 TeraFab 采用 Intel 14A 工艺，且特斯拉以 Intel Foundry 代工 AI5 作为 TeraFab 延期备选，Intel 由代工备选升级为工艺来源（DCD 转述 The Information）。",
     "url": "https://www.datacenterdynamics.com/en/news/elon-musk-wants-100-asml-euv-lithography-machines-at-texas-terafab-by-end-of-decade-report/"
@@ -107,11 +112,6 @@
    {
     "date": "2026-11-19",
     "text": "产业面向上：18A-P 首个外部客户，大盘 −2% 时逆势 +1.9%，接近 2027 前瞻中值。",
-    "url": "https://www.datacenterdynamics.com/en/news/intel-secures-first-external-customer-for-18a-p-process-node/"
-   },
-   {
-    "date": "2026-11-19",
-    "text": "产业面 / 预期面向上：CEO 宣布 18A 系列首个外部客户、CTO 确认签的是 18A-P（客户未具名），代工业务从零到一，但离填满产能还远。",
     "url": "https://www.datacenterdynamics.com/en/news/intel-secures-first-external-customer-for-18a-p-process-node/"
    }
   ],
@@ -1683,6 +1683,10 @@
   ],
   "quantum": [
    {
+    "date": "2026-12-04",
+    "text": "量子二浪信号从“主升浪进行中”回落到“启动初期”：相对强度条件丢失，基本面条件未变；昨日主升浪信号未获确认。"
+   },
+   {
     "date": "2026-12-03",
     "text": "量子二浪推送升为“主升浪进行中”，触发点是 AI 密码分析引发的后量子迁移紧迫感（CNBC），量子硬件无新里程碑；单日涨幅需持续数日确认。"
    },
@@ -1697,10 +1701,6 @@
    {
     "date": "2026-12-01",
     "text": "12-01：纠错解码层集中出新闻（英伟达 Groq 3 LPX 解码提速近 14 倍、MIT SOGRAND 仿真降错 100 倍、Q-CTRL 容错编译），Quandela 融资 1.4 亿美元扩产——价值向“经典侧纠错”迁移（判断）。"
-   },
-   {
-    "date": "2026-11-30",
-    "text": "11-30：Anthropic 后量子加密“理论攻击”传闻（据称针对格密码、远不可实用、与 RSA-2048 无关）推动安全股大涨；后量子迁移讨论升温，量子硬件产业面不变（判断）。 晚间正式评估：新量子攻击对 NIST 实际参数无现实威胁（>2^1000 次量子操作），后量子小盘的“标准被攻破”叙事被否定，迁移需求本身不变。"
    }
   ],
   "robotics": [
@@ -1776,10 +1776,10 @@
  "daily": [
   {
    "date": "2026-12-04",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 16 篇】今早的主线是 AI 需求侧第一次出现负面数据：据 WSJ（CNBC、Reuters 转述），OpenAI 11 月末年化收入约 500 亿美元，与两个月前持平、比内部目标低近 20%，报道把原因归于 GPT-6.2 反响偏弱，并称可能影响其 2027 年 IPO。盘前 neocloud 和芯片股领跌（据 CNBC，CoreWeave 跌近 8%、Arm 跌近 9%，Nvidia 叠加听证后续跌超 4%），纳指期货约 −1.6%。这改变的是预期面（AI 收入兑现节奏）和情绪面，往负面方向；产业面的数据中心投资仍在扩张（AirTrunk 日本 200 亿美元、Microsoft Aurora 园区），但电力约束继续收紧（瑞典暂停 50MW 以上新并网至 2027-06-30，约 2.75GW 申请受影响）。资金面昨日“钱贵”读数不变，今天还有非农数据。整体结论：AI 板块从“资金面偏紧、需求无忧”变为“资金面偏紧 + 需求侧出现第一个疑点”，算力链的估值支撑转弱（判断），需看 OpenAI 是否回应、云厂商是否调整资本开支口径；AI 二浪本就处于“尚未启动”，此事不改变浪位，但会推迟启动条件。【07:28 更新，含 Summizer 新增的 1 篇】开盘后跌幅扩大：NVDA 盘中约 −8.3%、CRWV 约 −12.7%、MRVL 约 −7.6%、ORCL 约 −6.8%（本站快照）。NVDA 叠加新事件：据 Semafor（经 Yahoo Finance、roic.ai 转述），英伟达三季度 10-Q（12-04 到期）可能延迟，CFO Kress 称需要对与在查调查相关的风险披露做“更多尽调”；各来源对是否已实际逾期说法不一（Particle 称未按时提交，另有报道称公司仍预计赶上截止日），也没有查到 12b-25 延期通知或任何重述。这把 NVDA 的问题从合规 / 治理推进到财务披露层面，属预期面（信任折价）和情绪面进一步偏负；基本面数据本身未变。整体结论不变：AI 板块“资金面偏紧 + 需求侧疑点”，今天再加上龙头披露风险，二浪启动条件继续推迟（判断）。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 16 篇】今早的主线是 AI 需求侧第一次出现负面数据：据 WSJ（CNBC、Reuters 转述），OpenAI 11 月末年化收入约 500 亿美元，与两个月前持平、比内部目标低近 20%，报道把原因归于 GPT-6.2 反响偏弱，并称可能影响其 2027 年 IPO。盘前 neocloud 和芯片股领跌（据 CNBC，CoreWeave 跌近 8%、Arm 跌近 9%，Nvidia 叠加听证后续跌超 4%），纳指期货约 −1.6%。这改变的是预期面（AI 收入兑现节奏）和情绪面，往负面方向；产业面的数据中心投资仍在扩张（AirTrunk 日本 200 亿美元、Microsoft Aurora 园区），但电力约束继续收紧（瑞典暂停 50MW 以上新并网至 2027-06-30，约 2.75GW 申请受影响）。资金面昨日“钱贵”读数不变，今天还有非农数据。整体结论：AI 板块从“资金面偏紧、需求无忧”变为“资金面偏紧 + 需求侧出现第一个疑点”，算力链的估值支撑转弱（判断），需看 OpenAI 是否回应、云厂商是否调整资本开支口径；AI 二浪本就处于“尚未启动”，此事不改变浪位，但会推迟启动条件。【07:28 更新，含 Summizer 新增的 1 篇】开盘后跌幅扩大：NVDA 盘中约 −8.3%、CRWV 约 −12.7%、MRVL 约 −7.6%、ORCL 约 −6.8%（本站快照）。NVDA 叠加新事件：据 Semafor（经 Yahoo Finance、roic.ai 转述），英伟达三季度 10-Q（12-04 到期）可能延迟，CFO Kress 称需要对与在查调查相关的风险披露做“更多尽调”；各来源对是否已实际逾期说法不一（Particle 称未按时提交，另有报道称公司仍预计赶上截止日），也没有查到 12b-25 延期通知或任何重述。这把 NVDA 的问题从合规 / 治理推进到财务披露层面，属预期面（信任折价）和情绪面进一步偏负；基本面数据本身未变。整体结论不变：AI 板块“资金面偏紧 + 需求侧疑点”，今天再加上龙头披露风险，二浪启动条件继续推迟（判断）。【08:28 更新，含 Summizer 新增的 2 篇】新增信息分量不大。据 Tom's Hardware 标题，英特尔 CFO 称代工客户正考虑股权投资、也在讨论预付款，同时表示公司“不需要融资”（细节未查证）；这是产业面（代工客户承诺）偏正的信号，但 INTC 今天随芯片股回落约 −7.5%（本站快照），情绪面压过了这条消息。量子计算二浪推送从“主升浪进行中”回落到“启动初期”，掉的是相对强度条件——这与 AI 抛售带动的高 beta 板块走弱一致，基本面条件（收入增速、利润率、RPO）未变。软银在德州 Rockdale 前 Alcoa 冶炼厂旧址申请建数据中心园区，属于“带电旧工业地块”选址逻辑的又一例。整体结论不变：AI 板块“资金面偏紧 + 需求侧疑点”。",
    "sectors": {
-    "ai": "【06:28】WSJ：OpenAI 四季度收入落后内部目标近 20%（年化约 500 亿美元、两个月未增长），neocloud 与芯片股盘前大跌；这是算力需求链上游客户的收入数据，直接影响 ORCL / CRWV / NVDA 等对 OpenAI 订单的折现（判断）。NVDA 还叠加听证后续：据 CNBC 标题参议员 Cramer 批评黄仁勋“与中国走得太近”、据 Reuters 标题两党议员就私生活丑闻嘲讽与谴责（细节未查证）。产业面：AirTrunk 计划在日本投资约 200 亿美元新增约 900MW（DCD）；瑞典电网暂停大负荷并网至 2027 年 6 月底，北欧三国都已对数据中心并网踩刹车，电力仍是硬瓶颈。据 Tom's Hardware 标题，Marvell 取消原生 UALink 交换芯片、部分厂商放弃 UALink（细节未查证，本站检索未查到正文）。【07:28】开盘后算力链跌幅扩大（NVDA 约 −8%、CRWV 约 −13%）。NVDA 10-Q 可能延迟（Semafor 报道，CFO 称风险披露需更多尽调；是否已逾期来源有分歧，未见重述）。Barron's 标题点名 CoreWeave 与 Oracle 对 OpenAI 担忧敞口最大（细节未查证）。",
-    "quantum": "【06:28】后量子安全主线延续：IBM 公开支持 NSA 加速后量子迁移（The Quantum Insider）；SEALSQ 更新收购 QuintessenceLabs 条款：前期对价约 1.00~1.05 亿美元（现金约 5500 万、股票 4500~5000 万），另有最多约 4000 万美元股票 earn-out，仍是不具约束力的意向书（公司新闻稿）。产业面：Atom Computing（未上市）在 Boulder 扩厂、五年约 2 亿美元；芬兰 VTT 建 5 亿欧元芯片与量子中试中心——行业瓶颈从“做出机器”转向“可重复制造”（判断）。【07:28】Summizer 新增 1 篇：普渡大学在超薄 hBN 中实现室温电子自旋-核自旋纠缠，电子自旋相干时间从约 148 纳秒延长到 38 微秒（Nature Materials，团队自述数字），属量子传感方向的基础研究弱信号，不涉及上市公司。",
+    "ai": "【06:28】WSJ：OpenAI 四季度收入落后内部目标近 20%（年化约 500 亿美元、两个月未增长），neocloud 与芯片股盘前大跌；这是算力需求链上游客户的收入数据，直接影响 ORCL / CRWV / NVDA 等对 OpenAI 订单的折现（判断）。NVDA 还叠加听证后续：据 CNBC 标题参议员 Cramer 批评黄仁勋“与中国走得太近”、据 Reuters 标题两党议员就私生活丑闻嘲讽与谴责（细节未查证）。产业面：AirTrunk 计划在日本投资约 200 亿美元新增约 900MW（DCD）；瑞典电网暂停大负荷并网至 2027 年 6 月底，北欧三国都已对数据中心并网踩刹车，电力仍是硬瓶颈。据 Tom's Hardware 标题，Marvell 取消原生 UALink 交换芯片、部分厂商放弃 UALink（细节未查证，本站检索未查到正文）。【07:28】开盘后算力链跌幅扩大（NVDA 约 −8%、CRWV 约 −13%）。NVDA 10-Q 可能延迟（Semafor 报道，CFO 称风险披露需更多尽调；是否已逾期来源有分歧，未见重述）。Barron's 标题点名 CoreWeave 与 Oracle 对 OpenAI 担忧敞口最大（细节未查证）。【08:28】据 Tom's Hardware 标题，英特尔代工客户考虑股权投资 / 预付款（细节未查证），INTC 盘中约 −7.5%，位于 2027 前瞻区间中值附近（约 58 美元，中值 58.12）。软银在德州 Rockdale 前 Alcoa 冶炼厂旧址推进 Southridge 数据中心，可能配套规划中的 1.2GW 燃气电厂（DCD），电力仍是选址的第一约束。",
+    "quantum": "【06:28】后量子安全主线延续：IBM 公开支持 NSA 加速后量子迁移（The Quantum Insider）；SEALSQ 更新收购 QuintessenceLabs 条款：前期对价约 1.00~1.05 亿美元（现金约 5500 万、股票 4500~5000 万），另有最多约 4000 万美元股票 earn-out，仍是不具约束力的意向书（公司新闻稿）。产业面：Atom Computing（未上市）在 Boulder 扩厂、五年约 2 亿美元；芬兰 VTT 建 5 亿欧元芯片与量子中试中心——行业瓶颈从“做出机器”转向“可重复制造”（判断）。【07:28】Summizer 新增 1 篇：普渡大学在超薄 hBN 中实现室温电子自旋-核自旋纠缠，电子自旋相干时间从约 148 纳秒延长到 38 微秒（Nature Materials，团队自述数字），属量子传感方向的基础研究弱信号，不涉及上市公司。【08:28】二浪推送回落到“启动初期”：相对强度条件丢失（跟随今天科技股抛售），收入增速 / 利润率 / RPO 条件仍满足；昨天的“主升浪”信号在一天内反复多次，此前已注明需持续数日确认，目前未确认。",
     "robotics": "无重要新信息。",
     "aerospace": "无重要新信息（SpaceX-特斯拉合并仍未宣布，12-08 锁定期结束是下一个时间点）。",
     "autonomous": "【06:28】据 Reuters / Seeking Alpha 标题，特斯拉在中国推送辅助驾驶升级、获得部分监管批准（细节未查证，批准范围不明）；若属实是中国 FSD 推进多年后的监管突破，属产业面 / 预期面偏正。ARK 的 Tasha Keeney 公开支持特斯拉-SpaceX 合并（CNBC 标题）。【07:28】据 Electrek 标题，特斯拉在中国获得的是“部分”批准：推送的是较旧的 FSD v14 且需手扶方向盘，标题提及价格 9,600 美元（细节未查证）；监管突破的成色低于早间标题所暗示，预期面正面影响打折（判断）。"
@@ -1808,6 +1808,10 @@
     {
      "t": "CRWV",
      "why": "OpenAI 收入落后目标后被 Barron's 点名为敞口最大之一，盘中约 −12.7% 至 47.66，处 2027 前瞻区间下沿 22.12 与中值 83.37 之间、更靠近下沿。"
+    },
+    {
+     "t": "INTC",
+     "why": "据 Tom's Hardware 标题，CFO 称代工客户考虑入股 / 预付款（未查证）；今天约 −7.5%，现价约 58.4 美元，位于 2027 前瞻区间 31.0~58.1~120.0 的中值附近。"
     }
    ],
    "sources": [
@@ -1854,6 +1858,14 @@
     [
      "Electrek：Tesla’s ‘partial’ China approval",
      "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/"
+    ],
+    [
+     "Intel Foundry customers mulling equity investments, CFO reveals (Tom's Hardware)",
+     "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered"
+    ],
+    [
+     "SoftBank looks to develop data center campus outside Rockdale, Texas (DCD)",
+     "https://www.datacenterdynamics.com/en/news/softbank-looks-to-develop-data-center-campus-outside-rockdale-texas/"
     ]
    ]
   },
@@ -3973,7 +3985,7 @@
    ]
   }
  ],
- "updated": "2026-12-04T07:28",
+ "updated": "2026-12-04T08:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-04",
