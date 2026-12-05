@@ -1824,9 +1824,9 @@
  "daily": [
   {
    "date": "2026-12-05",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 3 篇】周六无交易，夜间两条增量，都不改变五面整体结论（资金面“钱贵”、情绪面中性偏去杠杆）：① 据 CNBC 标题，众议院闭门听证记录显示黄仁勋称记不清 Megaspeed 的关键细节（正文细节未查证）——这延续 NVDA 预期面 / 信任折价偏负，不是新的监管动作；下一个验证点仍是最晚 12-09 的 10-Q 与 12-10 众议院情报委员会作证。② 英国 ProQure 国家量子计算计划第一阶段：IonQ 获 1290 万英镑（约 1670 万美元，24 个月）在牛津建 256 比特 OCTET 系统，Aegiq 获 1400 万英镑建光量子系统；计划分阶段按验收付款，第二阶段单笔最高 7500 万英镑，2030 年后大规模采购预算最高 10 亿英镑（公司新闻稿口径）。这是量子产业面的小幅正向：政府采购开始以“可编程测试平台 + 分阶段验收”的方式为硬件公司提供有上限的需求，但金额相对 IONQ 收入体量很小，基本面影响有限（判断）。另 Baseten G 轮已于 12-03 覆盖。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 3 篇】周六无交易，夜间两条增量，都不改变五面整体结论（资金面“钱贵”、情绪面中性偏去杠杆）：① 据 CNBC 标题，众议院闭门听证记录显示黄仁勋称记不清 Megaspeed 的关键细节（正文细节未查证）——这延续 NVDA 预期面 / 信任折价偏负，不是新的监管动作；下一个验证点仍是最晚 12-09 的 10-Q 与 12-10 众议院情报委员会作证。② 英国 ProQure 国家量子计算计划第一阶段：IonQ 获 1290 万英镑（约 1670 万美元，24 个月）在牛津建 256 比特 OCTET 系统，Aegiq 获 1400 万英镑建光量子系统；计划分阶段按验收付款，第二阶段单笔最高 7500 万英镑，2030 年后大规模采购预算最高 10 亿英镑（公司新闻稿口径）。这是量子产业面的小幅正向：政府采购开始以“可编程测试平台 + 分阶段验收”的方式为硬件公司提供有上限的需求，但金额相对 IONQ 收入体量很小，基本面影响有限（判断）。另 Baseten G 轮已于 12-03 覆盖。\n【07:28 更新，含 Summizer 新增的 1 篇】据 DCD，纳斯达克上市的 Nocera 与 Archi Home / GetWorks 签约在日本两处工业场地建集装箱式数据中心，合计 142MW（爱媛 110MW 最早 2027-11 通电、静冈 32MW 2029-12），选址是“工厂停产、自备电厂仍在运行”的造纸厂遗址。这与昨天 AirTrunk 日本 900MW 计划同属“算力追着现成电力走”的产业面信号，规模小、不涉及本站人工确认公司，五面整体结论不变。",
    "sectors": {
-    "ai": "【06:28】据 CNBC 标题，黄仁勋在众议院闭门听证中称记不清 Megaspeed 关键细节（细节未查证），NVDA 治理 / 披露风险延续，非新事实。据 Bloomberg 标题，Meta 的 Muse agent 促使英国银行业就 AI agent 采取应对（细节未查证），属 AI 应用层产业面线索。",
+    "ai": "【06:28】据 CNBC 标题，黄仁勋在众议院闭门听证中称记不清 Megaspeed 关键细节（细节未查证），NVDA 治理 / 披露风险延续，非新事实。据 Bloomberg 标题，Meta 的 Muse agent 促使英国银行业就 AI agent 采取应对（细节未查证），属 AI 应用层产业面线索。 【07:28】日本出现“停产造纸厂自备电站 + 集装箱模块”的小规模算力部署路线（Nocera/GetWorks 合计 142MW，2027-11 起分批通电），佐证电力仍是算力扩张的瓶颈，产业面中性偏正，量级有限。",
     "quantum": "【06:28】英国 ProQure 第一阶段授出：IonQ 1290 万英镑（256 比特离子阱 OCTET，部署于 NQCC）、Aegiq 1400 万英镑（电信波段光量子）。分阶段按证据付费、2030 年后采购预算最高 10 亿英镑，为量子硬件提供有门槛的政府需求曲线；产业面小幅偏正，对上市公司基本面贡献很小（判断）。",
     "robotics": "无重要新信息",
     "aerospace": "无重要新信息",
@@ -1854,6 +1854,10 @@
     [
      "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed（CNBC）",
      "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
+    ],
+    [
+     "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan (DCD)",
+     "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan/"
     ]
    ]
   },
@@ -4053,7 +4057,7 @@
    ]
   }
  ],
- "updated": "2026-12-05T06:28",
+ "updated": "2026-12-05T07:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-04",
