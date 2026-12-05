@@ -7545,5 +7545,333 @@
     ]
    }
   ]
+ },
+ "aerospace/sat/gs": {
+  "updated": "2026-12-04",
+  "note": "地面站正在从“卖天线 / 卖设备”转向“按分钟出租的地面站服务（GSaaS）”：云厂商（AWS Ground Station）和专业运营商（KSAT、Viasat RTE）做网络，设备商（Gilat、Comtech）卖放大器、调制解调器和天线；国防侧（Kratos）则把地面系统软件化。行业在整合——Comtech 把卫星业务卖给 Gilat。",
+  "companies": {
+   "GILT": {
+    "products": "SkyEdge IV 卫星地面网络平台、Wavestream 固态功放（含 Ka 波段信关站功放）、DataPath DKET 可搬运军用地面终端",
+    "what": "卫星把信号发回地面时，需要信关站的大天线、功率放大器和调制解调器把信号接进互联网。Gilat 卖的就是这套“地面接收与发射设备”，从低轨星座的信关站到偏远地区宽带都用得上。",
+    "diff": "同时覆盖民用宽带（SkyEdge）、低轨信关站功放和国防终端；2026 年订单以低轨信关站功放（超 1000 万美元）和国防（DKET 超 3200 万美元）为主；正在收购 Comtech 卫星业务以补齐对流层散射、抗干扰调制解调器等",
+    "ties": "某大型低轨星座的信关站天线供应商（未披露名称）、美国国防部、秘鲁 Pronatel、印度 Nelco",
+    "src": [
+     [
+      "GlobeNewswire：Gilat Receives Over $10 Million Order to Support LEO Constellation",
+      "https://www.globenewswire.com/news-release/2026/02/04/3231924/11105/en/Gilat-Receives-Over-10-Million-Order-to-Support-LEO-Constellation.html"
+     ],
+     [
+      "Finviz：Gilat awarded over $32 million for multi-band DKET systems",
+      "https://finviz.com/news/390054/gilat-awarded-over-32-million-for-multi-band-dket-systems-supporting-us-defense-network-resilience"
+     ]
+    ]
+   },
+   "KTOS": {
+    "products": "OpenSpace 软件定义地面平台；导弹预警 / 跟踪地面管理集成（GMI）系统",
+    "what": "传统地面站每颗卫星配一套专用硬件；OpenSpace 把调制解调、信号处理都变成跑在服务器上的软件，一套地面设施可以同时管很多颗、不同类型的卫星，军方尤其需要这种灵活性。",
+    "diff": "军用地面系统软件化的代表；2026-04 获美国太空军最高 4.468 亿美元的中轨导弹预警 / 跟踪地面管理集成合同（OTA，含全部选项），把 OpenSpace 与 FORGE 平台整合；也做商业项目（OmanSat-1、SSC Space Go）",
+    "ties": "美国太空军（SSC）、太空发展局（SDA）、Airbus（OmanSat-1 地面段）、SSC Space",
+    "src": [
+     [
+      "GlobeNewswire：Kratos Receives $446.8 Million Space Systems Command Contract",
+      "https://www.globenewswire.com/news-release/2026/04/08/3270145/224/en/Kratos-Receives-446-8-Million-Space-Systems-Command-Contract-for-Resilient-Missile-Warning-and-Missile-Tracking-Ground-Management-Integration-GMI.html"
+     ],
+     [
+      "Breaking Defense：Kratos scores $447M Space Force award",
+      "https://breakingdefense.com/2026/03/kratos-scores-447m-space-force-award-for-missile-tracking-ground-system/"
+     ]
+    ]
+   },
+   "CMTL": {
+    "products": "卫星与空间通信业务（抗干扰战术调制解调器、卫星地面系统、高功率放大器）——正在出售给 Gilat",
+    "what": "Comtech 过去是卫星地面设备的老牌供应商，但 2026 年决定把这块卖掉，转型做 911 等公共安全通信软件（新品牌 Allerium）。",
+    "diff": "2026-06-14 签约以 1.575 亿美元基础现金价把大部分卫星业务卖给 Gilat 旗下 Wavestream，净回款约 1.43~1.45 亿美元用于还债；公司预计 2026 年四季度完成（另有来源只说 2026 年内），截至查证时未见完成公告",
+    "ties": "买方 Gilat；美国陆军、空军（战术调制解调器客户）",
+    "src": [
+     [
+      "DCD：Comtech to sell most of its satcoms segment to Gilat for $157.5m",
+      "https://www.datacenterdynamics.com/en/news/comtech-to-sell-most-of-its-satcoms-segment-to-gilat-for-1575m-and-pivot-to-public-safety/"
+     ],
+     [
+      "Nasdaq / Zacks：CMTL Q3 Earnings Call Spotlights Allerium Reset",
+      "https://www.nasdaq.com/articles/cmtl-q3-earnings-call-spotlights-allerium-reset"
+     ]
+    ]
+   },
+   "VSAT": {
+    "products": "Real-Time Earth（RTE）地面站即服务网络 + 地面天线（S/X/Ka 波段）",
+    "what": "卫星运营商不想自己在全球建地面站，可以按次租用 Viasat 的天线网络接收卫星数据；Viasat 同时也把天线卖给别的地面站运营商，再把这些天线并入自己的服务网络。",
+    "diff": "公司自称是唯一同时卖天线又运营全球地面服务网络的厂商；2026 年向 Astralintu 交付两套天线以扩展赤道覆盖；与微软 Azure Orbital 有合作（材料多为公司自述）",
+    "ties": "Astralintu、Microsoft Azure Orbital",
+    "src": [
+     [
+      "Viasat：Astralintu Selects Viasat Ground Antennas",
+      "https://www.viasat.com/news/latest-news/government/2026/viasat-astralintu-ground-rte/"
+     ],
+     [
+      "Viasat：Real-Time Earth ground segment service",
+      "https://www.viasat.com/government/antenna-systems/real-time-earth/"
+     ]
+    ]
+   },
+   "AMZN": {
+    "products": "AWS Ground Station（地面站即服务）",
+    "unverified": true,
+    "what": "卫星数据直接落到 AWS 云里：客户按分钟预约 AWS 的天线，数据下来就能用云上的存储和计算处理，省去自建地面站和数据回传。",
+    "diff": "AWS 称在全球 12 个地点有自有地面站；2025-07 起与 KSAT 扩大合作，客户可同时使用两家天线；本站未查到 2026 年的新进展",
+    "ties": "KSAT（GSaaS 合作伙伴）",
+    "src": [
+     [
+      "AWS Public Sector Blog：AWS expands Ground Station as a Service partner program with KSAT",
+      "https://aws.amazon.com/blogs/publicsector/aws-expands-ground-station-as-a-service-partner-program-with-ksat"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "GILT",
+    "b": "CMTL",
+    "type": "收购",
+    "desc": "Gilat 旗下 Wavestream 以 1.575 亿美元基础现金价收购 Comtech 大部分卫星与空间通信业务，预计 2026 年四季度完成",
+    "src": [
+     "DCD：Comtech to sell most of its satcoms segment to Gilat",
+     "https://www.datacenterdynamics.com/en/news/comtech-to-sell-most-of-its-satcoms-segment-to-gilat-for-1575m-and-pivot-to-public-safety/"
+    ]
+   },
+   {
+    "a": "AMZN",
+    "b": "KSAT",
+    "type": "合作",
+    "desc": "AWS 与 KSAT 扩大地面站即服务合作，客户可同时使用两家的天线并直连云",
+    "src": [
+     "AWS Public Sector Blog",
+     "https://aws.amazon.com/blogs/publicsector/aws-expands-ground-station-as-a-service-partner-program-with-ksat"
+    ]
+   },
+   {
+    "a": "VSAT",
+    "b": "Astralintu",
+    "type": "供应",
+    "desc": "Viasat 向 Astralintu 交付 S/X/Ka 波段地面天线，并纳入 Viasat RTE 服务网络",
+    "src": [
+     "Viasat 新闻稿",
+     "https://www.viasat.com/news/latest-news/government/2026/viasat-astralintu-ground-rte/"
+    ]
+   },
+   {
+    "a": "KTOS",
+    "b": "美国太空军",
+    "type": "客户",
+    "desc": "导弹预警 / 跟踪中轨星座的地面管理集成合同，含全部选项最高 4.468 亿美元",
+    "src": [
+     "GlobeNewswire：Kratos $446.8M SSC contract",
+     "https://www.globenewswire.com/news-release/2026/04/08/3270145/224/en/Kratos-Receives-446-8-Million-Space-Systems-Command-Contract-for-Resilient-Missile-Warning-and-Missile-Tracking-Ground-Management-Integration-GMI.html"
+    ]
+   },
+   {
+    "a": "VSAT",
+    "b": "MSFT",
+    "type": "合作",
+    "desc": "Viasat RTE 与 Azure Orbital Ground Station 合作，提供航天器实时管理能力",
+    "src": [
+     "Viasat：Real-Time Earth",
+     "https://www.viasat.com/government/antenna-systems/real-time-earth/"
+    ]
+   }
+  ]
+ },
+ "ai/assistant/model": {
+  "updated": "2026-12-04",
+  "note": "基础大模型分成三条路线：独立实验室（OpenAI、Anthropic）靠融资买算力、按订阅和 API 收费；平台公司（Google、Meta、微软）用自有分发渠道和现金流自研；中国厂商（阿里 Qwen 开源为主、百度文心闭源为主）。2026 年的分歧在收入兑现：Anthropic 年化收入据报道已远超 OpenAI，而 12-04 WSJ 称 OpenAI 收入两个月停在约 500 亿美元——模型公司的收入直接决定下游算力订单能否兑现（判断）。",
+  "companies": {
+   "OpenAI": {
+    "products": "GPT 系列模型、ChatGPT、Codex（未上市）",
+    "what": "最早把大模型做成大众产品（ChatGPT）的公司，收入来自个人和企业订阅以及 API 调用；它签下的巨额算力合同（甲骨文、CoreWeave、博通、Cerebras 等）让它成为算力需求的最大单一来源。",
+    "diff": "据 WSJ（CNBC 转述），11 月末年化收入约 500 亿美元、与两个月前持平、比内部目标低近 20%，并可能影响其 2027 年 IPO；此前 4 月 WSJ 也报道过未达用户和收入目标，公司当时回应称报道“荒谬”",
+    "ties": "微软（股东）、甲骨文、CoreWeave、博通、Cerebras、台积电（投资）",
+    "src": [
+     [
+      "CNBC：Neoclouds, chip stocks plunge as WSJ reports OpenAI revenue weakness",
+      "https://cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+     ],
+     [
+      "Yahoo Finance：OpenAI falls short of revenue and user targets (April)",
+      "https://finance.yahoo.com/markets/stocks/articles/openai-falls-short-revenue-user-031016813.html"
+     ]
+    ]
+   },
+   "Anthropic": {
+    "products": "Claude 系列模型、Claude Code（未上市，已秘密递交 IPO 文件）",
+    "what": "以企业和编程场景为主的模型公司，收入主要来自 API 和企业订阅；它把训练和推理大量放在亚马逊 Trainium 芯片上。",
+    "diff": "据彭博，7 月末年化收入超过 650 亿美元（2025 年底约 90 亿）；FT 估计 2026 年收入 1000~1200 亿美元；另有来源称 10 月超 800 亿，时间线不一致，未获公司确认",
+    "ties": "亚马逊（2026-04 再投 50 亿美元、另最多 200 亿与里程碑挂钩，Anthropic 承诺十年在 AWS 支出超 1000 亿美元）、Akamai（7 年 116 亿美元合同）、博通、台积电（投资）",
+    "src": [
+     [
+      "Axios：Anthropic's revenue run rate reportedly surpasses $65 billion pre-IPO",
+      "https://axios.com/2026/08/17/anthropic-revenue-run-rate-ipo-openai"
+     ],
+     [
+      "SiliconANGLE：Amazon to invest up to $25B in Anthropic",
+      "https://siliconangle.com/2026/04/20/amazon-invest-25b-anthropic-part-expanded-cloud-partnership/"
+     ]
+    ]
+   },
+   "GOOGL": {
+    "products": "Gemini 3 系列模型、Gemini App",
+    "what": "Google 自研的大模型，直接嵌进搜索、安卓、Workspace 等产品，用自家 TPU 芯片训练和推理，不依赖外部融资。",
+    "diff": "Gemini App 月活 2025 年四季度约 7.5 亿，2026 年 8 月据报道突破 10 亿；自有 TPU 让推理成本不受英伟达定价约束",
+    "ties": "自有 TPU 芯片",
+    "src": [
+     [
+      "Dataconomy：Google Gemini hits 750M monthly users in Q4",
+      "https://dataconomy.com/2026/02/05/google-gemini-hits-750m-monthly-users-in-q4/"
+     ],
+     [
+      "NST：Google's Gemini AI assistant reaches one billion users",
+      "https://www.nst.com.my/amp/business/corporate/2026/08/1509312/googles-gemini-ai-assistant-reaches-one-billion-users"
+     ]
+    ]
+   },
+   "META": {
+    "products": "Muse Spark（2026-04）、Muse Wonder / Muse Wonder Full（2026-10），由超级智能实验室开发；此前的 Llama 开源系列",
+    "what": "Meta 的模型主要用于自家 Meta AI 助手和广告、内容推荐，不靠卖模型赚钱；2026 年起最强的模型改为闭源。",
+    "diff": "从 Llama 开源路线转向闭源前沿模型，称仍计划发布更大的开源权重模型，但最强能力可能只留在闭源版本；Muse Wonder 的基准成绩尚无独立验证",
+    "ties": "自有数据中心与广告业务",
+    "src": [
+     [
+      "TechCrunch：Meta releases its first frontier model, Muse Wonder",
+      "https://techcrunch.com/2026/10/12/meta-releases-its-first-frontier-model-muse-wonder"
+     ],
+     [
+      "Bloomberg：Meta Debuts First AI Model From New Superintelligence Group",
+      "https://www.bloomberg.com/news/articles/2026-04-08/meta-debuts-first-ai-model-from-prized-superintelligence-group"
+     ]
+    ]
+   },
+   "MSFT": {
+    "products": "MAI-Thinking-1（首个自研推理模型）、MAI-Code-1-Flash 等 7 个 MAI 模型（Build 2026）；同时是 OpenAI 股东",
+    "what": "微软一边通过投资 OpenAI 拿到 GPT 模型放进 Copilot 和 Azure，一边自己训练 MAI 系列模型，降低对 OpenAI 的依赖。",
+    "diff": "与 OpenAI 重新谈判合同后获得独立追求“超级智能”的权限；公司称 MAI-Thinking-1 编程能力在 SWE-Bench Pro 上与 Claude Opus 4.6 相当（厂商自测），参数规格各来源说法不一",
+    "ties": "OpenAI（股东与合作）、Azure Foundry 平台客户",
+    "src": [
+     [
+      "Microsoft AI：Introducing MAI-Thinking-1",
+      "https://microsoft.ai/news/introducing-mai-thinking-1/"
+     ],
+     [
+      "VentureBeat：Microsoft AI chief says company was set free from OpenAI",
+      "https://venturebeat.com/technology/microsoft-ai-chief-says-company-was-set-free-from-openai-to-pursue-superintelligence"
+     ]
+    ]
+   },
+   "AMZN": {
+    "products": "Nova 自研模型 + 对 Anthropic 的大额投资（Bedrock 平台同时提供多家模型）",
+    "what": "亚马逊自己的模型不是主力，它押注的是“卖算力 + 投资 Anthropic”：Anthropic 用 AWS 的 Trainium 芯片训练 Claude，再通过 AWS 卖给企业。",
+    "diff": "2026-04 对 Anthropic 再投 50 亿美元、另最多 200 亿美元与商业里程碑挂钩，潜在总投资约 330 亿美元；锁定 Anthropic 使用 Trainium 到第四代、最多 5GW 算力。本站未查到 Nova 2026 年的新进展",
+    "ties": "Anthropic",
+    "src": [
+     [
+      "SiliconANGLE：Amazon to invest up to $25B in Anthropic",
+      "https://siliconangle.com/2026/04/20/amazon-invest-25b-anthropic-part-expanded-cloud-partnership/"
+     ],
+     [
+      "Anthropic：Anthropic and Amazon compute",
+      "https://www.anthropic.com/news/anthropic-amazon-compute"
+     ]
+    ]
+   },
+   "BABA": {
+    "products": "通义千问 Qwen3.5（2026-02 开源）、Qwen3.6、Qwen3.8 系列（2026-08）",
+    "what": "阿里的大模型主要走开源路线，让全球开发者免费下载使用，再把企业客户引到阿里云上付费调用和部署。",
+    "diff": "开源权重下载量领先（Global Times 引 Hugging Face 数据称近半年超 30 亿次）；Qwen3.8 的 27B 版本用 Apache 2.0，但更大的 Max 级模型改用带限制的自定义许可证",
+    "ties": "阿里云",
+    "src": [
+     [
+      "Alibaba Group：Alibaba Open-Sources Qwen3.5",
+      "https://www.alibabagroup.com/document-1960233590314762240"
+     ],
+     [
+      "eWeek：Alibaba Releases Qwen3.8-27B Under Apache 2.0",
+      "https://www.eweek.com/news/alibaba-qwen3-8-27b-license-apac-china/"
+     ]
+    ]
+   },
+   "BIDU": {
+    "products": "文心 ERNIE 5.0（2026-01，闭源 / 仅 API）；ERNIE 4.5 系列（2025-06 开源）",
+    "unverified": true,
+    "what": "百度的大模型，用于百度搜索、文心一言和百度智能云；最新旗舰没有开源，上一代开源。",
+    "diff": "ERNIE 5.0 据第三方对比站标注为闭源、仅 API 提供（未查到百度官方说明）；与阿里 Qwen 的开源策略相反",
+    "ties": "百度智能云",
+    "src": [
+     [
+      "LLM Stats：ERNIE 5.0 vs Qwen3.5",
+      "https://llm-stats.com/models/compare/ernie-5.0-vs-qwen3.5-122b-a10b"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "AMZN",
+    "b": "Anthropic",
+    "type": "合作",
+    "desc": "亚马逊 2026-04 再投 50 亿美元、另最多 200 亿与里程碑挂钩；Anthropic 承诺十年在 AWS 支出超 1000 亿美元并使用 Trainium",
+    "src": [
+     "SiliconANGLE",
+     "https://siliconangle.com/2026/04/20/amazon-invest-25b-anthropic-part-expanded-cloud-partnership/"
+    ]
+   },
+   {
+    "a": "MSFT",
+    "b": "OpenAI",
+    "type": "竞争",
+    "desc": "微软是 OpenAI 股东，但合同重谈后自研 MAI 模型，开始在推理和编程模型上直接竞争",
+    "src": [
+     "VentureBeat",
+     "https://venturebeat.com/technology/microsoft-ai-chief-says-company-was-set-free-from-openai-to-pursue-superintelligence"
+    ]
+   },
+   {
+    "a": "OpenAI",
+    "b": "ORCL",
+    "type": "客户",
+    "desc": "OpenAI 是甲骨文 RPO 的最大来源；12-04 收入停滞报道后甲骨文 −9.4%",
+    "src": [
+     "CNBC",
+     "https://cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+    ]
+   },
+   {
+    "a": "OpenAI",
+    "b": "CBRS",
+    "type": "客户",
+    "desc": "OpenAI 1 月签约在 2028 年前向 Cerebras 购买 750MW 算力（CNBC 估值超 100 亿美元）",
+    "src": [
+     "Kalkine",
+     "https://kalkine.com/news/technology/cerebras-nasdaqcbrs-stock-slides-14-as-openai-revenue-report-pressures-ai-stocks"
+    ]
+   },
+   {
+    "a": "Anthropic",
+    "b": "OpenAI",
+    "type": "竞争",
+    "desc": "两家在企业与编程市场直接竞争；据报道 Anthropic 年化收入已超过 OpenAI（口径不同，需谨慎比较）",
+    "src": [
+     "Axios",
+     "https://axios.com/2026/08/17/anthropic-revenue-run-rate-ipo-openai"
+    ]
+   },
+   {
+    "a": "META",
+    "b": "GOOGL",
+    "type": "竞争",
+    "desc": "Meta 转向闭源前沿模型（Muse 系列），与 Gemini 在消费级助手上竞争",
+    "src": [
+     "TechCrunch",
+     "https://techcrunch.com/2026/10/12/meta-releases-its-first-frontier-model-muse-wonder"
+    ]
+   }
+  ]
  }
 }

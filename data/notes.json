@@ -3,13 +3,8 @@
   "NVDA": [
    {
     "date": "2026-12-04",
-    "text": "预期面（财务披露）偏负：据 Semafor，三季度 10-Q 可能延迟，CFO 称需对调查相关风险披露做更多尽调；是否已逾期来源有分歧，未见重述。盘中约 −8.3%，情绪面偏负。",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-delayed-cfo-141317187.html"
-   },
-   {
-    "date": "2026-12-04",
-    "text": "预期面 / 情绪面偏负：WSJ 称 OpenAI 11 月末年化收入约 500 亿美元、比内部目标低近 20%，算力需求链第一次出现客户收入端的负面数据；叠加听证后续，据 CNBC 盘前跌超 4%。",
-    "url": "https://cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+    "text": "预期面与资金面（信任折价）转负：盘后提交 NT 10-Q，称内控有效性结论及 PwC 意见不应再依赖，调查扩大到前销售主管与 Super Micro 销售负责人的关系、可能的出口管制违规和台湾受管制产品出货；公司称以往财报无错误，预计最晚 12-09 提交。基本面数据本身未变。收 138.81（−7.8%）。",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
    },
    {
     "date": "2026-12-03",
@@ -117,6 +112,11 @@
   ],
   "IONQ": [
    {
+    "date": "2026-12-04",
+    "text": "情绪面回落：前一日后量子主题 +20.3%，今天随科技股 −10.5% 收 30.99，主题溢价开始回吐；基本面无新信息。",
+    "url": "https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme/"
+   },
+   {
     "date": "2026-12-03",
     "text": "情绪面（偏正）：后量子密码警示带动量子股，IonQ 盘前即在 CNBC 涨幅名单，收盘 +20.3%；基本面无新数据。",
     "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
@@ -135,11 +135,6 @@
     "date": "2026-11-17",
     "text": "产业面小幅正向：与 IDEMIA 完成 QKD 与企业安全平台 IDEMIA Sphere 的互操作验证（联合新闻稿，无性能 / 客户数据），属生态层进展。",
     "url": "https://thequantuminsider.com/2026/11/17/idemia-ionq-validate-qkd-interoperability-enterprise-security/"
-   },
-   {
-    "date": "2026-11-16",
-    "text": "管理层：任命 Gary Merrill 为 CFO、Thomas Austin 为首席会计官（The Quantum Insider），常规调整，基本面无变化。",
-    "url": "https://thequantuminsider.com/2026/11/16/ionq-announces-executive-leadership-evolution/"
    }
   ],
   "QNT": [
@@ -209,6 +204,11 @@
   ],
   "AVGO": [
    {
+    "date": "2026-12-04",
+    "text": "预期面待验证：12-09 FQ4 财报，指引 AI 半导体收入 217 亿美元（+236%），OpenAI 与 Anthropic 的融资结构（含残值担保）是市场分歧焦点；今天 −7.8% 收 317.18。",
+    "url": "https://www.earningswhispers.com/article/AVGO/23368"
+   },
+   {
     "date": "2026-12-03",
     "text": "产业面偏正：OpenAI 与 Broadcom 合作设计的 Jalapeño 据报在德州 Freebird 园区部署约 300MW，定制 ASIC 进入百兆瓦级落地（DCD 转述 The Information）。",
     "url": "https://www.datacenterdynamics.com/en/news/openai-in-talks-with-sb-energy-for-300mw-jalape%C3%B1o-chip-deployment-at-freebird-data-center-in-texas-report/"
@@ -227,8 +227,8 @@
   "CRWV": [
    {
     "date": "2026-12-04",
-    "text": "预期面 / 情绪面偏负：OpenAI 收入落后目标的报道后被视为敞口最大的 neocloud 之一，盘中约 −12.7%。",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTZNanNLemQyclFaY2xJOXJCWFc5M2txYS11Z01EdzNjNWdQSG5iWFRaRWNlenFOWkVnbTl2cXRVRnUweEVmR1RickZKU041TzljWmZVRlUtX1V2NWRzM2NyeGJ1ZjFoSXBMSDVwVERFbDZfSGZNV1VqT0EySG5iM1hWUQ?oc=5"
+    "text": "预期面与资金面转负：OpenAI 收入报道后 −12.2% 收 47.94，市场把它视为对 OpenAI 担忧敞口最大之一；高杠杆模式下客户付款能力直接影响再融资成本（判断）。",
+    "url": "https://cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
    },
    {
     "date": "2026-12-01",
@@ -631,6 +631,11 @@
   ],
   "CBRS": [
    {
+    "date": "2026-12-04",
+    "text": "预期面转负：OpenAI 是其最大合同客户（2028 年前 750MW），收入报道后 −17.7% 收 105.36；当周另有董事减持报道。基本面（三季度收入增长、全年指引上调）未变。",
+    "url": "https://kalkine.com/news/technology/cerebras-nasdaqcbrs-stock-slides-14-as-openai-revenue-report-pressures-ai-stocks"
+   },
+   {
     "date": "2026-12-01",
     "text": "产业面 / 情绪面向上：与英伟达多年合作，CS-3 负责 decode、GB300 负责 prefill，可作为现有 GPU 集群的插件出售、降低销售阻力；单日 +23.6% 至 123.07，越过 2027 前瞻中值。合作非独占（AMD 7 月已有同类方案），无性能数字。",
     "url": "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-cerebras-to-boost-agentic-ai-inference/"
@@ -732,6 +737,11 @@
    }
   ],
   "TSM": [
+   {
+    "date": "2026-12-04",
+    "text": "产业面偏正：据 CNBC 标题，在特朗普亚利桑那破土仪式前再追加 1000 亿美元美国投资（与 7 月追加是否重复，各来源不一）；美国产能扩张同时意味着长期毛利率压力。收 358.41（−4.7%）。",
+    "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+   },
    {
     "date": "2026-11-24",
     "text": "产业面向上（早期）：向得州提交 Brazos County 2nm 厂申请，约 230 亿美元投入、计划 2027 动工 2029 投产；土地协议不具约束力，仍在评估 Sherman 等地。",
@@ -1273,7 +1283,7 @@
   "ORCL": [
    {
     "date": "2026-12-04",
-    "text": "预期面偏负：最大客户 OpenAI 收入落后内部目标近 20%（WSJ），市场重新折现其 OpenAI 相关 RPO 的兑现节奏。",
+    "text": "预期面转负：WSJ 称 OpenAI 收入两个月持平、落后内部目标近 20%，OpenAI 是 RPO 最大来源，订单兑现节奏的不确定性上升；收 97.52（−9.4%）。",
     "url": "https://cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
    },
    {
@@ -1675,13 +1685,20 @@
     "text": "产业面 / 竞争：向 FCC 反对 SpaceX 收购 Grain 800MHz 频谱，试图延缓 Starlink Mobile 进入地面移动网络。",
     "url": "https://www.datacenterdynamics.com/en/news/att-ukrainian-american-groups-seek-to-halt-spacexs-grain-spectrum-deal/"
    }
+  ],
+  "ADBE": [
+   {
+    "date": "2026-12-04",
+    "text": "预期面待验证：12-09 盘后发 FY2026 四季报并给 2027 财年目标，重点是 ARR 增速与回购节奏；今天逆势 +0.4%。",
+    "url": "https://news.ifyouspent.com/en/news/adobe-earnings-what-to-watch-december-2026"
+   }
   ]
  },
  "sectors": {
   "ai": [
    {
     "date": "2026-12-04",
-    "text": "需求侧出现第一个疑点：WSJ 报道 OpenAI 四季度收入落后内部目标近 20%，neocloud / 芯片股盘前大跌；同时北欧三国均已暂停或收紧数据中心大负荷并网，电力约束与客户收入兑现成为算力链的两大变量（判断）。 开盘后又出现龙头 NVDA 10-Q 可能延迟的披露风险（Semafor），算力链跌幅扩大。"
+    "text": "需求侧第一次出现负面数据（OpenAI 收入停滞报道）叠加 NVDA NT 10-Q、内控结论撤回；供给侧仍在扩张（AWS 每季度上线超 1GW、台积电追加美国投资），电力约束收紧。预期面与情绪面转负，产业面不变。"
    },
    {
     "date": "2026-12-03",
@@ -1703,7 +1720,7 @@
   "quantum": [
    {
     "date": "2026-12-04",
-    "text": "量子二浪信号从“主升浪进行中”回落到“启动初期”：相对强度条件丢失，基本面条件未变；昨日主升浪信号未获确认。"
+    "text": "量子股普跌约 10%，二浪收盘回到“财报已改善，价格未反映”；后量子迁移扩展到主权项目（阿布扎比），属防御性预算，对量子硬件公司无直接收入贡献（判断）。"
    },
    {
     "date": "2026-12-03",
@@ -1795,56 +1812,108 @@
  "daily": [
   {
    "date": "2026-12-04",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 16 篇】今早的主线是 AI 需求侧第一次出现负面数据：据 WSJ（CNBC、Reuters 转述），OpenAI 11 月末年化收入约 500 亿美元，与两个月前持平、比内部目标低近 20%，报道把原因归于 GPT-6.2 反响偏弱，并称可能影响其 2027 年 IPO。盘前 neocloud 和芯片股领跌（据 CNBC，CoreWeave 跌近 8%、Arm 跌近 9%，Nvidia 叠加听证后续跌超 4%），纳指期货约 −1.6%。这改变的是预期面（AI 收入兑现节奏）和情绪面，往负面方向；产业面的数据中心投资仍在扩张（AirTrunk 日本 200 亿美元、Microsoft Aurora 园区），但电力约束继续收紧（瑞典暂停 50MW 以上新并网至 2027-06-30，约 2.75GW 申请受影响）。资金面昨日“钱贵”读数不变，今天还有非农数据。整体结论：AI 板块从“资金面偏紧、需求无忧”变为“资金面偏紧 + 需求侧出现第一个疑点”，算力链的估值支撑转弱（判断），需看 OpenAI 是否回应、云厂商是否调整资本开支口径；AI 二浪本就处于“尚未启动”，此事不改变浪位，但会推迟启动条件。【07:28 更新，含 Summizer 新增的 1 篇】开盘后跌幅扩大：NVDA 盘中约 −8.3%、CRWV 约 −12.7%、MRVL 约 −7.6%、ORCL 约 −6.8%（本站快照）。NVDA 叠加新事件：据 Semafor（经 Yahoo Finance、roic.ai 转述），英伟达三季度 10-Q（12-04 到期）可能延迟，CFO Kress 称需要对与在查调查相关的风险披露做“更多尽调”；各来源对是否已实际逾期说法不一（Particle 称未按时提交，另有报道称公司仍预计赶上截止日），也没有查到 12b-25 延期通知或任何重述。这把 NVDA 的问题从合规 / 治理推进到财务披露层面，属预期面（信任折价）和情绪面进一步偏负；基本面数据本身未变。整体结论不变：AI 板块“资金面偏紧 + 需求侧疑点”，今天再加上龙头披露风险，二浪启动条件继续推迟（判断）。【08:28 更新，含 Summizer 新增的 2 篇】新增信息分量不大。据 Tom's Hardware 标题，英特尔 CFO 称代工客户正考虑股权投资、也在讨论预付款，同时表示公司“不需要融资”（细节未查证）；这是产业面（代工客户承诺）偏正的信号，但 INTC 今天随芯片股回落约 −7.5%（本站快照），情绪面压过了这条消息。量子计算二浪推送从“主升浪进行中”回落到“启动初期”，掉的是相对强度条件——这与 AI 抛售带动的高 beta 板块走弱一致，基本面条件（收入增速、利润率、RPO）未变。软银在德州 Rockdale 前 Alcoa 冶炼厂旧址申请建数据中心园区，属于“带电旧工业地块”选址逻辑的又一例。整体结论不变：AI 板块“资金面偏紧 + 需求侧疑点”。【09:28 更新，含 Summizer 新增的 3 篇】新增的都是产业面信息，不改变整体结论。DCD 复盘 Re:Invent：AWS 每季度上线超过 1GW 容量，称 2026 年底数据中心规模将是 2024 年底的两倍，约 50% 的电气和机械工作已经移到工厂预制。这说明大云厂商的供给侧建设没有因为 OpenAI 收入报道而减速，算力链的产业面仍然偏正；但今天主导定价的是预期面和情绪面（Reuters 标题：AI 疑虑拖累美股）。ST 收购葡萄牙光子设计公司 PICadvanced（金额未披露），光互联的设计和验证能力在继续整合。整体结论不变：AI 板块“资金面偏紧 + 需求侧疑点”，二浪启动条件推迟。【10:28 更新，含 Summizer 新增的 2 篇】新增信息以产业面和监管面为主，不改变整体结论。Amazon 在马来西亚签下 20 年期光伏 + 储能 PPA（114MWac，Solarvest / Brookfield 合资，2029 年底起供电，DCD），Google 在佐治亚 Rincon 购地建数据中心（DCD 标题，细节未查证）——云厂商的供给侧和电力锁定仍在扩张。航天：AT&T 和乌克兰裔美国人团体向 FCC 反对 SpaceX 约 80 亿美元收购 Grain 800MHz 频谱，属监管面偏负但更可能导致附加条件而非否决（判断）。据 Reuters 标题，中国在太空测试中用卫星武器打击导弹（细节未查证；此前 Reuters 12-01 报道过 10 月在轨测试动能武器、Pentagon 确认知情），太空军事化叙事继续强化国防航天的预期面。据 Reuters 标题，美国上诉法院恢复了新闻机构针对 OpenAI 的 AI 训练诉讼（细节未查证，此前查到的是第二巡回法院口头辩论阶段），为 OpenAI 叠加一项法律层面的预期面负担。整体结论不变：AI 板块“资金面偏紧 + 需求侧疑点”。",
+   "market": "（收盘后完整研判，合并白天 06:28~10:28 各小时增量，另含晚间 Summizer 新增的 1 篇）今天美股三重利空叠加：WSJ 称 OpenAI 11 月末年化收入约 500 亿美元、两个月未增长且落后内部目标近 20%；英伟达盘后提交 NT 10-Q（延期通知），称此前“财务报告内部控制有效”的结论及 PwC 的相关意见不应再依赖，并在调查前销售主管与客户的关系和受管制产品出货；11 月非农 −6000 人（预期约 +8.6 万~9 万，来源不一），前两个月合计下修 7.8 万，失业率 4.0% 主要因劳动力缩小。收盘纳指约 −2.4%、标普约 −1.5%、道指约 −0.8%（各来源口径略有差异）；本站 746 家公司中仅 35% 站上 200 日线，算力链普跌（NVDA −7.8%、ORCL −9.4%、CRWV −12.2%、CBRS −17.7%、AMD −8.0%、AVGO −7.8%），量子股普跌约 10%。资金面：得分 16、“钱贵（紧缩）”不变（10 年期 5.02%、3 个月 4.22%、美元指数 104.9），12-08~09 FOMC 市场仍预期加息，疲弱就业数据被解读为放慢 2027 年加息节奏而非改变 12 月决定（Morningstar）。情绪面：热度 45“中性”，VIX 21.7（近一年 85% 分位）、CNN 恐贪 40（恐惧）、三倍杠杆 ETF 成交占比 81% 分位——价格已大幅下跌，但杠杆读数仍偏高，说明去杠杆尚未完成（判断）。浪位：量子二浪一天内在“启动初期 / 主升浪 / 财报已改善价格未反映”之间来回，收盘落在“财报已改善，价格未反映”（相对强度与广度两项价格条件丢失，收入增速和 EBITDA 利润率仍满足）；AI 一浪“财报已改善价格未反映”、二浪“价格先行财报待验证”；自动驾驶三浪一度跳到“财报已改善”后回到“尚未启动”。宏观博主（美投，2026-10-17）认为加息是预防性的、最终 2~3 次温和加息且已被定价，唯一尾部风险是“通胀失控 → 激进加息 → 冲击 AI 融资链”；与本站资金面“钱贵”一致，不一致在于今天冲击 AI 链的不是利率而是需求侧（OpenAI 收入）和龙头治理，属于他没有列出的风险来源。整体结论：AI 板块从“资金面偏紧 + 需求侧疑点”升级为“资金面偏紧 + 需求侧疑点 + 龙头财务披露风险”，下周的验证点是 NVDA 10-Q（最晚 12-09）、FOMC（12-08~09）、AVGO / ADBE 财报（12-09）和黄仁勋 12-10 众议院情报委员会闭门作证。",
    "sectors": {
-    "ai": "【06:28】WSJ：OpenAI 四季度收入落后内部目标近 20%（年化约 500 亿美元、两个月未增长），neocloud 与芯片股盘前大跌；这是算力需求链上游客户的收入数据，直接影响 ORCL / CRWV / NVDA 等对 OpenAI 订单的折现（判断）。NVDA 还叠加听证后续：据 CNBC 标题参议员 Cramer 批评黄仁勋“与中国走得太近”、据 Reuters 标题两党议员就私生活丑闻嘲讽与谴责（细节未查证）。产业面：AirTrunk 计划在日本投资约 200 亿美元新增约 900MW（DCD）；瑞典电网暂停大负荷并网至 2027 年 6 月底，北欧三国都已对数据中心并网踩刹车，电力仍是硬瓶颈。据 Tom's Hardware 标题，Marvell 取消原生 UALink 交换芯片、部分厂商放弃 UALink（细节未查证，本站检索未查到正文）。【07:28】开盘后算力链跌幅扩大（NVDA 约 −8%、CRWV 约 −13%）。NVDA 10-Q 可能延迟（Semafor 报道，CFO 称风险披露需更多尽调；是否已逾期来源有分歧，未见重述）。Barron's 标题点名 CoreWeave 与 Oracle 对 OpenAI 担忧敞口最大（细节未查证）。【08:28】据 Tom's Hardware 标题，英特尔代工客户考虑股权投资 / 预付款（细节未查证），INTC 盘中约 −7.5%，位于 2027 前瞻区间中值附近（约 58 美元，中值 58.12）。软银在德州 Rockdale 前 Alcoa 冶炼厂旧址推进 Southridge 数据中心，可能配套规划中的 1.2GW 燃气电厂（DCD），电力仍是选址的第一约束。【09:28】AWS：每季度上线超过 1GW，2026 年底规模较 2024 年底翻倍，模块化和工厂预制在缩短交付周期（DCD）；产业面的供给扩张没有受到需求侧疑虑影响。STM 收购 PICadvanced，补硅光引擎的设计、验证和原型能力，预计 2026 年底前完成（DCD），STM 现价约 43.5 美元，位于 2027 前瞻区间下沿到中值之间（30.91 / 53.28 / 85.36）。据 Barron's 标题，Akamai 因 Anthropic 合同被市场归为 AI 股，“加密恐慌”被视为买入理由（细节未查证；Anthropic 合同为 7 年 116 亿美元、可增加至多 90 亿美元，见公司公告）；AKAM 今天逆势约 +4.7%。【10:28】Amazon 马来西亚 20 年期光伏 + 储能 PPA（114MWac，2029 年底商运，金额未披露，DCD），与两天前 Google–TNB MoU 同一框架（CRESS），东南亚“光伏 + 储能 + 长约”拿电模式在固化；AMZN 现价约 252.5 美元，位于 2027 前瞻区间中值到上沿之间（131.18 / 206.68 / 326.08）。Google 在佐治亚 Rincon 购地建数据中心（DCD 标题，细节未查证）。据 Reuters 标题，上诉法院恢复新闻机构对 OpenAI 的训练数据诉讼（细节未查证）。",
-    "quantum": "【06:28】后量子安全主线延续：IBM 公开支持 NSA 加速后量子迁移（The Quantum Insider）；SEALSQ 更新收购 QuintessenceLabs 条款：前期对价约 1.00~1.05 亿美元（现金约 5500 万、股票 4500~5000 万），另有最多约 4000 万美元股票 earn-out，仍是不具约束力的意向书（公司新闻稿）。产业面：Atom Computing（未上市）在 Boulder 扩厂、五年约 2 亿美元；芬兰 VTT 建 5 亿欧元芯片与量子中试中心——行业瓶颈从“做出机器”转向“可重复制造”（判断）。【07:28】Summizer 新增 1 篇：普渡大学在超薄 hBN 中实现室温电子自旋-核自旋纠缠，电子自旋相干时间从约 148 纳秒延长到 38 微秒（Nature Materials，团队自述数字），属量子传感方向的基础研究弱信号，不涉及上市公司。【08:28】二浪推送回落到“启动初期”：相对强度条件丢失（跟随今天科技股抛售），收入增速 / 利润率 / RPO 条件仍满足；昨天的“主升浪”信号在一天内反复多次，此前已注明需持续数日确认，目前未确认。",
-    "robotics": "无重要新信息。",
-    "aerospace": "【10:28】AT&T 与乌克兰裔美国人团体向 FCC 反对 SpaceX 约 80 亿美元收购 Grain 14MHz 800MHz 频谱：AT&T 质疑部署承诺与“囤积频谱”，后者质疑马斯克资质（请愿方指控，未经独立核实，DCD）；最现实的结果是附加建设里程碑而非否决（判断），但会拉长 Starlink Mobile 地面网络时间表，对 D2D 竞争者 ASTS 属竞争压力边际缓和。据 Reuters 标题，中国在太空测试中以卫星武器打击导弹（细节未查证），太空军事化叙事继续升温。SpaceX-特斯拉合并仍未宣布，12-08 锁定期结束是下一个时间点。",
-    "autonomous": "【06:28】据 Reuters / Seeking Alpha 标题，特斯拉在中国推送辅助驾驶升级、获得部分监管批准（细节未查证，批准范围不明）；若属实是中国 FSD 推进多年后的监管突破，属产业面 / 预期面偏正。ARK 的 Tasha Keeney 公开支持特斯拉-SpaceX 合并（CNBC 标题）。【07:28】据 Electrek 标题，特斯拉在中国获得的是“部分”批准：推送的是较旧的 FSD v14 且需手扶方向盘，标题提及价格 9,600 美元（细节未查证）；监管突破的成色低于早间标题所暗示，预期面正面影响打折（判断）。"
+    "ai": "需求侧：OpenAI 收入停滞报道直接冲击对其订单折现最重的公司（ORCL、CRWV、CBRS、AVGO），预期面转负；NVDA 的问题从治理推进到财务披露（NT 10-Q、内控结论撤回、调查扩大到前销售主管与客户关系和受管制产品出货），公司称以往财报没有错误。供给侧仍在扩张：AWS 称每季度上线超过 1GW、2026 年底规模较 2024 年底翻倍；AirTrunk 日本约 200 亿美元 / 900MW；据 CNBC 标题台积电在特朗普到访亚利桑那前再追加 1000 亿美元美国投资（与 7 月公布的追加是否为同一笔，各来源说法不一）；Amazon 马来西亚 20 年光伏 + 储能 PPA。电力仍是硬约束（瑞典暂停大负荷并网至 2027-06-30）。TrendForce 12-01 报告把 2027 年 AI 服务器出货增速下修，原因是出口管制和电力限制（具体幅度在付费报告里，未查证）。产业面中性偏正、预期面和情绪面转负。",
+    "quantum": "量子股随科技股普跌约 10%（IONQ −10.5%、RGTI −11.3%、QBTS −10.6%、QNT −8.2%），二浪收盘回到“财报已改善，价格未反映”，此前一周的上涨主要是后量子安全主题外溢。产业面：后量子迁移从美国政策扩展到主权项目——阿布扎比政府赋能部与 ATRC 旗下 QuantumGate 启动政府后量子安全准备项目，第一阶段只做密码资产盘点（新闻稿，未披露预算与时间表）；比特币跌破 4.3 万美元，Bloomberg / Yahoo 标题把原因归于“AI 与量子破解加密”担忧（细节未查证）。这些是防御性预算，利好量子安全细分（如 LAES），对量子硬件公司没有直接收入贡献（判断）。",
+    "robotics": "无重要新信息。机器人一浪仍为“财报已改善，价格未反映”，今天与半导体设备、电力设备一起下跌（如 TER −7.6%、VRT −6.8%），属资金面和情绪面传导，不是产业面变化。",
+    "aerospace": "AT&T 等向 FCC 反对 SpaceX 约 80 亿美元收购 Grain 频谱（DCD），监管面边际偏负；中国在轨反导测试报道（Reuters 独家，TWZ / Axios 跟进）强化“金穹”与太空军事化叙事，属国防航天预期面偏正。SpaceX 在亚利桑那 Cochise 县申请再改划约 600 英亩用于数据中心，遭部分居民反对（AZ Family 标题，细节未查证）。SPCX −4.9% 至 132.01，处 2027 前瞻区间下沿 9.43 ~ 中值 160.59 之间（区间极宽，参考意义有限）。航天板块今天整体随高 beta 下跌（RKLB −7.0%、ASTS −8.1%）。",
+    "autonomous": "特斯拉中国辅助驾驶获“部分”批准（Electrek：推送较旧的 FSD v14 且需手扶方向盘，细节未查证），成色低于早间标题；TSLA −3.3% 至 410.65，处 2027 前瞻中值 336.13 ~ 上沿 834.05 之间。自动驾驶三浪推送在“财报已改善”与“尚未启动”之间来回一次，收盘仍是三浪皆“尚未启动”。"
    },
    "watch": [
     {
      "t": "NVDA",
-     "why": "WSJ 报道 OpenAI 收入落后目标 + 听证后续，据 CNBC 盘前跌超 4%；昨收 150.57，在 2027 前瞻区间下沿 102.2 ~ 中值 184.41 之间，需求侧出现疑点后前瞻中值的可信度下降（判断）。 07:28：10-Q 可能延迟（Semafor），盘中约 −8.3% 至 138.11，处 2027 前瞻区间下沿 93.74 与中值 169.15 之间。"
+     "why": "收于 138.81（−7.8%），盘后提交 NT 10-Q：内控有效性结论和 PwC 意见不应再依赖，预计五天延期内（最晚 12-09）提交；12-10 黄仁勋将在众议院情报委员会闭门作证。现价处 2027 前瞻区间下沿 94.22 ~ 中值 170.01 之间，距中值约 +22%，但内控问题未解前中值可信度打折（判断）。"
     },
     {
      "t": "ORCL",
-     "why": "OpenAI 是其 RPO 的最大来源，收入不及目标直接影响订单兑现预期；昨收 107.69，在 2027 前瞻区间下沿 80.5 ~ 中值 131.89 之间。"
-    },
-    {
-     "t": "TSLA",
-     "why": "据 Reuters 标题中国辅助驾驶升级获部分批准（未查证）；昨收 424.76，在 2027 前瞻区间中值 347.68 ~ 上沿 862.7 之间，合并溢价仍是事件定价。 07:28：Electrek 称中国批准仅为“部分”、旧版 FSD v14（细节未查证）。"
-    },
-    {
-     "t": "LAES",
-     "why": "QuintessenceLabs 收购条款首次给出现金 / 股票比例，股票部分按股价浮动定价意味着稀释风险；昨收 3.53（+17.3%），在 2027 前瞻区间下沿 3.19 ~ 中值 3.63 之间。"
-    },
-    {
-     "t": "MRVL",
-     "why": "据 Tom's Hardware 标题取消原生 UALink 交换芯片（未查证）；昨收 161.45，在 2027 前瞻区间下沿 126 ~ 中值 197.74 之间。"
+     "why": "−9.4% 收 97.52，OpenAI 是其 RPO 最大来源，WSJ 报道直接影响订单兑现预期；处 2027 前瞻区间下沿 72.9 ~ 中值 119.44 之间，12 月中旬财报的 RPO 转化与资本开支是验证点。"
     },
     {
      "t": "CRWV",
-     "why": "OpenAI 收入落后目标后被 Barron's 点名为敞口最大之一，盘中约 −12.7% 至 47.66，处 2027 前瞻区间下沿 22.12 与中值 83.37 之间、更靠近下沿。"
+     "why": "−12.2% 收 47.94，被点名为对 OpenAI 担忧敞口最大之一；处 2027 前瞻区间下沿 22.25 ~ 中值 83.86 之间、更靠近下沿，区间宽度本身反映了融资不确定性。"
     },
     {
-     "t": "INTC",
-     "why": "据 Tom's Hardware 标题，CFO 称代工客户考虑入股 / 预付款（未查证）；今天约 −7.5%，现价约 58.4 美元，位于 2027 前瞻区间 31.0~58.1~120.0 的中值附近。"
+     "t": "CBRS",
+     "why": "−17.7% 收 105.36，OpenAI 1 月签约在 2028 年前购买 750MW 算力（CNBC 估值超 100 亿美元），客户集中度最高；仍高于 2027 前瞻中值 93.84（下沿 39.41 / 上沿 185.88），且当周有董事减持报道。"
+    },
+    {
+     "t": "AVGO",
+     "why": "−7.8% 收 317.18，12-09 发 FQ4 财报：公司指引 AI 半导体收入 217 亿美元（+236%），一致预期收入约 348.6 亿、EPS 3.82；OpenAI 与 Anthropic 是六家 AI 客户中的两家。处 2027 前瞻区间下沿 264.03 ~ 中值 388.46 之间。"
+    },
+    {
+     "t": "TSM",
+     "why": "−4.7% 收 358.41，据 CNBC / Reuters 标题在特朗普亚利桑那破土前再追加 1000 亿美元美国投资（与 7 月追加是否重复说法不一）；本站信号“关注买点”，处 2027 前瞻区间下沿 301.59 ~ 中值 438.96 之间。"
+    },
+    {
+     "t": "IONQ",
+     "why": "−10.5% 收 30.99，前一日因后量子警示 +20.3%，两天几乎回吐一半，主题情绪大于基本面；处 2027 前瞻中值 25.69 ~ 上沿 36.7 之间，仍高于中值。"
+    },
+    {
+     "t": "ADBE",
+     "why": "12-09 盘后发 FY2026 四季报并给 2027 财年目标，市场重点看 ARR 增速（2026 财年目标 10.2%）和回购节奏；今天逆势 +0.4% 收 218.6，信号“关注买点”，处 2027 前瞻区间下沿 166.09 ~ 中值 267.73 之间。"
     }
    ],
    "sources": [
+    [
+     "TechCrunch：In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+     "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+    ],
+    [
+     "CNBC：Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+     "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+    ],
+    [
+     "CNBC：Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10",
+     "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html"
+    ],
     [
      "CNBC：Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
      "https://cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
     ],
     [
-     "CNBC：Stocks making the biggest moves premarket",
-     "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html"
+     "CNBC：Jobs report November 2026: Payrolls drop 6,000, unemployment 4%",
+     "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
     ],
     [
-     "Seeking Alpha：AI stocks fall on report that OpenAI missed internal revenue targets",
-     "https://seekingalpha.com/news/4679466-ai-stocks-fall-on-report-that-openai-missed-internal-revenue-targets"
+     "Morningstar：November’s Weak Jobs Report Seen Slowing 2027 Rate Hikes",
+     "https://www.morningstar.com/economy/novembers-weak-jobs-report-seen-slowing-2027-rate-hikes"
+    ],
+    [
+     "CNBC：Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
+     "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+    ],
+    [
+     "CNBC：TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+     "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+    ],
+    [
+     "Kalkine：Cerebras slides as OpenAI revenue report pressures AI stocks",
+     "https://kalkine.com/news/technology/cerebras-nasdaqcbrs-stock-slides-14-as-openai-revenue-report-pressures-ai-stocks"
+    ],
+    [
+     "Earnings Whispers：Broadcom FQ4 preview",
+     "https://www.earningswhispers.com/article/AVGO/23368"
+    ],
+    [
+     "Nasdaq / Motley Fool：The 1 Thing I'll Be Watching When Broadcom Reports on Dec. 9",
+     "https://www.nasdaq.com/articles/1-thing-ill-be-watching-when-broadcom-reports-dec-9"
+    ],
+    [
+     "Adobe earnings: what to watch (December 2026)",
+     "https://news.ifyouspent.com/en/news/adobe-earnings-what-to-watch-december-2026"
+    ],
+    [
+     "TrendForce：Export Controls and Power Limits Slow AI Server Growth",
+     "https://www.trendforce.com/research/download/RP261201PF3"
+    ],
+    [
+     "The Quantum Insider：Abu Dhabi launches government post-quantum security readiness programme",
+     "https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme/"
+    ],
+    [
+     "Re:Invent 2026: How AWS plans to win the AI race – DCD",
+     "https://www.datacenterdynamics.com/en/analysis/aws-reinvent-2026-amazon-ai-cloud-data-center/"
     ],
     [
      "DCD：AirTrunk to invest $20bn adding 900MW in Japan",
@@ -1855,56 +1924,12 @@
      "https://www.datacenterdynamics.com/en/news/swedens-grid-operator-pauses-large-load-connection-decisions-as-data-center-demand-surges/"
     ],
     [
-     "The Quantum Insider：SEALSQ updates proposed QuintessenceLabs acquisition",
-     "https://thequantuminsider.com/2026/12/04/sealsq-updates-proposed-quintessencelabs-acquisition/"
-    ],
-    [
-     "Yahoo Finance：Nvidia’s 10-Q Is Delayed. CFO Colette Kress Just Explained Why",
-     "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-delayed-cfo-141317187.html"
-    ],
-    [
-     "Particle：Nvidia Misses SEC 10-Q Deadline as Review of Risk Disclosures Continues",
-     "https://particle.news/story/nvidia-misses-sec-10-q-deadline-as-review-of-risk-disclosures-continues"
-    ],
-    [
-     "roic.ai：Nvidia Expected to Delay 10-Q Filing, Semafor Reports",
-     "https://www.roic.ai/news/nvidia-expected-to-delay-10-q-filing-semafor-reports-12-04-2026"
-    ],
-    [
-     "Barron's：Why CoreWeave and Oracle Are Most Exposed From OpenAI Worries",
-     "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTZNanNLemQyclFaY2xJOXJCWFc5M2txYS11Z01EdzNjNWdQSG5iWFRaRWNlenFOWkVnbTl2cXRVRnUweEVmR1RickZKU041TzljWmZVRlUtX1V2NWRzM2NyeGJ1ZjFoSXBMSDVwVERFbDZfSGZNV1VqT0EySG5iM1hWUQ?oc=5"
+     "DCD：AT&T, Ukrainian-American groups seek to halt SpaceX's Grain spectrum deal",
+     "https://www.datacenterdynamics.com/en/news/att-ukrainian-american-groups-seek-to-halt-spacexs-grain-spectrum-deal/"
     ],
     [
      "Electrek：Tesla’s ‘partial’ China approval",
      "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/"
-    ],
-    [
-     "Intel Foundry customers mulling equity investments, CFO reveals (Tom's Hardware)",
-     "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered"
-    ],
-    [
-     "SoftBank looks to develop data center campus outside Rockdale, Texas (DCD)",
-     "https://www.datacenterdynamics.com/en/news/softbank-looks-to-develop-data-center-campus-outside-rockdale-texas/"
-    ],
-    [
-     "Re:Invent 2026: How AWS plans to win the AI race – DCD",
-     "https://www.datacenterdynamics.com/en/analysis/aws-reinvent-2026-amazon-ai-cloud-data-center/"
-    ],
-    [
-     "STMicroelectronics acquires PICadvanced – DCD",
-     "https://www.datacenterdynamics.com/en/news/stmicroelectronics-acquires-portuguese-photonics-company-picadvanced/"
-    ],
-    [
-     "Akamai announces $11.6B agreement with Anthropic – Akamai",
-     "https://www.akamai.com/newsroom/press-release/2026/akamai-announces-11-6-billion-multi-year-agreement-with-anthropic-to-support-growing-demand"
-    ],
-    [
-     "Amazon inks 20-year Malaysian solar and storage PPA (DCD)",
-     "https://www.datacenterdynamics.com/en/news/amazon-inks-20-year-malaysian-solar-and-storage-ppa-with-solarvest-and-brookfield/"
-    ],
-    [
-     "AT&T, Ukrainian-American groups seek to halt SpaceX's Grain spectrum deal (DCD)",
-     "https://www.datacenterdynamics.com/en/news/att-ukrainian-american-groups-seek-to-halt-spacexs-grain-spectrum-deal/"
     ],
     [
      "Reuters: China tested new space weapon in orbit (via ThePrint)",
@@ -4028,55 +4053,47 @@
    ]
   }
  ],
- "updated": "2026-12-04T10:30",
+ "updated": "2026-12-04T20:39",
  "trend": {
   "NVDA": {
    "date": "2026-12-04",
    "dir": "分化",
-   "text": "顺风是需求：三季度收入 1,158 亿美元（+103%）、数据中心 1,076 亿美元（+110%），四季度指引 1,300 亿美元 ±3% 且不含中国，云厂商与新云的资本开支仍在扩张，需求侧此前没有负面数据（12-04 WSJ 称最大客户之一 OpenAI 收入落后内部目标近 20%，出现第一个疑点）。逆风集中在治理与合规：11-23 董事会复任黄仁勋，“CEO 悬空”折价解除（当日 +31.5%）；但 S&P 11-25 把 AA 评级列入负面观察、理由是董事会监督；11-30 公司又把新首席合规官、首席安全官、全球情报副总裁都改为向黄仁勋汇报（11-23 原计划合规官向董事会委员会汇报），Reuters 称董事会目前不打算大改，与 Semafor“考虑重组董事会”的报道相反。渠道层面 Megaspeed 实体清单、RiCloud 等美国本土伙伴的中国关联仍在发酵（判断：剩余折价取决于调查结论和治理结构，而不是需求）。 12-04 新增：据 Semafor，三季度 10-Q 可能延迟，CFO 称需对调查相关风险披露做更多尽调，问题从合规治理延伸到财务披露（是否已逾期来源有分歧，未见重述）。",
-   "miss": "前瞻区间假设毛利率 70% 以上、份额大体不变、合规不影响出货；没有反映 SEC / 加州 / Megaspeed 调查若涉及收入口径带来的信任折价、出口管制“管使用者”对东南亚新云需求的影响、亚马逊 Trainium 等自研芯片对外销售对定价权的长期压力，以及合规岗位缺乏独立性可能招致的评级下调（判断）。 也没有反映 10-Q 延迟若演变为重述或审计意见问题的风险。",
-   "watch": "10-Q 实际提交日期与是否提交 12b-25 延期通知、是否有重述；SEC 调查与独立委员会结论；OpenAI 收入与云厂商资本开支口径；Lutnick 问询；S&P 观察期结论；四季度毛利率与 Rubin 出货节奏。",
+   "text": "顺风仍是需求：三季度收入 1,158 亿美元（+103%）、数据中心 1,076 亿美元，四季度指引 1,300 亿美元 ±3% 且不含中国，云厂商资本开支仍在扩张。逆风从治理升级到财务披露：12-04 盘后提交 NT 10-Q，称此前内控有效的结论及 PwC 意见不应再依赖，独立董事 11-08 启动的调查范围包括黄仁勋与前 Megaspeed 高管的关系、前销售主管与 Super Micro 销售负责人的关系、可能的出口管制违规和台湾受管制产品出货；公司称以往财报没有错误，预计 12-09 前提交。同日 WSJ 报道 OpenAI 收入落后目标，需求侧出现第一个疑点。判断：短期定价由 10-Q 内容和调查结论决定，而不是需求。",
+   "miss": "前瞻区间假设毛利率 70% 以上、份额大体不变、合规不影响出货；没有反映内控重大缺陷若导致重述或审计意见变化的信任折价、出口管制调查对东南亚渠道收入的影响、S&P 负面观察可能的评级下调，以及大客户（OpenAI 等）收入不及预期对 2027 年订单的传导（判断）。",
+   "watch": "10-Q 是否在 12-09 前提交、是否包含重述或收入口径调整；12-10 众议院情报委员会闭门作证；独立调查结论；OpenAI 收入与云厂商资本开支口径；四季度毛利率。",
    "src": [
     [
-     "Yahoo Finance：Nvidia’s 10-Q Is Delayed",
-     "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-delayed-cfo-141317187.html"
+     "TechCrunch：In new SEC filing, Nvidia faults its own bosses",
+     "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
     ],
     [
-     "Particle：Nvidia Misses SEC 10-Q Deadline",
-     "https://particle.news/story/nvidia-misses-sec-10-q-deadline-as-review-of-risk-disclosures-continues"
+     "CNBC：Nvidia delays 10-Q report",
+     "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
     ],
     [
-     "Reuters（经 GV Wire）：Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
-     "https://gvwire.com/2026/11/30/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-concerns/"
+     "CNBC：Huang to testify at House Intelligence hearing Dec. 10",
+     "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html"
     ],
     [
-     "Engadget：NVIDIA's new chief compliance officer will report directly to Jensen Huang",
-     "https://www.engadget.com/2330953/nvidias-new-chief-compliance-officer-will-report-directly-to-jensen-huang/"
-    ],
-    [
-     "CBS News：英伟达复任黄仁勋",
-     "https://www.cbsnews.com/news/nvidia-reinstates-jensen-huang-ceo/"
-    ],
-    [
-     "Semafor：商务部将把 Megaspeed 列入实体清单",
-     "https://www.semafor.com/article/11/23/2026/commerce-to-add-megaspeed-to-trade-blacklist"
+     "CNBC：OpenAI fourth-quarter revenue weakness",
+     "https://cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
     ]
    ]
   },
   "AVGO": {
-   "date": "2026-11-08",
+   "date": "2026-12-04",
    "dir": "分化",
-   "text": "定制 ASIC 是确定的增长方向，公司目标 2027 财年 AI 收入 1150 亿美元、2028 财年 2300 亿美元，自由现金流极强。风险不在自身资产负债表，而在客户：最大的定制芯片客户是 OpenAI 和 Anthropic，它们的付款能力取决于持续融资；博通还通过融资平台替客户承担了一部分信用风险，CDS 在 10 月创了 2009 年以来新高。",
-   "miss": "估值用的是分析师预期，而这些预期默认 OpenAI / Anthropic 的订单全部兑现。客户融资一旦受阻，订单可能推迟，这是一阶风险，但不会提前出现在一致预期里。",
-   "watch": "OpenAI 融资进展、Anthropic IPO、博通 CDS、FQ4 财报（12 月）的 AI 收入指引。",
+   "text": "定制 ASIC 是确定的增长方向：FQ4 指引 AI 半导体收入 217 亿美元（+236%），2026 财年 AI 收入约 580 亿美元，管理层目标 2027 财年约 1150 亿美元，AI 收入在 2026 财年每个季度都超过自身指引。风险在客户：六家 AI 客户中 OpenAI 与 Anthropic 依赖 Apollo / Blackstone 融资平台，并带有或有残值担保；12-04 OpenAI 收入停滞报道后 −7.8% 收 317.18，财报前看空情绪明显上升（Earnings Whispers）。",
+   "miss": "一致预期默认 OpenAI / Anthropic 订单全部兑现；没有反映客户融资受阻导致的订单推迟、残值担保带来的或有负债，以及 AI 产品占比上升对整体毛利率的稀释（判断）。",
+   "watch": "12-09 FQ4 财报：AI 收入是否再超指引、2027 财年 AI 收入目标是否维持、毛利率、客户集中度与融资平台披露。",
    "src": [
     [
-     "IFRE：超大规模云和芯片公司 CDS 扩至纪录水平",
-     "https://www.ifre.com/people-and-markets/2496665/hyperscaler-and-chipmaker-cds-widen-to-record-levels"
+     "Earnings Whispers：Broadcom FQ4 preview",
+     "https://www.earningswhispers.com/article/AVGO/23368"
     ],
     [
-     "Tom's Hardware：定制 AI ASIC 现状",
-     "https://tomshardware.com/tech-industry/semiconductors/custom-ai-asics-examined-from-broadcom-to-mtia"
+     "Nasdaq / Motley Fool：The 1 Thing I'll Be Watching When Broadcom Reports on Dec. 9",
+     "https://www.nasdaq.com/articles/1-thing-ill-be-watching-when-broadcom-reports-dec-9"
     ]
    ]
   },
@@ -4098,12 +4115,20 @@
    ]
   },
   "TSM": {
-   "date": "2026-11-14",
+   "date": "2026-12-04",
    "dir": "顺风",
-   "text": "所有先进 AI 芯片（英伟达、AMD、各家 ASIC）几乎都要它代工，CoWoS 先进封装仍是全行业供给上限，谁赢都要用它。11-10 董事会批准对 Anthropic、OpenAI 各最多 5 亿美元投资和约 409 亿美元资本拨款，开始在模型层持股。",
-   "miss": "台海地缘风险无法量化进估值；美国新厂成本更高，长期压毛利率；对模型公司的股权投资让它和客户的估值波动更绑定（判断）。",
-   "watch": "月度营收、资本开支指引、美国厂毛利率、Anthropic IPO 后的投资执行。",
+   "text": "所有先进 AI 芯片（英伟达、AMD、各家 ASIC）几乎都要它代工，CoWoS 先进封装仍是全行业供给上限，谁赢都要用它。11-10 董事会批准对 Anthropic、OpenAI 各最多 5 亿美元投资；12-04 据 CNBC 标题，在特朗普亚利桑那破土仪式前再追加 1000 亿美元美国投资（与 7 月追加是否为同一笔，各来源说法不一），美国承诺总额据报道约 2650 亿美元。",
+   "miss": "台海地缘风险无法量化进估值；美国新厂成本更高，长期压毛利率；对模型公司的股权投资让它和 OpenAI / Anthropic 的估值波动更绑定，OpenAI 收入不及预期会同时影响订单和投资账面（判断）。",
+   "watch": "月度营收、资本开支指引、美国厂毛利率、CoWoS 产能分配。",
    "src": [
+    [
+     "CNBC：TSMC adds $100 billion to Arizona chipmaking buildout",
+     "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+    ],
+    [
+     "NY1：Trump heads to Arizona for TSMC expansion",
+     "https://ny1.com/nyc/all-boroughs/politics/2026/11/26/president-trump-arizona-computer-chip-factories"
+    ],
     [
      "Focus Taiwan：台积电董事会决议",
      "https://focustaiwan.tw/business/202611110009"
@@ -4237,19 +4262,19 @@
    ]
   },
   "ORCL": {
-   "date": "2026-11-22",
+   "date": "2026-12-04",
    "dir": "分化",
-   "text": "顺风：RPO（长期订单）因 OpenAI 等大单暴增，11-20 盘后公司宣布履行 OpenAI 合同所需融资已全部落实，回应了过去两周“AI 资本开支谁来出钱”的核心疑问。逆风：建设高度依赖借债，客户集中在少数 AI 实验室，信用利差与 CDS 在 11 月走阔；股价 11-20 −8.5% 收 101.19，位于 2027 前瞻区间 75.64 / 123.93 / 186.04 的下沿~中值。",
-   "miss": "前瞻区间按 EPS 一致预期算，假设订单按期转化；没有反映客户（OpenAI 等）自身的融资能力、甲骨文信用成本上升对利润的压缩、数据中心建设延期把收入推到 2028 年以后的风险（判断）。",
-   "watch": "融资落实的具体结构（债务 / 合作方出资 / 租赁）；12 月财报的 RPO 转化率、自由现金流与资本开支；债券利差 / CDS。",
+   "text": "顺风：RPO 因 OpenAI 等大单暴增，11-20 公司称履行 OpenAI 合同所需融资已落实。逆风：12-04 WSJ 称 OpenAI 年化收入两个月停在约 500 亿美元、落后内部目标近 20%，而 OpenAI 是甲骨文 RPO 的最大来源；建设高度依赖借债，利率处在“钱贵”环境。股价 −9.4% 收 97.52，处 2027 前瞻区间下沿 72.9 ~ 中值 119.44 之间。",
+   "miss": "前瞻区间按 EPS 一致预期算，假设订单按期转化；没有反映最大客户收入停滞后可能的合同推迟或重谈、甲骨文信用成本上升对利润的压缩、数据中心延期把收入推到 2028 年以后的风险（判断）。",
+   "watch": "12 月中旬财报的 RPO 及其中 OpenAI 占比、资本开支和自由现金流、债券利差 / CDS、OpenAI 是否公开回应收入报道。",
    "src": [
     [
-     "富途：甲骨文宣布 OpenAI 大单融资已落实、盘后反弹",
-     "https://news.futunn.com/en/post/1005256888/a-signal-of-easing-ai-financing-pressure-oracle-orclus-officially"
+     "CNBC：Neoclouds, chip stocks plunge as WSJ reports OpenAI revenue weakness",
+     "https://cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
     ],
     [
-     "IFRE：超大规模云和芯片公司 CDS 扩至纪录水平",
-     "https://www.ifre.com/people-and-markets/2496665/hyperscaler-and-chipmaker-cds-widen-to-record-levels"
+     "富途：甲骨文宣布 OpenAI 大单融资已落实",
+     "https://news.futunn.com/en/post/1005256888/a-signal-of-easing-ai-financing-pressure-oracle-orclus-officially"
     ]
    ]
   },
@@ -4267,23 +4292,19 @@
    ]
   },
   "CRWV": {
-   "date": "2026-11-25",
+   "date": "2026-12-04",
    "dir": "分化",
-   "text": "订单面继续改善：三季度收入 36.6 亿美元（+168%），积压从 6 月底 1040 亿美元增到 1325 亿美元，全年收入指引上调到 130~133 亿美元，调整后营业利润指引上调到 12.75~13.75 亿美元，管理层称 2028 年上半年实现调整后盈利。融资面仍紧：三季度净亏损 7.09 亿美元、债务近 470 亿美元、部分债券收益率超过 16%，全年资本开支 370~390 亿美元；2027 年资金主要靠客户预付款和硬件伙伴融资，母公司层面无担保债暂停。11-11 单日 +24.7%，说明市场先接受了这套融资方案。 11-25：早盘跌超 10% 后收 −1.6%（41.92），处在 2027 前瞻区间下沿~中值；据报道拟以 Meta 合同支撑出售 45 亿美元贷款——合同质押融资仍可行，但利率环境（12 月加息定价九成以上）抬高融资成本，资金面是最大变量（判断）。",
-   "miss": "前瞻区间扣了净债务，但没有反映再融资成本、股权稀释和合同推迟的风险；客户集中（大模型公司）意味着 Anthropic / OpenAI 的融资价格直接决定订单能否兑现（判断）。",
-   "watch": "合同挂钩担保债的发行条款与收益率、客户预付款金额、Anthropic 上市定价（约 11-19）、1.85GW 年底在运电力目标。",
+   "text": "订单面仍在改善：三季度收入 36.6 亿美元（+168%），积压 1325 亿美元，全年收入指引 130~133 亿美元。融资面是最大变量：债务近 470 亿美元、部分债券收益率超 16%，2027 年资金主要靠客户预付款和合同质押贷款。12-04 OpenAI 收入停滞报道后 −12.2% 收 47.94，市场把客户付款能力直接折进了股价。处 2027 前瞻区间下沿 22.25 ~ 中值 83.86 之间、靠近下沿。",
+   "miss": "前瞻区间扣了净债务，但没有反映再融资成本（12 月仍预期加息）、股权稀释和合同推迟的风险；客户集中于大模型公司，OpenAI / Anthropic 的收入与融资直接决定订单能否兑现（判断）。",
+   "watch": "合同质押贷款的利率、客户预付款金额、OpenAI 收入与融资进展、年底在运电力目标。",
    "src": [
+    [
+     "CNBC：OpenAI revenue weakness hits neoclouds",
+     "https://cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+    ],
     [
      "CNBC：CoreWeave 收入超预期并上调指引（11-10）",
      "https://www.cnbc.com/2026/11/10/coreweave-crwv-q3-earnings-report-2026.html"
-    ],
-    [
-     "路透（经 Detroit News）：CoreWeave 财报带动市场上涨（11-11）",
-     "https://www.detroitnews.com/story/business/2026/11/11/sp-500-nasdaq-rise-as-coreweave-results-ease-ai-spending-worries/92724217007/"
-    ],
-    [
-     "MarketWatch：Oracle、CoreWeave 等科技股抛售后反弹",
-     "https://www.marketwatch.com/story/oracles-stock-sinks-toward-a-3-year-low-as-the-ai-trade-continues-to-unravel-d4698d77?mod=mw_rss_topstories"
     ]
    ]
   },
@@ -4351,12 +4372,17 @@
    ]
   },
   "ADBE": {
-   "date": "2026-11-08",
+   "date": "2026-12-04",
    "dir": "逆风",
-   "text": "生成式 AI 让做图、做视频的门槛大幅降低，Canva 和各家模型公司的图像 / 视频工具在侵蚀创意软件的中低端用户。Adobe 有 Firefly，但定价权在下降。",
-   "miss": "前瞻 EPS 靠回购和利润率支撑；用户数被侵蚀是缓慢过程，先体现在新增订阅放缓。",
-   "watch": "数字媒体 ARR 增速、新增订阅数、Firefly 付费。",
-   "src": []
+   "text": "生成式 AI 让做图、做视频的门槛大幅降低，Canva 和各家模型公司的图像 / 视频工具在侵蚀创意软件的中低端用户；Adobe 有 Firefly，但定价权在下降。基本面暂时稳：三季度收入 67.6 亿美元（+12%），ARR 275 亿美元，2026 财年 ARR 增长目标 10.2%。12-09 将给出 2027 财年目标。",
+   "miss": "前瞻 EPS 靠回购和利润率支撑；用户被侵蚀是缓慢过程，先体现在新增订阅放缓和 ARR 增速下滑，而不是 EPS（判断）。",
+   "watch": "12-09：2027 财年 ARR 与收入目标、数字媒体 ARR 增速、回购金额、CFO 人选（三季度为临时 CFO）。",
+   "src": [
+    [
+     "Adobe earnings: what to watch (December 2026)",
+     "https://news.ifyouspent.com/en/news/adobe-earnings-what-to-watch-december-2026"
+    ]
+   ]
   },
   "APP": {
    "date": "2026-11-08",
@@ -4450,19 +4476,19 @@
    ]
   },
   "IONQ": {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "dir": "分化",
-   "text": "收入大增、全年指引上调到 5.05~5.15 亿美元，但约一半来自收购的 SkyWater 晶圆代工，纯量子收入的增长没有总数看起来那么快。 12-03 重审：后量子密码警示带动量子股，IONQ +20.3% 至 34.64，处 2027 前瞻中值 28.74~上沿 41.00 之间。触发点是 AI 做密码分析而非量子硬件突破，IonQ 本身只有与印度 C-DAC 的无金额 MoU；收入一半来自代工这一结构性问题未变。",
-   "miss": "市场按“量子公司”给倍数，但收入结构里有相当一部分是传统代工业务；今天的上涨是对后量子主题的情绪外溢，若主题降温，估值回落幅度会大于基本面变化（判断）。",
+   "text": "收入大增、全年指引上调到 5.05~5.15 亿美元，但约一半来自收购的 SkyWater 晶圆代工。12-03 后量子密码警示带动 +20.3%，12-04 随科技股 −10.5% 收 30.99，两天回吐约一半；后量子迁移在扩展为多国主权项目（阿布扎比），但这类预算流向密码盘点和替换服务，不直接流向量子硬件（判断）。",
+   "miss": "市场按“量子公司”给倍数，但收入结构里有相当一部分是传统代工业务；主题情绪外溢带来的估值弹性大于基本面变化（判断）。",
    "watch": "量子平台收入占比、代工客户数、纠错里程碑。",
    "src": [
     [
-     "CNBC：Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-     "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+     "The Quantum Insider：Abu Dhabi post-quantum readiness programme",
+     "https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme/"
     ],
     [
-     "The Quantum Insider：IonQ 与 C-DAC 签 MoU",
-     "https://thequantuminsider.com/2026/12/03/ionq-cdac-mou-quantum-computing-india/"
+     "CNBC：Tech giants urge post-quantum encryption after NSA warning",
+     "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
     ],
     [
      "The Quantum Insider：IonQ 上调收入指引",
@@ -4935,12 +4961,16 @@
    ]
   },
   "CBRS": {
-   "date": "2026-11-13",
+   "date": "2026-12-04",
    "dir": "分化",
-   "text": "推理需求是顺风：三季度核心收入 2.31 亿美元（+70%）、调整后 EPS 0.12 意外转正，四季度收入指引 3.1~3.3 亿、核心毛利率指引 47%~49% 均高于预期，微软签约（收入 2027 年一季度起确认），此前已有亚马逊、甲骨文。逆风：增速从二季度 103% 放缓到 70%，2027 年约 28.5 亿的收入展望略低于预期 29.2 亿。",
-   "miss": "前瞻估值假设客户扩张顺利；没有反映晶圆级芯片的产能和良率爬坡、少数大客户集中，以及英伟达 / 定制 ASIC 降价竞争对其推理速度溢价的侵蚀（判断）。",
-   "watch": "四季度收入与毛利率、微软等新客户的收入贡献、前五大客户占比、2027 年指引是否上调。",
+   "text": "推理需求是顺风：三季度收入大增、全年指引上调（CNBC 报核心收入 2.31 亿美元 +70%，Kalkine 报收入 2.108 亿美元 +55%，口径不同），微软、亚马逊、甲骨文已是客户。逆风是客户集中：OpenAI 1 月签约在 2028 年前购买 750MW 算力（CNBC 估值超 100 亿美元），12-04 OpenAI 收入停滞报道后 −17.7% 收 105.36；当周另有董事减持报道。",
+   "miss": "前瞻估值假设大客户合同按期执行；没有反映 OpenAI 收入停滞后削减或推迟算力采购的风险、晶圆级芯片产能和良率爬坡，以及英伟达 / 定制 ASIC 降价对其推理速度溢价的侵蚀（判断）。",
+   "watch": "OpenAI 合同执行进度、四季度收入与毛利率、前五大客户占比、2027 年指引。",
    "src": [
+    [
+     "Kalkine：Cerebras slides as OpenAI revenue report pressures AI stocks",
+     "https://kalkine.com/news/technology/cerebras-nasdaqcbrs-stock-slides-14-as-openai-revenue-report-pressures-ai-stocks"
+    ],
     [
      "CNBC：Cerebras 三季报与微软合作",
      "https://www.cnbc.com/2026/11/12/cerebras-systems-cbrs-q3-earnings-report-2026.html"
