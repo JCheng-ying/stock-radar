@@ -2,6 +2,11 @@
  "companies": {
   "NVDA": [
    {
+    "date": "2026-12-05",
+    "text": "预期面（信任折价）延续偏负：据 CNBC 标题，众议院闭门听证记录显示黄仁勋称记不清 Megaspeed 关键细节（细节未查证），无新的监管动作。",
+    "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
+   },
+   {
     "date": "2026-12-04",
     "text": "预期面与资金面（信任折价）转负：盘后提交 NT 10-Q，称内控有效性结论及 PwC 意见不应再依赖，调查扩大到前销售主管与 Super Micro 销售负责人的关系、可能的出口管制违规和台湾受管制产品出货；公司称以往财报无错误，预计最晚 12-09 提交。基本面数据本身未变。收 138.81（−7.8%）。",
     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
@@ -112,6 +117,11 @@
   ],
   "IONQ": [
    {
+    "date": "2026-12-05",
+    "text": "产业面小幅偏正：入选英国 ProQure 第一阶段，1290 万英镑、24 个月建 256 比特 OCTET 并部署于 NQCC，第二阶段单笔最高 7500 万英镑；金额相对收入体量小，基本面影响有限（新闻稿口径）。",
+    "url": "https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program/"
+   },
+   {
     "date": "2026-12-04",
     "text": "情绪面回落：前一日后量子主题 +20.3%，今天随科技股 −10.5% 收 30.99，主题溢价开始回吐；基本面无新信息。",
     "url": "https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme/"
@@ -130,11 +140,6 @@
     "date": "2026-11-17",
     "text": "情绪面负向：量子股集体 −6%~−7%（快照），未查到公司层面原因，属高波动板块在风险偏好下降时的同步回撤（判断）。",
     "url": "https://finance.yahoo.com/quote/IONQ/"
-   },
-   {
-    "date": "2026-11-17",
-    "text": "产业面小幅正向：与 IDEMIA 完成 QKD 与企业安全平台 IDEMIA Sphere 的互操作验证（联合新闻稿，无性能 / 客户数据），属生态层进展。",
-    "url": "https://thequantuminsider.com/2026/11/17/idemia-ionq-validate-qkd-interoperability-enterprise-security/"
    }
   ],
   "QNT": [
@@ -1726,6 +1731,10 @@
   ],
   "quantum": [
    {
+    "date": "2026-12-05",
+    "text": "英国 ProQure 第一阶段授出（IonQ 1290 万英镑、Aegiq 1400 万英镑），分阶段按验收付款、远期采购预算最高 10 亿英镑，量子硬件的政府需求趋于制度化；产业面小幅偏正。"
+   },
+   {
     "date": "2026-12-04",
     "text": "量子股普跌约 10%，二浪收盘回到“财报已改善，价格未反映”；后量子迁移扩展到主权项目（阿布扎比），属防御性预算，对量子硬件公司无直接收入贡献（判断）。"
    },
@@ -1740,10 +1749,6 @@
    {
     "date": "2026-12-02",
     "text": "NSA 要求加速后量子密码迁移，PQC 进入政策驱动的更新周期；同日 PQC 与量子小盘股普涨（LAES +35.6%、INFQ +13.9%），情绪面升温。"
-   },
-   {
-    "date": "2026-12-01",
-    "text": "12-01：纠错解码层集中出新闻（英伟达 Groq 3 LPX 解码提速近 14 倍、MIT SOGRAND 仿真降错 100 倍、Q-CTRL 容错编译），Quandela 融资 1.4 亿美元扩产——价值向“经典侧纠错”迁移（判断）。"
    }
   ],
   "robotics": [
@@ -1817,6 +1822,41 @@
  },
  "margin_debt": null,
  "daily": [
+  {
+   "date": "2026-12-05",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 3 篇】周六无交易，夜间两条增量，都不改变五面整体结论（资金面“钱贵”、情绪面中性偏去杠杆）：① 据 CNBC 标题，众议院闭门听证记录显示黄仁勋称记不清 Megaspeed 的关键细节（正文细节未查证）——这延续 NVDA 预期面 / 信任折价偏负，不是新的监管动作；下一个验证点仍是最晚 12-09 的 10-Q 与 12-10 众议院情报委员会作证。② 英国 ProQure 国家量子计算计划第一阶段：IonQ 获 1290 万英镑（约 1670 万美元，24 个月）在牛津建 256 比特 OCTET 系统，Aegiq 获 1400 万英镑建光量子系统；计划分阶段按验收付款，第二阶段单笔最高 7500 万英镑，2030 年后大规模采购预算最高 10 亿英镑（公司新闻稿口径）。这是量子产业面的小幅正向：政府采购开始以“可编程测试平台 + 分阶段验收”的方式为硬件公司提供有上限的需求，但金额相对 IONQ 收入体量很小，基本面影响有限（判断）。另 Baseten G 轮已于 12-03 覆盖。",
+   "sectors": {
+    "ai": "【06:28】据 CNBC 标题，黄仁勋在众议院闭门听证中称记不清 Megaspeed 关键细节（细节未查证），NVDA 治理 / 披露风险延续，非新事实。据 Bloomberg 标题，Meta 的 Muse agent 促使英国银行业就 AI agent 采取应对（细节未查证），属 AI 应用层产业面线索。",
+    "quantum": "【06:28】英国 ProQure 第一阶段授出：IonQ 1290 万英镑（256 比特离子阱 OCTET，部署于 NQCC）、Aegiq 1400 万英镑（电信波段光量子）。分阶段按证据付费、2030 年后采购预算最高 10 亿英镑，为量子硬件提供有门槛的政府需求曲线；产业面小幅偏正，对上市公司基本面贡献很小（判断）。",
+    "robotics": "无重要新信息",
+    "aerospace": "无重要新信息",
+    "autonomous": "无重要新信息"
+   },
+   "watch": [
+    {
+     "t": "IONQ",
+     "why": "入选英国 ProQure 第一阶段（1290 万英镑建 256 比特 OCTET）；前收 30.99（12-04 −10.5%），处 2027 前瞻区间中值 25.69 ~ 上沿 36.70 之间。"
+    },
+    {
+     "t": "NVDA",
+     "why": "CNBC 称闭门听证记录显示黄仁勋记不清 Megaspeed 关键细节；前收 138.81，处 2027 前瞻区间下沿 94.22 ~ 中值 170.01 之间；10-Q 最晚 12-09、12-10 再作证。"
+    }
+   ],
+   "sources": [
+    [
+     "IonQ Selected for UK’s ProQure National Quantum Computing Program（The Quantum Insider）",
+     "https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program/"
+    ],
+    [
+     "Aegiq Secures £14 Million Contract to Develop Quantum Computer For UK（The Quantum Insider）",
+     "https://thequantuminsider.com/2026/12/05/aegiq-secures-14-million-contract-to-develop-quantum-computer-for-uk/"
+    ],
+    [
+     "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed（CNBC）",
+     "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
+    ]
+   ]
+  },
   {
    "date": "2026-12-04",
    "market": "（收盘后完整研判，合并白天 06:28~10:28 各小时增量，另含晚间 Summizer 新增的 1 篇）今天美股三重利空叠加：WSJ 称 OpenAI 11 月末年化收入约 500 亿美元、两个月未增长且落后内部目标近 20%；英伟达盘后提交 NT 10-Q（延期通知），称此前“财务报告内部控制有效”的结论及 PwC 的相关意见不应再依赖，并在调查前销售主管与客户的关系和受管制产品出货；11 月非农 −6000 人（预期约 +8.6 万~9 万，来源不一），前两个月合计下修 7.8 万，失业率 4.0% 主要因劳动力缩小。收盘纳指约 −2.4%、标普约 −1.5%、道指约 −0.8%（各来源口径略有差异）；本站 746 家公司中仅 35% 站上 200 日线，算力链普跌（NVDA −7.8%、ORCL −9.4%、CRWV −12.2%、CBRS −17.7%、AMD −8.0%、AVGO −7.8%），量子股普跌约 10%。资金面：得分 16、“钱贵（紧缩）”不变（10 年期 5.02%、3 个月 4.22%、美元指数 104.9），12-08~09 FOMC 市场仍预期加息，疲弱就业数据被解读为放慢 2027 年加息节奏而非改变 12 月决定（Morningstar）。情绪面：热度 45“中性”，VIX 21.7（近一年 85% 分位）、CNN 恐贪 40（恐惧）、三倍杠杆 ETF 成交占比 81% 分位——价格已大幅下跌，但杠杆读数仍偏高，说明去杠杆尚未完成（判断）。浪位：量子二浪一天内在“启动初期 / 主升浪 / 财报已改善价格未反映”之间来回，收盘落在“财报已改善，价格未反映”（相对强度与广度两项价格条件丢失，收入增速和 EBITDA 利润率仍满足）；AI 一浪“财报已改善价格未反映”、二浪“价格先行财报待验证”；自动驾驶三浪一度跳到“财报已改善”后回到“尚未启动”。宏观博主（美投，2026-10-17）认为加息是预防性的、最终 2~3 次温和加息且已被定价，唯一尾部风险是“通胀失控 → 激进加息 → 冲击 AI 融资链”；与本站资金面“钱贵”一致，不一致在于今天冲击 AI 链的不是利率而是需求侧（OpenAI 收入）和龙头治理，属于他没有列出的风险来源。整体结论：AI 板块从“资金面偏紧 + 需求侧疑点”升级为“资金面偏紧 + 需求侧疑点 + 龙头财务披露风险”，下周的验证点是 NVDA 10-Q（最晚 12-09）、FOMC（12-08~09）、AVGO / ADBE 财报（12-09）和黄仁勋 12-10 众议院情报委员会闭门作证。【21:28 更新，含 Summizer 新增的 5 篇】晚间新增信息不改变整体结论，只补三点：① F5（FFIV）以约 7 亿美元收购 AI agent 安全公司 Zenity，同时把 FY2027 收入增长指引上调至 9%~10%、非 GAAP EPS 指引调为 17.25~17.55 美元（8-K），说明企业侧 AI 安全预算在扩张，属 AI 应用层产业面偏正，与今天算力链的需求疑点方向相反；② 独立评测（Artificial Analysis）显示 GPT-6.2 Astra 略低于 Claude Fable 5.2、单任务成本约其 15%，OpenAI 自测的领先幅度明显缩水，叠加 Apollo Research 公开称 OpenAI 限制其评估权限，均指向“OpenAI 自身竞争力”而非“行业需求”问题，但这只是线索，仍需 Anthropic 等四季度数据验证（判断）；③ 电力约束继续体现在“发电厂变数据中心场地”：Drax 就 Selby 2.6GW 电厂数据中心与超大规模云厂商谈判（据 Bloomberg 经 DCD 转述）。视野环球财经今日笔记已整理到博主观点页，其 SPY 支撑 702–710 / 671–694、NVDA 防守位 132 / 124 与本站情绪面“去杠杆未完成”的判断方向一致。",
@@ -4011,84 +4051,9 @@
      "https://www.nasaspaceflight.com/2026/11/ship-42-catch-future/"
     ]
    ]
-  },
-  {
-   "date": "2026-11-20",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:29 更新，含 Summizer 新增的 13 篇】情绪面继续转冷：VIX 升至 30.6（近一年 100% 分位，期限结构倒挂），进入“极度恐慌”区间；Anthropic（ANT）上市第二天盘前下跌，跌幅各家口径不一（CNBC 约 −13%、CNBC Africa 约 −6%、Quartz 约 −8%，取数时点不同），前一日收 97.17 美元、仍高于 83 美元发行价约 17%，英伟达、AMD 盘前同步走弱。资金面没有新增利好，报道归因仍是 AI 估值担忧、AMD 对华敞口争议和英伟达管理层变动——都是 11-19 已写入的因素在延续。产业面反而在继续兑现：微软成为首家公开采用英特尔 EMIB（EMIB-T）先进封装做 Azure 自研芯片的公司，并锁定多年 Xeon（含 Diamond Rapids）供货；TeraWulf 为 Anthropic 建设的肯塔基 480MW 园区进入钢结构施工；Nebius 在以色列追加租用 134MW；PJM 向 FERC 提交方案，拟把数据中心 / 电厂并网时间从约两年缩短到 12 个月。三浪框架下：一浪（硬件）、三浪仍是“财报已改善，价格未反映”，二浪在“尚未启动 / 财报已改善”之间反复；今天的变化集中在情绪面和价格，整体结论不变——需求面 / 产业面确定，压力在资金面、合规面与情绪面；VIX ≥30 叠加倒挂历史上往往接近情绪底，但杠杆 ETF 成交仍高，尚未看到出清。【07:28 更新】增量很少：EMIB / Nebius 等 Summizer 新文已在 06:29 写入。价格层面 SANM 盘中跌约 6% 至 145.44，跌破 2027 前瞻区间下沿 148.68（中值 204.32），未检索到当天公司层面的新消息，暂按大盘避险情绪下的估值压缩看待；同期 NVDA −3.8%。系统浪位提示 AI 二浪回到“财报已改善，价格未反映”、机器人一浪回到“尚未启动”，属于在边界附近反复。整体结论不变：问题在情绪面和资金面，产业面和基本面没有转向。",
-   "sectors": {
-    "ai": "【06:29】产业面：微软宣布采用英特尔 EMIB-T 封装做 Azure 自研芯片，并确认多年 Xeon 供货（含 2027 年放量的 Diamond Rapids），合同金额与芯片型号未披露（Intel 新闻稿、TechPowerUp）；英特尔方面称 EMIB 所需高端有机基板全行业紧缺，限制扩产速度。电力瓶颈：PJM 提交合并并网研究方案（50MW 以上定义为“大型计算负载”，输电升级成本可直接向数据中心收取，扰动期间须保持并网），FERC 拟 120 天内裁决；Google 出资约 1080 万美元为 AEP 旗下 Ohio Power 换装先进导线，让 24MW 提前两年可用；Meta 承认因依赖燃气发电、净碳足迹 +45%，重新评估 2030 净零（均 DCD）。算力供给：TeraWulf 肯塔基园区（480MW，客户 Anthropic、Google 兜底）开始立钢，首栋 2027 年上线；Nebius 与 Mega Or 追加 134MW、七年租期。阿里云柔佛第三座数据中心上线，阿里 FY27Q2 AI 云收入 610 亿元（+53%），平头哥下一代芯片明年量产（DCD 转述）。情绪面：ANT 上市次日盘前下跌、NVDA / AMD 同跌，VIX 30.6。合规面：据 Seeking Alpha 标题（细节未查证、未检索到独立报道），特朗普政府半年内批准约 90 万颗英伟达 / AMD AI 芯片对华出口，数字待核实。【07:28】SANM（Helios 机柜代工）跌约 6% 至 145.44、跌破 2027 前瞻下沿，未查到公司层面新闻，基本面（FY27 指引 175~195 亿美元）没有变化，属于价格与基本面进一步背离。",
-    "quantum": "【06:29】无重要新信息：KT 与 LG 电子演示量子安全直接通信（QSDC），只传了 1024 比特数据、未给距离和误码率（The Quantum Insider），属早期验证，不涉及本站上市公司浪位。",
-    "robotics": "无重要新信息【07:28】系统浪位：一浪从“财报已改善，价格未反映”退回“尚未启动”，无新闻驱动。",
-    "aerospace": "【06:29】无重要新信息（一级市场：Sophia Space 在 Kepler 中继星座上部署在轨计算操作系统，轨道算力仍处软件先行的早期阶段）。",
-    "autonomous": "无重要新信息"
-   },
-   "watch": [
-    {
-     "t": "NBIS",
-     "why": "Nebius 与以色列 Mega Or 追加租用 134MW（七年 + 五年续约，累计约 222MW，DCD），供给端继续扩张，但卖方已有“负债 / 预付款撑资本开支”的质疑；现价 96.92，位于 2027 前瞻区间 78.13 / 124.83 / 189.9 的下沿~中值之间。"
-    },
-    {
-     "t": "INTC",
-     "why": "微软成为首家公开采用英特尔 EMIB 封装做 Azure 芯片的客户，并锁定多年 Xeon 供货（Intel 新闻稿），代工 / 封装的外部客户叙事再加一项，Wedbush 称利好但重要程度未明；现价 55.72，位于 2027 前瞻区间 30.26 / 56.89 / 117.3 的下沿~中值之间。"
-    },
-    {
-     "t": "WULF",
-     "why": "TeraWulf 为 Anthropic 建设的肯塔基 480MW 园区进入钢结构施工，首栋 2027 年上线（DCD），融资承诺开始转为在建产能；现价 11.58，位于 2027 前瞻区间 7.29 / 15.68 / 25.52 的下沿~中值之间。"
-    },
-    {
-     "t": "NVDA",
-     "why": "ANT 上市次日盘前下跌、英伟达同步走弱；据 Seeking Alpha 标题（未查证）半年内获批约 90 万颗对华 AI 芯片；现价 145.98，位于 2027 前瞻区间 99.08 / 178.79 / 262.93 的下沿~中值之间。"
-    },
-    {
-     "t": "SANM",
-     "why": "Helios 机柜代工，FY27 指引 175~195 亿美元。现价 145.44（盘中 −6%），低于 2027 前瞻区间 148.68~284.85 的下沿，中值 204.32；未查到当天公司新闻。"
-    }
-   ],
-   "sources": [
-    [
-     "Anthropic stock falls 13% premarket amid AI sell-off as Nvidia, AMD also sink (CNBC)",
-     "https://www.cnbc.com/2026/11/20/anthropic-stock-ai-amd-nvidia.html"
-    ],
-    [
-     "Anthropic stock slips after record IPO as AI selloff drags down Nvidia and AMD (Quartz)",
-     "https://qz.com/anthropic-stock-slips-record-ipo-ai-selloff-nvidia-amd-112026"
-    ],
-    [
-     "Microsoft and Intel deepen collaboration for Azure infrastructure (Intel)",
-     "https://www.intel.com/content/www/us/en/newsroom/news/corporate/microsoft-azure-infrastructure-collaboration.html"
-    ],
-    [
-     "Microsoft to use Intel's EMIB advanced packaging (TechPowerUp)",
-     "https://www.techpowerup.com/354994/microsoft-to-use-intels-emib-advanced-packaging-technology"
-    ],
-    [
-     "Nebius expands Israel data center lease with Mega Or by 134MW (DCD)",
-     "https://www.datacenterdynamics.com/en/news/nebius-expands-israel-data-center-lease-with-mega-or-by-134mw/"
-    ],
-    [
-     "TeraWulf starts construction at Kentucky data center campus (DCD)",
-     "https://www.datacenterdynamics.com/en/news/terawulf-starts-construction-at-kentucky-data-center-campus/"
-    ],
-    [
-     "PJM plan could cut grid connection times to 12 months (DCD)",
-     "https://www.datacenterdynamics.com/en/news/pjm-plan-could-cut-data-center-and-power-plant-grid-connection-times-to-12-months/"
-    ],
-    [
-     "Google to fund $10.8m transmission line upgrade for Ohio Power (DCD)",
-     "https://www.datacenterdynamics.com/en/news/google-to-fund-108m-transmission-line-upgrade-for-ohio-power-in-columbus/"
-    ],
-    [
-     "Meta to reevaluate net-zero timeline (DCD)",
-     "https://www.datacenterdynamics.com/en/news/meta-to-reevaluate-net-zero-timeline-on-the-back-of-record-emissions/"
-    ],
-    [
-     "Alibaba Cloud launches sixth data center in Malaysia (DCD)",
-     "https://www.datacenterdynamics.com/en/news/alibaba-cloud-launches-sixth-data-center-in-malaysia/"
-    ]
-   ]
   }
  ],
- "updated": "2026-12-04T21:28",
+ "updated": "2026-12-05T06:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-04",
