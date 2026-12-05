@@ -2064,3 +2064,10 @@
 {"ts": "2026-12-05T04:36:22+00:00", "title": "💥 KDK 单日 -12.1%", "body": "Kodiak AI, Inc. 收于 1.45。信号：观察。", "priority": "low", "sent": true}
 {"ts": "2026-12-05T04:36:22+00:00", "title": "💥 LEU 单日 -8.2%", "body": "Centrus Energy Corp. 收于 83.5。信号：观察。", "priority": "low", "sent": true}
 {"ts": "2026-12-05T04:36:22+00:00", "title": "还有 8 条更新", "body": "💥 LWLG 单日 -9.3%\n💥 MBLY 单日 -9.1%\n💥 QBTS 单日 -10.6%\n💥 QUBT 单日 -9.3%\n💥 RGTI 单日 -11.3%\n💥 SMR 单日 -8.9%\n💥 SOUN 单日 -8.6%\n💥 VELO 单日 -8.9%", "priority": "low", "sent": true}
+{"ts": "2026-12-05T04:43:04+00:00", "title": "📝 今日研判 2026-12-04", "body": "三重利空：WSJ 称 OpenAI 年化收入停在约 500 亿美元、落后目标近 20%；英伟达盘后提交 NT 10-Q，内控有效结论及 PwC 意见不应再依赖；11 月非农 −6000。纳指约 −2.4%。资金面 16“钱贵”不变，12-08~09 FOMC 仍预期加息；情绪热度 45 中性，VIX 21.7，杠杆读数 81% 分位仍偏高。量子二浪收盘回到“财报已改善，价格未反映”。AI 板块：资金面偏紧 + 需求侧疑点 + 龙头财务披露风险。下周看 NVDA 10-Q、FOMC、AVGO/ADBE 财报、黄仁勋 12-10 作证。 关注：NVDA, ORCL, CRWV, CBRS, AVGO, TSM, IONQ, ADBE", "priority": "normal", "sent": true}
+{"ts": "2026-12-05T05:27:34+00:00", "title": "🟢 COHR 进入「关注买点」", "body": "Coherent Corp.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 53；处于52周区间的 29% 位置；偏离200日线 -18%", "priority": "high", "sent": true}
+{"ts": "2026-12-05T05:27:35+00:00", "title": "🟢 POWL 进入「关注买点」", "body": "Powell Industries, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 54；处于52周区间的 29% 位置；偏离200日线 -20%", "priority": "high", "sent": true}
+{"ts": "2026-12-05T05:27:35+00:00", "title": "🟢 TEAM 进入「关注买点」", "body": "Atlassian Corporation：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 30；处于52周区间的 47% 位置；偏离200日线 +11%", "priority": "high", "sent": true}
+{"ts": "2026-12-05T05:27:35+00:00", "title": "🌊 量子计算 二浪：财报已改善，价格未反映", "body": "此前：启动初期。已满足：收入增速、EBITDA 利润率（经营效率）、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-05T05:27:35+00:00", "title": "🔴 TMO 进入「回调风险」", "body": "Thermo Fisher Scientific Inc：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 56；处于52周区间的 94% 位置；偏离200日线 +25%", "priority": "normal", "sent": true}
+{"ts": "2026-12-05T05:27:36+00:00", "title": "🔴 ZBH 进入「回调风险」", "body": "Zimmer Biomet Holdings, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 61；处于52周区间的 96% 位置；偏离200日线 +17%", "priority": "normal", "sent": true}
