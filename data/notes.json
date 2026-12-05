@@ -319,6 +319,11 @@
   ],
   "RGTI": [
    {
+    "date": "2026-12-05",
+    "text": "产业面 / 基本面小幅向上：英国子公司入选 ProQure 第一阶段，合同最高 840 万英镑、两年，交付 108 比特 chiplet 整机作测试平台（公司新闻稿）；金额相对季度经营亏损（约 3320 万美元）有限，主要是技术背书。",
+    "url": "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/"
+   },
+   {
     "date": "2026-11-25",
     "text": "产业面小幅向上：Standard Chartered 扩大量子研究项目，RGTI 为四家合作方之一（银行自述，指标未经第三方验证），金融业是早期付费客户的又一例。",
     "url": "https://thequantuminsider.com/2026/11/25/standard-chartered-expands-quantum-computing-research-program-following-successful-research-phase/"
@@ -337,11 +342,6 @@
     "date": "2026-11-10",
     "text": "基本面负向：三季度收入 141 万美元（同比约 −27%），远低于预期，全年目标依赖 C-DAC 四季度验收——块状收入风险兑现。",
     "url": "https://www.sec.gov/Archives/edgar/data/0001838359/000110465926125152/rgti-ex99d1.htm"
-   },
-   {
-    "date": "2026-11-09",
-    "text": "情绪面：量子股跟随大盘反弹 +10.5%，无新的基本面信息；11-10 财报。",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcHBTalpRTHNHRHBlTzcyTlRBQ1FfOUtFSS1MRXVIVUd6VDVGNThFSVpwc25qeGY4bExpNnQweWtkTDd2SWthQlpPV0VxemVXemR1aUVYdVVtejVjMU42MkRMYzB2UGNYS3p0RV9rUmlCYXJDektaYWloclpCNFg2N0JsNzJBQjZ6THhpMzhneUZ6dG9SY1dmNkgzZ0NiWl80TGE1a0VGV1p4REE1NjZYbWhndlJwVW1FNTQzUlRYWkVXTWFzdHRHeVdoWXJ4QzRTc0E?oc=5"
    }
   ],
   "GOOGL": [
@@ -1732,7 +1732,7 @@
   "quantum": [
    {
     "date": "2026-12-05",
-    "text": "英国 ProQure 第一阶段授出（IonQ 1290 万英镑、Aegiq 1400 万英镑），分阶段按验收付款、远期采购预算最高 10 亿英镑，量子硬件的政府需求趋于制度化；产业面小幅偏正。"
+    "text": "英国 ProQure 第一阶段 1.4 亿英镑授予 11 家（IonQ 1290 万、Aegiq 1400 万、Diraq 1400 万、Rigetti 最高 840 万英镑、OQC 联合体等），分阶段按验收付款、远期采购预算最高 10 亿英镑，量子硬件的政府需求趋于制度化；产业面小幅偏正。"
    },
    {
     "date": "2026-12-04",
@@ -1824,10 +1824,10 @@
  "daily": [
   {
    "date": "2026-12-05",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 3 篇】周六无交易，夜间两条增量，都不改变五面整体结论（资金面“钱贵”、情绪面中性偏去杠杆）：① 据 CNBC 标题，众议院闭门听证记录显示黄仁勋称记不清 Megaspeed 的关键细节（正文细节未查证）——这延续 NVDA 预期面 / 信任折价偏负，不是新的监管动作；下一个验证点仍是最晚 12-09 的 10-Q 与 12-10 众议院情报委员会作证。② 英国 ProQure 国家量子计算计划第一阶段：IonQ 获 1290 万英镑（约 1670 万美元，24 个月）在牛津建 256 比特 OCTET 系统，Aegiq 获 1400 万英镑建光量子系统；计划分阶段按验收付款，第二阶段单笔最高 7500 万英镑，2030 年后大规模采购预算最高 10 亿英镑（公司新闻稿口径）。这是量子产业面的小幅正向：政府采购开始以“可编程测试平台 + 分阶段验收”的方式为硬件公司提供有上限的需求，但金额相对 IONQ 收入体量很小，基本面影响有限（判断）。另 Baseten G 轮已于 12-03 覆盖。\n【07:28 更新，含 Summizer 新增的 1 篇】据 DCD，纳斯达克上市的 Nocera 与 Archi Home / GetWorks 签约在日本两处工业场地建集装箱式数据中心，合计 142MW（爱媛 110MW 最早 2027-11 通电、静冈 32MW 2029-12），选址是“工厂停产、自备电厂仍在运行”的造纸厂遗址。这与昨天 AirTrunk 日本 900MW 计划同属“算力追着现成电力走”的产业面信号，规模小、不涉及本站人工确认公司，五面整体结论不变。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 3 篇】周六无交易，夜间两条增量，都不改变五面整体结论（资金面“钱贵”、情绪面中性偏去杠杆）：① 据 CNBC 标题，众议院闭门听证记录显示黄仁勋称记不清 Megaspeed 的关键细节（正文细节未查证）——这延续 NVDA 预期面 / 信任折价偏负，不是新的监管动作；下一个验证点仍是最晚 12-09 的 10-Q 与 12-10 众议院情报委员会作证。② 英国 ProQure 国家量子计算计划第一阶段：IonQ 获 1290 万英镑（约 1670 万美元，24 个月）在牛津建 256 比特 OCTET 系统，Aegiq 获 1400 万英镑建光量子系统；计划分阶段按验收付款，第二阶段单笔最高 7500 万英镑，2030 年后大规模采购预算最高 10 亿英镑（公司新闻稿口径）。这是量子产业面的小幅正向：政府采购开始以“可编程测试平台 + 分阶段验收”的方式为硬件公司提供有上限的需求，但金额相对 IONQ 收入体量很小，基本面影响有限（判断）。另 Baseten G 轮已于 12-03 覆盖。\n【07:28 更新，含 Summizer 新增的 1 篇】据 DCD，纳斯达克上市的 Nocera 与 Archi Home / GetWorks 签约在日本两处工业场地建集装箱式数据中心，合计 142MW（爱媛 110MW 最早 2027-11 通电、静冈 32MW 2029-12），选址是“工厂停产、自备电厂仍在运行”的造纸厂遗址。这与昨天 AirTrunk 日本 900MW 计划同属“算力追着现成电力走”的产业面信号，规模小、不涉及本站人工确认公司，五面整体结论不变。\n【08:28 更新，含 Summizer 新增的 4 篇】英国 ProQure 第一阶段完整名单公布：11 家英国本土公司合计 1.4 亿英镑（政府新闻稿），其中 Rigetti 英国子公司获最高 840 万英镑、两年期，交付一台 108 比特 chiplet 整机作测试平台，目标为英国 MegaQuOp 级系统验证路径；Diraq（硅自旋）获 1400 万英镑，OQC 联合 Riverlane、Phasecraft 中标（金额未披露）。这只补全了 06:28 已记录的同一事件，量子产业面维持“小幅偏正”；840 万英镑分两年对 RGTI 收入（2027 一致预期约 4100 万美元）有一定补充，但不改变其基本面逆风判断。另 Seeking Alpha 关于“白宫为黄仁勋作证提供指导”的标题，系 12-02 民主党议员 Meeks 的指控复述，不是新事实，NVDA 预期面判断不变。五面整体结论不变。",
    "sectors": {
     "ai": "【06:28】据 CNBC 标题，黄仁勋在众议院闭门听证中称记不清 Megaspeed 关键细节（细节未查证），NVDA 治理 / 披露风险延续，非新事实。据 Bloomberg 标题，Meta 的 Muse agent 促使英国银行业就 AI agent 采取应对（细节未查证），属 AI 应用层产业面线索。 【07:28】日本出现“停产造纸厂自备电站 + 集装箱模块”的小规模算力部署路线（Nocera/GetWorks 合计 142MW，2027-11 起分批通电），佐证电力仍是算力扩张的瓶颈，产业面中性偏正，量级有限。",
-    "quantum": "【06:28】英国 ProQure 第一阶段授出：IonQ 1290 万英镑（256 比特离子阱 OCTET，部署于 NQCC）、Aegiq 1400 万英镑（电信波段光量子）。分阶段按证据付费、2030 年后采购预算最高 10 亿英镑，为量子硬件提供有门槛的政府需求曲线；产业面小幅偏正，对上市公司基本面贡献很小（判断）。",
+    "quantum": "【06:28】英国 ProQure 第一阶段授出：IonQ 1290 万英镑（256 比特离子阱 OCTET，部署于 NQCC）、Aegiq 1400 万英镑（电信波段光量子）。分阶段按证据付费、2030 年后采购预算最高 10 亿英镑，为量子硬件提供有门槛的政府需求曲线；产业面小幅偏正，对上市公司基本面贡献很小（判断）。\n【08:28】ProQure 第一阶段总盘 1.4 亿英镑 / 11 家：RGTI 最高 840 万英镑（108 比特 chiplet 测试平台，两年），Diraq 1400 万英镑，OQC+Riverlane+Phasecraft 联合体。Riverlane（纠错）同时出现在三个项目里，纠错层正成为各路线共用的“公共件”（Summizer 观察）。政府口径的远期采购预算 10 亿英镑与 Diraq 稿中“最高 20 亿英镑”口径不同（后者含技术开发与设施），不能混读。",
     "robotics": "无重要新信息",
     "aerospace": "无重要新信息",
     "autonomous": "无重要新信息"
@@ -1840,6 +1840,10 @@
     {
      "t": "NVDA",
      "why": "CNBC 称闭门听证记录显示黄仁勋记不清 Megaspeed 关键细节；前收 138.81，处 2027 前瞻区间下沿 94.22 ~ 中值 170.01 之间；10-Q 最晚 12-09、12-10 再作证。"
+    },
+    {
+     "t": "RGTI",
+     "why": "英国 ProQure 合同最高 840 万英镑（两年，108 比特整机测试平台）；周五收 10.68（−11.3%），仍处 2027 前瞻区间中值 8.92 与上沿 14.64 之间，较中值高约 20%。"
     }
    ],
    "sources": [
@@ -1858,6 +1862,22 @@
     [
      "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan (DCD)",
      "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan/"
+    ],
+    [
+     "UK Backs 11 Firms With £140 Million to Build and Test Quantum Computers",
+     "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/"
+    ],
+    [
+     "Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million",
+     "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/"
+    ],
+    [
+     "Diraq Expands Into UK With £14 Million Quantum Computing Contract",
+     "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract/"
+    ],
+    [
+     "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms",
+     "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/"
     ]
    ]
   },
@@ -4057,7 +4077,7 @@
    ]
   }
  ],
- "updated": "2026-12-05T07:28",
+ "updated": "2026-12-05T08:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-04",
