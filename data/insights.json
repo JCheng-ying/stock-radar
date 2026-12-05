@@ -7873,5 +7873,200 @@
     ]
    }
   ]
+ },
+ "ai/chip/eda": {
+  "updated": "2026-12-05",
+  "note": "EDA 是新思（SNPS）和楷登（CDNS）双寡头，AI 芯片越复杂、流片越贵，客户越依赖它们的设计与仿真工具；分歧在于新思用收购 Ansys 把多物理仿真并入 EDA，楷登靠硬件仿真加速器和系统分析扩张。IP 层面分化更大：Arm 从纯授权走向自己卖处理器，Rambus 押注 HBM 内存控制器，Astera Labs 做互联芯片而不是纯 IP（判断）。",
+  "companies": {
+   "SNPS": {
+    "products": "设计综合 / 布局布线、验证、IP 库，并入 Ansys 后的多物理仿真（归入 EDA 分部）",
+    "what": "芯片设计公司画电路、检查电路、模拟芯片发热和信号的软件，几乎每颗先进芯片流片前都要用；还卖现成的电路模块（接口、内存控制器等）让客户少做重复工作。",
+    "diff": "体量最大、IP 库最全；收购 Ansys 后能从芯片一直仿真到封装与系统。管理层承诺 FY26 Q4 和全年 EDA 有机增长两位数，12-08 财报验证；中国收入受出口管制拖累（FY25 不含 Ansys −22%）。",
+    "ties": "几乎所有先进芯片设计公司与晶圆代工厂（台积电等工艺设计套件合作）",
+    "src": [
+     [
+      "Synopsys must deliver its double-digit EDA promise（Finviz / Earnings Whispers）",
+      "https://finviz.com/news/428731/synopsys-must-deliver-its-double-digit-eda-promise-as-2027-outlook-outruns-the-street"
+     ]
+    ]
+   },
+   "CDNS": {
+    "products": "数字 / 模拟设计工具、Palladium / Protium 硬件仿真加速器、系统分析与 IP",
+    "what": "和新思一样卖芯片设计软件，另一个强项是“硬件仿真器”——一台专门的大机器，在芯片造出来之前模拟它跑真实软件，AI 芯片公司大量采购。",
+    "diff": "Q3 2026 收入 16.33 亿美元（+22%），积压订单创纪录 82 亿美元，全年增长指引约 21%；硬件仿真收入有大客户集中采购的周期性。",
+    "ties": "AI 芯片设计公司与超大规模云厂商的自研芯片团队",
+    "src": [
+     [
+      "Cadence Q3 2026 press release（SEC 8-K）",
+      "https://www.sec.gov/Archives/edgar/data/0000813672/000081367226000116/cdns10262026ex9901.htm"
+     ]
+    ]
+   },
+   "ARM": {
+    "products": "CPU 指令集与核心授权（Neoverse 等），2026 年推出 136 核 AGI CPU",
+    "what": "设计处理器的“蓝图”授权给别人做芯片，按授权费和每颗芯片的版税收钱；现在开始自己卖完整的服务器处理器。",
+    "diff": "据 TechInsights，AGI CPU 标志 Arm 从 IP 授权商转为处理器供应商，可能与自己的授权客户形成竞争。",
+    "ties": "云厂商自研 CPU（亚马逊、谷歌、微软等）、英伟达 Grace 系列（据报道使用 Arm 架构）",
+    "src": [
+     [
+      "Chip Observer – May 2026（TechInsights）",
+      "https://www.techinsights.com/blog/chip-observer-arm-agi-cpu-hbm4e-ai-infrastructure-trends"
+     ]
+    ]
+   },
+   "RMBS": {
+    "products": "HBM4 / HBM4E 内存控制器 IP、DDR5 内存接口芯片",
+    "what": "AI 芯片要和旁边的高带宽内存（HBM）高速通信，Rambus 卖的就是负责这件事的“控制器”电路设计，以及服务器内存条上的接口芯片。",
+    "diff": "2026-03 推出 HBM4E 控制器 IP（每针 16 Gbps），此前 HBM 设计导入超过 100 个。",
+    "ties": "AI 加速器与定制芯片设计方（客户未逐一披露）",
+    "src": [
+     [
+      "Rambus targets AI memory bottlenecks with new HBM4E controller IP（SiliconANGLE）",
+      "https://siliconangle.com/2026/03/04/rambus-targets-ai-memory-bottlenecks-new-hbm4e-controller-ip-1/"
+     ]
+    ]
+   },
+   "CEVA": {
+    "products": "DSP、无线连接（蓝牙 / Wi-Fi / 蜂窝）与边缘 AI NPU IP",
+    "what": "把信号处理、无线连接、小型 AI 加速器的电路设计授权给做手机、物联网、汽车芯片的公司。",
+    "diff": "主要在边缘设备，与数据中心 AI 关联度低（判断）。",
+    "ties": "消费电子与汽车芯片厂商",
+    "src": [],
+    "unverified": true
+   },
+   "ALAB": {
+    "products": "PCIe / CXL 重定时器、交换芯片、以太网 / UALink 互联",
+    "what": "AI 服务器里 GPU、CPU、内存之间连线太长信号会衰减，Astera Labs 卖的是把信号“补强”和交换的芯片；它主要卖芯片，不是卖 IP 授权。",
+    "diff": "放在本零件是因为互联协议层，本质是芯片供应商（判断）。",
+    "ties": "AI 服务器与云厂商",
+    "src": [],
+    "unverified": true
+   }
+  },
+  "relations": [
+   {
+    "a": "SNPS",
+    "b": "CDNS",
+    "type": "竞争",
+    "desc": "EDA 双寡头，在数字设计、验证和仿真全线竞争；新思靠并购 Ansys 补多物理仿真，楷登靠硬件仿真器与系统分析。",
+    "src": [
+     "Synopsys must deliver its double-digit EDA promise（Finviz）",
+     "https://finviz.com/news/428731/synopsys-must-deliver-its-double-digit-eda-promise-as-2027-outlook-outruns-the-street"
+    ]
+   },
+   {
+    "a": "SNPS",
+    "b": "Ansys",
+    "type": "收购",
+    "desc": "新思已完成收购 Ansys，仿真与分析业务从 FY25 Q3 起并入 EDA 分部，FY26 指引曾含约 29 亿美元 Ansys 收入。",
+    "src": [
+     "Synopsys Q4 earnings surpass estimates（Zacks）",
+     "https://www.zacks.com/stock/news/2803795/synopsys-q4-earnings-surpass-estimates-revenues-rise-yy"
+    ]
+   },
+   {
+    "a": "ARM",
+    "b": "云厂商自研 CPU 客户",
+    "type": "竞争",
+    "desc": "Arm 推出自有 136 核 AGI CPU，从授权商转为处理器供应商，与部分授权客户可能形成竞争（TechInsights 判断）。",
+    "src": [
+     "Chip Observer – May 2026（TechInsights）",
+     "https://www.techinsights.com/blog/chip-observer-arm-agi-cpu-hbm4e-ai-infrastructure-trends"
+    ]
+   }
+  ]
+ },
+ "ai/chip/mat": {
+  "updated": "2026-12-05",
+  "note": "芯片材料按“消耗品”收费：晶圆产量和工艺层数越多，用量越大。AI 拉动先进逻辑、HBM 和先进封装，材料商的增长比设备商更平稳但弹性小；分歧在 Entegris 押注超纯过滤和先进材料、MKS 押注 PCB / 封装化学品、林德与空气化工靠长期气体供应合同（判断）。",
+  "companies": {
+   "ENTG": {
+    "products": "超纯过滤器、化学机械抛光（CMP）浆料与垫、特种化学品、晶圆载具",
+    "what": "芯片制造要几百道工序，每道都要极干净的化学品和气体，Entegris 卖的是过滤器、抛光液和装晶圆的盒子，工艺越先进用得越多。",
+    "diff": "Q2 2026 销售额 8.83 亿美元（+11.5%），管理层把增长归于 AI 带动的逻辑、存储和封装需求，并把 2026 年晶圆面积增速假设上调至 7%~8%；据第三方汇总 Q3 销售额 10.06 亿美元（+24.6%，未与公司文件核对）。",
+    "ties": "台积电、三星、SK 海力士、美光等晶圆厂（未逐一披露）",
+    "src": [
+     [
+      "Entegris Q2 earnings beat on AI demand（Zacks）",
+      "https://www.zacks.com/stock/news/2968824/entegris-q2-earnings-beat-on-ai-demand-and-advanced-purity-solutions"
+     ],
+     [
+      "Entegris Q3 2026 earnings summary（Quartr）",
+      "https://quartr.com/events/entegris-inc-entg-q3-2026_oz2BABFG"
+     ]
+    ]
+   },
+   "MKSI": {
+    "products": "真空与气体流量控制、射频电源、激光与光学、PCB / 封装电镀化学品与设备",
+    "what": "给芯片设备提供“控制气体和等离子体”的部件，同时卖电路板和封装用的电镀化学品与设备。",
+    "diff": "Q2 2026 收入和利润指标处于指引高端或以上，称 AI 带动先进 PCB 需求、化学设备订单“历史最强”。",
+    "ties": "半导体设备厂（应用材料、泛林等，未逐一披露）、PCB 厂",
+    "src": [
+     [
+      "MKS Q2 2026 presentation",
+      "https://mksinstrumentsinc.gcs-web.com/static-files/fa7ade69-6bbf-429b-b970-60749767b77a"
+     ]
+    ]
+   },
+   "LIN": {
+    "products": "电子级大宗气体（氮、氧、氩、氢）与特种气体，晶圆厂现场制气",
+    "what": "在晶圆厂旁边建制气装置，长期供应大量高纯气体，按合同收费。",
+    "diff": "电子只是其多元业务的一部分，合同长、波动小（判断）。",
+    "ties": "大型晶圆厂",
+    "src": [],
+    "unverified": true
+   },
+   "APD": {
+    "products": "电子级工业气体与现场制气",
+    "what": "与林德类似，为晶圆厂长期供应高纯气体。",
+    "diff": "电子业务占比有限（判断）。",
+    "ties": "大型晶圆厂",
+    "src": [],
+    "unverified": true
+   },
+   "DD": {
+    "products": "光刻胶、CMP 抛光垫等电子材料",
+    "what": "芯片曝光时涂在晶圆上的感光材料和抛光用的垫片。",
+    "diff": "业务多元，电子材料只占一部分（站内标记为不纯正）。",
+    "ties": "晶圆厂",
+    "src": [],
+    "unverified": true
+   },
+   "AXTI": {
+    "products": "磷化铟、砷化镓等化合物半导体衬底",
+    "what": "做激光器和光芯片用的“底板”晶圆，AI 光模块用的磷化铟激光器就长在这种衬底上。",
+    "diff": "与今日“磷化铟短缺”线索直接相关：Lumentum CEO 称磷化铟短缺会比内存更严重；AXT 主要产能在中国，受出口许可影响（未查证当日来源）。",
+    "ties": "光器件厂（Lumentum、Coherent 等自有衬底或外购，未逐一核实）",
+    "src": [
+     [
+      "Lumentum CEO says the indium phosphide shortage will become worse than memory（Tom's Hardware）",
+      "https://www.tomshardware.com/tech-industry/semiconductors/lumentum-ceo-says-the-indium-phosphide-shortage-will-become-worse-than-memory"
+     ]
+    ],
+    "unverified": true
+   }
+  },
+  "relations": [
+   {
+    "a": "LITE",
+    "b": "磷化铟衬底 / 晶圆供应",
+    "type": "供应",
+    "desc": "Lumentum 称 EML 供给低于需求约 30%，正扩大磷化铟晶圆产能，并考虑新建厂或收购；上游衬底是约束之一。",
+    "src": [
+     "Lumentum CEO says the indium phosphide shortage will become worse than memory（Tom's Hardware）",
+     "https://www.tomshardware.com/tech-industry/semiconductors/lumentum-ceo-says-the-indium-phosphide-shortage-will-become-worse-than-memory"
+    ]
+   },
+   {
+    "a": "ENTG",
+    "b": "AI 芯片晶圆厂",
+    "type": "供应",
+    "desc": "Entegris 把 2026 年增长归于 AI 带动的逻辑、存储和先进封装需求。",
+    "src": [
+     "Entegris Q2 earnings beat on AI demand（Zacks）",
+     "https://www.zacks.com/stock/news/2968824/entegris-q2-earnings-beat-on-ai-demand-and-advanced-purity-solutions"
+    ]
+   }
+  ]
  }
 }

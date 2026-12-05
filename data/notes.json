@@ -3,13 +3,8 @@
   "NVDA": [
    {
     "date": "2026-12-05",
-    "text": "闭门证词记录公开（“不记得”138 次），国会主席要求年底前通过出口管制立法、可能随 NDAA：预期面信任折价延续，并新增海外销售规则法律化的政策不确定性（偏负）。",
-    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
-   },
-   {
-    "date": "2026-12-05",
-    "text": "预期面（信任折价）延续偏负：据 CNBC 标题，众议院闭门听证记录显示黄仁勋称记不清 Megaspeed 关键细节（细节未查证），无新的监管动作。",
-    "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
+    "text": "预期面偏负延续：CNBC 称 10-Q 延期叠加证词记录（“不记得”138 次）加重投资者焦虑，国会转向年底前出口管制立法；验证点是最晚 12-09 的 10-Q 与 12-10 作证。",
+    "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
    },
    {
     "date": "2026-12-04",
@@ -208,6 +203,11 @@
    }
   ],
   "AVGO": [
+   {
+    "date": "2026-12-05",
+    "text": "预期面待验证：12-09 财报，公司指引 Q4 AI 芯片收入 217 亿美元（+236%），FY26 每季仅超指引 1%~4%，市场同时关注谷歌订单传闻（未证实）。",
+    "url": "https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"
+   },
    {
     "date": "2026-12-04",
     "text": "预期面待验证：12-09 FQ4 财报，指引 AI 半导体收入 217 亿美元（+236%），OpenAI 与 Anthropic 的融资结构（含残值担保）是市场分歧焦点；今天 −7.8% 收 317.18。",
@@ -961,12 +961,22 @@
   ],
   "COHR": [
    {
+    "date": "2026-12-05",
+    "text": "产业面偏正：激光器短缺延续，公司 6 英寸磷化铟线良率已超过 3 英寸线、计划到 2027 年底产能再翻倍以上；周五 −9.5% 后进入“关注买点”。",
+    "url": "https://www.fool.com/earnings/call-transcripts/2026/05/06/coherent-cohr-q3-2026-earnings-transcript/"
+   },
+   {
     "date": "2026-11-17",
     "text": "政策面 / 预期面正向：据 Reuters，政府不顾大型科技公司游说，继续推进禁止进口新型中国光模块（可能只覆盖 3.2T，正式规则未发布），美国本土光模块供应商替代份额的预期上升；但有研究机构认为其规模不足以完全替代中国厂商。",
     "url": "https://www.investing.com/news/stock-market-news/coherent-lumentum-jump-as-us-presses-ahead-with-china-equipment-curbs-5032701"
    }
   ],
   "LITE": [
+   {
+    "date": "2026-12-05",
+    "text": "产业面偏正：EML 供给仍低于需求约 30%、增量产能已被长约锁定，CEO 称磷化铟短缺会比内存更严重——瓶颈环节议价力强，但出货也受产能上限约束。",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/lumentum-ceo-says-the-indium-phosphide-shortage-will-become-worse-than-memory"
+   },
    {
     "date": "2026-12-01",
     "text": "预期面：据标题 Marvell 以 2027 年底前完成收购交割为目标，交易时间表进一步明确（细节未查证）。",
@@ -1693,6 +1703,11 @@
   ],
   "ADBE": [
    {
+    "date": "2026-12-05",
+    "text": "预期面待验证：12-09 财报，一致预期 EPS 6.33；价格处 2027 前瞻区间下沿~中值，热度 23。",
+    "url": ""
+   },
+   {
     "date": "2026-12-04",
     "text": "预期面待验证：12-09 盘后发 FY2026 四季报并给 2027 财年目标，重点是 ARR 增速与回购节奏；今天逆势 +0.4%。",
     "url": "https://news.ifyouspent.com/en/news/adobe-earnings-what-to-watch-december-2026"
@@ -1704,10 +1719,49 @@
     "text": "基本面 / 预期面偏正：宣布约 7 亿美元收购 Zenity，FY2027 收入增长指引由 8%~9% 上调至 9%~10%（含 Zenity 约 2000 万美元贡献），非 GAAP EPS 指引 17.25~17.55，整合期利润率受压；交易用现金和至多 5 亿美元定期贷款支付。",
     "url": "https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm"
    }
+  ],
+  "SNPS": [
+   {
+    "date": "2026-12-05",
+    "text": "基本面待验证：12-08 财报，一致预期 EPS 约 4.12、收入约 25.6 亿美元，核心是 EDA 有机增长两位数的承诺能否兑现（Earnings Whispers）。",
+    "url": "https://finviz.com/news/428731/synopsys-must-deliver-its-double-digit-eda-promise-as-2027-outlook-outruns-the-street"
+   }
+  ],
+  "AVAV": [
+   {
+    "date": "2026-12-05",
+    "text": "基本面待验证：在手订单创纪录 15 亿美元（+37%），全年收入指引 21.25~22.25 亿美元但交付集中在下半年、预算时点不确定；股价自 9 月财报后约 −35%，情绪面已悲观。",
+    "url": "https://finviz.com/news/428714/aerovironments-record-backlog-meets-a-skeptical-market-as-second-half-ramp-faces-its-test"
+   }
+  ],
+  "CIEN": [
+   {
+    "date": "2026-12-05",
+    "text": "预期面待验证：12-10 财报看积压订单能否超过 100 亿美元、FY27 收入 83~84 亿美元“下限”及营业利润率 25%~27% 目标是否维持。",
+    "url": "https://finviz.com/news/429297/cienas-10-billion-backlog-promise-faces-a-skeptical-market-after-a-steep-stock-slide"
+   }
+  ],
+  "PL": [
+   {
+    "date": "2026-12-05",
+    "text": "基本面待验证：12-10 财报看政府 / 商业大单是否在增加积压订单；公司此前称已识别卫星服务管线 40 亿美元、其中近期超 10 亿美元。",
+    "url": "https://finviz.com/news/429351/planet-labs-must-prove-its-record-quarter-was-no-fluke-as-stock-sinks-39"
+   }
+  ],
+  "IREN": [
+   {
+    "date": "2026-12-05",
+    "text": "资金面 / 情绪面偏负：比特币一个月内腰斩至 4.1 万美元以下（CNBC），挖矿收入与比特币抵押品价值下降，削弱其向 AI 托管转型的自筹资金能力（判断）。",
+    "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+   }
   ]
  },
  "sectors": {
   "ai": [
+   {
+    "date": "2026-12-05",
+    "text": "光模块上游激光器是 2027 年出货瓶颈：Lumentum 称 EML 供给低于需求约 30%、磷化铟短缺会比内存严重；NVDA 10-Q 延期 + 国会出口管制立法表态，渠道合规成本风险上升（判断）。"
+   },
    {
     "date": "2026-12-04",
     "text": "需求侧第一次出现负面数据（OpenAI 收入停滞报道）叠加 NVDA NT 10-Q、内控结论撤回；供给侧仍在扩张（AWS 每季度上线超 1GW、台积电追加美国投资），电力约束收紧。预期面与情绪面转负，产业面不变。"
@@ -1723,10 +1777,6 @@
    {
     "date": "2026-12-02",
     "text": "软件股按收费模式分化：MDB（净新增客户放缓，−19%）、CRM（指引偏弱，盘后 −10%）受压，GTLB（+13%）、SNOW（产品收入 +45%）受益——AI 正在改写开发者获客和席位需求，应用层基本面不再同涨同跌（判断）。"
-   },
-   {
-    "date": "2026-12-02",
-    "text": "政策与电力：英伟达芯片转运中国据议员称已被黄仁勋承认（调查继续），众议院通过要求数据中心承担发电 / 输电成本的许可改革法案，等待总统签署——合规与电力成本两条约束同时收紧（判断）。 应用层分化：CRM 指引低于预期盘后约 −10%，SNOW 产品收入 +45% 并上调指引——席位制承压、用量制受益于 AI 负载（判断）。"
    }
   ],
   "quantum": [
@@ -1777,6 +1827,10 @@
   ],
   "aerospace": [
    {
+    "date": "2026-12-05",
+    "text": "五角大楼证实中国测试在轨动能反卫星武器（Reuters 首报），太空防务需求叙事偏正；SpaceX 规划 4.3GW Bloom 燃料电池（许可申请，非合同）。"
+   },
+   {
     "date": "2026-12-02",
     "text": "亚马逊 Leo 在华盛顿州投入近 20 亿美元扩产，2028 年产能扩大三倍以上——卫星制造端加码，发射运力仍是瓶颈（判断）。"
    },
@@ -1791,13 +1845,13 @@
    {
     "date": "2026-11-30",
     "text": "国防订单再分配：据 Reuters 转述 Bloomberg 标题，SpaceX 等被移出金穹软件合同（细节未查证）；Amentum 获 52.4 亿美元空军合同（标题）。"
-   },
-   {
-    "date": "2026-11-29",
-    "text": "太空国防支出是太空经济里最确定的付款方：据 Novaspace 新闻稿，2025 年全球政府太空国防与安全投入约 718 亿美元，约 336 亿美元以合同流向产业界（未经独立验证）。"
    }
   ],
   "autonomous": [
+   {
+    "date": "2026-12-05",
+    "text": "Motional 在拉斯维加斯 Uber 上开始无安全员运营，拉斯维加斯成首个 Uber 上有两家无人驾驶合作方的城市；三浪价格面仍未启动。"
+   },
    {
     "date": "2026-12-02",
     "text": "Motional 经 Uber 在拉斯维加斯开启无人驾驶，当地 Uber 上已有两家无人车伙伴；内华达批准未来 12 个月最多 7000 辆 robotaxi 部署（TechCrunch）。"
@@ -1813,10 +1867,6 @@
    {
     "date": "2026-11-25",
     "text": "理想汽车三季度毛利率回升到 16.7%、股价 +10.5%，AMBA 财报后 −18.5%：自动驾驶链基本面分化，整车端修复、芯片端受存储涨价拖累。"
-   },
-   {
-    "date": "2026-11-24",
-    "text": "AMBA 三季度双不及预期、−20%，车载视觉芯片的基本面 / 预期面转负。"
    }
   ]
  },
@@ -1824,29 +1874,105 @@
  "daily": [
   {
    "date": "2026-12-05",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 3 篇】周六无交易，夜间两条增量，都不改变五面整体结论（资金面“钱贵”、情绪面中性偏去杠杆）：① 据 CNBC 标题，众议院闭门听证记录显示黄仁勋称记不清 Megaspeed 的关键细节（正文细节未查证）——这延续 NVDA 预期面 / 信任折价偏负，不是新的监管动作；下一个验证点仍是最晚 12-09 的 10-Q 与 12-10 众议院情报委员会作证。② 英国 ProQure 国家量子计算计划第一阶段：IonQ 获 1290 万英镑（约 1670 万美元，24 个月）在牛津建 256 比特 OCTET 系统，Aegiq 获 1400 万英镑建光量子系统；计划分阶段按验收付款，第二阶段单笔最高 7500 万英镑，2030 年后大规模采购预算最高 10 亿英镑（公司新闻稿口径）。这是量子产业面的小幅正向：政府采购开始以“可编程测试平台 + 分阶段验收”的方式为硬件公司提供有上限的需求，但金额相对 IONQ 收入体量很小，基本面影响有限（判断）。另 Baseten G 轮已于 12-03 覆盖。\n【07:28 更新，含 Summizer 新增的 1 篇】据 DCD，纳斯达克上市的 Nocera 与 Archi Home / GetWorks 签约在日本两处工业场地建集装箱式数据中心，合计 142MW（爱媛 110MW 最早 2027-11 通电、静冈 32MW 2029-12），选址是“工厂停产、自备电厂仍在运行”的造纸厂遗址。这与昨天 AirTrunk 日本 900MW 计划同属“算力追着现成电力走”的产业面信号，规模小、不涉及本站人工确认公司，五面整体结论不变。\n【08:28 更新，含 Summizer 新增的 4 篇】英国 ProQure 第一阶段完整名单公布：11 家英国本土公司合计 1.4 亿英镑（政府新闻稿），其中 Rigetti 英国子公司获最高 840 万英镑、两年期，交付一台 108 比特 chiplet 整机作测试平台，目标为英国 MegaQuOp 级系统验证路径；Diraq（硅自旋）获 1400 万英镑，OQC 联合 Riverlane、Phasecraft 中标（金额未披露）。这只补全了 06:28 已记录的同一事件，量子产业面维持“小幅偏正”；840 万英镑分两年对 RGTI 收入（2027 一致预期约 4100 万美元）有一定补充，但不改变其基本面逆风判断。另 Seeking Alpha 关于“白宫为黄仁勋作证提供指导”的标题，系 12-02 民主党议员 Meeks 的指控复述，不是新事实，NVDA 预期面判断不变。五面整体结论不变。\n【09:28 更新，含 Summizer 新增的 1 篇】据 TechCrunch，黄仁勋众议院闭门证词记录公开：外交事务委员会统计其回答“不记得”138 次、“不知道”122 次，并称不记得是否审阅过委员会点名要求的 Megaspeed 业务记录。新的信号不在个人层面，而在政策层面：Mast 与 Moolenaar 表态须在年底前通过出口管制立法，据 Roll Call / Bloomberg Government，载体可能是年度国防授权法（NDAA）。这把 NVDA 的风险从“治理 / 信任折价”（预期面偏负）延伸到“海外销售规则写进法律”的政策不确定性（产业面对 AI 芯片出口偏负），但立法仍只是表态、尚无法案文本；五面整体结论不变，验证点仍是最晚 12-09 的 10-Q 风险因素章节和本月是否出现含“芯片位置核查”条款的法案文本。另：自动驾驶板块三浪状态推送为“尚未启动”（财报改善、价格未反映），与此前判断一致。\n【13:28 更新，含 Summizer 新增的 1 篇】据 TechCrunch，OpenAI 与 Anthropic 发表联合声明，称两家研究人员“各自独立”发现部分互联网密码的底层数学弱点，但“不是对公众的直接威胁”；两家已限制访问、收紧最强模型安保，不公开方法和时间线，也没有点名任何算法。来源之间有出入：TechCrunch 把“不构成迫在眉睫的威胁”归给这份联合声明，AP 系报道则把这句话归给 NSA、国家网络总监办公室和 CISA 的联合评估；12-02 的八家科技公司联合声明里也没有这句话。这一条只是定性降温，量子产业面（后量子迁移预算）维持偏正，但受益方是 PQC 迁移服务，不是量子硬件；AI 产业面上，“前沿模型受安全约束、可能放慢发布”属于中性偏负的监管预期。五面整体结论不变。",
+   "market": "（周六完整研判，合并 06:28~13:28 各小时增量，之后 Summizer 无新增文章、推送无新记录）资金面得分 16、“钱贵（紧缩）”不变：10 年期 5.02%（一年 +96bp）、3 个月 4.22%、美元指数 104.9，12-08~09 FOMC 市场仍预期加息；情绪热度 46“中性”（昨 45），VIX 21.7（近一年 85% 分位，期限结构 0.96 未倒挂）、CNN 恐贪 40（一周前 30）、三倍杠杆 ETF 成交占比 81% 分位——恐惧读数在回升，但杠杆仍偏高，去杠杆未完成（判断）。浪位与昨收一致：AI 一浪 / 三浪“财报已改善价格未反映”、二浪“价格先行财报待验证”，量子二浪“财报已改善价格未反映”，自动驾驶三浪白天一度跳到“财报已改善”后回到“尚未启动”。周末新增信息集中在三条线：① NVDA 治理与政策——黄仁勋闭门证词记录公开、国会转向年底前出口管制立法（可能随 NDAA），CNBC 称 10-Q 延期叠加证词加重投资者焦虑，预期面偏负延续；② 密码学——OpenAI 与 Anthropic 联合声明称 AI 发现的密码弱点“非直接威胁”，据 Bloomberg 标题两家将在 2027 年 6 月前完成后量子迁移，而 CNBC 称比特币一个月内腰斩至 4.1 万美元以下，矿企 / AI 托管股（IREN、WULF、CORZ 等）的融资抵押品价值同步下降；③ 英国 ProQure 首批 1.4 亿英镑量子采购（IONQ、RGTI 子公司入选），量子产业面小幅偏正。宏观博主（美投，2026-10-17）认为加息是预防性的、2~3 次温和加息已被定价，与本站资金面“钱贵”一致；不一致在于本周冲击 AI 链的是需求侧（OpenAI 收入）、龙头治理和加密资产波动，不在他列出的“通胀失控”尾部风险里。整体结论不变：AI 板块处在“资金面偏紧 + 需求侧疑点 + 龙头披露风险”，下周验证点按时间排是 SNPS / AVAV（12-08）、FOMC 与 AVGO / ADBE（12-09）、NVDA 10-Q（最晚 12-09）、CIEN / PL（12-10）和 12-10 众议院情报委员会作证。",
    "sectors": {
-    "ai": "【06:28】据 CNBC 标题，黄仁勋在众议院闭门听证中称记不清 Megaspeed 关键细节（细节未查证），NVDA 治理 / 披露风险延续，非新事实。据 Bloomberg 标题，Meta 的 Muse agent 促使英国银行业就 AI agent 采取应对（细节未查证），属 AI 应用层产业面线索。 【07:28】日本出现“停产造纸厂自备电站 + 集装箱模块”的小规模算力部署路线（Nocera/GetWorks 合计 142MW，2027-11 起分批通电），佐证电力仍是算力扩张的瓶颈，产业面中性偏正，量级有限。 【09:28】黄仁勋证词记录公开，两位委员会主席要求年底前通过出口管制立法（可能随 NDAA），若写入“部署后位置核查”，东南亚整机 / 分销 / neocloud 渠道合规成本会结构性上升；台积电代工、HBM、互联层受影响相对小（Summizer 观察）。目前仅为表态，未见法案文本。\n【13:28】OpenAI 与 Anthropic 对密码弱点“限制访问、收紧最强模型安保、不公开方法”。能力叙事得分，但前沿发布节奏更多受安全考量约束，问责和监管成本预期上升（中性偏负，判断）。",
-    "quantum": "【06:28】英国 ProQure 第一阶段授出：IonQ 1290 万英镑（256 比特离子阱 OCTET，部署于 NQCC）、Aegiq 1400 万英镑（电信波段光量子）。分阶段按证据付费、2030 年后采购预算最高 10 亿英镑，为量子硬件提供有门槛的政府需求曲线；产业面小幅偏正，对上市公司基本面贡献很小（判断）。\n【08:28】ProQure 第一阶段总盘 1.4 亿英镑 / 11 家：RGTI 最高 840 万英镑（108 比特 chiplet 测试平台，两年），Diraq 1400 万英镑，OQC+Riverlane+Phasecraft 联合体。Riverlane（纠错）同时出现在三个项目里，纠错层正成为各路线共用的“公共件”（Summizer 观察）。政府口径的远期采购预算 10 亿英镑与 Diraq 稿中“最高 20 亿英镑”口径不同（后者含技术开发与设施），不能混读。\n【13:28】OpenAI 与 Anthropic 联合声明：两家“独立”发现密码弱点，定性为非直接威胁，并支持加速后量子迁移（TechCrunch）。弱点由 AI 而不是量子硬件发现，所以利好的是 PQC 迁移和量子安全，不是量子计算硬件的二浪逻辑（判断）。",
+    "ai": "预期面：NVDA 10-Q 延期 + 证词记录公开，国会两位委员会主席要求年底前通过出口管制立法（可能随 NDAA），渠道合规成本风险从个股扩展到“东南亚整机 / 分销 / neocloud”环节（判断，尚无法案文本）。产业面：光模块上游激光器继续是瓶颈——Lumentum 称 EML 供给仍比需求低约 30%、磷化铟短缺“会比内存更严重”，Coherent 在扩 6 英寸 InP 线；这意味着 2027 年光模块出货可能被激光器而不是需求限制，利好有产能的激光器厂议价（LITE、COHR），压制只做模块组装者（判断）。OpenAI / Anthropic 收紧最强模型访问属中性偏负的监管预期。",
+    "quantum": "产业面小幅偏正：英国 ProQure 第一阶段 1.4 亿英镑 / 11 家，IonQ 1290 万英镑、Rigetti 英国子公司最高 840 万英镑，分阶段验收付款；后量子迁移提速（八家科技公司 12-02 联合声明、OpenAI / Anthropic 据报 2027 年 6 月前完成迁移）利好的是 PQC 迁移服务与量子安全，不是量子硬件。基本面不变：量子二浪“财报已改善价格未反映”，周五量子股普跌约 10%。",
     "robotics": "无重要新信息",
-    "aerospace": "无重要新信息",
-    "autonomous": "无重要新信息"
+    "aerospace": "产业面：五角大楼证实中国近期测试了在轨动能反卫星武器（Reuters 首报，细节未公开），太空防务需求叙事偏正，但没有直接订单；SpaceX 在 Starbase 数据中心规划约 4.3GW Bloom 燃料电池（空气许可申请，非采购合同，金额未披露）。基本面验证点：AVAV（12-08）、PL（12-10）财报。",
+    "autonomous": "产业面偏正：Motional（现代控股）12-02 在拉斯维加斯 Uber 上开始无安全员运营，拉斯维加斯成为第一个 Uber 上有两家无人驾驶合作方的美国城市；据 Teslarati 标题，加州 CPUC 投票为 Tesla / Zoox / Waymo 机场接客扫清道路（未查到投票原文，细节未查证）。三浪价格面仍“尚未启动”。"
    },
    "watch": [
     {
-     "t": "IONQ",
-     "why": "入选英国 ProQure 第一阶段（1290 万英镑建 256 比特 OCTET）；前收 30.99（12-04 −10.5%），处 2027 前瞻区间中值 25.69 ~ 上沿 36.70 之间。"
-    },
-    {
      "t": "NVDA",
-     "why": "CNBC 称闭门听证记录显示黄仁勋记不清 Megaspeed 关键细节；前收 138.81，处 2027 前瞻区间下沿 94.22 ~ 中值 170.01 之间；10-Q 最晚 12-09、12-10 再作证。 09:28：证词记录公开，国会转向年底前出口管制立法（可能随 NDAA），政策不确定性叠加信任折价。"
+     "why": "CNBC 称 10-Q 延期叠加黄仁勋证词加重投资者焦虑，10-Q 最晚 12-09、12-10 再次作证；前收 138.81（12-04 −7.8%），处 2027 前瞻区间下沿 94.22 ~ 中值 170.01 之间。"
     },
     {
-     "t": "RGTI",
-     "why": "英国 ProQure 合同最高 840 万英镑（两年，108 比特整机测试平台）；周五收 10.68（−11.3%），仍处 2027 前瞻区间中值 8.92 与上沿 14.64 之间，较中值高约 20%。"
+     "t": "AVGO",
+     "why": "12-09 盘后财报：公司指引 Q4 收入约 348 亿美元、AI 芯片 217 亿美元（同比 +236%），FY26 每季 AI 收入仅超指引 1%~4%；前收 317.18（−7.8%），处 2027 区间下沿 264.03 ~ 中值 388.46 之间。"
+    },
+    {
+     "t": "ADBE",
+     "why": "12-09 财报，一致预期 EPS 6.33；信号“关注买点”、热度 23；前收 218.60，处 2027 区间下沿 166.09 ~ 中值 267.73 之间。"
+    },
+    {
+     "t": "SNPS",
+     "why": "12-08 盘后财报，一致预期 EPS 约 4.12、收入约 25.6 亿美元，核心检验管理层承诺的 EDA 有机增长两位数；前收 406.45（−4.6%），处 2027 区间下沿 343.07 ~ 中值 497.80 之间。"
+    },
+    {
+     "t": "AVAV",
+     "why": "12-08 盘后 FQ2：一致预期收入约 5.05 亿美元，全年指引 21.25~22.25 亿美元、在手订单创纪录 15 亿美元，但下半年交付集中、预算时点不确定；股价自 9 月财报后跌约 35%，前收 104.06，处 2027 区间下沿 74.33 ~ 中值 127.45 之间，热度 17。"
+    },
+    {
+     "t": "CIEN",
+     "why": "12-10 盘前财报：指引 Q4 收入 17.5 亿 ±0.5 亿美元，市场看点是积压订单能否超过 100 亿美元和 FY27 营业利润率 25%~27% 目标；前收 278.01，处 2027 区间下沿 242.17 ~ 中值 340.49 之间。"
+    },
+    {
+     "t": "PL",
+     "why": "12-10 财报：看大额政府 / 商业合同是否在增加积压订单而不只是消耗；前收 11.31（−7.2%），处 2027 区间下沿 8.92 ~ 中值 12.17 之间，热度 9。"
+    },
+    {
+     "t": "LITE",
+     "why": "激光器短缺线索：公司称 EML 供给仍低于需求约 30%、增量产能已被长约锁定；前收 577.87（−5.7%），处 2027 区间中值 441.98 ~ 上沿 621.35 之间，已高于中值约 31%。"
+    },
+    {
+     "t": "COHR",
+     "why": "同属激光器瓶颈受益方，6 英寸磷化铟线在扩产；周五 −9.5% 收 244.30，信号“关注买点”，处 2027 区间中值 197.04 ~ 上沿 274.60 之间。"
+    },
+    {
+     "t": "IREN",
+     "why": "CNBC 称比特币一个月内腰斩至 4.1 万美元以下（与 AI 发现密码弱点的担忧相关），矿企转型 AI 托管的现金流和抵押能力受压；周五 −11.2% 收 14.48、热度 8，公司仍亏损，前瞻估值区间不适用。"
     }
    ],
    "sources": [
+    [
+     "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony（CNBC）",
+     "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
+    ],
+    [
+     "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears（CNBC）",
+     "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+    ],
+    [
+     "Tech giants urge shift to post-quantum encryption after US gov't warning（Al Jazeera）",
+     "https://aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"
+    ],
+    [
+     "What to Watch When Broadcom Reports on Dec. 9（Motley Fool）",
+     "https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"
+    ],
+    [
+     "Synopsys must deliver its double-digit EDA promise（Finviz / Earnings Whispers）",
+     "https://finviz.com/news/428731/synopsys-must-deliver-its-double-digit-eda-promise-as-2027-outlook-outruns-the-street"
+    ],
+    [
+     "AeroVironment's record backlog meets a skeptical market（Finviz / Earnings Whispers）",
+     "https://finviz.com/news/428714/aerovironments-record-backlog-meets-a-skeptical-market-as-second-half-ramp-faces-its-test"
+    ],
+    [
+     "Ciena's $10 billion backlog promise faces a skeptical market（Finviz / Earnings Whispers）",
+     "https://finviz.com/news/429297/cienas-10-billion-backlog-promise-faces-a-skeptical-market-after-a-steep-stock-slide"
+    ],
+    [
+     "Planet Labs must prove its record quarter was no fluke（Finviz / Earnings Whispers）",
+     "https://finviz.com/news/429351/planet-labs-must-prove-its-record-quarter-was-no-fluke-as-stock-sinks-39"
+    ],
+    [
+     "Lumentum CEO says the indium phosphide shortage will become worse than memory（Tom's Hardware）",
+     "https://www.tomshardware.com/tech-industry/semiconductors/lumentum-ceo-says-the-indium-phosphide-shortage-will-become-worse-than-memory"
+    ],
+    [
+     "Uber speeds up robotaxi push as Motional goes driverless in Las Vegas（TechCrunch）",
+     "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
+    ],
+    [
+     "Pentagon says China recently tested a space weapon（RealClearDefense）",
+     "https://www.realcleardefense.com/china/articles/pentagon-says-china-recently-tested-a-space-weapon-2026-12-02"
+    ],
+    [
+     "SpaceX to deploy Bloom fuel cells at Starbase data center（DCD）",
+     "https://datacenterdynamics.com/en/news/spacex-to-deploy-bloom-fuel-cells-at-starbase-data-center-in-texas-report"
+    ],
     [
      "IonQ Selected for UK’s ProQure National Quantum Computing Program（The Quantum Insider）",
      "https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program/"
@@ -4097,7 +4223,7 @@
    ]
   }
  ],
- "updated": "2026-12-05T13:28",
+ "updated": "2026-12-05T14:27",
  "trend": {
   "NVDA": {
    "date": "2026-12-04",
@@ -6156,6 +6282,138 @@
     ]
    ],
    "date": "2026-12-03"
+  },
+  "SNPS": {
+   "date": "2026-12-05",
+   "dir": "分化",
+   "text": "顺风：AI 芯片设计复杂度上升带动 EDA 和 IP 需求，并入 Ansys 后多物理仿真进入 EDA 分部，管理层承诺 Q4 与全年 EDA 有机增长两位数。逆风：中国收入受出口管制拖累（FY25 不含 Ansys 的中国收入 −22%），IP 业务此前出现波动；股价低于 200 日线。判断：12-08 财报的关键不是 EPS，而是有机增长和 2027 指引能否站住。",
+   "miss": "前瞻区间假设 Ansys 协同按计划兑现；没有反映中国出口管制再收紧、客户自研设计工具（大厂内部 AI 辅助设计）以及 AI 代理压低 EDA 席位数的长期可能（判断）。",
+   "watch": "EDA 有机增速、IP 分部收入与订单、中国收入占比、FY27 收入与 EPS 指引。",
+   "src": [
+    [
+     "Synopsys must deliver its double-digit EDA promise（Finviz / Earnings Whispers）",
+     "https://finviz.com/news/428731/synopsys-must-deliver-its-double-digit-eda-promise-as-2027-outlook-outruns-the-street"
+    ],
+    [
+     "Synopsys Announces Earnings Release Date For Q4 FY2026（PR Newswire）",
+     "https://www.morningstar.com/news/pr-newswire/20261105sf90474/synopsys-announces-earnings-release-date-for-fourth-quarter-and-fiscal-year-2026"
+    ]
+   ]
+  },
+  "CDNS": {
+   "date": "2026-12-05",
+   "dir": "顺风",
+   "text": "Q3 收入 16.33 亿美元（+22%），积压订单创纪录 82 亿美元、未来 12 个月确认 42 亿美元，全年增长指引上调至约 21%、非 GAAP EPS 8.40 美元，另授权 25 亿美元回购。AI 芯片和系统设计（含仿真、硬件仿真加速器）需求是主驱动。逆风与 SNPS 类似：中国出口管制、估值对利率敏感。",
+   "miss": "前瞻区间没有反映硬件仿真器（Palladium 等）收入的周期性——大客户集中采购后可能出现空档；也没有反映 AI 设计代理改变按席位收费模式的风险（判断）。",
+   "watch": "积压订单与 12 个月 RPO 增速、硬件业务收入、中国收入占比、2027 年指引（2 月财报）。",
+   "src": [
+    [
+     "Cadence Q3 2026 press release（SEC 8-K）",
+     "https://www.sec.gov/Archives/edgar/data/0000813672/000081367226000116/cdns10262026ex9901.htm"
+    ]
+   ]
+  },
+  "AVAV": {
+   "date": "2026-12-05",
+   "dir": "分化",
+   "text": "顺风：无人机与巡飞弹需求和在手订单创纪录（15 亿美元，+37%），FQ1 非 GAAP EPS 0.59 美元大幅超预期，全年收入指引 21.25~22.25 亿美元。逆风：交付集中在下半年、美国 2027 财年预算时点不确定，扩产使自由现金流为负；股价自 9 月财报后约 −35%。",
+   "miss": "前瞻区间假设下半年交付按时兑现；没有反映政府停摆 / 持续决议导致的订单延迟、低成本无人机竞争对单价的压力，以及扩产期间现金流为负带来的融资需求（判断）。",
+   "watch": "12-08 FQ2 收入（一致预期约 5.05 亿美元）、在手订单、全年指引是否维持、自由现金流。",
+   "src": [
+    [
+     "AeroVironment's record backlog meets a skeptical market（Finviz / Earnings Whispers）",
+     "https://finviz.com/news/428714/aerovironments-record-backlog-meets-a-skeptical-market-as-second-half-ramp-faces-its-test"
+    ],
+    [
+     "AeroVironment Announces Fiscal 2027 First Quarter Results（Business Wire）",
+     "https://secure.businesswire.com/news/home/20260910537472/en/AeroVironment-Announces-Fiscal-2027-First-Quarter-Results"
+    ]
+   ]
+  },
+  "CIEN": {
+   "date": "2026-12-05",
+   "dir": "顺风",
+   "text": "顺风：云厂商数据中心互联需求推动积压订单（Q3 末 85 亿美元，预计年末超 100 亿），FY27 初步收入指引 83~84 亿美元且被管理层称为“下限”，新平台 Hyper-Rail 预计贡献数亿美元。逆风：供给约束（光器件短缺）限制交付节奏、毛利率波动；股价远低于 200 日线。",
+   "miss": "前瞻区间没有反映光器件 / 激光器短缺对出货上限的约束、少数云客户集中度，以及 CPO（共封装光学）中长期对可插拔方案的替代（判断）。",
+   "watch": "12-10 财报：积压订单是否超过 100 亿美元、毛利率、FY27 营业利润率 25%~27% 目标是否维持。",
+   "src": [
+    [
+     "Ciena's $10 billion backlog promise faces a skeptical market（Finviz / Earnings Whispers）",
+     "https://finviz.com/news/429297/cienas-10-billion-backlog-promise-faces-a-skeptical-market-after-a-steep-stock-slide"
+    ],
+    [
+     "Ciena eyes 30% revenue growth in FY27（Zacks）",
+     "https://zacks.com/stock/news/3025356/ciena-eyes-30-revenue-growth-in-fy27-can-strong-demand-sustain-it"
+    ]
+   ]
+  },
+  "PL": {
+   "date": "2026-12-05",
+   "dir": "分化",
+   "text": "顺风：政府和国防对卫星遥感与 AI 分析的需求，公司称已识别 40 亿美元卫星服务管线、近期超 10 亿美元。逆风：情绪由中性转为明显看空，股价大幅回落，市场怀疑大单只是在消耗积压订单而非新增；仍处亏损。",
+   "miss": "前瞻区间没有反映单一政府客户预算变化（美国 / 欧洲国防采购节奏）、卫星星座更新换代的资本开支，以及大型卫星运营商（如 SpaceX 星链生态）向遥感延伸的竞争（判断）。",
+   "watch": "12-10 财报：积压订单与续约率、Q4 收入指引、自由现金流。",
+   "src": [
+    [
+     "Planet Labs must prove its record quarter was no fluke（Finviz / Earnings Whispers）",
+     "https://finviz.com/news/429351/planet-labs-must-prove-its-record-quarter-was-no-fluke-as-stock-sinks-39"
+    ]
+   ]
+  },
+  "LITE": {
+   "date": "2026-12-05",
+   "dir": "顺风",
+   "text": "顺风：AI 光模块对 EML / CW 激光器的需求超过供给，公司称供给仍低于需求约 30%、增量产能已被长期协议覆盖，正在日本、英国两座磷化铟厂和美国德州扩产，并考虑新建厂或收购。逆风：价格已高于 2027 前瞻中值约 31%，出货受自身产能上限约束；CPO 普及会改变激光器形态和客户结构。",
+   "miss": "前瞻区间没有反映短缺缓解后的价格回落周期、磷化铟衬底等上游材料约束，以及英伟达锁定产能带来的客户集中风险（判断）。",
+   "watch": "磷化铟晶圆产能扩张进度、EML 出货与毛利率、长约覆盖比例。",
+   "src": [
+    [
+     "Lumentum CEO says the indium phosphide shortage will become worse than memory（Tom's Hardware）",
+     "https://www.tomshardware.com/tech-industry/semiconductors/lumentum-ceo-says-the-indium-phosphide-shortage-will-become-worse-than-memory"
+    ],
+    [
+     "AI data center laser shortage（TrendForce）",
+     "https://www.trendforce.com/presscenter/news/20251208-12823.html"
+    ]
+   ]
+  },
+  "COHR": {
+   "date": "2026-12-05",
+   "dir": "顺风",
+   "text": "顺风：激光器短缺延续，公司 6 英寸磷化铟线在德州 Sherman 和瑞典扩产，管理层称 6 英寸良率已超 3 英寸，计划到 2027 年底产能再翻倍以上，资本开支明显加大。逆风：业务多元（工业激光、材料）拖累整体增速，资本开支上升压低短期自由现金流；价格处 2027 区间中值~上沿。",
+   "miss": "前瞻区间没有反映 6 英寸线爬坡失败或良率波动的执行风险、短缺缓解后的价格周期，以及 CPO 对可插拔模块的长期替代（判断）。",
+   "watch": "磷化铟产能翻倍进度、数据通信收入增速、毛利率与资本开支。",
+   "src": [
+    [
+     "Coherent (COHR) Q3 2026 Earnings Transcript（Motley Fool）",
+     "https://www.fool.com/earnings/call-transcripts/2026/05/06/coherent-cohr-q3-2026-earnings-transcript/"
+    ],
+    [
+     "AI data center laser shortage（TrendForce）",
+     "https://www.trendforce.com/presscenter/news/20251208-12823.html"
+    ]
+   ]
+  },
+  "IREN": {
+   "date": "2026-12-05",
+   "dir": "逆风",
+   "text": "公司从比特币挖矿转向 AI 算力托管，转型期挖矿收入下滑（6 月季度收入 1.448 亿美元，环比下降）。逆风：比特币一个月内腰斩至 4.1 万美元以下（CNBC），挖矿现金流和比特币资产价值同步下降，周五 −11.2%；同行业整体处于现金盈亏线以下（CoinShares）。顺风：电力与场地资源仍是 AI 托管的稀缺品。",
+   "miss": "公司亏损，前瞻估值区间不适用；没有反映 AI 托管客户合同的信用质量、建设期融资成本（10 年期 5% 以上）以及比特币进一步下跌对资产负债表的冲击（判断）。",
+   "watch": "AI 托管合同金额与客户、比特币价格、季度现金消耗与融资。",
+   "src": [
+    [
+     "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears（CNBC）",
+     "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+    ],
+    [
+     "Bitcoin Mining Faces A Shakeout, Says CoinShares（Stocktwits）",
+     "https://stocktwits.com/news-articles/Markets/Equity/bitcoin-mining-shakeout-as-corz-keel-iren-cifr-exit-coin-shares/cZtnLkIRBcj"
+    ],
+    [
+     "IREN Limited falls on Bitcoin drop and AI spending worries（ts2.tech）",
+     "https://ts2.tech/en/iren-limited-falls-on-bitcoin-drop-and-ai-spending-worries/"
+    ]
+   ]
   }
  }
 }
