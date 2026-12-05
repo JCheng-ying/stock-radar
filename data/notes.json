@@ -3,6 +3,11 @@
   "NVDA": [
    {
     "date": "2026-12-05",
+    "text": "闭门证词记录公开（“不记得”138 次），国会主席要求年底前通过出口管制立法、可能随 NDAA：预期面信任折价延续，并新增海外销售规则法律化的政策不确定性（偏负）。",
+    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+   },
+   {
+    "date": "2026-12-05",
     "text": "预期面（信任折价）延续偏负：据 CNBC 标题，众议院闭门听证记录显示黄仁勋称记不清 Megaspeed 关键细节（细节未查证），无新的监管动作。",
     "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
    },
@@ -20,11 +25,6 @@
     "date": "2026-12-03",
     "text": "预期面（偏负，未恶化）：参议院听证结束收于 150.57（−0.8%），议员批评扩展到治理与声誉，无监管动作；资金今天轮动到安全 / 量子主题。",
     "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
-   },
-   {
-    "date": "2026-12-03",
-    "text": "预期面（治理 / 声誉）偏负：听证结束，据 Reuters、CNBC 标题两党议员就黄仁勋婚外情事件提出批评、调查加码，另有众议员指控对华 GPU 出口收费安排违宪（细节未查证）；股价收 −0.8%，市场反应温和，仍无监管动作。",
-    "url": "https://news.google.com/search?q=Nvidia+CEO+faces+ridicule+and+rebuke+from+both+parties"
    }
   ],
   "ANET": [
@@ -1824,9 +1824,9 @@
  "daily": [
   {
    "date": "2026-12-05",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 3 篇】周六无交易，夜间两条增量，都不改变五面整体结论（资金面“钱贵”、情绪面中性偏去杠杆）：① 据 CNBC 标题，众议院闭门听证记录显示黄仁勋称记不清 Megaspeed 的关键细节（正文细节未查证）——这延续 NVDA 预期面 / 信任折价偏负，不是新的监管动作；下一个验证点仍是最晚 12-09 的 10-Q 与 12-10 众议院情报委员会作证。② 英国 ProQure 国家量子计算计划第一阶段：IonQ 获 1290 万英镑（约 1670 万美元，24 个月）在牛津建 256 比特 OCTET 系统，Aegiq 获 1400 万英镑建光量子系统；计划分阶段按验收付款，第二阶段单笔最高 7500 万英镑，2030 年后大规模采购预算最高 10 亿英镑（公司新闻稿口径）。这是量子产业面的小幅正向：政府采购开始以“可编程测试平台 + 分阶段验收”的方式为硬件公司提供有上限的需求，但金额相对 IONQ 收入体量很小，基本面影响有限（判断）。另 Baseten G 轮已于 12-03 覆盖。\n【07:28 更新，含 Summizer 新增的 1 篇】据 DCD，纳斯达克上市的 Nocera 与 Archi Home / GetWorks 签约在日本两处工业场地建集装箱式数据中心，合计 142MW（爱媛 110MW 最早 2027-11 通电、静冈 32MW 2029-12），选址是“工厂停产、自备电厂仍在运行”的造纸厂遗址。这与昨天 AirTrunk 日本 900MW 计划同属“算力追着现成电力走”的产业面信号，规模小、不涉及本站人工确认公司，五面整体结论不变。\n【08:28 更新，含 Summizer 新增的 4 篇】英国 ProQure 第一阶段完整名单公布：11 家英国本土公司合计 1.4 亿英镑（政府新闻稿），其中 Rigetti 英国子公司获最高 840 万英镑、两年期，交付一台 108 比特 chiplet 整机作测试平台，目标为英国 MegaQuOp 级系统验证路径；Diraq（硅自旋）获 1400 万英镑，OQC 联合 Riverlane、Phasecraft 中标（金额未披露）。这只补全了 06:28 已记录的同一事件，量子产业面维持“小幅偏正”；840 万英镑分两年对 RGTI 收入（2027 一致预期约 4100 万美元）有一定补充，但不改变其基本面逆风判断。另 Seeking Alpha 关于“白宫为黄仁勋作证提供指导”的标题，系 12-02 民主党议员 Meeks 的指控复述，不是新事实，NVDA 预期面判断不变。五面整体结论不变。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 3 篇】周六无交易，夜间两条增量，都不改变五面整体结论（资金面“钱贵”、情绪面中性偏去杠杆）：① 据 CNBC 标题，众议院闭门听证记录显示黄仁勋称记不清 Megaspeed 的关键细节（正文细节未查证）——这延续 NVDA 预期面 / 信任折价偏负，不是新的监管动作；下一个验证点仍是最晚 12-09 的 10-Q 与 12-10 众议院情报委员会作证。② 英国 ProQure 国家量子计算计划第一阶段：IonQ 获 1290 万英镑（约 1670 万美元，24 个月）在牛津建 256 比特 OCTET 系统，Aegiq 获 1400 万英镑建光量子系统；计划分阶段按验收付款，第二阶段单笔最高 7500 万英镑，2030 年后大规模采购预算最高 10 亿英镑（公司新闻稿口径）。这是量子产业面的小幅正向：政府采购开始以“可编程测试平台 + 分阶段验收”的方式为硬件公司提供有上限的需求，但金额相对 IONQ 收入体量很小，基本面影响有限（判断）。另 Baseten G 轮已于 12-03 覆盖。\n【07:28 更新，含 Summizer 新增的 1 篇】据 DCD，纳斯达克上市的 Nocera 与 Archi Home / GetWorks 签约在日本两处工业场地建集装箱式数据中心，合计 142MW（爱媛 110MW 最早 2027-11 通电、静冈 32MW 2029-12），选址是“工厂停产、自备电厂仍在运行”的造纸厂遗址。这与昨天 AirTrunk 日本 900MW 计划同属“算力追着现成电力走”的产业面信号，规模小、不涉及本站人工确认公司，五面整体结论不变。\n【08:28 更新，含 Summizer 新增的 4 篇】英国 ProQure 第一阶段完整名单公布：11 家英国本土公司合计 1.4 亿英镑（政府新闻稿），其中 Rigetti 英国子公司获最高 840 万英镑、两年期，交付一台 108 比特 chiplet 整机作测试平台，目标为英国 MegaQuOp 级系统验证路径；Diraq（硅自旋）获 1400 万英镑，OQC 联合 Riverlane、Phasecraft 中标（金额未披露）。这只补全了 06:28 已记录的同一事件，量子产业面维持“小幅偏正”；840 万英镑分两年对 RGTI 收入（2027 一致预期约 4100 万美元）有一定补充，但不改变其基本面逆风判断。另 Seeking Alpha 关于“白宫为黄仁勋作证提供指导”的标题，系 12-02 民主党议员 Meeks 的指控复述，不是新事实，NVDA 预期面判断不变。五面整体结论不变。\n【09:28 更新，含 Summizer 新增的 1 篇】据 TechCrunch，黄仁勋众议院闭门证词记录公开：外交事务委员会统计其回答“不记得”138 次、“不知道”122 次，并称不记得是否审阅过委员会点名要求的 Megaspeed 业务记录。新的信号不在个人层面，而在政策层面：Mast 与 Moolenaar 表态须在年底前通过出口管制立法，据 Roll Call / Bloomberg Government，载体可能是年度国防授权法（NDAA）。这把 NVDA 的风险从“治理 / 信任折价”（预期面偏负）延伸到“海外销售规则写进法律”的政策不确定性（产业面对 AI 芯片出口偏负），但立法仍只是表态、尚无法案文本；五面整体结论不变，验证点仍是最晚 12-09 的 10-Q 风险因素章节和本月是否出现含“芯片位置核查”条款的法案文本。另：自动驾驶板块三浪状态推送为“尚未启动”（财报改善、价格未反映），与此前判断一致。",
    "sectors": {
-    "ai": "【06:28】据 CNBC 标题，黄仁勋在众议院闭门听证中称记不清 Megaspeed 关键细节（细节未查证），NVDA 治理 / 披露风险延续，非新事实。据 Bloomberg 标题，Meta 的 Muse agent 促使英国银行业就 AI agent 采取应对（细节未查证），属 AI 应用层产业面线索。 【07:28】日本出现“停产造纸厂自备电站 + 集装箱模块”的小规模算力部署路线（Nocera/GetWorks 合计 142MW，2027-11 起分批通电），佐证电力仍是算力扩张的瓶颈，产业面中性偏正，量级有限。",
+    "ai": "【06:28】据 CNBC 标题，黄仁勋在众议院闭门听证中称记不清 Megaspeed 关键细节（细节未查证），NVDA 治理 / 披露风险延续，非新事实。据 Bloomberg 标题，Meta 的 Muse agent 促使英国银行业就 AI agent 采取应对（细节未查证），属 AI 应用层产业面线索。 【07:28】日本出现“停产造纸厂自备电站 + 集装箱模块”的小规模算力部署路线（Nocera/GetWorks 合计 142MW，2027-11 起分批通电），佐证电力仍是算力扩张的瓶颈，产业面中性偏正，量级有限。 【09:28】黄仁勋证词记录公开，两位委员会主席要求年底前通过出口管制立法（可能随 NDAA），若写入“部署后位置核查”，东南亚整机 / 分销 / neocloud 渠道合规成本会结构性上升；台积电代工、HBM、互联层受影响相对小（Summizer 观察）。目前仅为表态，未见法案文本。",
     "quantum": "【06:28】英国 ProQure 第一阶段授出：IonQ 1290 万英镑（256 比特离子阱 OCTET，部署于 NQCC）、Aegiq 1400 万英镑（电信波段光量子）。分阶段按证据付费、2030 年后采购预算最高 10 亿英镑，为量子硬件提供有门槛的政府需求曲线；产业面小幅偏正，对上市公司基本面贡献很小（判断）。\n【08:28】ProQure 第一阶段总盘 1.4 亿英镑 / 11 家：RGTI 最高 840 万英镑（108 比特 chiplet 测试平台，两年），Diraq 1400 万英镑，OQC+Riverlane+Phasecraft 联合体。Riverlane（纠错）同时出现在三个项目里，纠错层正成为各路线共用的“公共件”（Summizer 观察）。政府口径的远期采购预算 10 亿英镑与 Diraq 稿中“最高 20 亿英镑”口径不同（后者含技术开发与设施），不能混读。",
     "robotics": "无重要新信息",
     "aerospace": "无重要新信息",
@@ -1839,7 +1839,7 @@
     },
     {
      "t": "NVDA",
-     "why": "CNBC 称闭门听证记录显示黄仁勋记不清 Megaspeed 关键细节；前收 138.81，处 2027 前瞻区间下沿 94.22 ~ 中值 170.01 之间；10-Q 最晚 12-09、12-10 再作证。"
+     "why": "CNBC 称闭门听证记录显示黄仁勋记不清 Megaspeed 关键细节；前收 138.81，处 2027 前瞻区间下沿 94.22 ~ 中值 170.01 之间；10-Q 最晚 12-09、12-10 再作证。 09:28：证词记录公开，国会转向年底前出口管制立法（可能随 NDAA），政策不确定性叠加信任折价。"
     },
     {
      "t": "RGTI",
@@ -1878,6 +1878,18 @@
     [
      "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms",
      "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/"
+    ],
+    [
+     "TechCrunch: Jensen Huang does not recall",
+     "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+    ],
+    [
+     "Roll Call: Lawmakers want more from Huang after daylong interview",
+     "https://rollcall.com/2026/12/01/lawmakers-want-more-from-huang-after-daylong-interview"
+    ],
+    [
+     "Bloomberg Government: Nvidia Lost Credibility in AI Chip Export Debate: Moolenaar",
+     "https://news.bgov.com/artificial-intelligence/nvidia-lost-credibility-in-ai-chip-export-debate-moolenaar"
     ]
    ]
   },
@@ -4077,7 +4089,7 @@
    ]
   }
  ],
- "updated": "2026-12-05T08:28",
+ "updated": "2026-12-05T09:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-04",
