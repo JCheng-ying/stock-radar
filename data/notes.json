@@ -139,6 +139,11 @@
   ],
   "QNT": [
    {
+    "date": "2026-12-06",
+    "text": "产业面小幅偏正：入选英国 ProQure，联合 Nu Quantum、Riverlane 建离子阱容错开发平台（英国本土大规模容错机第一步），金额未披露，基本面影响暂无法量化（新闻稿口径）。",
+    "url": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/"
+   },
+   {
     "date": "2026-12-03",
     "text": "情绪面（偏正）：+27.6%，量子二浪推送升为“主升浪进行中”；涨幅来自后量子叙事外溢而非公司里程碑（判断）。",
     "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
@@ -1759,6 +1764,10 @@
  "sectors": {
   "ai": [
    {
+    "date": "2026-12-06",
+    "text": "能源约束进入财务层面：NBC 统计 2026 年一季度 75 个数据中心项目 / 约 1300 亿美元被地方反对阻止或延误，并网延迟 6~12 个月即显著压缩回报（DCD 观点文章）；MIT 模型把边际用电的健康成本算到中西部，现场发电审批或趋严（判断）。"
+   },
+   {
     "date": "2026-12-05",
     "text": "光模块上游激光器是 2027 年出货瓶颈：Lumentum 称 EML 供给低于需求约 30%、磷化铟短缺会比内存严重；NVDA 10-Q 延期 + 国会出口管制立法表态，渠道合规成本风险上升（判断）。"
    },
@@ -1773,13 +1782,13 @@
    {
     "date": "2026-12-03",
     "text": "算力需求没有减速，但增量开始向 TPU / 定制 ASIC 分流：Meta 据报经 Crux AI 租赁约 375MW TPU，OpenAI 据报部署约 300MW 自研 Jalapeño（均为报道，条款未定）。"
-   },
-   {
-    "date": "2026-12-02",
-    "text": "软件股按收费模式分化：MDB（净新增客户放缓，−19%）、CRM（指引偏弱，盘后 −10%）受压，GTLB（+13%）、SNOW（产品收入 +45%）受益——AI 正在改写开发者获客和席位需求，应用层基本面不再同涨同跌（判断）。"
    }
   ],
   "quantum": [
+   {
+    "date": "2026-12-06",
+    "text": "ProQure 补上 Quantinuum 容错开发平台合同（联合 Nu Quantum 互联、Riverlane 纠错，金额未披露），英国采购偏向“纠错 + 模块互联”的容错路径；产业面小幅偏正。"
+   },
    {
     "date": "2026-12-05",
     "text": "英国 ProQure 第一阶段 1.4 亿英镑授予 11 家（IonQ 1290 万、Aegiq 1400 万、Diraq 1400 万、Rigetti 最高 840 万英镑、OQC 联合体等），分阶段按验收付款、远期采购预算最高 10 亿英镑，量子硬件的政府需求趋于制度化；产业面小幅偏正。 同日 OpenAI 与 Anthropic 联合定性密码弱点为“非直接威胁”、支持加速后量子迁移，量子安全方向的预算逻辑延续，但这与量子硬件无关。"
@@ -1795,10 +1804,6 @@
    {
     "date": "2026-12-03",
     "text": "后量子密码迁移升级为“八家头部科技公司 + 美国三机构”联合表态，触发点是 AI 加速密码分析而非量子硬件突破；比特币据报因此跌 13%（标题）。对量子硬件公司是关注度上升、不是基本面变化。"
-   },
-   {
-    "date": "2026-12-02",
-    "text": "NSA 要求加速后量子密码迁移，PQC 进入政策驱动的更新周期；同日 PQC 与量子小盘股普涨（LAES +35.6%、INFQ +13.9%），情绪面升温。"
    }
   ],
   "robotics": [
@@ -1872,6 +1877,37 @@
  },
  "margin_debt": null,
  "daily": [
+  {
+   "date": "2026-12-06",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 3 篇】周日无行情，资金面（“钱贵”）、情绪面（热度 46“中性”）和各板块浪位沿用 12-05 收盘判断。新增信息两条线：① 产业面（量子）小幅偏正——英国政府在 ProQure 下授予 Quantinuum 合同，与 Nu Quantum（模块互联）、Riverlane（纠错）联合建设离子阱容错开发平台，新闻稿未披露金额，基本面影响无法量化；② 产业面（AI 基础设施）约束加强——DCD 观点文章引用 NBC News 称 2026 年一季度地方反对至少阻止或延误 75 个数据中心项目、约 1300 亿美元，并称通电延迟 6~12 个月即显著压缩项目回报；MIT 模型估算 2023 年数据中心用电相关空气污染致约 650 例过早死亡（模型量级估算）。后两条都指向“电力接入而非 GPU 需求决定产能节奏”，对电力设备 / 现场发电偏正、对依赖新建园区的 neocloud 偏负（判断）。整体结论不变。",
+   "sectors": {
+    "ai": "【06:28】产业面：能源约束从工程问题转为财务问题——据 DCD 观点文章（作者有利益立场），并网排队在多数市场从按月变成按年，“部分通电”使资产在设计容量以下运行；NBC 统计一季度 75 个项目 / 约 1300 亿美元被阻止或延误。MIT 研究把数据中心边际用电的健康成本算到俄亥俄河谷与中西部，若被监管采纳，现场燃气发电审批难度上升（判断）。利好有并网资格的存量园区与电力设备（GEV、BE、POWL 等），压制新建依赖型的托管商（判断）。",
+    "quantum": "【06:28】产业面小幅偏正：ProQure 名单补上 Quantinuum——离子阱容错开发平台，联合 Nu Quantum（互联）与 Riverlane（纠错），定位“英国本土大规模容错机第一步”，金额未披露（公司新闻稿口径）。合同设计重在纠错与模块互联，而非堆比特数。",
+    "robotics": "无重要新信息",
+    "aerospace": "无重要新信息",
+    "autonomous": "无重要新信息"
+   },
+   "watch": [
+    {
+     "t": "QNT",
+     "why": "英国 ProQure 授予容错开发平台合同（金额未披露）；现价 51.52，处在 2027 前瞻区间 31.3 / 43.35 / 64.54 的中值~上沿，12-03 后量子叙事单日 +27.6% 后已回落，合同对收入体量的影响待披露（判断）。"
+    }
+   ],
+   "sources": [
+    [
+     "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
+     "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/"
+    ],
+    [
+     "Why every CFO in the data center industry is suddenly worried about energy",
+     "https://www.datacenterdynamics.com/en/opinions/why-every-cfo-in-the-data-center-industry-is-suddenly-worried-about-energy/"
+    ],
+    [
+     "MIT scientists reveal the hidden death toll of America's data centers",
+     "https://www.sciencedaily.com/releases/2026/11/261130075012.htm"
+    ]
+   ]
+  },
   {
    "date": "2026-12-05",
    "market": "（周六完整研判，合并 06:28~13:28 各小时增量，之后 Summizer 无新增文章、推送无新记录）资金面得分 16、“钱贵（紧缩）”不变：10 年期 5.02%（一年 +96bp）、3 个月 4.22%、美元指数 104.9，12-08~09 FOMC 市场仍预期加息；情绪热度 46“中性”（昨 45），VIX 21.7（近一年 85% 分位，期限结构 0.96 未倒挂）、CNN 恐贪 40（一周前 30）、三倍杠杆 ETF 成交占比 81% 分位——恐惧读数在回升，但杠杆仍偏高，去杠杆未完成（判断）。浪位与昨收一致：AI 一浪 / 三浪“财报已改善价格未反映”、二浪“价格先行财报待验证”，量子二浪“财报已改善价格未反映”，自动驾驶三浪白天一度跳到“财报已改善”后回到“尚未启动”。周末新增信息集中在三条线：① NVDA 治理与政策——黄仁勋闭门证词记录公开、国会转向年底前出口管制立法（可能随 NDAA），CNBC 称 10-Q 延期叠加证词加重投资者焦虑，预期面偏负延续；② 密码学——OpenAI 与 Anthropic 联合声明称 AI 发现的密码弱点“非直接威胁”，据 Bloomberg 标题两家将在 2027 年 6 月前完成后量子迁移，而 CNBC 称比特币一个月内腰斩至 4.1 万美元以下，矿企 / AI 托管股（IREN、WULF、CORZ 等）的融资抵押品价值同步下降；③ 英国 ProQure 首批 1.4 亿英镑量子采购（IONQ、RGTI 子公司入选），量子产业面小幅偏正。宏观博主（美投，2026-10-17）认为加息是预防性的、2~3 次温和加息已被定价，与本站资金面“钱贵”一致；不一致在于本周冲击 AI 链的是需求侧（OpenAI 收入）、龙头治理和加密资产波动，不在他列出的“通胀失控”尾部风险里。整体结论不变：AI 板块处在“资金面偏紧 + 需求侧疑点 + 龙头披露风险”，下周验证点按时间排是 SNPS / AVAV（12-08）、FOMC 与 AVGO / ADBE（12-09）、NVDA 10-Q（最晚 12-09）、CIEN / PL（12-10）和 12-10 众议院情报委员会作证。",
@@ -4126,104 +4162,9 @@
      "https://www.cnbc.com/2026/11/23/nvidia-megaspeed-chipmaker-us.html"
     ]
    ]
-  },
-  {
-   "date": "2026-11-21",
-   "market": "（周末增量，完整研判 14:20 发布）【18:29 更新，含 Summizer 新增的 19 篇】11-20（周五）是 AI 链的集中出清日：据快照，NVDA −14.0% 收 125.53（2027 前瞻区间 85.2 / 153.74 / 226.1，位于下沿与中值之间、比中值低约 18%），AMD −13.3%、AVGO −12.2%、AMAT −10.7%、NBIS −16.1%、WULF −14.9%、CRWV −12.0%、ORCL −8.5%、INTC −8.0%；CNBC 称英伟达连跌 7 周、为 2008 年以来最长，Seeking Alpha 标题称纳指当周跌约 10%，WSJ 标题称 AI 相关市值累计蒸发约 4 万亿美元。五面里变化的是情绪面和合规面：情绪面从“恐慌”进一步走向“踩踏”（VIX 11-20 盘中到 31.4、近一年 100% 分位、期限结构倒挂）；合规面新增 Bloomberg 标题称加州对英伟达的调查涵盖潜在刑事违法（正文未查证，此前口径是民事 / 证券披露），以及特朗普称要对在海外建数据中心的美国公司征“巨额税”（细节空白）。对冲的一面：财长贝森特对 CNBC 说对英伟达的芯片出口政策不变（Seeking Alpha 标题写作“排除进一步限制”），Oracle 称为履行 OpenAI 合同的融资已全部完成（Reuters / The Information 标题，金额细节未查证）——这直接回应了过去两周市场对“AI 资本开支谁来出钱”的担忧。产业面没有转向：AMD 被申请文件列为宾州 Project Phoenix 园区（首栋 160MW）最终用户，芯片厂开始亲自锁定电力和场地；Lambda 在魁北克上线首个万卡级 CPO 光交换网络；参议院 62:33 通过 BAAJA，数据中心多付电网成本、换输电审批提速。三浪框架下：一浪（芯片 / 硬件）价格跌回前瞻区间下半段，“财报已改善、价格未反映”的背离进一步拉大；整体结论不变——需求和产业面确定，压力集中在合规面、资金面与情绪面；VIX≥30 叠加倒挂通常接近情绪底，但治理（CEO 继任、调查范围）尚无落点，出清是否结束要看下周价格是否止跌。",
-   "sectors": {
-    "ai": "【18:29】11-20 板块踩踏：NVDA −14%、AMD −13%、AVGO −12%、AMAT −11%，新云 NBIS −16%、WULF −15%、CRWV −12%。合规面：加州调查据 Bloomberg 标题涉及潜在刑事违法（未查证）；特朗普要对海外建数据中心征税（细节空白，可能冲击东南亚新云 / 渠道），同日 Kress 确认不再向中国卖 H200（TechCrunch）。对冲：贝森特称出口政策不变；Oracle 称 OpenAI 合同融资已完成；亚马逊据报以约 70 亿~75 亿美元洽购 Decart（由 Annapurna 负责人牵头，目标是提升 Trainium 效率，未官宣）。产业面：AMD 锁定宾州 160MW 园区、Lambda 万卡 CPO 网络上线、参议院通过数据中心电网付费法案（成本小利空、审批提速利好电网层）。",
-    "quantum": "【18:29】The Quantum Insider 梳理商务部 20.13 亿美元 CHIPS 量子意向书条款：IBM 旗下 Anderon 最高 10 亿、GlobalFoundries 最高 3.75 亿，Atom Computing、D-Wave、Infleqtion、PsiQuantum、Quantinuum、Rigetti 各最高 1 亿，商务部在每家拿非控股少数股权——资金面利好、但带来股权稀释与政府股东条款，估值需计入。",
-    "robotics": "无重要新信息（IEEE Video Friday 为科研演示，不涉及上市公司浪位）",
-    "aerospace": "【18:29】产业面：Starship 第 15 飞 Ship 42 从轨道返回被塔臂抓取成功、Booster 22 返回途中改为海上着陆后被终止（NASASpaceflight），二级回收的完成度高于一级；隔热瓦与尾裙损伤仍待解决。TechCrunch 指出轨道算力的融资问题（芯片无法抵押、无残值回收）可能先于物理问题卡住商业化。Filtronic 据 Seeking Alpha 标题获 SpaceX 创纪录订单（细节未查证）。",
-    "autonomous": "无重要新信息"
-   },
-   "watch": [
-    {
-     "t": "NVDA",
-     "why": "11-20 −14.0% 收 125.53，连跌 7 周（2008 年以来最长）；2027 前瞻区间 85.2 / 153.74 / 226.1，价格在下沿与中值之间、较中值低约 18%。基本面（四季度指引 1,300 亿美元）没变，压力来自加州调查据报涉刑事、CEO 继任未定、对华 H200 退出。"
-    },
-    {
-     "t": "AMD",
-     "why": "11-20 −13.3% 收 424.39，2027 前瞻区间 320.69 / 519.77 / 906.39，位于下沿与中值之间；产业面新增宾州 Project Phoenix 园区（首栋 160MW）最终用户身份，芯片厂直接锁定电力与场地。"
-    },
-    {
-     "t": "ORCL",
-     "why": "11-20 −8.5% 收 101.19，前瞻区间 75.64 / 123.93 / 186.04；公司称履行 OpenAI 合同的融资已全部完成（Reuters 标题），资金面最大的疑问之一得到回应，但价格尚未反映。"
-    },
-    {
-     "t": "AVGO",
-     "why": "11-20 −12.2% 收 304.41，前瞻区间 251.93 / 372.82 / 561.03，位于下沿与中值之间，无公司层面新消息，属板块性估值压缩。"
-    },
-    {
-     "t": "AMAT",
-     "why": "11-20 −10.7% 收 302.63，前瞻区间 204.05 / 370.64 / 597.14，设备股随 AI 链一起被抛售，无公司层面新消息。"
-    },
-    {
-     "t": "NBIS",
-     "why": "11-20 −16.1% 收 81.31，前瞻区间 64.88 / 105.72 / 162.64；Seeking Alpha 多篇下调评级聚焦融资能力，海外数据中心征税若落地，对其以色列 / 欧洲扩张构成合规面新变量。"
-    },
-    {
-     "t": "SANM",
-     "why": "11-20 −9.7% 收 139.76，继续低于 2027 前瞻下沿 145.74（中值 200.29），无公司层面新消息，价格与基本面背离进一步扩大。"
-    },
-    {
-     "t": "AMZN",
-     "why": "11-20 仅 −4.1% 收 246.82，位于前瞻中值 202.03 与上沿之间，相对抗跌；据报以约 70 亿~75 亿美元洽购 Decart 以提升 Trainium 效率（未官宣）。"
-    }
-   ],
-   "sources": [
-    [
-     "CNBC：英伟达跌 14%、连跌 7 周为 2008 年以来最长",
-     "https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html"
-    ],
-    [
-     "Bloomberg（标题）：加州英伟达调查涵盖潜在刑事违法",
-     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM3ZKSUpVM0xWNVRuM3B0RjhyOTM0NUNoRmNYVnVKYm50andhaTFJVHZLenZrckE1aFZuMGhiSW42Mlh5c2lZcGc5eTg1NDQwWVRFQWxSOGtzWHk2S2pGLVpvM3N2enh4Mms5OTF0MHFXc0JnN3ZoYlB3ODJqX3FoSjJCTWlPOHQ2SjNOQ1Q3cjVNR0NWRVYxWVFEanpwZC1mSW5SeGpXSDRqX1d0TUVwdE1vYVJWUQ?oc=5"
-    ],
-    [
-     "CNBC：特朗普威胁对海外建数据中心的美国公司征税",
-     "https://www.cnbc.com/2026/11/20/trump-data-centers-ai-companies-tax.html"
-    ],
-    [
-     "CNBC：贝森特称英伟达芯片出口政策不变",
-     "https://www.cnbc.com/2026/11/20/treasury-secretary-scott-bessent.html"
-    ],
-    [
-     "Reuters（标题）：Oracle 称 OpenAI 基础设施合同融资已完成",
-     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSmpQQVdqRTFyNlZSVVFsZG8yNGJ5WWRaOU1ZRXJXQkJJM05GaXY5ZUpQTndMVVljNXNpYUJDUmF1T3hQcWkzNi1udWc4c3pMV3F6RFk1dUctcG5jOFlRcUJDMV9IM2hBdV9KbUJqSmJVa1lXS19LTUVJcUg3alFNWl9RREgwRUVrRU9LSkFoRGZJUWpxLVB1bzlldWE4VDRHRmczZVBMbXFiYlRVSHQ2S293M1JnZUNMSTdZdEVKTVpMXzA?oc=5"
-    ],
-    [
-     "TechRepublic：亚马逊据报洽购 Decart",
-     "https://www.techrepublic.com/article/news-amazon-decart-ai-acquisition-talks/"
-    ],
-    [
-     "DCD：AMD 将租用宾州 5C 数据中心",
-     "https://www.datacenterdynamics.com/en/news/amd-set-to-lease-planned-5c-data-center-in-pennsylvania/"
-    ],
-    [
-     "DCD：参议院通过数据中心电网付费法案",
-     "https://www.datacenterdynamics.com/en/news/us-senate-passes-bill-requiring-data-centers-to-pay-more-for-grid-infrastructure/"
-    ],
-    [
-     "DCD：Lambda 部署英伟达 CPO 交换机",
-     "https://www.datacenterdynamics.com/en/news/lambda-deploys-nvidia-photonics-switches-at-qscale-data-center/"
-    ],
-    [
-     "TechCrunch：两个英伟达",
-     "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/"
-    ],
-    [
-     "The Quantum Insider：商务部量子奖励条款",
-     "https://thequantuminsider.com/2026/11/20/how-the-department-of-commerces-quantum-awards-work-and-what-companies-give-in-return/"
-    ],
-    [
-     "NASASpaceflight：Ship 42 回收之后",
-     "https://www.nasaspaceflight.com/2026/11/ship-42-catch-future/"
-    ]
-   ]
   }
  ],
- "updated": "2026-12-05T14:27",
+ "updated": "2026-12-06T06:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-04",
