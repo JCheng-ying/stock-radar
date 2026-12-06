@@ -3,6 +3,11 @@
   "NVDA": [
    {
     "date": "2026-12-06",
+    "text": "预期面边际缓和：司法部长称没有英伟达或黄仁勋犯罪的证据，调查针对出口管制链条上的交易对手；10-Q（最晚 12-09）与 12-10 作证仍是验证点。",
+    "url": "https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week"
+   },
+   {
+    "date": "2026-12-06",
     "text": "预期面边际转好：司法部长 Blanche 称没有英伟达或黄仁勋犯罪的证据，调查因其身份和交易对手而起，公司在配合；刑事风险折价下降，但 10-Q 内控与审计意见问题未解决。",
     "url": "https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week"
    },
@@ -20,11 +25,6 @@
     "date": "2026-12-03",
     "text": "预期面（监管 / 披露）进一步偏负：听证揭出新加坡营收占比 22% 后改口径的问题，事件从出口合规延伸到财务披露；Trump 表态放手调查，Warren 拟推动伪证移交司法部（尚未成行）。基本面无变化。",
     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
-   },
-   {
-    "date": "2026-12-03",
-    "text": "预期面（偏负，未恶化）：参议院听证结束收于 150.57（−0.8%），议员批评扩展到治理与声誉，无监管动作；资金今天轮动到安全 / 量子主题。",
-    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
    }
   ],
   "ANET": [
@@ -268,6 +268,11 @@
   ],
   "RKLB": [
    {
+    "date": "2026-12-06",
+    "text": "预期面偏负延续：Neutron 首飞推迟到 2027 年且未给新日期（贮箱复合材料穹顶缺陷），管理层预计 2027 年一季度完成整改后再定日期；现价已高于 2027 前瞻中值约 19%。",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-pushes-1st-launch-of-next-gen-neutron-rocket-to-2027"
+   },
+   {
     "date": "2026-11-18",
     "text": "产业面 / 预期面小幅向下：NSSL Lane 2 最高 9.85 亿美元合同修改授予 SpaceX、ULA、Blue Origin，Rocket Lab 不在其中，国安大型发射需等 Neutron 首飞。",
     "url": "https://www.defensedaily.com/985-million-for-launches-awarded-by-space-force-to-spacex-ula-and-blue-origin/space/"
@@ -286,11 +291,6 @@
     "date": "2026-11-13",
     "text": "完成第 100 次发射（据 CNBC，最快达到 100 次的商业火箭）——产业面执行力小幅向上，Neutron 推迟未变。",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1lGaWRDSTF6OThFZ0JmLUt4SWtGcDhaY0hRWTRDNHhEMVNQb2x6eTQ2SFZ3eHZNeTRhZTZCRS1ZVGRmWXpranF0cHk5dEVyQTlnQzJKUU1oTDY2LW5HM3hvQnJEdTBlY2ltZmhXNGprak8tXzQ2QkFjQzJaTnA4ZkpQOGRlOWdlVWtuNzh0V2FGWXZ2T084b1gybzBDSFh5WVBocU5vRVFCUFNVa2pjY2tqV1doQjQ?oc=5"
-   },
-   {
-    "date": "2026-11-09",
-    "text": "预期面：盘后约 −6.5%，因每股亏损差于预期和 Neutron 推迟；Neutron 基础价提至 7000 万美元，前 16 次发射订满。",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/rklb-stock-sinks-hours-q3-023023465.html"
    }
   ],
   "ASTS": [
@@ -356,6 +356,11 @@
   ],
   "GOOGL": [
    {
+    "date": "2026-12-06",
+    "text": "监管面：Reuters 称 Google 11 月起已应 NSA 要求暂停 AI 密码学研究，NSA 草案考虑安全许可与“先看重大发现”；对搜索 / 云收入没有直接影响，属模型研发边界的约束（判断）。",
+    "url": "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735"
+   },
+   {
     "date": "2026-12-03",
     "text": "产业面偏正：Meta 据报经 neocloud 租赁 TPU，TPU 从自用芯片走向外部可租用算力（DCD 转述 Bloomberg，未独立查证）。",
     "url": "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/"
@@ -374,14 +379,14 @@
     "date": "2026-11-19",
     "text": "预期面向上：ANT 首日开盘 +34%、估值约 2 万亿美元，谷歌所持 Anthropic 股权按市价重估。",
     "url": "https://siliconangle.com/2026/11/18/after-anthropic-prices-ipo-higher-than-expected-shares-shoot-up-34-trading-debut/"
-   },
-   {
-    "date": "2026-11-18",
-    "text": "产业面 / 预期面：Gemini 4 Neon 发布，厂商自测速度约为 Carbon 的 3 倍、成本低约 60%，独立指数 61 排第三；七周四个模型，靠发布节奏和性价比矩阵抢位，定价未打价格战（每百万 token 输入 3 / 输出 15 美元）。",
-    "url": "https://siliconangle.com/2026/11/18/googles-latest-midtier-model-gemini-4-neon-is-three-times-faster-than-carbon-and-wins-on-some-metrics/"
    }
   ],
   "TSLA": [
+   {
+    "date": "2026-12-06",
+    "text": "产业面偏正、预期面不变：奥斯汀 Robotaxi 服务区扩至约 690 平方英里（+56%，一个月内第二次扩区），但车队规模未披露，扩区不等于运营量增长（判断）。",
+    "url": "https://www.basenor.com/blogs/news/tesla-expands-austin-robotaxi-zone-56-to-690-square-miles"
+   },
    {
     "date": "2026-12-04",
     "text": "预期面：中国 FSD 批准据 Electrek 仅为“部分”批准、旧版 v14，早间正面影响打折（细节未查证）。",
@@ -401,11 +406,6 @@
     "date": "2026-12-02",
     "text": "预期面（合并叙事）偏弱：据 Electrek 标题，Terafab 芯片厂进度已在延后（细节未查证）；SpaceX 文件此前称其处于非常早期、无约束性协议。合并仍未宣布，基本面无新信息。",
     "url": "https://electrek.co/guides/terafab/"
-   },
-   {
-    "date": "2026-12-01",
-    "text": "情绪面 / 预期面：据 WSJ 标题，董事会交叉任职使 SpaceX 合并复杂化（细节未查证），合并仍未宣布，基本面无新信息。",
-    "url": "https://news.google.com/search?q=The+Board+Ties+Complicating+a+Potential+SpaceX-Tesla+Merger"
    }
   ],
   "MSFT": [
@@ -1753,6 +1753,11 @@
   ],
   "PL": [
    {
+    "date": "2026-12-06",
+    "text": "产业面小幅偏正：与 Exolaunch 签多次发射协议（Pelican 等卫星，2027 年末搭 H3），降低对 SpaceX 拼车的依赖；金额与卫星数量未披露，对 12-10 财报的积压订单无直接影响。",
+    "url": "https://asdnews.com/news/defense/2026/12/03/planet-exolaunch-sign-multilaunch-agreement"
+   },
+   {
     "date": "2026-12-05",
     "text": "基本面待验证：12-10 财报看政府 / 商业大单是否在增加积压订单；公司此前称已识别卫星服务管线 40 亿美元、其中近期超 10 亿美元。",
     "url": "https://finviz.com/news/429351/planet-labs-must-prove-its-record-quarter-was-no-fluke-as-stock-sinks-39"
@@ -1770,6 +1775,10 @@
   "ai": [
    {
     "date": "2026-12-06",
+    "text": "监管面：Reuters 称 NSA 考虑限制 AI 公司的密码学研究，Google / OpenAI / Anthropic 已暂停；前沿模型能力受国家安全约束的范围在扩大（判断）。应用层：Anything 关停 AI 应用构建器，vibe coding 独立应用层出清延续。"
+   },
+   {
+    "date": "2026-12-06",
     "text": "能源约束进入财务层面：NBC 统计 2026 年一季度 75 个数据中心项目 / 约 1300 亿美元被地方反对阻止或延误，并网延迟 6~12 个月即显著压缩回报（DCD 观点文章）；MIT 模型把边际用电的健康成本算到中西部，现场发电审批或趋严（判断）。"
    },
    {
@@ -1783,10 +1792,6 @@
    {
     "date": "2026-12-03",
     "text": "网络安全产业面转正：AI 加速漏洞发现与利用，NSA 与八家科技公司催促后量子迁移，安全股单日普涨 11%~18%；基本面待下季 ARR 验证。AI 二浪推送退回“尚未启动”。"
-   },
-   {
-    "date": "2026-12-03",
-    "text": "算力需求没有减速，但增量开始向 TPU / 定制 ASIC 分流：Meta 据报经 Crux AI 租赁约 375MW TPU，OpenAI 据报部署约 300MW 自研 Jalapeño（均为报道，条款未定）。"
    }
   ],
   "quantum": [
@@ -1859,6 +1864,10 @@
   ],
   "autonomous": [
    {
+    "date": "2026-12-06",
+    "text": "特斯拉奥斯汀 Robotaxi 服务区扩至约 690 平方英里（+56%），车队规模未披露；加州机场接客规则仍以 CPUC 正式公告为准。"
+   },
+   {
     "date": "2026-12-05",
     "text": "Motional 在拉斯维加斯 Uber 上开始无安全员运营，拉斯维加斯成首个 Uber 上有两家无人驾驶合作方的城市；三浪价格面仍未启动。"
    },
@@ -1873,10 +1882,6 @@
    {
     "date": "2026-11-29",
     "text": "预期面：WSJ 报道特斯拉与 SpaceX 接近全股票合并（未宣布），若成行，自动驾驶龙头将与太空、算力资产合并估值。"
-   },
-   {
-    "date": "2026-11-25",
-    "text": "理想汽车三季度毛利率回升到 16.7%、股价 +10.5%，AMBA 财报后 −18.5%：自动驾驶链基本面分化，整车端修复、芯片端受存储涨价拖累。"
    }
   ]
  },
@@ -1884,25 +1889,81 @@
  "daily": [
   {
    "date": "2026-12-06",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 3 篇】周日无行情，资金面（“钱贵”）、情绪面（热度 46“中性”）和各板块浪位沿用 12-05 收盘判断。新增信息两条线：① 产业面（量子）小幅偏正——英国政府在 ProQure 下授予 Quantinuum 合同，与 Nu Quantum（模块互联）、Riverlane（纠错）联合建设离子阱容错开发平台，新闻稿未披露金额，基本面影响无法量化；② 产业面（AI 基础设施）约束加强——DCD 观点文章引用 NBC News 称 2026 年一季度地方反对至少阻止或延误 75 个数据中心项目、约 1300 亿美元，并称通电延迟 6~12 个月即显著压缩项目回报；MIT 模型估算 2023 年数据中心用电相关空气污染致约 650 例过早死亡（模型量级估算）。后两条都指向“电力接入而非 GPU 需求决定产能节奏”，对电力设备 / 现场发电偏正、对依赖新建园区的 neocloud 偏负（判断）。整体结论不变。【09:28 更新】NVDA 预期面边际缓和：司法部长 Blanche 12-06 在 ABC《This Week》称司法部“绝对没有”英伟达或黄仁勋犯罪的证据，调查针对其身份与交易对手（多家公司可能违反出口管制），并称英伟达在配合；前司法部官员批评这一表态“奇怪”，且除他本人发言外没有公开文件。刑事风险折价下降，但 NT 10-Q（最晚 12-09）和 12-10 作证这两个验证点没有变，内控 / 审计意见的问题仍在；资金面、情绪面和整体结论不变。",
+   "market": "（周日完整研判，合并 06:28~13:28 各小时增量；之后 Summizer 新增 1 篇，推送无新记录）周日无行情，数据截至 12-04 收盘：资金面得分 16“钱贵（紧缩）”不变（10 年期 5.02%、一年 +96bp），情绪热度 46“中性”，VIX 21.7、CNN 恐贪 40（一周前 30）；浪位与周五一致——AI 一浪 / 三浪“财报已改善价格未反映”、二浪“价格先行财报待验证”，量子二浪、航天一二浪“财报已改善价格未反映”，自动驾驶三浪“尚未启动”。今天新增的三条线：① 预期面（NVDA）边际缓和——司法部长称没有英伟达或黄仁勋犯罪的证据，调查对象是出口管制链条上的交易对手，但 10-Q（最晚 12-09）和 12-10 作证仍未落地；② 监管面（AI 模型）新增变量——Reuters 独家称 NSA 在考虑限制 AI 公司的密码学研究（安全许可、NSA 先看重大发现等），Google、OpenAI、Anthropic 已应 NSA 要求暂停相关研究，草案是否成为正式要求未定，这是“前沿模型能力受国家安全约束”的又一例（判断）；③ AI 应用层继续出清——估值 1 亿美元的 vibe coding 公司 Anything 关停应用构建器并把用户推给 Replit，与上周 Rocket 关停同向，资金流向模型与算力层、独立应用层估值压缩（Summizer 文章观点）。宏观博主（美投，2026-10-17）认为加息是预防性、2~3 次温和加息已被定价，与本站资金面“钱贵”一致；本周的冲击来自 AI 需求侧和龙头披露风险，不在他列的尾部风险里。整体结论不变：资金面偏紧 + 情绪中性偏恐惧，下周看 SNPS / AVAV（12-08）、FOMC 与 AVGO / ADBE（12-09）、NVDA 10-Q、CIEN / PL（12-10）。",
    "sectors": {
-    "ai": "【06:28】产业面：能源约束从工程问题转为财务问题——据 DCD 观点文章（作者有利益立场），并网排队在多数市场从按月变成按年，“部分通电”使资产在设计容量以下运行；NBC 统计一季度 75 个项目 / 约 1300 亿美元被阻止或延误。MIT 研究把数据中心边际用电的健康成本算到俄亥俄河谷与中西部，若被监管采纳，现场燃气发电审批难度上升（判断）。利好有并网资格的存量园区与电力设备（GEV、BE、POWL 等），压制新建依赖型的托管商（判断）。【09:28】NVDA：司法部长称无犯罪证据、调查指向出口管制链条上的交易对手，刑事层面的尾部风险下降；10-Q 内容仍决定短期定价（判断）。",
-    "quantum": "【06:28】产业面小幅偏正：ProQure 名单补上 Quantinuum——离子阱容错开发平台，联合 Nu Quantum（互联）与 Riverlane（纠错），定位“英国本土大规模容错机第一步”，金额未披露（公司新闻稿口径）。合同设计重在纠错与模块互联，而非堆比特数。",
+    "ai": "监管面：Reuters 称 NSA 在考虑限制 AI 公司的密码学研究（安全许可、NSA 先看重大发现、限制商用 AI 寻找加密算法漏洞），Google 11 月起、Anthropic 10 月起已暂停相关工作；Reuters 无法确认草案是否会成为正式要求、由谁执行。对模型厂商是能力边界的约束，对后量子迁移服务是需求加速（判断）。预期面：NVDA 刑事风险折价下降（司法部长称无犯罪证据），10-Q 仍决定短期定价。产业面：Anything 关停 AI 应用构建器（12-11 停编辑器、2027-01-04 停托管），独立 vibe coding 层出清，对基础设施层中性。早间增量里的电力约束线（DCD / NBC：一季度 75 个数据中心项目、约 1300 亿美元被阻止或延误）不变。",
+    "quantum": "产业面小幅偏正：英国 ProQure 授予 Quantinuum 离子阱容错开发平台合同（金额未披露）。后量子迁移线继续升温——NSA 一边要求 AI 公司暂停密码学研究、一边推后量子加密，利好 PQC 迁移服务与量子安全，不是量子硬件（判断）。",
     "robotics": "无重要新信息",
-    "aerospace": "无重要新信息",
-    "autonomous": "无重要新信息"
+    "aerospace": "产业面：Planet 12-02 与 Exolaunch 签多次发射协议，首批卫星（含 Pelican）2027 年末搭日本 H3 发射，目的是降低对 SpaceX 拼车的依赖（金额未披露）；Rocket Lab Neutron 首飞仍在 2027 年、未给新日期。关于“空军部长把金穹列为首要优先”的标题，未查到原始讲话，不写入判断。",
+    "autonomous": "产业面偏正：特斯拉 12-02 把奥斯汀 Robotaxi 服务区从约 442.5 扩到约 690 平方英里（+56%，一个月内第二次扩区，媒体按地图测算），但车队规模仍未披露，扩区≠扩车（判断）。上周“CPUC 5:0 投票开放机场接客”的说法仍未找到 CPUC 原文，KQED 报道的是一份取消单独审批通知的规则草案，以 CPUC 公告为准。三浪价格面仍“尚未启动”。"
    },
    "watch": [
     {
-     "t": "QNT",
-     "why": "英国 ProQure 授予容错开发平台合同（金额未披露）；现价 51.52，处在 2027 前瞻区间 31.3 / 43.35 / 64.54 的中值~上沿，12-03 后量子叙事单日 +27.6% 后已回落，合同对收入体量的影响待披露（判断）。"
+     "t": "NVDA",
+     "why": "12-04 收 138.81（−7.8%），处 2027 前瞻区间 94.22 / 170.01 / 250.02 的下沿~中值之间，距中值约 +22%；司法部长称无犯罪证据，但 10-Q 最晚 12-09、12-10 作证；热度 12。"
     },
     {
-     "t": "NVDA",
-     "why": "12-04 收 138.81（−7.8%），处在 2027 前瞻区间 94.22/170.01/250.02 的下沿~中值之间，距中值约 +22%；12-06 司法部长称无犯罪证据，待 12-09 前的 10-Q 与 12-10 作证。"
+     "t": "AVGO",
+     "why": "12-09 盘后财报，一致预期 EPS 3.83；公司指引 Q4 收入约 348 亿美元、AI 芯片 217 亿美元；前收 317.18（−7.8%），处 2027 区间下沿 264.03 ~ 中值 388.46 之间，距中值约 +22%。"
+    },
+    {
+     "t": "ADBE",
+     "why": "12-09 财报，一致预期 EPS 6.33；信号“关注买点”、热度 23；前收 218.60，处 2027 区间下沿 166.09 ~ 中值 267.73 之间。AI 应用层出清对“有分发和客户基础”的平台是相对利好还是压价，财报里的 AI ARR 是验证点（判断）。"
+    },
+    {
+     "t": "SNPS",
+     "why": "12-08 盘后财报，一致预期 EPS 4.13；看 EDA 有机增长能否两位数；前收 406.45（−4.6%），处 2027 区间下沿 343.07 ~ 中值 497.80 之间，热度 30。"
+    },
+    {
+     "t": "AVAV",
+     "why": "12-08 盘后 FQ2，一致预期 EPS 0.42；在手订单纪录 15 亿美元但交付集中在下半年；前收 104.06，处 2027 区间下沿 74.33 ~ 中值 127.45 之间，热度 17。"
+    },
+    {
+     "t": "CIEN",
+     "why": "12-10 盘前财报，一致预期 EPS 2.08；指引 Q4 收入 17.5 亿 ±0.5 亿美元；前收 278.01（−5.2%），处 2027 区间下沿 242.17 ~ 中值 340.49 之间。"
+    },
+    {
+     "t": "PL",
+     "why": "12-10 财报，一致预期 EPS −0.03；12-02 与 Exolaunch 签多次发射协议（H3，2027 年末首发），发射渠道多元化；前收 11.31（−7.2%），处 2027 区间下沿 8.92 ~ 中值 12.17 之间，热度 9。"
+    },
+    {
+     "t": "TSLA",
+     "why": "奥斯汀 Robotaxi 服务区扩至约 690 平方英里（+56%），车队规模未披露；前收 410.65，处 2027 区间中值 336.13 ~ 上沿 834.05 之间、高于中值约 22%，溢价主要是 Robotaxi 与合并预期（判断）。"
+    },
+    {
+     "t": "RKLB",
+     "why": "Neutron 首飞仍定在 2027 年、未给新日期（一级贮箱复合材料穹顶缺陷返工），12-04 −7.0% 收 55.93，处 2027 区间中值 46.97 ~ 上沿 66.91 之间，已高于中值约 19%。"
     }
    ],
    "sources": [
+    [
+     "Reuters 独家：US NSA weighing restrictions on AI-powered cryptography work（Investing.com 转载）",
+     "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735"
+    ],
+    [
+     "The Block：NSA weighs restrictions as Google, OpenAI and Anthropic pause work",
+     "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
+    ],
+    [
+     "TechCrunch：Vibe-coding startup Anything shuts down its AI app builder",
+     "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    ],
+    [
+     "Basenor：Tesla Expands Austin Robotaxi Zone 56% to 690 Square Miles",
+     "https://www.basenor.com/blogs/news/tesla-expands-austin-robotaxi-zone-56-to-690-square-miles"
+    ],
+    [
+     "KQED：California lawmakers and drivers pressure regulators to rein in AVs（CPUC 机场规则草案）",
+     "https://www.kqed.org/news/12107317/california-lawmakers-and-drivers-pressure-regulators-to-reign-in-autonomous-vehicles"
+    ],
+    [
+     "ASDNews：Planet, Exolaunch Sign Multi-Launch Agreement",
+     "https://asdnews.com/news/defense/2026/12/03/planet-exolaunch-sign-multilaunch-agreement"
+    ],
+    [
+     "Space.com：Rocket Lab pushes 1st launch of Neutron rocket to 2027",
+     "https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-pushes-1st-launch-of-next-gen-neutron-rocket-to-2027"
+    ],
     [
      "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
      "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/"
@@ -4181,7 +4242,7 @@
    ]
   }
  ],
- "updated": "2026-12-06T13:28",
+ "updated": "2026-12-06T14:27",
  "trend": {
   "NVDA": {
    "date": "2026-12-06",
@@ -4538,12 +4599,20 @@
    ]
   },
   "TSLA": {
-   "date": "2026-11-30",
+   "date": "2026-12-06",
    "dir": "分化",
-   "text": "市场给的倍数远高于按增速应得的倍数，股价的大部分是在给 Robotaxi 和 Optimus 定价，而不是卖车。公司正在把重心从车转向 Robotaxi（明年拆除 Cybertruck 产线），但自营 Robotaxi 规模仍很小、Cybercab 仍待监管豁免。 11-29：合并传闻多源：Bloomberg 11-12 报道 SpaceX 最快 12 月宣布收购特斯拉（双方董事会成立特别委员会，谈判涉及价格与控制权，也可能拖到 2027 年初），特斯拉中国业务如何拆分是主要障碍；WSJ 周日报道称接近全股票合并。尚无已宣布的协议。 11-30：收 413.73（+3.4%），一周累计约 +16%；Bloomberg / WSJ 称全股票合并临近，Electrek 称要赶在 1 月新国会开会前完成，仍未宣布。现价已高于 2027 前瞻中值约 26%，这部分溢价是事件定价（判断）。",
+   "text": "市场给的倍数远高于按增速应得的倍数，股价的大部分是在给 Robotaxi 和 Optimus 定价，而不是卖车。公司正在把重心从车转向 Robotaxi（明年拆除 Cybertruck 产线），但自营 Robotaxi 规模仍很小、Cybercab 仍待监管豁免。 12-06：奥斯汀服务区一个月内第二次扩大，至约 690 平方英里（+56%，媒体按地图测算），北扩到 Round Rock；但车队规模仍未披露，批评者称扩区只是“在少量车辆外画更大的圈”。合并传闻仍无已宣布协议。现价 410.65 高于 2027 前瞻中值约 22%（判断：这部分是事件与期权定价）。",
    "miss": "前瞻区间按汽车 EPS 算，反映不了 Robotaxi / Optimus 的期权价值——上下两个方向都是：兑现则远高于区间，失败则倍数会大幅压缩。",
-   "watch": "12-03 特斯拉股东大会；合并条款（换股比例、溢价、中国业务安排）和股东投票；Robotaxi 车队规模和无安全员城市数、Cybercab 监管豁免、Optimus 外部交付。",
+   "watch": "Robotaxi 车队规模和无安全员城市数、单位里程订单量；Cybercab 监管豁免；加州机场接客许可（CPUC 正式公告）；SpaceX 合并条款。",
    "src": [
+    [
+     "Basenor：Tesla Expands Austin Robotaxi Zone 56% to 690 Square Miles",
+     "https://www.basenor.com/blogs/news/tesla-expands-austin-robotaxi-zone-56-to-690-square-miles"
+    ],
+    [
+     "Drive Tesla Canada：Tesla expands Austin Robotaxi geofence",
+     "https://driveteslacanada.ca/news/tesla-robotaxi-austin-geofence-expansion/"
+    ],
     [
      "Yahoo Finance：Anthropic, Tesla shares rise as tech stocks continue strong comeback",
      "https://finance.yahoo.com/markets/stocks/articles/anthropic-tesla-shares-rise-tech-170044425.html"
@@ -4551,22 +4620,6 @@
     [
      "Electrek：Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
      "https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush/"
-    ],
-    [
-     "Electrek：SpaceX-Tesla merger announcement December report",
-     "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/"
-    ],
-    [
-     "TechRepublic：SpaceX and Tesla Move Closer to a Merger",
-     "https://www.techrepublic.com/article/news-spacex-tesla-merger-talks-december-2026/"
-    ],
-    [
-     "TipRanks 转述 WSJ：SpaceX 与特斯拉接近合并",
-     "https://www.tipranks.com/news/spacex-and-tesla-tsla-near-year-end-merger-deal-what-it-means-for-shareholders"
-    ],
-    [
-     "Reuters：特斯拉明年拆除 Cybertruck 产线",
-     "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRUhMT1JwanVVTTN4eGhvcXBNTHo3UV80QXFDU2hMWTRuUGppME9ab3RkNVkwZnFOWXh"
     ]
    ]
   },
@@ -4579,31 +4632,23 @@
    "src": []
   },
   "RKLB": {
-   "date": "2026-11-18",
+   "date": "2026-12-06",
    "dir": "分化",
-   "text": "顺风：发射 + 卫星平台 + 部件的垂直整合在放量，三季度收入 2.678 亿美元（+73%），积压 36 亿美元（环比 +52%），本季签了约 10 亿美元发射合同，其中 Neutron 超过 5.15 亿美元，经营现金流首次转正（720 万美元），账上现金 44.5 亿美元。逆风：Neutron 首飞从“2026 年四季度”推迟到“不早于 2027 年”，而股价早已为 Neutron 的成功定价。 财报后盘后约 −6.5%：每股亏损 0.12 美元差于预期，但 Neutron 基础价从 5500 万提到 7000 万美元、前 16 次发射已订满。 11-18：太空军 NSSL 第三阶段 Lane 2 最高 9.85 亿美元合同修改只给 SpaceX、ULA、Blue Origin（授予时未分配任务），Rocket Lab 未入选；在 Neutron 首飞前，国安大型发射份额拿不到。",
-   "miss": "现价已高于 2027 前瞻中值约 21%，前瞻区间假设 Neutron 按时投入使用；首飞再推迟或失败会压缩倍数。SpaceX 星舰若在 11 月的第 15 次飞行实现上面级回收，长期价格压力会进一步上升（判断）。",
-   "watch": "Neutron 首飞日期、四季度收入指引 2.7~2.9 亿美元能否兑现、积压中 Neutron 的占比、经营现金流能否持续为正。 Neutron 首飞后能否进入 NSSL Lane 1 / Lane 2 名单。",
+   "text": "顺风：发射 + 卫星平台 + 部件的垂直整合在放量，三季度收入 2.678 亿美元（+73%），积压 36 亿美元，经营现金流首次转正。逆风：Neutron 首飞已从“2026 年四季度”推迟到 2027 年且不给新日期——检查发现一级贮箱碳复合材料穹顶有空洞需返工，管理层预计 2027 年一季度完成整改后再定目标日期；在此之前拿不到 NSSL 国安大型发射份额。",
+   "miss": "现价 55.93 已高于 2027 前瞻中值约 19%，区间假设 Neutron 按时投运；首飞再推迟或失败会压缩倍数。Planet 等老客户在主动分散发射渠道（Exolaunch / H3），中型发射市场的竞争比区间假设更激烈（判断）。",
+   "watch": "2027 年一季度 Neutron 新首飞日期；四季度收入能否落在 2.7~2.9 亿美元指引内；积压中 Neutron 占比；经营现金流能否持续为正。",
    "src": [
+    [
+     "Space.com：Rocket Lab pushes 1st launch of Neutron rocket to 2027",
+     "https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-pushes-1st-launch-of-next-gen-neutron-rocket-to-2027"
+    ],
+    [
+     "Light Reading：Another Neutron delay slows Rocket Lab's SpaceX chase",
+     "https://lightreading.com/satellite/rocket-lab-s-first-neutron-rocket-launch-delayed-to-2027"
+    ],
     [
      "Defense Daily：9.85 亿美元发射合同修改",
      "https://www.defensedaily.com/985-million-for-launches-awarded-by-space-force-to-spacex-ula-and-blue-origin/space/"
-    ],
-    [
-     "GovConWire：SpaceX、ULA、Blue Origin 获 NSSL 合同修改",
-     "https://www.govconwire.com/articles/spacex-ula-blue-origin-space-force-nssl"
-    ],
-    [
-     "Rocket Lab 三季度财报新闻稿（SEC 8-K）",
-     "https://www.sec.gov/Archives/edgar/data/0001819994/000181999426000073/rklb-11092026ex991.htm"
-    ],
-    [
-     "NASASpaceflight：星舰第 15 次飞行",
-     "https://www.nasaspaceflight.com/2026/11/starship-flight-15-awaits-faa/"
-    ],
-    [
-     "Yahoo Finance：Rocket Lab 财报后盘后下跌",
-     "https://finance.yahoo.com/markets/stocks/articles/rklb-stock-sinks-hours-q3-023023465.html"
     ]
    ]
   },
@@ -6310,12 +6355,16 @@
    ]
   },
   "PL": {
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "dir": "分化",
-   "text": "顺风：政府和国防对卫星遥感与 AI 分析的需求，公司称已识别 40 亿美元卫星服务管线、近期超 10 亿美元。逆风：情绪由中性转为明显看空，股价大幅回落，市场怀疑大单只是在消耗积压订单而非新增；仍处亏损。",
+   "text": "顺风：政府和国防对卫星遥感与 AI 分析的需求，公司称已识别 40 亿美元卫星服务管线、近期超 10 亿美元。逆风：情绪由中性转为明显看空，股价大幅回落，市场怀疑大单只是在消耗积压订单而非新增；仍处亏损。 12-02：与 Exolaunch 签多次发射协议，首批（含 Pelican 高分辨率卫星）2027 年末搭日本 H3，公司此前主要依赖 SpaceX 拼车，渠道多元化降低单一供应商风险。",
    "miss": "前瞻区间没有反映单一政府客户预算变化（美国 / 欧洲国防采购节奏）、卫星星座更新换代的资本开支，以及大型卫星运营商（如 SpaceX 星链生态）向遥感延伸的竞争（判断）。",
-   "watch": "12-10 财报：积压订单与续约率、Q4 收入指引、自由现金流。",
+   "watch": "12-10 财报：积压订单是否新增而非消耗、续约率、Q4 收入指引、自由现金流；Pelican 星座部署进度。",
    "src": [
+    [
+     "ASDNews：Planet, Exolaunch Sign Multi-Launch Agreement",
+     "https://asdnews.com/news/defense/2026/12/03/planet-exolaunch-sign-multilaunch-agreement"
+    ],
     [
      "Planet Labs must prove its record quarter was no fluke（Finviz / Earnings Whispers）",
      "https://finviz.com/news/429351/planet-labs-must-prove-its-record-quarter-was-no-fluke-as-stock-sinks-39"
@@ -6374,6 +6423,91 @@
     [
      "IREN Limited falls on Bitcoin drop and AI spending worries（ts2.tech）",
      "https://ts2.tech/en/iren-limited-falls-on-bitcoin-drop-and-ai-spending-worries/"
+    ]
+   ]
+  },
+  "GRAB": {
+   "date": "2026-12-06",
+   "dir": "顺风",
+   "text": "顺风：东南亚出行 + 外卖 + 金融三块首次全部盈利，三季度收入 11.12 亿美元（+27%）、调整后 EBITDA 创纪录 2.37 亿美元，全年收入指引上调至 41.5~42 亿美元、EBITDA 指引上调至 7.9~8 亿美元；月交易用户 5700 万。自动驾驶走平台路线——与文远知行、Momenta 合作，车辆和技术由伙伴提供，Grab 只做需求聚合和调度，新加坡已载客。",
+   "miss": "前瞻区间按 EPS 推算，反映不了金融业务（数字银行、放贷）的信用周期风险和东南亚监管（司机社保、佣金上限）；自动驾驶若由车厂 / 技术方直连乘客，平台抽成会被压缩（判断）。Foodpanda 交易被否后获 5.5 亿美元现金、付 6000 万美元分手费，一次性。",
+   "watch": "季度 GMV 与调整后 EBITDA 率、金融业务贷款坏账率、回购进度（剩余 5 亿美元）、新加坡自动驾驶车队扩张与商业化时间。",
+   "src": [
+    [
+     "Grab Press：Grab Reports Third Quarter 2026 Results, Raises Full-Year Guidance",
+     "https://www.grab.com/sg/press/others/grab-reports-third-quarter-2026-results-raises-full-year-guidance/"
+    ],
+    [
+     "TechNode Global：Grab revenue rises 27% to $1.1B in Q3",
+     "https://technode.global/2026/11/03/grab-revenue-rises-27-to-1-1b-in-q3-adjusted-ebitda-hits-record-237m/"
+    ]
+   ]
+  },
+  "HIMX": {
+   "date": "2026-12-06",
+   "dir": "分化",
+   "text": "顺风：共封装光学（CPO）——与 FOCI 合作的 1.6T / 3.2T / 6.4T 产品三季度开始工程量产爬坡，管理层预计 2027 年开始有实质收入贡献；WiseEye 超低功耗 AI 处理器拿下阿里通义千问眼镜等设计，AI 眼镜 2027 年量产。逆风：主业汽车显示驱动在回调，三季度收入 2.468 亿美元，四季度指引环比下滑 22%~26%，财报后股价一度跌 22%。",
+   "miss": "前瞻区间按汇总 EPS 算，反映不了“旧业务下滑 + 新业务爬坡”的错位：CPO 良率与竞争（管理层承认竞争者在增加）决定 2027 年能否接棒，汽车驱动 IC 价格战和中国车市是下行风险（判断）。",
+   "watch": "CPO 出货与收入占比、WLO 新设计导入、汽车驱动 IC 季度收入、四季度实际收入是否落在指引内。",
+   "src": [
+    [
+     "Himax Q3 2026 results（Finviz 转载新闻稿）",
+     "https://finviz.com/news/416607/himax-technologies-inc-reports-third-quarter-2026-financial-results-provides-fourth-quarter-2026-guidance"
+    ],
+    [
+     "StockStory：HIMX Q3 2026 deep dive",
+     "https://stockstory.org/us/stocks/nasdaq/himx/news/earnings-call/himx-q3-2026-deep-dive-auto-ic-correction-and-supply-risks-cloud-outlook"
+    ]
+   ]
+  },
+  "PATH": {
+   "date": "2026-12-06",
+   "dir": "逆风",
+   "text": "顺风：盈利质量提高——FY27 三季度收入 4.61 亿美元（+12%），营业利润率约 29%，ARR 19.98 亿美元（+12%），百万美元客户 +18%；AI 出现在前 20 大单中的 17 单。逆风：净新增 ARR 仅 6000 万美元，净留存 108%，大型项目销售周期长达 12 个月；公司不单独披露 Agent 产品贡献。RPA 是最容易被通用 AI Agent 替代的环节之一（判断）。",
+   "miss": "前瞻区间假设 12% 左右增长持续，反映不了“AI Agent 直接操作软件”对规则式 RPA 的替代风险，以及大模型厂商 / 微软 Copilot 下沉到流程自动化后的定价压力（判断）；本周 vibe coding 应用层出清说明独立 AI 应用的护城河薄。",
+   "watch": "净新增 ARR、净留存率能否回到 110% 以上、Agent 产品是否开始单独披露、Q4 ARR 指引 20.45~20.5 亿美元能否兑现。",
+   "src": [
+    [
+     "The Next Web：UiPath expects to pass $2B in ARR next quarter",
+     "https://thenextweb.com/news/uipath-q3-fy27-arr-2-billion-results"
+    ],
+    [
+     "MarketBeat：UiPath Q3 earnings call highlights",
+     "https://www.marketbeat.com/instant-alerts/transcript-uipath-q3-earnings-call-highlights-2026-12-03/"
+    ]
+   ]
+  },
+  "HSAI": {
+   "date": "2026-12-06",
+   "dir": "顺风",
+   "text": "顺风：机器人业务已占三季度收入一半以上——机器人激光雷达出货 91,618 台（+51%），总出货 729,673 台（+65%），新做的机器人关节模组出货 23,405 台（环比 +97%），月产能 1 万台，公司预计 2027 年年出货达六位数；Yole 称其 2025 年 Robotaxi 激光雷达份额 62%。逆风：ADAS 激光雷达降价竞争，三季度收入 10.68 亿元（+34%）增速低于出货增速。",
+   "miss": "前瞻区间反映不了中美监管风险（美国国防部“中国军企”名单、关税 / 数据安全限制）对海外客户的影响，以及车载激光雷达单价持续下行；机器人关节是新业务，毛利率未知（判断）。",
+   "watch": "机器人激光雷达与关节模组出货、毛利率、海外 Robotaxi 客户订单、美国监管动作。",
+   "src": [
+    [
+     "Hesai Q3 2026 6-K",
+     "https://www.sec.gov/Archives/edgar/data/0001861737/000110465926125142/tm2629463d1_ex99-1.htm"
+    ],
+    [
+     "KR-Asia：Robotics-related businesses account for over half of Hesai's Q3 2026 revenue",
+     "https://kr-asia.com/robotics-related-businesses-account-for-over-half-of-hesais-q3-2026-revenue"
+    ]
+   ]
+  },
+  "GNTX": {
+   "date": "2026-12-06",
+   "dir": "逆风",
+   "text": "逆风：三季度净销售 6.477 亿美元（同比略降），比季初预期少约 3500 万美元（客户问题与项目延迟），调整后 EPS 0.47 低于预期 0.50；全球轻型车产量预计 2026 年 −2%、2027 年北美 / 欧洲 / 日韩 −1%，大众项目流失。顺风：北美收入在产量 −5% 时仍 +3%，欧洲（剔除大众）+13%，单车含量在提高。",
+   "miss": "前瞻区间假设 2027 年销售回到 28~29 亿美元，反映不了汽车产量周期下行和关税的持续影响；后视镜 / 自动调光玻璃会被摄像头电子后视镜和舱内传感方案部分替代（判断）。",
+   "watch": "2027 年销售指引能否维持、北美与欧洲单车含量、新产品（舱内监测、HomeLink 等）收入占比。",
+   "src": [
+    [
+     "Gentex Reports Third Quarter 2026 Financial Results（Finviz）",
+     "https://finviz.com/news/407205/gentex-reports-third-quarter-2026-financial-results"
+    ],
+    [
+     "Gentex Q3 2026 8-K exhibit",
+     "https://www.sec.gov/Archives/edgar/data/0000355811/000035581126000060/exhibit99109302026.htm"
     ]
    ]
   }

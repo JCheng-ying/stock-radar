@@ -8068,5 +8068,229 @@
     ]
    }
   ]
+ },
+ "ai/rack/chassis": {
+  "updated": "2026-12-06",
+  "note": "整机组装是 AI 机柜里“量最大、毛利最薄”的一环：按出货收钱，收入跟着 GPU 涨，但毛利率只有个位数到十几个点。路线分歧在于——品牌整机商（DELL、HPE、SMCI）赚的是交付能力和企业客户关系，直接给云厂商做白牌的代工厂（CLS、JBL、FLEX、台系 ODM）赚的是规模和制造效率；而内存 / NAND 等部件短缺正在成为交付节奏的约束（HPE 称至少持续到 2028 年下半年）。",
+  "companies": {
+   "CLS": {
+    "products": "超大规模云定制交换机 / 服务器、存储，硬件平台方案（HPS）",
+    "what": "替谷歌等云厂商按图纸生产 AI 服务器和高速交换机，自己也设计一部分硬件平台，按出货量收钱。",
+    "diff": "Q3 2026 收入 58.3 亿美元（+83%），其中计算与存储 +242%；2026 全年收入指引上调至 210 亿美元，2027 年指引 400 亿美元（+90%）、调整后营业利润率 9%——在代工厂里利润率和增速都最高。",
+    "ties": "多家超大规模云客户（公司未逐一点名）",
+    "src": [
+     [
+      "Celestica Q3 2026 8-K",
+      "https://www.sec.gov/Archives/edgar/data/0001030894/000103089426000049/cls-20260930prcondensedfs.htm"
+     ]
+    ]
+   },
+   "SMCI": {
+    "products": "GPU 服务器、整机柜液冷方案（DLC）、楼宇级数据中心方案",
+    "what": "把英伟达 / AMD 的 GPU、CPU、网络、液冷装进服务器和整柜，卖给云厂商、neocloud 和企业，强调上市速度快。",
+    "diff": "FY27 Q1 收入 199 亿美元（约 +298%），全年指引上调至 720~820 亿美元，但毛利率仅约 12.7%，且当季经营现金流为 −4.34 亿美元——规模最大的“薄毛利 + 占用营运资金”模型。",
+    "ties": "英伟达、AMD；大型 AI 云客户（未逐一披露）",
+    "src": [
+     [
+      "Supermicro announces Q1 FY2027 results",
+      "https://www.supermicro.com/en/pressreleases/supermicro-announces-first-quarter-fiscal-year-2027-financial-results"
+     ]
+    ]
+   },
+   "DELL": {
+    "products": "PowerEdge XE 系列 AI 服务器、整柜交付、存储与服务",
+    "what": "做品牌 AI 服务器和整柜，连同存储、部署服务一起卖给云、AI 公司和企业，企业客户面最广。",
+    "diff": "FY27 Q3 AI 服务器新增订单 602 亿美元、积压 1323 亿美元（同比 7.2 倍），AI 服务器收入 220 亿美元（+291%），全年 AI 服务器指引上调至 780 亿美元；管理层称需求领先供给、2027 年缺口扩大，没有客户推迟订单。",
+    "ties": "英伟达；大型 AI 公司与 neocloud（未逐一披露）",
+    "src": [
+     [
+      "Next Platform：Dell Is Finally Making Money On GenAI",
+      "https://www.nextplatform.com/compute/2026-11-25/dell-is-finally-making-money-on-genai-as-traditional-servers-boom/5312184"
+     ]
+    ]
+   },
+   "HPE": {
+    "products": "Cray / ProLiant AI 服务器、液冷整柜、Juniper AI 网络",
+    "what": "做 AI 服务器和整柜，再加上收购瞻博（Juniper）后的数据中心网络，主打企业、主权 AI 和超算客户。",
+    "diff": "FY26 Q4 收入约 145 亿美元（+50%），AI 系统订单约 45 亿美元（约 +130%），AI 网络订单 12 亿美元；管理层称内存、NAND 等关键部件至少到 2028 年下半年都会紧缺。据单一来源 AI 系统积压约 88 亿美元（未经公司口径核对）。",
+    "ties": "英伟达、AMD；主权 AI / 超算客户",
+    "src": [
+     [
+      "Blocks & Files：HPE customers ravenous for AI servers",
+      "https://www.blocksandfiles.com/ai-ml/2026/11/24/hpe-customers-ravenous-for-ai-servers-in-its-latest-quarter/5311861"
+     ],
+     [
+      "SDxCentral：HPE CEO pins supply constraint through 2028",
+      "https://www.sdxcentral.com/news/hpe-ceo-antonio-neri-pins-supply-constraint-plight-through-2028/"
+     ]
+    ]
+   },
+   "FLEX": {
+    "products": "机柜级计算集成、嵌入式电源、机柜级液冷，模块化 AI 数据中心平台",
+    "what": "替客户把服务器、电源和冷却在工厂里集成好整柜交付，同时自产机柜电源和液冷，正把数据中心电源业务分拆出去。",
+    "diff": "路线偏“电源 + 冷却 + 集成”而不是纯组装；FY26 收入 279 亿美元（+8%），据分析数据中心收入约 65 亿美元（+35% 以上，未与公司文件核对）；FY27 收入指引 323~338 亿美元。",
+    "ties": "英伟达（模块化数据中心）、Equinix（液冷部署）、LG（热管理合作）",
+    "src": [
+     [
+      "Nasdaq/Zacks：How is Flex Accelerating Its Expansion in the Data Center Market?",
+      "https://www.nasdaq.com/articles/how-flex-accelerating-its-expansion-data-center-market"
+     ]
+    ]
+   },
+   "JBL": {
+    "products": "云 / 数据中心基础设施代工、机柜集成、AI 相关电源与光模块制造",
+    "what": "大型电子代工厂，给云厂商和网络公司做服务器、机柜和相关部件，AI 相关业务是增长主力。",
+    "diff": "FY26 AI 相关收入约 136 亿美元（FY25 约 90 亿），4 家客户各超 10 亿美元 AI 收入；FY27 总收入指引约 445 亿美元（+24%），管理层称 AI 收入增速与 FY26 相近（未给具体金额）。",
+    "ties": "超大规模云客户（墨西哥第二家云客户产线爬坡）",
+    "src": [
+     [
+      "Nasdaq：Jabil Q3 Earnings Call Highlights AI Growth",
+      "https://www.nasdaq.com/articles/jabil-q3-earnings-call-highlights-ai-growth-and-margin-path"
+     ]
+    ]
+   },
+   "~鸿海 / 广达 / 纬颖": {
+    "products": "英伟达 GB 系列整柜 L10/L11 组装、云厂商白牌服务器",
+    "what": "台湾代工厂，承接全球大部分 AI 整柜的组装和测试。",
+    "diff": "份额最大，但本次未查到当日来源。",
+    "ties": "英伟达、微软、亚马逊、Meta 等",
+    "src": [],
+    "unverified": true
+   }
+  },
+  "relations": [
+   {
+    "a": "FLEX",
+    "b": "NVDA",
+    "type": "合作",
+    "desc": "Flex 与英伟达合作开发模块化数据中心系统，缩短部署时间。",
+    "src": [
+     "Nasdaq/Zacks：How is Flex Accelerating Its Expansion in the Data Center Market?",
+     "https://www.nasdaq.com/articles/how-flex-accelerating-its-expansion-data-center-market"
+    ]
+   },
+   {
+    "a": "FLEX",
+    "b": "EQIX",
+    "type": "客户",
+    "desc": "Flex 的机柜级一体化液冷方案部署在 Equinix 联合创新设施。",
+    "src": [
+     "Nasdaq/Zacks：How is Flex Accelerating Its Expansion in the Data Center Market?",
+     "https://www.nasdaq.com/articles/how-flex-accelerating-its-expansion-data-center-market"
+    ]
+   },
+   {
+    "a": "DELL",
+    "b": "SMCI",
+    "type": "竞争",
+    "desc": "两家都卖英伟达 GPU 整柜：Dell 积压 1323 亿美元、SMCI 年指引 720~820 亿美元，争夺 AI 云和 neocloud 订单。",
+    "src": [
+     "Next Platform：Dell Is Finally Making Money On GenAI",
+     "https://www.nextplatform.com/compute/2026-11-25/dell-is-finally-making-money-on-genai-as-traditional-servers-boom/5312184"
+    ]
+   },
+   {
+    "a": "HPE",
+    "b": "DELL",
+    "type": "竞争",
+    "desc": "企业与主权 AI 服务器市场直接竞争，HPE 靠 Juniper 网络做整柜差异化。",
+    "src": [
+     "SDxCentral：HPE CEO pins supply constraint through 2028",
+     "https://www.sdxcentral.com/news/hpe-ceo-antonio-neri-pins-supply-constraint-plight-through-2028/"
+    ]
+   }
+  ]
+ },
+ "robotics/humanoid/cam": {
+  "updated": "2026-12-06",
+  "note": "人形机器人的“眼睛”有三条路线：纯摄像头 + 视觉模型（成本最低）、双目 / ToF 深度相机（近距离抓取）、激光雷达（导航与安全）。专业激光雷达厂正在把自己重新定位成“机器人感知 + 关节”供应商——禾赛机器人业务已超一半收入，Ouster 摄像头出货已超过激光雷达；图像传感器大厂（索尼、安森美、意法）是更底层、份额更大但机器人占比很小的供应方（判断）。",
+  "companies": {
+   "HSAI": {
+    "products": "JT / Pandar 系列机器人激光雷达、ATX 车载激光雷达、机器人关节模组",
+    "what": "禾赛做激光雷达——用激光测距生成 3D 点云，让机器人和汽车知道周围物体在哪、有多远；现在也开始卖机器人关节。",
+    "diff": "Q3 2026 机器人激光雷达出货 91,618 台（+51%），总出货 729,673 台；机器人关节模组出货 23,405 台（环比 +97%），月产能 1 万台；机器人相关业务占收入一半以上。",
+    "ties": "Robotaxi 与割草机 / 服务机器人客户（公司称 2025 年 Robotaxi 激光雷达份额 62%，Yole 口径）",
+    "src": [
+     [
+      "Hesai Q3 2026 6-K",
+      "https://www.sec.gov/Archives/edgar/data/0001861737/000110465926125142/tm2629463d1_ex99-1.htm"
+     ],
+     [
+      "KR-Asia：Robotics-related businesses account for over half of Hesai's Q3 2026 revenue",
+      "https://kr-asia.com/robotics-related-businesses-account-for-over-half-of-hesais-q3-2026-revenue"
+     ]
+    ]
+   },
+   "OUST": {
+    "products": "OS / Rev8 数字激光雷达（带原生彩色感知）、Stereolabs ZED 双目深度相机",
+    "what": "Ouster 卖数字激光雷达和双目深度相机，给工业机器人、仓储车、智慧交通“装眼睛”。",
+    "diff": "Q3 2026 收入约 5930 万美元（+50%），出货超 2.7 万台但激光雷达只占约 27%，增长主要来自 Stereolabs 相机；专利授权费 330 万美元；Q4 指引 6100~6400 万美元。",
+    "ties": "工业与机器人客户（未逐一披露）",
+    "src": [
+     [
+      "Ouster Announces Results for Third Quarter 2026（Morningstar / Business Wire）",
+      "https://www.morningstar.com/news/business-wire/20261103164281/ouster-announces-results-for-third-quarter-2026"
+     ],
+     [
+      "The AI Insider：Ouster reports 50% revenue growth as sensor shipments top 27,000",
+      "https://theaiinsider.tech/2026/11/04/ouster-reports-50-revenue-growth-as-sensor-shipments-top-27000-in-third-quarter/"
+     ]
+    ]
+   },
+   "SONY": {
+    "products": "CMOS 图像传感器（含 ToF 深度传感器）",
+    "what": "大多数摄像头里的感光芯片来自索尼，机器人摄像头同样用。",
+    "diff": "份额最大，但机器人只占极小部分。本次未查到当日来源。",
+    "ties": "手机、汽车、工业相机厂",
+    "src": [],
+    "unverified": true
+   },
+   "ON": {
+    "products": "Hyperlux 图像传感器、ToF 深度传感器",
+    "what": "安森美的图像传感器主攻汽车和工业，也用于机器人视觉。",
+    "diff": "汽车 ADAS 份额高，机器人为增量市场。本次未查到当日来源。",
+    "ties": "车厂、工业客户",
+    "src": [],
+    "unverified": true
+   },
+   "STM": {
+    "products": "ToF 测距传感器、全局快门图像传感器",
+    "what": "意法半导体的小型激光测距芯片，常用于机器人近距离避障和手部感知。",
+    "diff": "单价低、量大。本次未查到当日来源。",
+    "ties": "消费电子与工业客户",
+    "src": [],
+    "unverified": true
+   },
+   "TDY": {
+    "products": "FLIR 热成像与可见光相机模组",
+    "what": "热成像相机让机器人在黑暗、烟雾中看到人和物体，多用于安防和防务机器人。",
+    "diff": "侧重热成像细分。本次未查到当日来源。",
+    "ties": "防务、安防客户",
+    "src": [],
+    "unverified": true
+   }
+  },
+  "relations": [
+   {
+    "a": "OUST",
+    "b": "Stereolabs",
+    "type": "收购",
+    "desc": "Ouster 已并入 Stereolabs，其双目相机出货创纪录，成为 Q3 增长主力。",
+    "src": [
+     "The AI Insider：Ouster reports 50% revenue growth as sensor shipments top 27,000",
+     "https://theaiinsider.tech/2026/11/04/ouster-reports-50-revenue-growth-as-sensor-shipments-top-27000-in-third-quarter/"
+    ]
+   },
+   {
+    "a": "HSAI",
+    "b": "OUST",
+    "type": "竞争",
+    "desc": "两家都在把激光雷达卖进机器人市场，禾赛机器人激光雷达季出货约 9.2 万台，Ouster 总出货约 2.7 万台（含相机）。",
+    "src": [
+     "Hesai Q3 2026 6-K",
+     "https://www.sec.gov/Archives/edgar/data/0001861737/000110465926125142/tm2629463d1_ex99-1.htm"
+    ]
+   }
+  ]
  }
 }
