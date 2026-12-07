@@ -242,6 +242,11 @@
   "CRWV": [
    {
     "date": "2026-12-07",
+    "text": "资金面边际偏正：据 Bloomberg 标题 Jane Street 再投资 30 亿美元（细节未查证；4 月曾以 109 美元每股投资 10 亿美元并签 60 亿美元云合同），可部分对冲 BI 下调 neocloud 预测带来的融资担忧，盘中仍约 -3.4%。",
+    "url": "https://www.bloomberg.com/news/articles/2026-04-15/jane-street-invests-1-billion-in-coreweave-boosts-spending-plans"
+   },
+   {
+    "date": "2026-12-07",
     "text": "预期面偏负：Bloomberg Intelligence 将 2027~2030 年 neocloud 支出预测下调约 40% 至 7,548 亿美元，点名融资依赖资产抵押债务与客户集中度。",
     "url": "https://www.datacenterdynamics.com/en/news/bloomberg-intelligence-revises-neocloud-spending-forecasts-down-by-40/"
    },
@@ -259,11 +264,6 @@
     "date": "2026-12-01",
     "text": "资金面 / 情绪面：当日 +8.5% 至 52.02（2027 前瞻下沿~中值）；据 CNBC 标题 AI 融资转向结构化交易（细节未查证），合同抵押式融资通道仍开着。",
     "url": ""
-   },
-   {
-    "date": "2026-11-25",
-    "text": "资金面：早盘跌超 10%、收盘仅 −1.6%，波动反映融资面情绪；以大客户合同作抵押融资的模式还能走通，但成本上升。",
-    "url": "https://www.marketwatch.com/story/oracles-stock-sinks-toward-a-3-year-low-as-the-ai-trade-continues-to-unravel-d4698d77?mod=mw_rss_topstories"
    }
   ],
   "RKLB": [
@@ -1901,10 +1901,10 @@
  "daily": [
   {
    "date": "2026-12-07",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布；含 Summizer 新增的 14 篇）行情快照仍是 12-04 收盘：VIX 盘前升到 22.6、处近一年 86% 分位且期限结构倒挂（短期恐慌高于远期，往往接近情绪底），情绪面向“恐惧”移动；资金面“钱贵”不变。今早三条主线：① 特斯拉 SEC 文件确认与 SpaceX 的合并谈判终止（双方特别委员会在估值等条款上无法达成一致，特斯拉特别委员会解散），TSLA 盘前跌约 8%——此前股价里的“并购事件溢价”被移除，属预期面向下修正，基本面（卖车）与 Robotaxi 产业面不受直接影响；② NVDA 已在周五提交 NT 10-Q 并承认内控重大缺陷，周一盘前再跌约 4%（据 Benzinga 报约 133.6），公司称预计周三前补交——这是延续，不是新事件，验证点仍是 10-Q 内容和 12-10 作证；③ AI 资金链出现第二个需求侧疑点：Bloomberg Intelligence 把 2027~2030 年 neocloud 支出预测从 1.27 万亿下调约 40% 到 7,548 亿美元，理由是融资、审批和电力，叠加上周 WSJ 报道的 OpenAI 收入落后目标约 20%，AI 二浪（算力租赁 / neocloud）的预期面转弱。整体结论不变但更偏防守：资金面偏紧 + 情绪滑向恐惧 + 龙头披露风险未解，本周节点 SNPS / AVAV（12-08）、FOMC 与 AVGO / ADBE（12-09）、NVDA 10-Q、CIEN / PL（12-10），另据 MarketWatch 标题 MU 下周财报被视为 AI 需求的“煤矿金丝雀”。\n【07:28 更新，含 Summizer 新增的 5 篇】开盘后纳指跌约 1%，AI 情绪继续转弱：MU 盘中跌约 8%（快照 669.3，仍在 2027 前瞻区间 466.6~701.2~1,082 的下沿~中值段），据 Seeking Alpha 标题 Bernstein 下调 MU 评级、认为存储价格将在未来 6~12 个月见顶（细节未查证，检索未找到正文）——这是存储链预期面的向下修正，与 12-03 高盛上调方向相反，分歧本身说明 MU 下周财报是 AI 需求的关键验证点。NVDA 盘中约 129.9（-6.4%），10-Q 延迟的披露线继续压制。特斯拉 / SpaceX 合并终止已在早间研判中写入，TSLA 盘中约 362（-11.8%），属预期面事件溢价回吐的延续。整体结论不变：资金面偏紧、情绪滑向恐惧，AI 一浪龙头（NVDA）和存储（MU）同时承压，基本面数据尚未下修。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布；含 Summizer 新增的 14 篇）行情快照仍是 12-04 收盘：VIX 盘前升到 22.6、处近一年 86% 分位且期限结构倒挂（短期恐慌高于远期，往往接近情绪底），情绪面向“恐惧”移动；资金面“钱贵”不变。今早三条主线：① 特斯拉 SEC 文件确认与 SpaceX 的合并谈判终止（双方特别委员会在估值等条款上无法达成一致，特斯拉特别委员会解散），TSLA 盘前跌约 8%——此前股价里的“并购事件溢价”被移除，属预期面向下修正，基本面（卖车）与 Robotaxi 产业面不受直接影响；② NVDA 已在周五提交 NT 10-Q 并承认内控重大缺陷，周一盘前再跌约 4%（据 Benzinga 报约 133.6），公司称预计周三前补交——这是延续，不是新事件，验证点仍是 10-Q 内容和 12-10 作证；③ AI 资金链出现第二个需求侧疑点：Bloomberg Intelligence 把 2027~2030 年 neocloud 支出预测从 1.27 万亿下调约 40% 到 7,548 亿美元，理由是融资、审批和电力，叠加上周 WSJ 报道的 OpenAI 收入落后目标约 20%，AI 二浪（算力租赁 / neocloud）的预期面转弱。整体结论不变但更偏防守：资金面偏紧 + 情绪滑向恐惧 + 龙头披露风险未解，本周节点 SNPS / AVAV（12-08）、FOMC 与 AVGO / ADBE（12-09）、NVDA 10-Q、CIEN / PL（12-10），另据 MarketWatch 标题 MU 下周财报被视为 AI 需求的“煤矿金丝雀”。\n【07:28 更新，含 Summizer 新增的 5 篇】开盘后纳指跌约 1%，AI 情绪继续转弱：MU 盘中跌约 8%（快照 669.3，仍在 2027 前瞻区间 466.6~701.2~1,082 的下沿~中值段），据 Seeking Alpha 标题 Bernstein 下调 MU 评级、认为存储价格将在未来 6~12 个月见顶（细节未查证，检索未找到正文）——这是存储链预期面的向下修正，与 12-03 高盛上调方向相反，分歧本身说明 MU 下周财报是 AI 需求的关键验证点。NVDA 盘中约 129.9（-6.4%），10-Q 延迟的披露线继续压制。特斯拉 / SpaceX 合并终止已在早间研判中写入，TSLA 盘中约 362（-11.8%），属预期面事件溢价回吐的延续。整体结论不变：资金面偏紧、情绪滑向恐惧，AI 一浪龙头（NVDA）和存储（MU）同时承压，基本面数据尚未下修。\n【08:28 更新，含 Summizer 新增的 4 篇】主线没有新变化，属于已写入事件的延续：TSLA 盘中约 365.6（-11.0%），NVDA 约 132.0（-4.9%），MU 约 669.3（-8.0%）。新增一条资金面偏正的信号：据 Bloomberg 标题，Jane Street 再向 CoreWeave 投资 30 亿美元（细节未查证，检索只找到 4 月的 10 亿美元股权加 60 亿美元云合同）。若属实，可部分对冲早间 BI 下调 neocloud 支出预测带来的融资担忧，但 CRWV 盘中仍约 46.3（-3.4%）。产业面另有两条约束线：挪威 GreenScale 24 亿欧元、300MW 数据中心的环境许可因规划程序瑕疵被撤销，说明审批风险不只来自电力；Koç 以 16.85 亿欧元估值收购干冷器厂 Güntner 75% 股权，说明散热和水资源正被当作工业基础设施来定价。整体结论不变：资金面偏紧、情绪偏恐惧。",
    "sectors": {
-    "ai": "预期面偏负：Bloomberg Intelligence 将 2027~2030 年 neocloud（CoreWeave、Nebius、Nscale、IREN 等）支出预测下调约 40% 至 7,548 亿美元，原因是融资（资产抵押债务推高净负债）、审批（反数据中心候选人当选、多地考虑禁建）、电力，以及客户集中度（据报道微软在远离高风险项目）。电力的“标准解法”继续成形：德州 PUC 批准 Meta 埃尔帕索园区旁 366MW 燃气电厂（约 5 亿美元、由 Meta 承担成本，2027 年运营；园区满负荷需 >1GW，BlackRock 基金持股 80%、Meta 回租）。英国政府以“预先市场承诺”向 Fractile / Lumai / Olix 采购 1.468 亿英镑芯片，属非美 AI 芯片的政策性需求，对本站覆盖公司无直接影响。【07:28】存储预期面转负：据 Seeking Alpha 标题 Bernstein 下调 MU、看存储价格 6~12 个月内见顶（细节未查证），MU 盘中跌约 8%；MarketWatch 称 MU 下周财报是 AI 需求的“煤矿金丝雀”。另据 Tom's Hardware，MiniMax 称其 M4 模型在华为昇腾 950DT 上的单卡 token 吞吐可比 GB300（公司口径），中国算力替代叙事对 NVDA 预期面是慢变量。欧洲 Axelera AI 与 SiPearl 发布首台欧洲设计 AI 服务器（本周首批交付，偏边缘推理，对本站覆盖公司无直接影响）。",
-    "quantum": "产业面偏正（订单都在非美上市主体）：英国一揽子量子采购——Quantum Motion（硅基）1,400 万英镑、Infleqtion 1,400 万英镑（1,000 量子比特）、ORCA（光量子）1,180 万英镑，英国政府总计 1.4 亿英镑支持下一代量子计算机；NEC 与 QuEra 签 MOU。Rigetti 与 IBM 旗下纯量子代工厂 Anderon 签制造协议，已用其 300mm 产线 PDK 完成首款处理器流片（金额与产能条款未披露，属公司新闻稿表述），代工模式若成立，RGTI 的资本开支压力下降、竞争点转向架构与系统集成（判断）。价格面：量子二浪浪位今早由“财报已改善价格未反映”降为“尚未启动”。【07:28】私营融资继续抬升估值锚：Nord Quantique A 轮扩至 6,400 万美元、估值 14 亿美元（公司新闻稿，九成资金来自加拿大），Photonic 与 Maybell 合作做模块化制冷（公司自述，无独立指标）；均为非上市主体，对本站覆盖公司是产业面的间接参照。",
+    "ai": "预期面偏负：Bloomberg Intelligence 将 2027~2030 年 neocloud（CoreWeave、Nebius、Nscale、IREN 等）支出预测下调约 40% 至 7,548 亿美元，原因是融资（资产抵押债务推高净负债）、审批（反数据中心候选人当选、多地考虑禁建）、电力，以及客户集中度（据报道微软在远离高风险项目）。电力的“标准解法”继续成形：德州 PUC 批准 Meta 埃尔帕索园区旁 366MW 燃气电厂（约 5 亿美元、由 Meta 承担成本，2027 年运营；园区满负荷需 >1GW，BlackRock 基金持股 80%、Meta 回租）。英国政府以“预先市场承诺”向 Fractile / Lumai / Olix 采购 1.468 亿英镑芯片，属非美 AI 芯片的政策性需求，对本站覆盖公司无直接影响。【07:28】存储预期面转负：据 Seeking Alpha 标题 Bernstein 下调 MU、看存储价格 6~12 个月内见顶（细节未查证），MU 盘中跌约 8%；MarketWatch 称 MU 下周财报是 AI 需求的“煤矿金丝雀”。另据 Tom's Hardware，MiniMax 称其 M4 模型在华为昇腾 950DT 上的单卡 token 吞吐可比 GB300（公司口径），中国算力替代叙事对 NVDA 预期面是慢变量。欧洲 Axelera AI 与 SiPearl 发布首台欧洲设计 AI 服务器（本周首批交付，偏边缘推理，对本站覆盖公司无直接影响）。【08:28】据 Bloomberg 标题 Jane Street 追加 CoreWeave 投资 30 亿美元（未查证），neocloud 融资面有边际支撑；挪威 Tonstad 300MW 项目许可因程序问题被撤（DCD），审批风险再添一例；Koç 收购冷却厂 Güntner（估值 16.85 亿欧元，2026 财年收入约 9.2 亿欧元、增速 >30%），散热链估值锚上移，对本站覆盖公司是间接参照。另据 Tom's Hardware，美光台湾工会领袖发起绝食抗议，目前看对产能影响不明。",
+    "quantum": "产业面偏正（订单都在非美上市主体）：英国一揽子量子采购——Quantum Motion（硅基）1,400 万英镑、Infleqtion 1,400 万英镑（1,000 量子比特）、ORCA（光量子）1,180 万英镑，英国政府总计 1.4 亿英镑支持下一代量子计算机；NEC 与 QuEra 签 MOU。Rigetti 与 IBM 旗下纯量子代工厂 Anderon 签制造协议，已用其 300mm 产线 PDK 完成首款处理器流片（金额与产能条款未披露，属公司新闻稿表述），代工模式若成立，RGTI 的资本开支压力下降、竞争点转向架构与系统集成（判断）。价格面：量子二浪浪位今早由“财报已改善价格未反映”降为“尚未启动”。【07:28】私营融资继续抬升估值锚：Nord Quantique A 轮扩至 6,400 万美元、估值 14 亿美元（公司新闻稿，九成资金来自加拿大），Photonic 与 Maybell 合作做模块化制冷（公司自述，无独立指标）；均为非上市主体，对本站覆盖公司是产业面的间接参照。【08:28】Pasqal 中性原子 QPU 接入 qBraid 开发平台（公司新闻稿，称社区 3.5 万开发者），属非上市主体之间争夺开发者入口，对本站覆盖公司没有直接影响。",
     "robotics": "无重要新信息（浪位提示：机器人一浪由“财报已改善价格未反映”降为“尚未启动”，为价格面走弱，不是基本面变化）。",
     "aerospace": "产业面：据 Seeking Alpha 标题，Blue Origin 首轮外部融资超 100 亿美元、估值超 1,400 亿美元（细节未查证），私营航天估值锚继续抬升。Archer 旗下无人机子公司 Insitu 获中东长期防务客户 8,000 万美元多年期 ScanEagle 升级与保障合同（客户未披露，收入分年确认）。SpaceX 与特斯拉合并谈判终止，SpaceX 一级市场估值据报道上涨约 4%（来源口径不一）。【07:28】据 MarketWatch 标题，Blue Origin 超 100 亿美元融资的投资方包括英伟达、OpenAI 等（细节未查证），AI 与航天资本进一步交叉。浪位推送：航空航天三浪由“尚未启动”变为“价格先行，财报待验证”（上涨广度满足），属价格面转强、基本面待确认。轨道数据中心方面，Core Gaming 旗下 Core AI 与 Radiant Space 成立合资公司 Sapir Space，DCD 报道对其技术可信度明显存疑，不纳入判断。",
     "autonomous": "预期面向下修正：特斯拉 / SpaceX 合并谈判因估值分歧终止，TSLA 盘前跌约 8%，此前一周由合并预期推升的事件溢价被移除；Robotaxi 扩区与 Cybercab 进度（产业面）不受直接影响。三浪价格面仍“尚未启动”。"
@@ -1920,7 +1920,7 @@
     },
     {
      "t": "CRWV",
-     "why": "12-04 收 47.94，处 2027 前瞻区间 22.25 / 83.86 / 170.69 的下沿~中值；BI 将 neocloud 2027~2030 支出预测下调约 40%，融资依赖和客户集中度被点名。"
+     "why": "12-04 收 47.94，处 2027 前瞻区间 22.25 / 83.86 / 170.69 的下沿~中值；BI 将 neocloud 2027~2030 支出预测下调约 40%，融资依赖和客户集中度被点名。 08:28：据 Bloomberg 标题 Jane Street 追加投资 30 亿美元（未查证），盘中约 46.3，仍在 2027 前瞻区间 20.76 / 81.98 / 168.27 的下沿~中值段。"
     },
     {
      "t": "NBIS",
@@ -1999,6 +1999,18 @@
     [
      "The Quantum Insider: Nord Quantique Series A to US$64M",
      "https://thequantuminsider.com/2026/12/07/nord-quantique-more-than-doubles-series-a-to-us64-million-as-additional-investors-join/"
+    ],
+    [
+     "Jane Street Invests an Additional $3 Billion in CoreWeave（Bloomberg 标题，未查证）",
+     "https://www.bloomberg.com/news/articles/2026-04-15/jane-street-invests-1-billion-in-coreweave-boosts-spending-plans"
+    ],
+    [
+     "Norwegian state administrator voids environmental permit for GreenScale's Tonstad data center",
+     "https://www.datacenterdynamics.com/en/news/norwegian-state-administrator-voids-environmental-permit-for-greenscale-s-24bn-tonstad-data-center/"
+    ],
+    [
+     "Koç to acquire majority stake in data center cooling company Güntner",
+     "https://www.datacenterdynamics.com/en/news/ko%C3%A7-to-acquire-majority-stake-in-data-center-cooling-company-g%C3%BCntner/"
     ]
    ]
   },
@@ -4266,7 +4278,7 @@
    ]
   }
  ],
- "updated": "2026-12-07T07:28",
+ "updated": "2026-12-07T08:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-06",
