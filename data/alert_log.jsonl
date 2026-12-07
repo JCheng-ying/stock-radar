@@ -2189,3 +2189,12 @@
 {"ts": "2026-12-07T19:09:45+00:00", "title": "🟢 HUBB 进入「关注买点」", "body": "Hubbell Inc：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 50；处于52周区间的 24% 位置；偏离200日线 -8%", "priority": "high", "sent": true}
 {"ts": "2026-12-07T19:09:46+00:00", "title": "🟢 PRLB 进入「关注买点」", "body": "Proto Labs, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 47；处于52周区间的 34% 位置；偏离200日线 -10%", "priority": "high", "sent": true}
 {"ts": "2026-12-07T19:09:46+00:00", "title": "💥 ROOT 单日 -8.3%", "body": "Root, Inc. 收于 38.9。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-07T19:29:08+00:00", "title": "📝 研判更新 11:29", "body": "CoreWeave 30 亿美元股权融资经 8-K 确认（Jane Street 以溢价 25% 认购，稀释约两成）；CBS 曝英伟达 2020 年 Mellanox 交易中与北京有未披露的承诺，监管风险线加长。涉及：CRWV NVDA AMD", "priority": "normal", "sent": true}
+{"ts": "2026-12-07T19:39:15+00:00", "title": "💥 IREN 单日 -8.1%", "body": "IREN LIMITED 收于 13.31。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-07T19:39:15+00:00", "title": "💥 SAIL 单日 -8.3%", "body": "SailPoint, Inc. 收于 24.08。信号：回调风险。", "priority": "low", "sent": true}
+{"ts": "2026-12-07T20:08:20+00:00", "title": "🟢 LHX 进入「关注买点」", "body": "L3Harris Technologies, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 52；处于52周区间的 22% 位置；偏离200日线 -10%", "priority": "high", "sent": true}
+{"ts": "2026-12-07T20:08:20+00:00", "title": "🔴 DD 进入「回调风险」", "body": "DuPont de Nemours, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 62；处于52周区间的 93% 位置；偏离200日线 +14%", "priority": "normal", "sent": true}
+{"ts": "2026-12-07T20:08:20+00:00", "title": "🔴 DUK 进入「回调风险」", "body": "Duke Energy Corporation (Holdin：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 64；处于52周区间的 98% 位置；偏离200日线 +7%", "priority": "normal", "sent": true}
+{"ts": "2026-12-07T20:08:20+00:00", "title": "🔴 MMSI 进入「回调风险」", "body": "Merit Medical Systems, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 61；处于52周区间的 91% 位置；偏离200日线 +18%", "priority": "normal", "sent": true}
+{"ts": "2026-12-07T20:08:21+00:00", "title": "🔴 SONO 进入「回调风险」", "body": "Sonos, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 59；处于52周区间的 93% 位置；偏离200日线 +21%", "priority": "normal", "sent": true}
+{"ts": "2026-12-07T20:08:21+00:00", "title": "💥 NBIS 单日 -8.0%", "body": "Nebius Group N.V. 收于 93.5。信号：观察。", "priority": "low", "sent": true}
