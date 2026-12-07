@@ -2198,3 +2198,14 @@
 {"ts": "2026-12-07T20:08:20+00:00", "title": "🔴 MMSI 进入「回调风险」", "body": "Merit Medical Systems, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 61；处于52周区间的 91% 位置；偏离200日线 +18%", "priority": "normal", "sent": true}
 {"ts": "2026-12-07T20:08:21+00:00", "title": "🔴 SONO 进入「回调风险」", "body": "Sonos, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 59；处于52周区间的 93% 位置；偏离200日线 +21%", "priority": "normal", "sent": true}
 {"ts": "2026-12-07T20:08:21+00:00", "title": "💥 NBIS 单日 -8.0%", "body": "Nebius Group N.V. 收于 93.5。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-07T20:38:17+00:00", "title": "🟢 MTRN 进入「关注买点」", "body": "Materion Corporation：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 45；处于52周区间的 38% 位置；偏离200日线 -10%", "priority": "high", "sent": true}
+{"ts": "2026-12-07T20:38:18+00:00", "title": "🟢 ROG 进入「关注买点」", "body": "Rogers Corporation：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 44；处于52周区间的 41% 位置；偏离200日线 -9%", "priority": "high", "sent": true}
+{"ts": "2026-12-07T20:38:18+00:00", "title": "🔴 VZ 进入「回调风险」", "body": "Verizon Communications Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 67；处于52周区间的 87% 位置；偏离200日线 +6%", "priority": "normal", "sent": true}
+{"ts": "2026-12-07T20:38:18+00:00", "title": "💥 APLD 单日 -8.8%", "body": "Applied Digital Corporation 收于 13.22。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-07T20:38:19+00:00", "title": "💥 CLFD 单日 -8.3%", "body": "Clearfield, Inc. 收于 27.32。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-07T20:38:19+00:00", "title": "💥 RR 单日 -8.7%", "body": "Richtech Robotics Inc. 收于 0.64。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-07T20:38:19+00:00", "title": "💥 UMAC 单日 -8.5%", "body": "Unusual Machines, Inc. 收于 10.59。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-07T21:07:33+00:00", "title": "🟢 CHPT 进入「关注买点」", "body": "ChargePoint Holdings, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 38；处于52周区间的 37% 位置；偏离200日线 +4%", "priority": "high", "sent": true}
+{"ts": "2026-12-07T21:07:33+00:00", "title": "🟢 ODFL 进入「关注买点」", "body": "Old Dominion Freight Line, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 49；处于52周区间的 28% 位置；偏离200日线 -12%", "priority": "high", "sent": true}
+{"ts": "2026-12-07T21:07:34+00:00", "title": "🔴 LSCC 进入「回调风险」", "body": "Lattice Semiconductor Corporati：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 64；处于52周区间的 82% 位置；偏离200日线 +18%", "priority": "normal", "sent": true}
+{"ts": "2026-12-07T21:07:34+00:00", "title": "🔴 OKTA 进入「回调风险」", "body": "Okta, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 52；处于52周区间的 86% 位置；偏离200日线 +51%", "priority": "normal", "sent": true}
