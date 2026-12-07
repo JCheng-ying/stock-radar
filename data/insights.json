@@ -8292,5 +8292,230 @@
     ]
    }
   ]
+ },
+ "aerospace/defense/motor": {
+  "also": [
+   "aerospace/rocket/srb"
+  ],
+  "updated": "2026-12-07",
+  "note": "固体火箭发动机（SRM）是所有战术导弹和拦截弹的瓶颈部件，长期是 Northrop Grumman 与 L3Harris（Aerojet Rocketdyne）双寡头。2026 年五角大楼一边用多年期框架协议让两家扩产，一边给 Anduril、Ursa Major、X-Bow 等新进入者开发 / 原型资金；Breaking Defense 指出新进入者目前拿到的多是开发和原型经费，还不是全速量产合同，而且大家共用少数几家含能材料和零件供应商——瓶颈正从“发动机总装”往上游化学品和喷管转移（判断）。",
+  "companies": {
+   "LHX": {
+    "products": "Aerojet Rocketdyne 战术固体发动机（PAC-3 MSE、THAAD、GMLRS、标准导弹等），阿肯色 Camden 与阿拉巴马 Huntsville 工厂",
+    "what": "导弹飞出去靠的就是一节装满固体推进剂的“火药筒”。L3Harris 收购的 Aerojet 是美国两大做这种发动机的厂之一，给洛马的爱国者和萨德拦截弹供货。",
+    "diff": "据报道 2026 年 7 月与五角大楼签七年期框架协议，部分 PAC-3 产品产量接近翻三倍、THAAD 部件翻四倍；陆军目标把 PAC-3 MSE 发动机年产从 500 提到 650 以上。还替 Kratos 代工 Zeus 大型发动机。",
+    "ties": "洛克希德·马丁（PAC-3、THAAD）、美国陆军 / 导弹防御局、Kratos（Zeus）",
+    "src": [
+     [
+      "Breaking Defense：With the boom for solid rocket motors for missiles, a perilous crunch in the supply chain",
+      "https://breakingdefense.com/2026/01/with-the-boom-for-solid-rocket-motors-for-missiles-a-perilous-crunch-in-the-supply-chain/"
+     ],
+     [
+      "GovConIC：MDA Low-Cost Interceptor Program Is Cracking the SRM Duopoly",
+      "https://govconic.com/2026/09/01/mda-low-cost-interceptor-srm-duopoly/"
+     ],
+     [
+      "L3Harris：L3Harris receives letter of intent from Kratos for defense production of large SRMs",
+      "https://l3harris.com/newsroom/press-release/2025/12/l3harris-receives-letter-intent-kratos-defense-production-large"
+     ]
+    ]
+   },
+   "NOC": {
+    "products": "犹他、西弗吉尼亚 ABL、马里兰 Elkton 的战术与战略固体发动机（PAC-3 MSE 推进段、Sentinel 洲际导弹、GMLRS、航天助推器）",
+    "what": "诺格是另一家能做大小全系列固体发动机的公司，从拦截弹到洲际导弹再到火箭捆绑助推器都做。",
+    "diff": "公司称 2021 年以来犹他产能翻倍、ABL 产能接近翻三倍、Elkton 提升 25%，并为 Sentinel 投入约 20 亿美元 SRM 产能；2026 年 11 月获约 16 亿美元 PAC-3 MSE 推进系统订单，8 月签约 30 亿美元拦截弹加速生产协议；正申请 FTC 解除 2018 年并购 Orbital ATK 时的“防火墙”限制，洛马反对。",
+    "ties": "洛克希德·马丁（PAC-3 MSE）、美国空军（Sentinel）、美国陆军",
+    "src": [
+     [
+      "Finviz：Northrop Grumman lands $1.6 billion award to scale PAC-3 MSE propulsion production",
+      "https://finviz.com/news/423298/northrop-grumman-lands-16-billion-award-to-scale-pac-3-mse-propulsion-production"
+     ],
+     [
+      "GlobalSecurity：Northrop Grumman Enters Into $3 Billion Landmark Agreements to Accelerate Missile Interceptor Production",
+      "https://www.globalsecurity.org/space/library/news/2026/space-260803-northrop-grumman01.htm"
+     ],
+     [
+      "Breaking Defense：Lockheed opposes Northrop bid to remove firewall on solid rocket motor business",
+      "https://breakingdefense.com/2026/05/lockheed-opposes-northrop-bid-to-remove-firewall-on-solid-rocket-motor-business/"
+     ]
+    ]
+   },
+   "KRMN": {
+    "products": "SRM 喷管组件（Systima）、小直径含能系统（2025 年收购 Industrial Solid Propulsion）、发射系统",
+    "what": "Karman 不造整台发动机，做的是发动机上耐几千度高温的喷管和点火、分离用的小型含能件，是总装厂的上游。",
+    "diff": "2026 年 1 月获国防生产法第三章 500 万美元资金扩产 SRM 喷管；2025 年以约 6,000 万美元收购 ISP；2026 年新建犹他工厂、计划资本开支升到收入的 5%，以建立喷管冗余产能。",
+    "ties": "美国国防部、导弹总装商（未逐一披露）",
+    "src": [
+     [
+      "Business Wire：Pentagon Awards Systima (Karman) $5 Million to Expand SRM Nozzle Production Capacity",
+      "https://www.businesswire.com/news/home/20260105224532/en/Pentagon-Awards-Systima-Part-of-Karman-Space-Defense-%245-Million-to-Expand-Solid-Rocket-Motor-Nozzle-Production-Capacity"
+     ],
+     [
+      "GovConWire：Karman buys energetic propulsion tech provider ISP",
+      "https://www.govconwire.com/articles/karman-buys-energetic-propulsion-tech-provider-isp"
+     ]
+    ]
+   },
+   "KTOS": {
+    "products": "Zeus 1 / Zeus 2 大型固体发动机（32.5 英寸直径，自研设计、L3Harris 代工）",
+    "what": "Kratos 设计了一款便宜的大型固体发动机，用来做高超音速试验飞行器、靶弹和探空火箭的动力。",
+    "diff": "自筹资金完成研发（2024），2025 年底向 L3Harris 发出 60 台全速量产意向书；2026 年未查到新的 Zeus 合同或交付公告。",
+    "ties": "L3Harris（代工）、美国国防部高超音速试验项目",
+    "src": [
+     [
+      "L3Harris：L3Harris receives letter of intent from Kratos for defense production of large SRMs",
+      "https://l3harris.com/newsroom/press-release/2025/12/l3harris-receives-letter-intent-kratos-defense-production-large"
+     ]
+    ],
+    "unverified": true
+   },
+   "NPK": {
+    "products": "40mm 弹药、中口径弹壳、含能器件（National Presto 国防分部）",
+    "what": "这家公司以小家电起家，现在九成收入来自国防：造榴弹、弹壳和引信里的含能小部件。",
+    "diff": "2026 年 Q2 国防收入约 1.27 亿美元（+27%），营业利润 1,940 万美元；8 月新增 1.591 亿美元订单；几乎全是固定价合同，成本上涨时保护有限。",
+    "ties": "美国国防部（陆军）",
+    "src": [
+     [
+      "Zacks：National Presto Q2 earnings surge on defense unit growth",
+      "https://www.zacks.com/stock/news/2971402/national-presto-q2-earnings-surge-yy-on-defense-unit-growth"
+     ]
+    ]
+   },
+   "OLN": {
+    "products": "Winchester 弹药（含运营陆军 Lake City 弹药厂）",
+    "what": "Olin 的 Winchester 分部造子弹和军用小口径弹药，属于“含能材料”这条线的弹药端，不做火箭发动机。",
+    "diff": "本次未查到 2026 年国防弹药的最新数据。",
+    "ties": "美国陆军",
+    "src": [],
+    "unverified": true
+   },
+   "GD": {
+    "products": "General Dynamics OTS 弹药与含能材料",
+    "what": "通用动力的军械与战术系统部门做炮弹、火箭弹和装药，和固体发动机共用含能材料供应链。",
+    "diff": "本次未查到与固体发动机直接相关的 2026 年来源。",
+    "ties": "美国陆军",
+    "src": [],
+    "unverified": true
+   }
+  },
+  "relations": [
+   {
+    "a": "NOC",
+    "b": "LMT",
+    "type": "客户",
+    "desc": "诺格为洛马 PAC-3 MSE 提供推进系统，2026 年 11 月获约 16 亿美元扩产订单。",
+    "src": [
+     "Finviz：Northrop Grumman lands $1.6 billion award to scale PAC-3 MSE propulsion production",
+     "https://finviz.com/news/423298/northrop-grumman-lands-16-billion-award-to-scale-pac-3-mse-propulsion-production"
+    ]
+   },
+   {
+    "a": "LMT",
+    "b": "NOC",
+    "type": "竞争",
+    "desc": "洛马反对诺格申请解除 2018 年 FTC 对其固体发动机业务的防火墙，担心诺格对竞争对手导弹厂不公平供货。",
+    "src": [
+     "Breaking Defense：Lockheed opposes Northrop bid to remove firewall on solid rocket motor business",
+     "https://breakingdefense.com/2026/05/lockheed-opposes-northrop-bid-to-remove-firewall-on-solid-rocket-motor-business/"
+    ]
+   },
+   {
+    "a": "LHX",
+    "b": "KTOS",
+    "type": "供应",
+    "desc": "L3Harris 按 Kratos 设计代工 Zeus 大型固体发动机，Kratos 发出 60 台量产意向书。",
+    "src": [
+     "L3Harris：L3Harris receives letter of intent from Kratos for defense production of large SRMs",
+     "https://l3harris.com/newsroom/press-release/2025/12/l3harris-receives-letter-intent-kratos-defense-production-large"
+    ]
+   },
+   {
+    "a": "Anduril",
+    "b": "Ursa Major",
+    "type": "供应",
+    "desc": "Anduril 选 Ursa Major 作为固体发动机第二供应源，开发中型发动机（2026-12-03）。",
+    "src": [
+     "Ursa Major：Anduril Selects Ursa Major as Second-Source Supplier for Solid Rocket Motors",
+     "https://ursamajor.com/media/press-release/anduril-selects-ursa-major-for-solid-rocket-motors/"
+    ]
+   },
+   {
+    "a": "LHX",
+    "b": "NOC",
+    "type": "竞争",
+    "desc": "两家是美国战术固体发动机的传统双寡头，新进入者目前多拿开发 / 原型资金。",
+    "src": [
+     "Breaking Defense：With the boom for solid rocket motors for missiles, a perilous crunch in the supply chain",
+     "https://breakingdefense.com/2026/01/with-the-boom-for-solid-rocket-motors-for-missiles-a-perilous-crunch-in-the-supply-chain/"
+    ]
+   }
+  ]
+ },
+ "aerospace/rocket/alloy": {
+  "updated": "2026-12-07",
+  "note": "高温合金和锻件同时服务火箭发动机、航空发动机和燃气轮机，三股需求同时上行：航空发动机新机型爬坡 + 售后备件、AI 数据中心带动的燃气轮机订单。Carpenter 管理层称镍基高温合金供需失衡会继续收紧；产能扩张慢（新熔炼线要数年），所以定价权在材料厂一侧（判断）。火箭只占这些公司很小一部分收入。",
+  "companies": {
+   "HWM": {
+    "products": "发动机叶片 / 环件等精密铸件、紧固件、结构锻件、锻造车轮",
+    "what": "Howmet 把高温合金铸成发动机里最热区域的涡轮叶片，也做飞机上用量巨大的特种紧固件，是航空发动机和燃气轮机的核心零件厂。",
+    "diff": "Q3 2026 收入 27.0 亿美元（+29%，内生 +25%），发动机产品 14.5 亿美元（+33%），由商用航空、燃气轮机和备件拉动；2026 收入指引上调到 102.9~103.1 亿美元，管理层展望 2027 年约 115 亿美元（+12%）。发动机分部利润率各来源口径有冲突（39.1% vs 26.3%），以 10-Q 为准。",
+    "ties": "航空发动机与燃气轮机制造商（未逐一披露）",
+    "src": [
+     [
+      "Finviz：Howmet Aerospace Reports Third Quarter 2026 Results",
+      "https://finviz.com/news/411256/howmet-aerospace-reports-third-quarter-2026-results"
+     ],
+     [
+      "Finimize：Howmet raised its 2026 outlook as jet and data center demand held up",
+      "https://finimize.com/content/howmet-raised-its-2026-outlook-as-jet-and-data-center-demand-held-up"
+     ]
+    ]
+   },
+   "CRS": {
+    "products": "镍基 / 钴基高温合金、钛合金、特种不锈钢棒材与线材",
+    "what": "Carpenter 熔炼特种合金，卖给锻件厂和发动机厂，再被做成涡轮盘、轴和紧固件。",
+    "diff": "2027 财年一季度营业利润 1.964 亿美元（+28%，同期最高），特种合金分部调整后营业利润率 37.7%，航空结构与分销订单环比 +23%、同比 +49%；收入 7.982 亿美元，据第三方摘要低于预期；全年营业利润指引 8.5~8.8 亿美元维持。",
+    "ties": "航空发动机 OEM 与锻件厂（未逐一披露）",
+    "src": [
+     [
+      "Carpenter Technology 8-K：First Quarter Fiscal Year 2027 Results",
+      "https://www.sec.gov/Archives/edgar/data/0000017843/000001784326000049/a1stqtrfy2027results.htm"
+     ]
+    ]
+   },
+   "ATI": {
+    "products": "镍基高温合金、钛合金、锻件（HPMC 分部）",
+    "what": "ATI 既熔炼合金又自己锻造，做喷气发动机里的盘件和机身钛结构件。",
+    "diff": "Q3 2026 销售 14.2 亿美元（去年 11.3 亿），喷气发动机销售显著增长；第六条镍基高温合金产线爬坡带来 1,500~2,000 万美元成本、压低 HPMC 利润率，公司称年底消退；年内第三次上调指引。",
+    "ties": "航空发动机 OEM（未逐一披露）",
+    "src": [
+     [
+      "Investing.com：ATI Q3 2026 presentation: aerospace strength drives third guidance raise",
+      "https://www.investing.com/news/company-news/ati-q3-2026-presentation-aerospace-strength-drives-third-guidance-raise-93CH-4984631"
+     ],
+     [
+      "Motley Fool：ATI Q3 2026 Earnings Call Transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/10/29/ati-ati-q3-2026-earnings-call-transcript/"
+     ]
+    ]
+   },
+   "MTRN": {
+    "products": "铍合金、精密光学与特种材料",
+    "what": "Materion 做铍等特殊金属，用在航天结构、半导体和防务里，不是高温合金主力。",
+    "diff": "本次未查到与高温合金直接相关的 2026 年来源。",
+    "ties": "",
+    "src": [],
+    "unverified": true
+   },
+   "TDG": {
+    "products": "航空专用零件（阀门、作动器、点火等）",
+    "what": "TransDigm 收购并经营大量独家供应的飞机小部件，靠售后市场定价能力赚钱，和合金是下游关系。",
+    "diff": "本次未查到与本零件直接相关的 2026 年来源。",
+    "ties": "",
+    "src": [],
+    "unverified": true
+   }
+  },
+  "relations": []
  }
 }

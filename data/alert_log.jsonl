@@ -2209,3 +2209,4 @@
 {"ts": "2026-12-07T21:07:33+00:00", "title": "🟢 ODFL 进入「关注买点」", "body": "Old Dominion Freight Line, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 49；处于52周区间的 28% 位置；偏离200日线 -12%", "priority": "high", "sent": true}
 {"ts": "2026-12-07T21:07:34+00:00", "title": "🔴 LSCC 进入「回调风险」", "body": "Lattice Semiconductor Corporati：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 64；处于52周区间的 82% 位置；偏离200日线 +18%", "priority": "normal", "sent": true}
 {"ts": "2026-12-07T21:07:34+00:00", "title": "🔴 OKTA 进入「回调风险」", "body": "Okta, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 52；处于52周区间的 86% 位置；偏离200日线 +51%", "priority": "normal", "sent": true}
+{"ts": "2026-12-07T21:38:09+00:00", "title": "🌊 AI 二浪：启动初期", "body": "此前：价格先行，财报待验证。已满足：相对强度、收入增速、EBITDA 利润率（经营效率）、RPO（长期大单）", "priority": "high", "sent": true}
