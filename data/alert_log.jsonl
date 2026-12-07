@@ -2146,3 +2146,20 @@
 {"ts": "2026-12-07T16:09:20+00:00", "title": "💥 TTEC 单日 -9.6%", "body": "TTEC Holdings, Inc. 收于 3.79。信号：回调风险。", "priority": "low", "sent": true}
 {"ts": "2026-12-07T16:14:16+00:00", "title": "🌊 量子计算 二浪：财报已改善，价格未反映", "body": "此前：尚未启动。已满足：收入增速、EBITDA 利润率（经营效率）、RPO（长期大单）", "priority": "high", "sent": true}
 {"ts": "2026-12-07T16:14:17+00:00", "title": "💥 SMR 单日 -8.4%", "body": "NuScale Power Corporation 收于 3.26。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-07T16:38:08+00:00", "title": "🟢 MTRN 进入「关注买点」", "body": "Materion Corporation：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 45；处于52周区间的 38% 位置；偏离200日线 -9%", "priority": "high", "sent": true}
+{"ts": "2026-12-07T16:38:08+00:00", "title": "🟢 PRLB 进入「关注买点」", "body": "Proto Labs, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 47；处于52周区间的 34% 位置；偏离200日线 -10%", "priority": "high", "sent": true}
+{"ts": "2026-12-07T16:38:08+00:00", "title": "💥 LEU 单日 -10.4%", "body": "Centrus Energy Corp. 收于 74.85。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-07T16:38:09+00:00", "title": "💥 POET 单日 -8.6%", "body": "POET Technologies Inc. 收于 3.93。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-07T16:38:09+00:00", "title": "💥 QS 单日 -8.3%", "body": "QuantumScape Corporation 收于 2.93。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-07T16:38:09+00:00", "title": "💥 RCAT 单日 -8.5%", "body": "Red Cat Holdings, Inc. 收于 2.16。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-07T16:38:09+00:00", "title": "💥 SLDP 单日 -8.1%", "body": "Solid Power, Inc. 收于 1.6。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-07T16:38:10+00:00", "title": "💥 SSTK 单日 -8.7%", "body": "Shutterstock, Inc. 收于 1.99。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-07T16:38:10+00:00", "title": "💥 VRT 单日 -8.4%", "body": "Vertiv Holdings, LLC 收于 175.4。信号：关注买点。", "priority": "low", "sent": true}
+{"ts": "2026-12-07T16:38:10+00:00", "title": "💥 WOLF 单日 -8.2%", "body": "Wolfspeed, Inc. 收于 18.82。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-07T17:10:30+00:00", "title": "🔴 ACN 进入「回调风险」", "body": "Accenture plc：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 58；处于52周区间的 82% 位置；偏离200日线 +34%", "priority": "normal", "sent": true}
+{"ts": "2026-12-07T17:10:30+00:00", "title": "🔴 DUK 进入「回调风险」", "body": "Duke Energy Corporation (Holdin：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 65；处于52周区间的 98% 位置；偏离200日线 +7%", "priority": "normal", "sent": true}
+{"ts": "2026-12-07T17:10:30+00:00", "title": "🔴 UPS 进入「回调风险」", "body": "United Parcel Service, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 65；处于52周区间的 92% 位置；偏离200日线 +15%", "priority": "normal", "sent": true}
+{"ts": "2026-12-07T17:10:31+00:00", "title": "💥 AMBA 单日 -8.9%", "body": "Ambarella, Inc. 收于 32.29。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-07T17:10:31+00:00", "title": "💥 AMPX 单日 -8.1%", "body": "Amprius Technologies, Inc. 收于 6.74。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-07T17:14:56+00:00", "title": "🟢 MTRN 进入「关注买点」", "body": "Materion Corporation：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 45；处于52周区间的 38% 位置；偏离200日线 -9%", "priority": "high", "sent": true}
+{"ts": "2026-12-07T17:14:56+00:00", "title": "🔴 VZ 进入「回调风险」", "body": "Verizon Communications Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 68；处于52周区间的 88% 位置；偏离200日线 +6%", "priority": "normal", "sent": true}
