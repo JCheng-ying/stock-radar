@@ -3,6 +3,11 @@
   "NVDA": [
    {
     "date": "2026-12-06",
+    "text": "预期面（出口管制）偏负的慢变量：据标题，议员质询 Lutnick 对英伟达出口的监管并讨论收紧芯片管制，司法部调查 Megaspeed 前高管；英伟达在 Megaspeed 案中是证人而非对象，刑事风险叙事未再恶化。",
+    "url": "https://scmp.com/tech/tech-war/article/3374742/us-details-criminal-probe-nvidia-customer-megaspeed-over-potential-chip-diversion"
+   },
+   {
+    "date": "2026-12-06",
     "text": "预期面边际缓和：司法部长称没有英伟达或黄仁勋犯罪的证据，调查针对出口管制链条上的交易对手；10-Q（最晚 12-09）与 12-10 作证仍是验证点。",
     "url": "https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week"
    },
@@ -20,11 +25,6 @@
     "date": "2026-12-04",
     "text": "预期面与资金面（信任折价）转负：盘后提交 NT 10-Q，称内控有效性结论及 PwC 意见不应再依赖，调查扩大到前销售主管与 Super Micro 销售负责人的关系、可能的出口管制违规和台湾受管制产品出货；公司称以往财报无错误，预计最晚 12-09 提交。基本面数据本身未变。收 138.81（−7.8%）。",
     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
-   },
-   {
-    "date": "2026-12-03",
-    "text": "预期面（监管 / 披露）进一步偏负：听证揭出新加坡营收占比 22% 后改口径的问题，事件从出口合规延伸到财务披露；Trump 表态放手调查，Warren 拟推动伪证移交司法部（尚未成行）。基本面无变化。",
-    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
    }
   ],
   "ANET": [
@@ -1889,9 +1889,9 @@
  "daily": [
   {
    "date": "2026-12-06",
-   "market": "（周日完整研判，合并 06:28~13:28 各小时增量；之后 Summizer 新增 1 篇，推送无新记录）周日无行情，数据截至 12-04 收盘：资金面得分 16“钱贵（紧缩）”不变（10 年期 5.02%、一年 +96bp），情绪热度 46“中性”，VIX 21.7、CNN 恐贪 40（一周前 30）；浪位与周五一致——AI 一浪 / 三浪“财报已改善价格未反映”、二浪“价格先行财报待验证”，量子二浪、航天一二浪“财报已改善价格未反映”，自动驾驶三浪“尚未启动”。今天新增的三条线：① 预期面（NVDA）边际缓和——司法部长称没有英伟达或黄仁勋犯罪的证据，调查对象是出口管制链条上的交易对手，但 10-Q（最晚 12-09）和 12-10 作证仍未落地；② 监管面（AI 模型）新增变量——Reuters 独家称 NSA 在考虑限制 AI 公司的密码学研究（安全许可、NSA 先看重大发现等），Google、OpenAI、Anthropic 已应 NSA 要求暂停相关研究，草案是否成为正式要求未定，这是“前沿模型能力受国家安全约束”的又一例（判断）；③ AI 应用层继续出清——估值 1 亿美元的 vibe coding 公司 Anything 关停应用构建器并把用户推给 Replit，与上周 Rocket 关停同向，资金流向模型与算力层、独立应用层估值压缩（Summizer 文章观点）。宏观博主（美投，2026-10-17）认为加息是预防性、2~3 次温和加息已被定价，与本站资金面“钱贵”一致；本周的冲击来自 AI 需求侧和龙头披露风险，不在他列的尾部风险里。整体结论不变：资金面偏紧 + 情绪中性偏恐惧，下周看 SNPS / AVAV（12-08）、FOMC 与 AVGO / ADBE（12-09）、NVDA 10-Q、CIEN / PL（12-10）。",
+   "market": "（周日完整研判，合并 06:28~13:28 各小时增量；之后 Summizer 新增 1 篇，推送无新记录）周日无行情，数据截至 12-04 收盘：资金面得分 16“钱贵（紧缩）”不变（10 年期 5.02%、一年 +96bp），情绪热度 46“中性”，VIX 21.7、CNN 恐贪 40（一周前 30）；浪位与周五一致——AI 一浪 / 三浪“财报已改善价格未反映”、二浪“价格先行财报待验证”，量子二浪、航天一二浪“财报已改善价格未反映”，自动驾驶三浪“尚未启动”。今天新增的三条线：① 预期面（NVDA）边际缓和——司法部长称没有英伟达或黄仁勋犯罪的证据，调查对象是出口管制链条上的交易对手，但 10-Q（最晚 12-09）和 12-10 作证仍未落地；② 监管面（AI 模型）新增变量——Reuters 独家称 NSA 在考虑限制 AI 公司的密码学研究（安全许可、NSA 先看重大发现等），Google、OpenAI、Anthropic 已应 NSA 要求暂停相关研究，草案是否成为正式要求未定，这是“前沿模型能力受国家安全约束”的又一例（判断）；③ AI 应用层继续出清——估值 1 亿美元的 vibe coding 公司 Anything 关停应用构建器并把用户推给 Replit，与上周 Rocket 关停同向，资金流向模型与算力层、独立应用层估值压缩（Summizer 文章观点）。宏观博主（美投，2026-10-17）认为加息是预防性、2~3 次温和加息已被定价，与本站资金面“钱贵”一致；本周的冲击来自 AI 需求侧和龙头披露风险，不在他列的尾部风险里。整体结论不变：资金面偏紧 + 情绪中性偏恐惧，下周看 SNPS / AVAV（12-08）、FOMC 与 AVGO / ADBE（12-09）、NVDA 10-Q、CIEN / PL（12-10）。【16:28 更新】NVDA 监管线有两条新标题、方向与上午一致：据 Seeking Alpha 标题，司法部在调查 Megaspeed 前高管（细节未查证）；据 Reuters / Seeking Alpha 标题，国会议员质询商务部长 Lutnick 对英伟达出口的监管，并讨论收紧芯片管制（细节未查证）。已查证的部分：司法部牵头的 Megaspeed 刑事调查始于 2024 年，英伟达被当作证人而非调查对象。这把压力从“公司刑事风险”进一步移向“出口管制立法收紧”，属于预期面（中国收入上限）的慢变量；五个面结论不变，验证点仍是 10-Q（最晚 12-09）和 12-10 作证。",
    "sectors": {
-    "ai": "监管面：Reuters 称 NSA 在考虑限制 AI 公司的密码学研究（安全许可、NSA 先看重大发现、限制商用 AI 寻找加密算法漏洞），Google 11 月起、Anthropic 10 月起已暂停相关工作；Reuters 无法确认草案是否会成为正式要求、由谁执行。对模型厂商是能力边界的约束，对后量子迁移服务是需求加速（判断）。预期面：NVDA 刑事风险折价下降（司法部长称无犯罪证据），10-Q 仍决定短期定价。产业面：Anything 关停 AI 应用构建器（12-11 停编辑器、2027-01-04 停托管），独立 vibe coding 层出清，对基础设施层中性。早间增量里的电力约束线（DCD / NBC：一季度 75 个数据中心项目、约 1300 亿美元被阻止或延误）不变。",
+    "ai": "监管面：Reuters 称 NSA 在考虑限制 AI 公司的密码学研究（安全许可、NSA 先看重大发现、限制商用 AI 寻找加密算法漏洞），Google 11 月起、Anthropic 10 月起已暂停相关工作；Reuters 无法确认草案是否会成为正式要求、由谁执行。对模型厂商是能力边界的约束，对后量子迁移服务是需求加速（判断）。预期面：NVDA 刑事风险折价下降（司法部长称无犯罪证据），10-Q 仍决定短期定价。产业面：Anything 关停 AI 应用构建器（12-11 停编辑器、2027-01-04 停托管），独立 vibe coding 层出清，对基础设施层中性。早间增量里的电力约束线（DCD / NBC：一季度 75 个数据中心项目、约 1300 亿美元被阻止或延误）不变。【16:28】据标题：议员质询 Lutnick 的出口监管并讨论收紧芯片管制，司法部调查 Megaspeed 前高管（细节未查证）；对 NVDA 是中国收入上限的慢变量，刑事风险叙事未再恶化。",
     "quantum": "产业面小幅偏正：英国 ProQure 授予 Quantinuum 离子阱容错开发平台合同（金额未披露）。后量子迁移线继续升温——NSA 一边要求 AI 公司暂停密码学研究、一边推后量子加密，利好 PQC 迁移服务与量子安全，不是量子硬件（判断）。",
     "robotics": "无重要新信息",
     "aerospace": "产业面：Planet 12-02 与 Exolaunch 签多次发射协议，首批卫星（含 Pelican）2027 年末搭日本 H3 发射，目的是降低对 SpaceX 拼车的依赖（金额未披露）；Rocket Lab Neutron 首飞仍在 2027 年、未给新日期。关于“空军部长把金穹列为首要优先”的标题，未查到原始讲话，不写入判断。",
@@ -1900,7 +1900,7 @@
    "watch": [
     {
      "t": "NVDA",
-     "why": "12-04 收 138.81（−7.8%），处 2027 前瞻区间 94.22 / 170.01 / 250.02 的下沿~中值之间，距中值约 +22%；司法部长称无犯罪证据，但 10-Q 最晚 12-09、12-10 作证；热度 12。"
+     "why": "12-04 收 138.81（−7.8%），处 2027 前瞻区间 94.22 / 170.01 / 250.02 的下沿~中值之间，距中值约 +22%；司法部长称无犯罪证据，但 10-Q 最晚 12-09、12-10 作证；热度 12。 16:28：议员质询 Lutnick、讨论收紧芯片管制（据标题），调查焦点仍在 Megaspeed 等交易对手。"
     },
     {
      "t": "AVGO",
@@ -1983,6 +1983,14 @@
     [
      "Arab News（Reuters）：Blanche says US is investigating Nvidia 'because of who they are'",
      "https://www.arabnews.com/world/blanche-says-us-is-investigating-nvidia-because-of-who-they-are-3015466"
+    ],
+    [
+     "US details criminal probe of Nvidia customer Megaspeed (SCMP)",
+     "https://scmp.com/tech/tech-war/article/3374742/us-details-criminal-probe-nvidia-customer-megaspeed-over-potential-chip-diversion"
+    ],
+    [
+     "The Hill: US investigates Megaspeed Nvidia chips",
+     "https://thehill.com/policy/technology/6224649-us-investigates-megaspeed-nvidia-chips/amp/"
     ]
    ]
   },
@@ -4242,7 +4250,7 @@
    ]
   }
  ],
- "updated": "2026-12-06T14:27",
+ "updated": "2026-12-06T16:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-06",
