@@ -3,6 +3,11 @@
   "NVDA": [
    {
     "date": "2026-12-07",
+    "text": "产业面中性偏正：加入 Interoperable Context 工作组（agent 上下文通用格式），多 agent 串联若更顺畅将增加推理调用量（判断）；同日 AMD 收购 Robotec.ai，在机器人仿真层与 Isaac Sim 形成直接竞争。",
+    "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/"
+   },
+   {
+    "date": "2026-12-07",
     "text": "预期面（监管）偏负、刑事尾部边际缓和：收盘 −5.7% 至 130.87；TechCrunch 把 Mellanox 交易中对北京的非公开承诺与 DeepSeek 用 InfiniBand 补 H800 带宽联系起来（未证实违规），若管制扩到网络设备，网络业务中国收入受影响；同日万斯称黄仁勋本人不在调查中。",
     "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
    },
@@ -20,11 +25,6 @@
     "date": "2026-12-06",
     "text": "预期面（出口管制）偏负的慢变量：据标题，议员质询 Lutnick 对英伟达出口的监管并讨论收紧芯片管制，司法部调查 Megaspeed 前高管；英伟达在 Megaspeed 案中是证人而非对象，刑事风险叙事未再恶化。",
     "url": "https://scmp.com/tech/tech-war/article/3374742/us-details-criminal-probe-nvidia-customer-megaspeed-over-potential-chip-diversion"
-   },
-   {
-    "date": "2026-12-06",
-    "text": "预期面边际缓和：司法部长称没有英伟达或黄仁勋犯罪的证据，调查针对出口管制链条上的交易对手；10-Q（最晚 12-09）与 12-10 作证仍是验证点。",
-    "url": "https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week"
    }
   ],
   "ANET": [
@@ -410,6 +410,11 @@
   ],
   "MSFT": [
    {
+    "date": "2026-12-07",
+    "text": "产业面（AI 应用层）小幅偏正：与英伟达、OpenAI、Notion 成立 Interoperable Context 工作组，推动 agent 间上下文交接的通用格式；目前只有公开信、尚无规范。",
+    "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/"
+   },
+   {
     "date": "2026-12-01",
     "text": "基本面小幅偏负：Outlook 宕机损失有两种估计，CNBC 标题引用高管说法“近 5 亿美元收入损失”，DBRS 估计保险损失 3~5 亿美元；相对微软的体量影响有限，主要风险在 SLA 补偿和客户信任。",
     "url": "https://siecledigital.fr/2026/11/16/la-panne-record-de-microsoft-pourrait-couter-jusqua-500-millions-de-dollars/"
@@ -428,11 +433,6 @@
     "date": "2026-11-17",
     "text": "产业面 / 预期面向上（早期）：Ignite 2026 把 Copilot 重构为 Chat + Cowork + Autopilot，常驻 agent 拥有独立 Entra 身份，Agent 365 按 agent 完成工作量计 ROI，回应企业“AI 支出说不清价值”的瓶颈；Autopilot 仅对 Frontier 计划开放、定价未披露，为厂商叙事。现价 506.24，位于 2027 前瞻中值 512.85 下方。",
     "url": "https://siliconangle.com/2026/11/18/at-ignite-2026-microsoft-reinvents-copilot-as-the-autonomous-engine-of-enterprise-work/"
-   },
-   {
-    "date": "2026-11-16",
-    "text": "产业面向上（早期）：据 DCD，微软在考察罗克福德 1,300 英亩、最高 1.4GW 的园区（地块已获州税收激励，无需地方审批），仍处尽职调查阶段，未提交方案；继续扩充“已接电”容量储备。",
-    "url": "https://www.datacenterdynamics.com/en/news/microsoft-looks-to-develop-data-center-in-rockford-illinois/"
    }
   ],
   "QBTS": [
@@ -486,6 +486,11 @@
   "AMD": [
    {
     "date": "2026-12-07",
+    "text": "产业面小幅偏正：收购机器人仿真 / 硬件在环测试公司 Robotec.ai（金额未披露），与 Kria 机器人平台、World Labs（约 82 亿美元全股票收购）组成端侧芯片 + 世界模型 + 仿真三层，争夺机器人开发者的“设计入口”；对财务暂无可量化贡献。",
+    "url": "https://siliconangle.com/2026/12/07/amd-buys-robot-testing-startup-robotec-ai-to-push-further-into-physical-ai/"
+   },
+   {
+    "date": "2026-12-07",
     "text": "预期面（监管）小幅偏负但性质不同：众议院对华委员会表示审查将扩展到英伟达以外；AMD 称中国收入主要来自 PC / 主机 / CPU，数据中心 GPU 对华销售“不重大”，分析师认为风险低于 NVDA（触发点是持空头的 Hunterbrook 报告）。",
     "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html"
    },
@@ -503,11 +508,6 @@
     "date": "2026-11-23",
     "text": "资金面边际向下：S-3ASR 为售股股东登记约 3.37 亿股转售（涉及 Taalas 收购对价等，完整构成未查证），非公司新发股，但增加潜在供给。",
     "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm"
-   },
-   {
-    "date": "2026-11-21",
-    "text": "产业面：申请文件显示 AMD 是宾州 Project Phoenix 园区（5C 运营，首栋 IT 160MW）计划最终用户，芯片厂开始自己锁定电力和场地；11-20 股价 −13.3%。",
-    "url": "https://www.datacenterdynamics.com/en/news/amd-set-to-lease-planned-5c-data-center-in-pennsylvania/"
    }
   ],
   "APLD": [
@@ -1923,11 +1923,11 @@
  "daily": [
   {
    "date": "2026-12-07",
-   "market": "（收盘后完整研判，合并 06:28~13:28 各小时增量；之后 Summizer 新增 1 篇）行情已更新到 12-07 收盘：资金面得分 17“钱贵（紧缩）”不变（10 年期 5.0%、一年 +90bp，美元指数 104.6、一年 +5.7%），但据 Reuters 标题，今天收益率和美元在 FOMC（12-08~09）前小幅回落，钱变贵的趋势没有在今天加速；情绪热度 41“中性”，VIX 23.3（近一年 87% 分位）、CNN 恐贪 32（恐惧），情绪面在中性偏恐惧区间。今天是一轮集中的 AI 去风险：据 Bloomberg 标题纳指 100 跌约 2%、英伟达领跌，本站 510 家人工确认公司中 421 家下跌、中位数 −2.6%，84 家单日波动超过 6%（几乎都是下跌，存储、neocloud、电力设备、激光雷达最集中）。驱动来自三条线：① 预期面（需求侧）——Bloomberg Intelligence 把 2027~2030 年 neocloud 支出预测下调约 40% 到 7,548 亿美元，并预计云厂商 + neocloud 资本开支增速从 2027 年约 40% 降到 2028 年的高个位数（摩根大通、瑞银、摩根士丹利的 2028 年口径分别约 10%、6%、12%，各家都在说增速放缓、不是支出减少）；② 预期面（存储）——Bernstein 把 MU 下调为“与大市同步”、目标价从 1,300 降到 760，认为 NAND 约在 2027 年中、DRAM 约在 2027 年底见顶，MU −6.7%、SNDK −11.3%，而高盛刚给 MU 买入、目标 1,100，卖方分歧很大；③ 龙头的披露 / 监管风险——NVDA −5.7% 收 130.87（10-Q 延迟 + CBS 报道 2020 年 Mellanox 交易与北京的非公开承诺），副总统万斯称黄仁勋本人不在调查中，但国会对出口管制的追问在加码。另外 TSLA 因与 SpaceX 合并谈判终止 −10.4% 收 368.12；逆势的是 MOD（+32.6%，据彭博三星洽购进入后期谈判）。浪位：AI 二浪按规则由“价格先行财报待验证”升为“启动初期”（满足相对强度、收入增速、EBITDA、RPO 四项），但今天 neocloud 普跌，这个升级主要来自过去 3 个月的相对强度，和今天的价格方向相反，需要几天确认；早间推送的量子二浪、机器人一浪降级和航天三浪升级在收盘数据里都已回到原状态，属于临界值附近的来回跳动，不当作趋势变化。宏观博主（美投，2026-10-17）认为加息是预防性、2~3 次温和加息已被定价，唯一尾部风险是通胀失控冲击 AI 融资链；本站资金面“钱贵”与他一致，但今天的冲击来自 AI 需求与融资的预测下修，而不是加息——属于他提到的“AI 融资链”风险从另一个方向出现。整体结论：资金面偏紧 + 情绪中性偏恐惧 + AI 需求预期开始被下修（基本面数据尚未下修），本周验证点是 SNPS / AVAV（12-08）、FOMC 与 AVGO / ADBE（12-09）、NVDA 10-Q、CIEN / PL（12-10），以及 MU（12-17）。 【16:28 更新，含 Summizer 新增的 3 篇】三篇都是一级市场 / 产业面信息，没有改变五个面的结论：Blue Origin 融资细节已由 SiliconANGLE 正文确认（见航天板块），属产业面偏正；Viktor（企业共享 AI 员工）B 轮 1 亿美元、估值 20 亿美元、自述 ARR 5,000 万美元，以及 Instinct 接入 DoorDash 代下单，说明应用层资金仍在流入 agent，但文章引用 Uber CFO 称 3.2 亿笔订单中只有 500 位用户用 agent 下单，消费级 agent 需求仍很早期。新闻侧 TSLA 合并终止、CoreWeave 债务讨论已在上文覆盖，整体结论不变。 【17:28 更新】盘后据 Seeking Alpha 标题，AGCO（自动驾驶板块的非人工确认公司，属于矿山 / 农业机械自动化）称网络安全事件正在干扰运营，可能影响第四季度和全年业绩（细节未查证）。这件事只让单家公司的基本面 / 预期面偏负，不涉及板块的产业面；NVDA 方面万斯称黄仁勋本人不在调查中，上文已经写过。整体结论不变。",
+   "market": "（收盘后完整研判，合并 06:28~13:28 各小时增量；之后 Summizer 新增 1 篇）行情已更新到 12-07 收盘：资金面得分 17“钱贵（紧缩）”不变（10 年期 5.0%、一年 +90bp，美元指数 104.6、一年 +5.7%），但据 Reuters 标题，今天收益率和美元在 FOMC（12-08~09）前小幅回落，钱变贵的趋势没有在今天加速；情绪热度 41“中性”，VIX 23.3（近一年 87% 分位）、CNN 恐贪 32（恐惧），情绪面在中性偏恐惧区间。今天是一轮集中的 AI 去风险：据 Bloomberg 标题纳指 100 跌约 2%、英伟达领跌，本站 510 家人工确认公司中 421 家下跌、中位数 −2.6%，84 家单日波动超过 6%（几乎都是下跌，存储、neocloud、电力设备、激光雷达最集中）。驱动来自三条线：① 预期面（需求侧）——Bloomberg Intelligence 把 2027~2030 年 neocloud 支出预测下调约 40% 到 7,548 亿美元，并预计云厂商 + neocloud 资本开支增速从 2027 年约 40% 降到 2028 年的高个位数（摩根大通、瑞银、摩根士丹利的 2028 年口径分别约 10%、6%、12%，各家都在说增速放缓、不是支出减少）；② 预期面（存储）——Bernstein 把 MU 下调为“与大市同步”、目标价从 1,300 降到 760，认为 NAND 约在 2027 年中、DRAM 约在 2027 年底见顶，MU −6.7%、SNDK −11.3%，而高盛刚给 MU 买入、目标 1,100，卖方分歧很大；③ 龙头的披露 / 监管风险——NVDA −5.7% 收 130.87（10-Q 延迟 + CBS 报道 2020 年 Mellanox 交易与北京的非公开承诺），副总统万斯称黄仁勋本人不在调查中，但国会对出口管制的追问在加码。另外 TSLA 因与 SpaceX 合并谈判终止 −10.4% 收 368.12；逆势的是 MOD（+32.6%，据彭博三星洽购进入后期谈判）。浪位：AI 二浪按规则由“价格先行财报待验证”升为“启动初期”（满足相对强度、收入增速、EBITDA、RPO 四项），但今天 neocloud 普跌，这个升级主要来自过去 3 个月的相对强度，和今天的价格方向相反，需要几天确认；早间推送的量子二浪、机器人一浪降级和航天三浪升级在收盘数据里都已回到原状态，属于临界值附近的来回跳动，不当作趋势变化。宏观博主（美投，2026-10-17）认为加息是预防性、2~3 次温和加息已被定价，唯一尾部风险是通胀失控冲击 AI 融资链；本站资金面“钱贵”与他一致，但今天的冲击来自 AI 需求与融资的预测下修，而不是加息——属于他提到的“AI 融资链”风险从另一个方向出现。整体结论：资金面偏紧 + 情绪中性偏恐惧 + AI 需求预期开始被下修（基本面数据尚未下修），本周验证点是 SNPS / AVAV（12-08）、FOMC 与 AVGO / ADBE（12-09）、NVDA 10-Q、CIEN / PL（12-10），以及 MU（12-17）。 【16:28 更新，含 Summizer 新增的 3 篇】三篇都是一级市场 / 产业面信息，没有改变五个面的结论：Blue Origin 融资细节已由 SiliconANGLE 正文确认（见航天板块），属产业面偏正；Viktor（企业共享 AI 员工）B 轮 1 亿美元、估值 20 亿美元、自述 ARR 5,000 万美元，以及 Instinct 接入 DoorDash 代下单，说明应用层资金仍在流入 agent，但文章引用 Uber CFO 称 3.2 亿笔订单中只有 500 位用户用 agent 下单，消费级 agent 需求仍很早期。新闻侧 TSLA 合并终止、CoreWeave 债务讨论已在上文覆盖，整体结论不变。 【17:28 更新】盘后据 Seeking Alpha 标题，AGCO（自动驾驶板块的非人工确认公司，属于矿山 / 农业机械自动化）称网络安全事件正在干扰运营，可能影响第四季度和全年业绩（细节未查证）。这件事只让单家公司的基本面 / 预期面偏负，不涉及板块的产业面；NVDA 方面万斯称黄仁勋本人不在调查中，上文已经写过。整体结论不变。 【18:28 更新，含 Summizer 新增的 2 篇】两条都是产业面信息，不改变五个面的结论：① AMD 收购波兰机器人仿真公司 Robotec.ai（金额未披露），补齐“端侧芯片（Kria / Ryzen AI Embedded）+ 世界模型（World Labs Marble）+ 仿真验证”三层，与英伟达 Jetson / Cosmos / Isaac 形成镜像布局，属机器人板块产业面小幅偏正、对 AMD 财务暂无可量化贡献；② 微软、英伟达、OpenAI、Notion 成立 Interoperable Context 工作组，为 agent 之间交接上下文制定通用格式（目前只有公开信、尚无规范），属 AI 应用层产业面的早期信号。另据 WSJ 标题，特斯拉与 SpaceX 合并在最后关头因估值分歧告吹，与上文 SEC 文件说法一致（细节未查证）。",
    "sectors": {
-    "ai": "预期面转负、产业面分化。需求侧：BI 下调 neocloud 2027~2030 支出约 40%（融资、审批、电力、客户集中度），并给出资本开支增速 2027 年约 40% → 2028 年高个位数的路径，多家投行口径不同但方向一致——这是本轮第一次由多家机构同时把“2028 年增速断崖”写进模型（判断）。融资侧：CoreWeave 30 亿美元股权融资（Jane Street 以 60 美元 / 单位、溢价约 25% 认购，附 95 美元认股权证，8-K 确认）缓解了 2027 年交付的资金缺口，但约两成潜在稀释，CRWV −5.7%、NBIS −7.8%、IREN −8.4%。存储：Bernstein 看价格见顶 vs 高盛看多，SNDK −11.3%、MU −6.7%、STX −6.2%；供给侧 Solidigm 取消纽约 450 亿美元 NAND 厂（出口许可受阻）偏正，两者方向相反。龙头：NVDA 的 Mellanox 非公开承诺被 TechCrunch 进一步关联到 DeepSeek 用 InfiniBand 网卡补 H800 带宽，若管制范围从芯片扩到网络设备，NVDA 网络业务的中国收入受影响，以太网路线（AVGO、MRVL、ANET）相对受益（Summizer 文章判断，未证实违规）。散热：三星据报洽购 MOD 进入后期（全现金约 150 亿美元含债），数据中心散热被产业资本按战略资产定价。电力设备随 AI 一起回落（BE −9.4%、VRT −8.8%、GEV −6.9%），属情绪面而非订单变化。 【16:28】应用层：Viktor B 轮 1 亿美元（DST 领投、估值 20 亿美元，ARR 5,000 万美元为公司自述），企业 agent 的瓶颈从模型转向权限与数据整合；消费级 agent 渗透率仍很低（Uber 3.2 亿笔订单仅 500 位 agent 用户），不改变算力需求侧判断。",
+    "ai": "预期面转负、产业面分化。需求侧：BI 下调 neocloud 2027~2030 支出约 40%（融资、审批、电力、客户集中度），并给出资本开支增速 2027 年约 40% → 2028 年高个位数的路径，多家投行口径不同但方向一致——这是本轮第一次由多家机构同时把“2028 年增速断崖”写进模型（判断）。融资侧：CoreWeave 30 亿美元股权融资（Jane Street 以 60 美元 / 单位、溢价约 25% 认购，附 95 美元认股权证，8-K 确认）缓解了 2027 年交付的资金缺口，但约两成潜在稀释，CRWV −5.7%、NBIS −7.8%、IREN −8.4%。存储：Bernstein 看价格见顶 vs 高盛看多，SNDK −11.3%、MU −6.7%、STX −6.2%；供给侧 Solidigm 取消纽约 450 亿美元 NAND 厂（出口许可受阻）偏正，两者方向相反。龙头：NVDA 的 Mellanox 非公开承诺被 TechCrunch 进一步关联到 DeepSeek 用 InfiniBand 网卡补 H800 带宽，若管制范围从芯片扩到网络设备，NVDA 网络业务的中国收入受影响，以太网路线（AVGO、MRVL、ANET）相对受益（Summizer 文章判断，未证实违规）。散热：三星据报洽购 MOD 进入后期（全现金约 150 亿美元含债），数据中心散热被产业资本按战略资产定价。电力设备随 AI 一起回落（BE −9.4%、VRT −8.8%、GEV −6.9%），属情绪面而非订单变化。 【16:28】应用层：Viktor B 轮 1 亿美元（DST 领投、估值 20 亿美元，ARR 5,000 万美元为公司自述），企业 agent 的瓶颈从模型转向权限与数据整合；消费级 agent 渗透率仍很低（Uber 3.2 亿笔订单仅 500 位 agent 用户），不改变算力需求侧判断。 【18:28】微软、英伟达、OpenAI、Notion 成立 Interoperable Context 工作组，目标是 agent 间上下文（文件、指令、输出、skills / plugins）用通用格式交接、优先沿用 MCP 等现有协议；Anthropic 未在名单中。只是公开信阶段，若落地会降低多 agent 串联成本、间接增加推理调用量（判断），不改变今天的需求侧预期下修。",
     "quantum": "产业面偏正但订单都在非美上市主体：英国 1.4 亿英镑支持下一代量子计算机（Quantum Motion、Infleqtion、ORCA 获采购），NEC 与 QuEra 签 MOU，Nord Quantique A 轮扩至 6,400 万美元、估值 14 亿美元；Rigetti 与 IBM 系代工厂 Anderon 签制造协议并完成首款流片（金额未披露），代工模式若成立会降低 RGTI 的资本开支压力（判断）。监管面：据 Reuters 标题，德国金融监管局敦促金融机构为量子计算风险做准备，韩国把 PQC 迁移期限提前到 2031，抗量子加密需求的时间表在前移。量子股今天逆势（RGTI +1.9%、IONQ +0.7%）。浪位：早间推送的二浪降级在收盘数据里已回到“财报已改善价格未反映”。",
-    "robotics": "无重要新信息。浪位：早间推送的一浪降级在收盘数据里已回到“财报已改善价格未反映”，属临界值附近的来回跳动；今天的下跌（SERV −6.5%、KDK −11.0%）跟随整体风险偏好，没有对应的公司消息。",
+    "robotics": "无重要新信息。浪位：早间推送的一浪降级在收盘数据里已回到“财报已改善价格未反映”，属临界值附近的来回跳动；今天的下跌（SERV −6.5%、KDK −11.0%）跟随整体风险偏好，没有对应的公司消息。 【18:28】AMD 收购 Robotec.ai（仿真与硬件在环测试，金额未披露）：芯片厂商争夺的是机器人开发者在仿真阶段选定的计算平台，AMD 由此形成端侧芯片 + 世界模型 + 仿真工具三层，对标英伟达 Isaac / Cosmos；产业面小幅偏正，但尚无机器人厂商公开采用 AMD 全套方案，浪位不变。",
     "aerospace": "产业面：Blue Origin 首轮外部融资超 100 亿美元、投资方据报道包括英伟达、OpenAI 等（估值超 1,400 亿美元，细节未查证），私营航天估值锚和 AI 资本进一步交叉；Archer 子公司 Insitu 获中东客户 8,000 万美元多年期 ScanEagle 合同；SpaceX 与特斯拉合并谈判终止。价格面：卫星股跟随下跌（SPIR −10.2%、BKSY −6.5%、PL −5.0%，PL 12-10 财报），航天三浪在收盘数据里回到“尚未启动”，早间的升级不成立。 【16:28】Blue Origin 融资细节确认（修正上文“未查证”）：首轮外部融资超 100 亿美元，Coatue 与 Bezos 领投，Amazon、Nvidia、OpenAI 等跟投，投后估值 1,400 亿美元；资金首先用于提高 New Glenn 发射频率（5 月爆炸后停飞，据 CNBC 预计下月复飞），Amazon 已为 Leo 星座预订 70 次 New Glenn 9×4 发射。对上市公司的含义：发射供给侧第二家竞争者获得充足资金，对 RKLB 的 Neutron（已推迟到 2027 年）构成更强的中重型发射竞争（判断）；AMZN 现价 255.26 处在 2027 前瞻区间中值（208.94）~上沿之间。",
     "autonomous": "预期面向下修正、产业面继续推进：TSLA 收 −10.4%（368.12），合并事件溢价移除，Reuters 标题称市场压力转向 Cybercab 和 Optimus 能否兑现；同一天特斯拉 Robotaxi 在迈阿密的服务区扩大一倍以上、进入迈阿密海滩（据报道），Zoox 扩大旧金山服务范围，科罗拉多议员推动无人车新安全规则——扩区与监管同时加码。激光雷达普跌（INVZ −28.5%，有报道称当日停牌待公告、此前做了 1 拆 20 合股，原因各家说法不一、未查证；AEVA −7.7%、MBLY −7.6%）。三浪仍全部“尚未启动”。 【17:28】AGCO 据 Seeking Alpha 标题披露网络安全事件、可能影响 Q4 和全年业绩（细节未查证），收盘 102.12（−4.5%），位于 2027 前瞻区间 81.5 / 125.1 / 209.2 的下沿到中值之间；属于单家公司的运营事件，不改变越野 / 农机自动化链的判断。"
    },
@@ -2117,6 +2117,14 @@
     [
      "AGCO says cyber incident disrupting operations, likely to impact Q4 and full-year results（Seeking Alpha 标题）",
      "https://seekingalpha.com/symbol/AGCO/news?source=feed_symbol_AGCO"
+    ],
+    [
+     "AMD buys robot testing startup Robotec.ai to push further into physical AI（SiliconANGLE）",
+     "https://siliconangle.com/2026/12/07/amd-buys-robot-testing-startup-robotec-ai-to-push-further-into-physical-ai/"
+    ],
+    [
+     "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium（SiliconANGLE）",
+     "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/"
     ]
    ]
   },
@@ -4384,7 +4392,7 @@
    ]
   }
  ],
- "updated": "2026-12-07T17:28",
+ "updated": "2026-12-07T18:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-07",
