@@ -107,6 +107,9 @@ def build_snapshot(force=False, quick=False):
     igv_hold = fetch.fetch_etf_holdings("IGV")
     px = fetch.fetch_prices(tickers + list(fetch.MACRO) + list(fetch.SPDR) + list(theme_etfs)
                             + fetch.LEVERAGED + fetch.LEVERAGE_BASE + ["IGV", "SMH"] + igv_hold)
+    if "SPY" not in px:
+        log.error("行情缺少 SPY（多半是被限流），本轮放弃，保留上一版快照")
+        raise SystemExit(1)
     spy = px["SPY"]["Close"]
     log.info("基本面与一致预期")
     funds = fetch.fetch_fundamentals(tickers, force=force, cache_only=quick)

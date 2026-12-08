@@ -8517,5 +8517,258 @@
    }
   },
   "relations": []
+ },
+ "aerospace/sat/d2d": {
+  "updated": "2026-12-08",
+  "note": "手机直连卫星有两条路线：Starlink 用自有星座 + 运营商频谱（T-Mobile），AST SpaceMobile 用超大相控阵卫星 + AT&T / Verizon / Vodafone 的频谱；Apple 则走 Globalstar 的专用 L/S 频段。分歧在于“谁控制用户”：运营商把卫星当覆盖补充，而据报道 SpaceX 计划推出直接面向消费者的 Starlink Mobile，与合作运营商形成竞争。目前主流服务仍以短信 / 少量应用数据为主，语音和连续覆盖要到 2027 年前后。",
+  "companies": {
+   "T": {
+    "products": "与 AST SpaceMobile 合作的卫星直连服务（SpaceMobile，使用 AT&T 低频频谱）",
+    "what": "让普通手机在没有基站信号的地方直接连到卫星，像漫游一样自动切换，不需要换手机。",
+    "diff": "与 AST 完成了地面网络与卫星网络之间的首次切换测试；初期服务为非连续覆盖，需要约 25 颗 BlueBird 才能在部分市场提供间断服务、45~60 颗才能连续覆盖。",
+    "ties": "AST SpaceMobile（ASTS）",
+    "src": [
+     [
+      "AST SpaceMobile targets beta D2D service with next BlueBird launch（TelecomsTechNews）",
+      "https://www.telecomstechnews.com/news/ast-spacemobile-d2d-network-bluebird-launch/"
+     ],
+     [
+      "AST SpaceMobile 8-K：FCC 授权美国商用 SpaceMobile 服务（2026-05）",
+      "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526216946/asts-ex99_1.htm"
+     ]
+    ]
+   },
+   "VZ": {
+    "products": "与 AST SpaceMobile 合作的卫星直连服务",
+    "what": "同 AT&T：用运营商自己的频谱，让手机在偏远地区直接连卫星。",
+    "diff": "与 AT&T 同为 AST 在美国的首批运营商伙伴，初期为非连续覆盖；AST 已把 beta 服务时间推到 2027 年初（据 TelecomsTechNews，取决于发射档期）。",
+    "ties": "AST SpaceMobile（ASTS）",
+    "src": [
+     [
+      "AST SpaceMobile targets beta D2D service with next BlueBird launch（TelecomsTechNews）",
+      "https://www.telecomstechnews.com/news/ast-spacemobile-d2d-network-bluebird-launch/"
+     ]
+    ]
+   },
+   "TMUS": {
+    "products": "T-Satellite（与 Starlink Direct to Cell 合作）",
+    "what": "T-Mobile 用户在没有信号的地方可以通过 Starlink 卫星发短信和使用部分应用的数据，普通语音通话还不支持。",
+    "diff": "已商用，顶级套餐免费、其他用户每月 10 美元（据报道之后将涨到约 15 美元）；语音仍在测试。风险是 SpaceX 在 2026 年 8 月提出直接面向消费者的 Starlink Mobile，可能与 T-Mobile 竞争（据 SatelliteInternet.com）。",
+    "ties": "SpaceX / Starlink",
+    "unverified": true,
+    "src": [
+     [
+      "The Ultimate Guide to Direct-to-Cell Satellite Phone Service（SatelliteInternet.com）",
+      "https://www.satelliteinternet.com/resources/satellite-phone-service/"
+     ],
+     [
+      "Starlink T-Satellite in 2026: Where the Rollout Stands（5G World Pro）",
+      "https://5gworldpro.com/blog/2026/07/22/starlink-t-satellite-in-2026-where-the-rollout-actually-stands/"
+     ]
+    ]
+   },
+   "AAPL": {
+    "products": "iPhone 卫星功能：紧急 SOS、查找、卫星短信（iPhone 14 及以后）",
+    "what": "iPhone 在没有地面信号时可以通过 Globalstar 卫星发求救信息、短信和共享位置。",
+    "diff": "走 Globalstar 专用频段，不依赖运营商；对用户仍免费（据报道 2026-09 再次延长免费期）。据部分来源，Globalstar 网络可能在 2027 年后转向 Amazon Leo，交易状态未能查证。",
+    "ties": "Globalstar（GSAT）；Amazon Leo（据报道，未确认）",
+    "unverified": true,
+    "src": [
+     [
+      "The Ultimate Guide to Direct-to-Cell Satellite Phone Service（SatelliteInternet.com）",
+      "https://www.satelliteinternet.com/resources/satellite-phone-service/"
+     ]
+    ]
+   },
+   "QCOM": {
+    "products": "手机 5G 基带中的 NTN（非地面网络）卫星通信支持",
+    "what": "在手机基带芯片里加入按 3GPP 标准连接卫星的能力，让手机厂不需要额外芯片就能支持卫星消息。",
+    "diff": "标准化 NTN 路线与 Apple 的专用频段方案不同，受益于运营商 + 卫星合作的普及；今天未查到 2026 年的具体产品更新。",
+    "ties": "安卓手机厂、卫星运营商",
+    "unverified": true,
+    "src": [
+     [
+      "Direct-to-Cell Satellite 2026: Starlink vs AST SpaceMobile（AIO Apex）",
+      "https://aioapex.com/en/blog/direct-to-cell-satellite-is-finally-real-but-the-fight-is-about-who-controls-it-mucngzkz"
+     ]
+    ]
+   },
+   "VOD": {
+    "products": "与 AST SpaceMobile 合作的欧洲卫星直连服务（合资 SatCo）",
+    "what": "在欧洲用 Vodafone 频谱让手机直连 AST 卫星，覆盖偏远地区。",
+    "diff": "今天未查到 2026 年欧洲服务的最新进展；AST 称约 45~60 颗卫星才能连续覆盖美国、欧洲、日本等关键市场。",
+    "ties": "AST SpaceMobile（ASTS）",
+    "unverified": true,
+    "src": [
+     [
+      "AST SpaceMobile targets beta D2D service with next BlueBird launch（TelecomsTechNews）",
+      "https://www.telecomstechnews.com/news/ast-spacemobile-d2d-network-bluebird-launch/"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "ASTS",
+    "b": "T",
+    "type": "合作",
+    "desc": "AST 用 AT&T 频谱提供卫星直连，双方完成首次地面—卫星网络切换测试。",
+    "src": [
+     "AST SpaceMobile targets beta D2D service with next BlueBird launch（TelecomsTechNews）",
+     "https://www.telecomstechnews.com/news/ast-spacemobile-d2d-network-bluebird-launch/"
+    ]
+   },
+   {
+    "a": "ASTS",
+    "b": "VZ",
+    "type": "合作",
+    "desc": "Verizon 是 AST 在美国的首批运营商伙伴，初期为非连续覆盖。",
+    "src": [
+     "AST SpaceMobile targets beta D2D service with next BlueBird launch（TelecomsTechNews）",
+     "https://www.telecomstechnews.com/news/ast-spacemobile-d2d-network-bluebird-launch/"
+    ]
+   },
+   {
+    "a": "SpaceX",
+    "b": "TMUS",
+    "type": "合作",
+    "desc": "T-Satellite 基于 Starlink Direct to Cell，提供短信和部分应用数据。",
+    "src": [
+     "Starlink T-Satellite in 2026: Where the Rollout Stands（5G World Pro）",
+     "https://5gworldpro.com/blog/2026/07/22/starlink-t-satellite-in-2026-where-the-rollout-actually-stands/"
+    ]
+   },
+   {
+    "a": "SpaceX",
+    "b": "TMUS",
+    "type": "竞争",
+    "desc": "据报道 SpaceX 计划推出直接面向消费者的 Starlink Mobile，可能与合作运营商竞争。",
+    "src": [
+     "The Ultimate Guide to Direct-to-Cell Satellite Phone Service（SatelliteInternet.com）",
+     "https://www.satelliteinternet.com/resources/satellite-phone-service/"
+    ]
+   },
+   {
+    "a": "GSAT",
+    "b": "AAPL",
+    "type": "供应",
+    "desc": "Apple 的卫星 SOS / 短信 / 查找功能运行在 Globalstar 网络上。",
+    "src": [
+     "The Ultimate Guide to Direct-to-Cell Satellite Phone Service（SatelliteInternet.com）",
+     "https://www.satelliteinternet.com/resources/satellite-phone-service/"
+    ]
+   },
+   {
+    "a": "SpaceX",
+    "b": "ASTS",
+    "type": "供应",
+    "desc": "BlueBird 卫星由 SpaceX 猎鹰 9 号发射，同时 Starlink 是 AST 的直接竞争对手。",
+    "src": [
+     "SpaceX launches 3 giant BlueBird direct-to-cell satellites（Space.com）",
+     "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-ast-spacemobile-11-13-direct-to-cell-satellites"
+    ]
+   }
+  ]
+ },
+ "aerospace/sat/adcs": {
+  "updated": "2026-12-08",
+  "note": "姿态控制（反作用轮、星敏感器、控制力矩陀螺）是卫星“稳住方向”的零件，小卫星时代从定制走向标准化货架产品。格局在变：RTX 已把 Blue Canyon 卖给加拿大 MDA Space（11-27 完成），Rocket Lab 靠收购 Sinclair 自产并对外卖，垂直整合的卫星厂在把这一环收进内部。",
+  "companies": {
+   "RKLB": {
+    "products": "反作用轮、星敏感器（源自 2020 年收购的 Sinclair Interplanetary），以及完整卫星平台",
+    "what": "反作用轮靠转动飞轮让卫星转向；星敏感器拍星空来判断卫星朝向。Rocket Lab 既自用也卖给其他卫星制造商。",
+    "diff": "垂直整合：零件 + 卫星平台 + 发射一起提供；据报道 Neutron 约一半运力将用于自家卫星，零件业务服务于这一战略。",
+    "ties": "自有卫星项目、外部卫星制造商",
+    "src": [
+     [
+      "Rocket Lab's Satellite Components Business Supplies Other Spacecraft Builders（NewSpace Economy）",
+      "https://newspaceeconomy.ca/2026/11/23/rocket-lab-satellite-components-other-spacecraft-builders/"
+     ]
+    ]
+   },
+   "RTX": {
+    "products": "原 Blue Canyon Technologies 的姿控部件与小卫星平台（已出售）",
+    "what": "Blue Canyon 做星敏感器、反作用轮、控制力矩陀螺和小卫星平台。",
+    "diff": "RTX 已于 2026-11-27 把 Blue Canyon 卖给 MDA Space，现改名 MDA Space USA；RTX 不再是这一零件的直接参与者。",
+    "ties": "MDA Space（买方）",
+    "src": [
+     [
+      "MDA Space Completes Blue Canyon Technologies Acquisition（NewSpace Economy）",
+      "https://newspaceeconomy.ca/2026/11/28/mda-space-completes-blue-canyon-technologies-acquisition/"
+     ]
+    ]
+   },
+   "HON": {
+    "products": "航天级惯性测量单元、控制力矩陀螺等姿控 / 导航部件",
+    "what": "给卫星和航天器提供测量姿态和产生转向力矩的高可靠部件，偏大型、高价值任务。",
+    "diff": "今天未查到 2026 年该业务的具体更新，属传统大卫星供应商路线。",
+    "ties": "政府与商业大卫星项目",
+    "unverified": true,
+    "src": [
+     [
+      "MDA Space USA ADCS 产品目录（2026）",
+      "https://mdaspaceusa.com/wp-content/uploads/ADCS-2026.pdf"
+     ]
+    ]
+   },
+   "TDY": {
+    "products": "航天级成像传感器与探测器（可用于星敏感器等）",
+    "what": "做卫星上的图像传感器，星敏感器和对地观测载荷都会用到。",
+    "diff": "今天未查到 2026 年姿控相关的具体更新；更偏传感器供应商而非整套姿控系统。",
+    "ties": "卫星与载荷制造商",
+    "unverified": true,
+    "src": [
+     [
+      "MDA Space USA ADCS 产品目录（2026）",
+      "https://mdaspaceusa.com/wp-content/uploads/ADCS-2026.pdf"
+     ]
+    ]
+   },
+   "RDW": {
+    "products": "太阳翼、展开结构、摄像与姿控 / 导航相关部件",
+    "what": "给卫星提供结构、能源和部分导航敏感器。",
+    "diff": "今天未查到 2026 年姿控部件的具体来源，需后续核实。",
+    "ties": "政府与商业卫星项目",
+    "unverified": true,
+    "src": [
+     [
+      "MDA Space USA ADCS 产品目录（2026）",
+      "https://mdaspaceusa.com/wp-content/uploads/ADCS-2026.pdf"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "RTX",
+    "b": "MDA Space",
+    "type": "收购",
+    "desc": "MDA Space 于 2026-11-27 完成收购 RTX 旗下 Blue Canyon Technologies，改名 MDA Space USA。",
+    "src": [
+     "MDA Space Completes Blue Canyon Technologies Acquisition（NewSpace Economy）",
+     "https://newspaceeconomy.ca/2026/11/28/mda-space-completes-blue-canyon-technologies-acquisition/"
+    ]
+   },
+   {
+    "a": "MDA Space",
+    "b": "RKLB",
+    "type": "竞争",
+    "desc": "两家都对外销售星敏感器和反作用轮，同时自产卫星平台。",
+    "src": [
+     "Blue Canyon Technologies Connects Satellite Buses and Precision Components（NewSpace Economy）",
+     "https://newspaceeconomy.ca/2026/11/22/blue-canyon-technologies-buses-precision-components/"
+    ]
+   },
+   {
+    "a": "RKLB",
+    "b": "Sinclair Interplanetary",
+    "type": "收购",
+    "desc": "2020 年收购 Sinclair，获得星敏感器和反作用轮产品线。",
+    "src": [
+     "Rocket Lab's Satellite Components Business Supplies Other Spacecraft Builders（NewSpace Economy）",
+     "https://newspaceeconomy.ca/2026/11/23/rocket-lab-satellite-components-other-spacecraft-builders/"
+    ]
+   }
+  ]
  }
 }
