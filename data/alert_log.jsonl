@@ -2271,3 +2271,11 @@
 {"ts": "2026-12-08T18:09:11+00:00", "title": "🔴 VZ 进入「回调风险」", "body": "Verizon Communications Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 68；处于52周区间的 88% 位置；偏离200日线 +6%", "priority": "normal", "sent": true}
 {"ts": "2026-12-08T18:09:11+00:00", "title": "🚀 CSCO 单日 +8.0%", "body": "Cisco Systems, Inc. 收于 119.49。信号：回调风险。", "priority": "low", "sent": true}
 {"ts": "2026-12-08T18:09:11+00:00", "title": "🚀 FSLY 单日 +10.2%", "body": "Fastly, Inc. 收于 20.84。信号：中性。", "priority": "low", "sent": true}
+{"ts": "2026-12-08T18:40:22+00:00", "title": "🔴 IBM 进入「回调风险」", "body": "International Business Machines：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 73；处于52周区间的 67% 位置；偏离200日线 +18%", "priority": "normal", "sent": true}
+{"ts": "2026-12-08T18:40:22+00:00", "title": "🔴 IOT 进入「回调风险」", "body": "Samsara Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 60；处于52周区间的 92% 位置；偏离200日线 +21%", "priority": "normal", "sent": true}
+{"ts": "2026-12-08T18:40:23+00:00", "title": "🔴 SMRT 进入「回调风险」", "body": "SmartRent, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 65；处于52周区间的 68% 位置；偏离200日线 +31%", "priority": "normal", "sent": true}
+{"ts": "2026-12-08T18:40:23+00:00", "title": "💥 AEHR 单日 -8.1%", "body": "Aehr Test Systems 收于 42.18。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-08T18:40:23+00:00", "title": "💥 ARQQ 单日 -10.0%", "body": "Arqit Quantum Inc. 收于 18.68。信号：中性。", "priority": "low", "sent": true}
+{"ts": "2026-12-08T19:08:17+00:00", "title": "🌊 航空航天 二浪：价格先行，财报待验证", "body": "此前：启动初期。已满足：上涨广度、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-08T19:08:17+00:00", "title": "🔴 TRV 进入「回调风险」", "body": "The Travelers Companies, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 57；处于52周区间的 98% 位置；偏离200日线 +19%", "priority": "normal", "sent": true}
+{"ts": "2026-12-08T19:08:18+00:00", "title": "🔴 XMTR 进入「回调风险」", "body": "Xometry, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 52；处于52周区间的 89% 位置；偏离200日线 +37%", "priority": "normal", "sent": true}
