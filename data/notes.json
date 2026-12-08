@@ -168,6 +168,11 @@
   ],
   "AMZN": [
    {
+    "date": "2026-12-08",
+    "text": "预期面小幅偏负：欧盟认定 AWS 为 DMA 云服务守门人，6 个月内须满足迁移 / 互操作等义务；据 Reuters 转述，Amazon 计划挑战（据 DCD）。",
+    "url": "https://www.datacenterdynamics.com/en/news/eu-antitrust-investigation-concludes-microsoft-and-amazon-are-gatekeepers/"
+   },
+   {
     "date": "2026-12-07",
     "text": "产业面偏正：入股 Blue Origin（首轮外部融资超 100 亿美元、估值 1,400 亿美元），并已预订 70 次 New Glenn 9×4 发射用于 Leo 星座，发射产能瓶颈有望缓解。",
     "url": "https://siliconangle.com/2026/12/07/jeff-bezos-blue-origin-raises-10b-in-first-outside-funding-round/"
@@ -186,11 +191,6 @@
     "date": "2026-12-03",
     "text": "产业面（Leo 星座部署）偏正：据 CNBC 标题，Amazon 向 Blue Origin 购买 120 次卫星发射以应对运力紧张（未查到正文；官网此前公开的合同为 12 次 + 最多 15 次选择权）。",
     "url": "https://www.blueorigin.com/news/amazon-selects-new-glenn-for-kuiper"
-   },
-   {
-    "date": "2026-12-03",
-    "text": "产业面（航天）偏正：据 Seeking Alpha 标题，从 Blue Origin 再锁定 120 次发射（细节未查证），Leo 部署的发射瓶颈若属实将缓解。",
-    "url": "https://seekingalpha.com/symbol/AMZN/news?source=feed_symbol_AMZN"
    }
   ],
   "WULF": [
@@ -410,6 +410,11 @@
   ],
   "MSFT": [
    {
+    "date": "2026-12-08",
+    "text": "预期面小幅偏负：欧盟认定 Azure 为 DMA 云服务守门人，6 个月合规期；微软批评未同时纳入 Google Cloud（据 DCD）。",
+    "url": "https://www.datacenterdynamics.com/en/news/eu-antitrust-investigation-concludes-microsoft-and-amazon-are-gatekeepers/"
+   },
+   {
     "date": "2026-12-07",
     "text": "产业面（AI 应用层）小幅偏正：与英伟达、OpenAI、Notion 成立 Interoperable Context 工作组，推动 agent 间上下文交接的通用格式；目前只有公开信、尚无规范。",
     "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/"
@@ -428,11 +433,6 @@
     "date": "2026-11-18",
     "text": "政策面偏负（待查证）：据 Reuters 标题，美国议员要求微软就其与字节跳动 AI 合作谈判的报道做简报（细节未查证）；同日微软参与认购 Anthropic 同步私募（TechCrunch），模型层敞口增加。",
     "url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/"
-   },
-   {
-    "date": "2026-11-17",
-    "text": "产业面 / 预期面向上（早期）：Ignite 2026 把 Copilot 重构为 Chat + Cowork + Autopilot，常驻 agent 拥有独立 Entra 身份，Agent 365 按 agent 完成工作量计 ROI，回应企业“AI 支出说不清价值”的瓶颈；Autopilot 仅对 Frontier 计划开放、定价未披露，为厂商叙事。现价 506.24，位于 2027 前瞻中值 512.85 下方。",
-    "url": "https://siliconangle.com/2026/11/18/at-ignite-2026-microsoft-reinvents-copilot-as-the-autonomous-engine-of-enterprise-work/"
    }
   ],
   "QBTS": [
@@ -1928,12 +1928,12 @@
  "daily": [
   {
    "date": "2026-12-08",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布；【06:29 更新，含 Summizer 新增的 15 篇】）五个面的整体结论与 12-07 收盘一致：资金面“钱贵”、情绪中性偏恐惧、AI 需求预期被下修。据 Reuters / Seeking Alpha 标题，美股期货在昨日 AI 抛售后小幅回升、NVDA 盘前结束四连跌反弹，属情绪面的技术性修复，尚无基本面新信息支撑。NVDA 的预期面（治理 / 披露）又多一条：一名股东 12-05 在特拉华衡平法院提起派生诉讼，指董事会在外部调查结束前复聘黄仁勋违反信义义务（据 CNBC / Reuters，指控未经法院认定）；同时据 CNBC，部分英伟达芯片分销商因 11-19 生效的出口新规把 B300 等订单优先投向美国数据中心（约 1.5 亿美元的两笔服务器交易被转向美国），说明合规成本正在把非美渠道需求挤回美国，对总需求是中性、对东南亚渠道偏负（判断）。量子板块产业面明显偏正：D-Wave 宣布收购年收入超 1 亿美元的国防承包商 Davidson、IonQ 拿到私营 neocloud 的整机订单、Atom Computing 以 59 亿美元估值融资 3.55 亿美元、IQM 在赫尔辛基增发 8,250 万欧元——资本仍在持续流入量子，但上市公司的收入结构在向服务 / 并购来源偏移。本周验证点不变：NVDA 10-Q（12-09 截止）与 12-10 闭门听证、FOMC 与 AVGO / ADBE（12-09）、SNPS / AVAV（今天盘后）。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布；【06:29 更新，含 Summizer 新增的 15 篇】）五个面的整体结论与 12-07 收盘一致：资金面“钱贵”、情绪中性偏恐惧、AI 需求预期被下修。据 Reuters / Seeking Alpha 标题，美股期货在昨日 AI 抛售后小幅回升、NVDA 盘前结束四连跌反弹，属情绪面的技术性修复，尚无基本面新信息支撑。NVDA 的预期面（治理 / 披露）又多一条：一名股东 12-05 在特拉华衡平法院提起派生诉讼，指董事会在外部调查结束前复聘黄仁勋违反信义义务（据 CNBC / Reuters，指控未经法院认定）；同时据 CNBC，部分英伟达芯片分销商因 11-19 生效的出口新规把 B300 等订单优先投向美国数据中心（约 1.5 亿美元的两笔服务器交易被转向美国），说明合规成本正在把非美渠道需求挤回美国，对总需求是中性、对东南亚渠道偏负（判断）。量子板块产业面明显偏正：D-Wave 宣布收购年收入超 1 亿美元的国防承包商 Davidson、IonQ 拿到私营 neocloud 的整机订单、Atom Computing 以 59 亿美元估值融资 3.55 亿美元、IQM 在赫尔辛基增发 8,250 万欧元——资本仍在持续流入量子，但上市公司的收入结构在向服务 / 并购来源偏移。本周验证点不变：NVDA 10-Q（12-09 截止）与 12-10 闭门听证、FOMC 与 AVGO / ADBE（12-09）、SNPS / AVAV（今天盘后）。【07:28 更新，含 Summizer 新增的 4 篇】五个面整体结论不变。监管侧（预期面）新增一条：据 DataCenterDynamics，欧盟委员会结束调查，维持 6 月的初步结论，认定 AWS 与 Azure 云服务为 DMA“守门人”，给出 6 个月合规期，理由明确提到 AI 投资强化了客户锁定；据其转述 Reuters，Amazon 计划挑战、Microsoft 批评未纳入 Google（终局决定细节未独立查证）。这对 AMZN / MSFT 是欧洲云业务的迁移、捆绑约束，属预期面小幅偏负，不改变 AI 资本开支主线。情绪面：VIX 升至 22.1（近一年 85% 分位，恐慌升温），与“情绪中性偏恐惧”一致、略向恐惧一侧移动；量子 / 机器人 / 航天的浪位推送在 06:41~07:15 之间来回切换，属于盘中数据抖动，不作为浪位变化依据。",
    "sectors": {
-    "ai": "据 CNBC，出口新规（禁止中国企业远程使用境外数据中心的先进芯片）生效后，部分英伟达分销商优先做美国本土交易（两笔服务器合计约 1.5 亿美元、5~10 笔 B300 只发美国），渠道层面把需求往美国集中，对 neocloud 的美国产能是边际利好、对东南亚 / 中东渠道偏负（判断）。产业面：Cloudflare 与 Nebius 计划为 AI 应用提供整合的安全与流量服务（据 Seeking Alpha 标题，细节未查证）；硅光推理芯片 Ceres 融资 6,500 万美元（Micron Ventures 参投，尚未商用、计划 2027 年 3 月 OFC 演示），说明“每焦耳算力”成为推理芯片的新竞争维度，但离量产很远。数据中心选址侧，DayOne 计划在葡萄牙退役煤电厂建 440MW 园区（50 亿欧元，2029 年首期），ERCOT 审议中的并网申请超过 474GW、仅 6 个项目愿意公开能耗与用水，德州新州长主张在规则出台前暂停新数据中心——电力与社会许可仍是供给侧约束。",
-    "quantum": "产业面偏正、资本持续流入：① D-Wave 与 Davidson Technologies 签股份收购协议（SEC 8-K，协议日 12-04，金额未披露），Davidson 2026 财年收入有望超 1 亿美元、EBITDA 为正，预计增厚调整后 EBITDA；合并后收入大部分将来自国防工程服务而非量子本身，换来的是保密资质与国防客户渠道。② IonQ 与犹他州 Notch Compute 签多年协议，一台 100 比特 Tempo 预计 2027 年下半年部署，打包 QKD、原子钟与三年应用开发（金额未披露）——买家是自称“量子 neocloud”的私营算力公司，销售渠道开始从政府扩展到私人资本。③ 一级市场：Atom Computing D 轮 3.55 亿美元、估值 59 亿美元，Quobly A 轮扩至 1.4 亿欧元；IQM 在赫尔辛基增发 8,250 万欧元（芬兰养老金 Ilmarinen 投 5,500 万欧元），订单积压 1.025 亿欧元（公司口径）。④ Quantum Machines 发布用 AI agent 自动校准 QPU 的 Quanta（保真度数字为公司演示）。浪位不变。",
+    "ai": "据 CNBC，出口新规（禁止中国企业远程使用境外数据中心的先进芯片）生效后，部分英伟达分销商优先做美国本土交易（两笔服务器合计约 1.5 亿美元、5~10 笔 B300 只发美国），渠道层面把需求往美国集中，对 neocloud 的美国产能是边际利好、对东南亚 / 中东渠道偏负（判断）。产业面：Cloudflare 与 Nebius 计划为 AI 应用提供整合的安全与流量服务（据 Seeking Alpha 标题，细节未查证）；硅光推理芯片 Ceres 融资 6,500 万美元（Micron Ventures 参投，尚未商用、计划 2027 年 3 月 OFC 演示），说明“每焦耳算力”成为推理芯片的新竞争维度，但离量产很远。数据中心选址侧，DayOne 计划在葡萄牙退役煤电厂建 440MW 园区（50 亿欧元，2029 年首期），ERCOT 审议中的并网申请超过 474GW、仅 6 个项目愿意公开能耗与用水，德州新州长主张在规则出台前暂停新数据中心——电力与社会许可仍是供给侧约束。【07:28】欧盟认定 AWS / Azure 为 DMA 守门人（据 DCD），云上 AI 服务的捆绑与迁移门槛将受约束，6 个月后看两家合规方案；纽约时报起诉 SpaceXAI 用其内容训练 Grok（据 TechCrunch），训练数据的版权成本继续显性化。数据中心供给侧又一例“自建表后燃气电厂”：Clean Holding Company 计划在德州 Newton County 投资最高 125 亿美元建数据中心 + 电厂园区（发电容量 1.8GW 起、计划可扩至 3.3GW，目标 2027 年初首次供电，据 DCD），与此前德州一连串燃气配套项目同向——电力仍是 AI 产业面的约束和受益点。Vertiv 在阿联酋开设 PowerBar 母线槽工厂（据 DCD 标题，细节未查证）。",
+    "quantum": "产业面偏正、资本持续流入：① D-Wave 与 Davidson Technologies 签股份收购协议（SEC 8-K，协议日 12-04，金额未披露），Davidson 2026 财年收入有望超 1 亿美元、EBITDA 为正，预计增厚调整后 EBITDA；合并后收入大部分将来自国防工程服务而非量子本身，换来的是保密资质与国防客户渠道。② IonQ 与犹他州 Notch Compute 签多年协议，一台 100 比特 Tempo 预计 2027 年下半年部署，打包 QKD、原子钟与三年应用开发（金额未披露）——买家是自称“量子 neocloud”的私营算力公司，销售渠道开始从政府扩展到私人资本。③ 一级市场：Atom Computing D 轮 3.55 亿美元、估值 59 亿美元，Quobly A 轮扩至 1.4 亿欧元；IQM 在赫尔辛基增发 8,250 万欧元（芬兰养老金 Ilmarinen 投 5,500 万欧元），订单积压 1.025 亿欧元（公司口径）。④ Quantum Machines 发布用 AI agent 自动校准 QPU 的 Quanta（保真度数字为公司演示）。浪位不变。【07:28】Wellcome Leap 启动三年 4,000 万美元的 Q4Bio 2.0（IBM、Quantinuum、QuEra 提供硬件，阿斯利康、诺华定义门槛），聚焦 P450 药物代谢预测（据 The Quantum Insider，发布方口径）——应用侧资金继续流入，但属非营利项目资助，对上市公司收入影响很小。",
     "robotics": "无重要新信息。",
-    "aerospace": "无重要新信息。SpaceX 与特斯拉合并终止的后续评论（Barron's、WSJ 称未来仍可能重启）不构成新事实。",
+    "aerospace": "无重要新信息。SpaceX 与特斯拉合并终止的后续评论（Barron's、WSJ 称未来仍可能重启）不构成新事实。【07:28】纽约时报起诉 SpaceXAI（Grok 训练版权），对 SpaceX 体系是法律 / 成本层面的新事项，尚无金额与时间表。",
     "autonomous": "无重要新信息。TSLA 合并终止后的评论集中在“Cybercab / Optimus 需要自证”（Reuters 标题），与 12-07 研判一致；方舟仍在增持 SpaceX（据 Seeking Alpha 标题）。"
    },
    "watch": [
@@ -1986,6 +1986,26 @@
     [
      "DCD：ERCOT asks data centers to disclose energy and water use",
      "https://www.datacenterdynamics.com/en/news/ercot-asks-texas-data-centers-to-voluntarily-disclose-energy-and-water-use-ahead-of-2027-legislative-session/"
+    ],
+    [
+     "EU antitrust investigation concludes Microsoft and Amazon are \"gatekeepers\"（DCD）",
+     "https://www.datacenterdynamics.com/en/news/eu-antitrust-investigation-concludes-microsoft-and-amazon-are-gatekeepers/"
+    ],
+    [
+     "The New York Times sues SpaceXAI（TechCrunch）",
+     "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+    ],
+    [
+     "Clean Holding Company plots up to $12.5bn data center and gas power plant（DCD）",
+     "https://www.datacenterdynamics.com/en/news/clean-holding-company-plots-up-to-125bn-data-center-and-gas-power-plant-in-newton-county-texas/"
+    ],
+    [
+     "Wellcome Leap launches $40M quantum program（The Quantum Insider）",
+     "https://thequantuminsider.com/2026/12/08/wellcome-leap-launches-40-million-quantum-computing-program-to-help-design-safer-and-more-effective-drugs/"
+    ],
+    [
+     "欧盟委员会 6 月初步结论（DMA 官网）",
+     "https://digital-markets-act.ec.europa.eu/commission-reaches-preliminary-position-amazons-and-microsofts-market-leading-cloud-services-should-2026-06-25_en"
     ]
    ]
   },
@@ -4293,7 +4313,7 @@
    ]
   }
  ],
- "updated": "2026-12-08T06:29",
+ "updated": "2026-12-08T07:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-07",

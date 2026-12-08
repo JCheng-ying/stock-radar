@@ -2214,3 +2214,27 @@
 {"ts": "2026-12-08T01:35:46+00:00", "title": "🔄 数据已追上，期间共 44 条变化", "body": "💥 24 条：AAOI、AEHR、AEVA、APLD、ARQQ、AXTI、BTDR、CBRS、CLS、COHR、GETY、INVZ…\n🔴 16 条：ACN、ALSN、ARQQ、CR、CRWD、DD、ECL、GXO、HEI、IOT、NPK、PAG…\n🚀 2 条：CHPT、KSCP\n🟢 1 条：AAON\n📅 1 条：RR\n详情见网页「推送记录」和各公司页面。", "priority": "normal", "sent": true}
 {"ts": "2026-12-08T03:13:47+00:00", "title": "🔄 数据已追上，期间共 39 条变化", "body": "💥 20 条：AAOI、AEHR、APLD、ARQQ、AXTI、CHPT、DRSHF、INVZ、IREN、KDK、KSCP、LEU…\n🟢 17 条：ADI、ALNT、CE、CGNX、CHPT、COHU、DDOG、DLR、HUBB、MTRN、MU、MYRG…\n🔴 2 条：MMSI、SONO\n详情见网页「推送记录」和各公司页面。", "priority": "normal", "sent": true}
 {"ts": "2026-12-08T05:29:32+00:00", "title": "📝 研判更新 21:29", "body": "据 Semafor，英伟达部分董事倾向再推迟 12-09 截止的 10-Q，可能涉及 Megaspeed 相关收入重新分类，再延期即进入逾期申报；法务总顾问证词点名 Supermicro。 涉及：NVDA SMCI", "priority": "normal", "sent": true}
+{"ts": "2026-12-08T14:29:29+00:00", "title": "📝 研判更新 06:29", "body": "D-Wave 宣布收购年收入超 1 亿美元的国防承包商 Davidson（金额未披露）；IonQ 获私营 neocloud 整机订单；英伟达遭股东派生诉讼、分销商转向美国订单。涉及：QBTS IONQ NVDA", "priority": "normal", "sent": true}
+{"ts": "2026-12-08T14:41:17+00:00", "title": "🟢 LHX 进入「关注买点」", "body": "L3Harris Technologies, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 51；处于52周区间的 22% 位置；偏离200日线 -10%", "priority": "high", "sent": true}
+{"ts": "2026-12-08T14:41:17+00:00", "title": "🌊 量子计算 二浪：尚未启动", "body": "此前：财报已改善，价格未反映。已满足：收入增速、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-08T14:41:18+00:00", "title": "🔴 CRWD 进入「回调风险」", "body": "CrowdStrike Holdings, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 55；处于52周区间的 86% 位置；偏离200日线 +37%", "priority": "normal", "sent": true}
+{"ts": "2026-12-08T14:41:18+00:00", "title": "🔴 DD 进入「回调风险」", "body": "DuPont de Nemours, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 62；处于52周区间的 95% 位置；偏离200日线 +14%", "priority": "normal", "sent": true}
+{"ts": "2026-12-08T14:41:18+00:00", "title": "🔴 SAIL 进入「回调风险」", "body": "SailPoint, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 58；处于52周区间的 83% 位置；偏离200日线 +47%", "priority": "normal", "sent": true}
+{"ts": "2026-12-08T14:41:19+00:00", "title": "💥 DRSHF 单日 -9.9%", "body": "Droneshield Ltd 收于 0.83。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-08T14:41:19+00:00", "title": "🚀 WNC 单日 +8.7%", "body": "Wabash National Corporation 收于 12.4。信号：谨慎。", "priority": "low", "sent": true}
+{"ts": "2026-12-08T15:10:36+00:00", "title": "🟢 CHPT 进入「关注买点」", "body": "ChargePoint Holdings, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 37；处于52周区间的 34% 位置；偏离200日线 +1%", "priority": "high", "sent": true}
+{"ts": "2026-12-08T15:10:36+00:00", "title": "🟢 KNX 进入「关注买点」", "body": "Knight-Swift Transportation Hol：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 43；处于52周区间的 35% 位置；偏离200日线 -8%", "priority": "high", "sent": true}
+{"ts": "2026-12-08T15:10:36+00:00", "title": "🟢 PRLB 进入「关注买点」", "body": "Proto Labs, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 47；处于52周区间的 34% 位置；偏离200日线 -9%", "priority": "high", "sent": true}
+{"ts": "2026-12-08T15:10:37+00:00", "title": "🟢 ROG 进入「关注买点」", "body": "Rogers Corporation：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 44；处于52周区间的 41% 位置；偏离200日线 -9%", "priority": "high", "sent": true}
+{"ts": "2026-12-08T15:10:37+00:00", "title": "🌊 量子计算 二浪：财报已改善，价格未反映", "body": "此前：尚未启动。已满足：收入增速、EBITDA 利润率（经营效率）、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-08T15:10:37+00:00", "title": "🌊 机器人 一浪：尚未启动", "body": "此前：财报已改善，价格未反映。已满足：收入增速、EBITDA 利润率（经营效率）", "priority": "high", "sent": true}
+{"ts": "2026-12-08T15:10:37+00:00", "title": "🌊 航空航天 二浪：价格先行，财报待验证", "body": "此前：财报已改善，价格未反映。已满足：上涨广度、毛利率（产品力）、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-08T15:10:38+00:00", "title": "🔴 ACN 进入「回调风险」", "body": "Accenture plc：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 58；处于52周区间的 83% 位置；偏离200日线 +35%", "priority": "normal", "sent": true}
+{"ts": "2026-12-08T15:10:38+00:00", "title": "🔴 GEHC 进入「回调风险」", "body": "GE HealthCare Technologies Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 61；处于52周区间的 86% 位置；偏离200日线 +20%", "priority": "normal", "sent": true}
+{"ts": "2026-12-08T15:10:38+00:00", "title": "🔴 PAG 进入「回调风险」", "body": "Penske Automotive Group, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 62；处于52周区间的 92% 位置；偏离200日线 +14%", "priority": "normal", "sent": true}
+{"ts": "2026-12-08T15:10:39+00:00", "title": "🚀 DDOG 单日 +9.9%", "body": "Datadog, Inc. 收于 191.98。信号：中性。", "priority": "low", "sent": true}
+{"ts": "2026-12-08T15:10:39+00:00", "title": "🚀 INVZ 单日 +9.2%", "body": "Innoviz Technologies Ltd. 收于 2.2。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-08T15:10:39+00:00", "title": "还有 2 条更新", "body": "💥 LAES 单日 -15.4%\n🚀 OKTA 单日 +8.0%", "priority": "low", "sent": true}
+{"ts": "2026-12-08T15:15:57+00:00", "title": "🌊 航空航天 三浪：价格先行，财报待验证", "body": "此前：尚未启动。已满足：上涨广度", "priority": "high", "sent": true}
+{"ts": "2026-12-08T15:15:57+00:00", "title": "😱 VIX 22.1：恐慌升温(≥22)", "body": "VIX 22.1，处于近一年 85% 分位——恐慌升温", "priority": "high", "sent": true}
+{"ts": "2026-12-08T15:15:57+00:00", "title": "💥 INDI 单日 -8.6%", "body": "indie Semiconductor, Inc. 收于 1.43。信号：弱势。", "priority": "low", "sent": true}
