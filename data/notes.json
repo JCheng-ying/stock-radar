@@ -3,6 +3,11 @@
   "NVDA": [
    {
     "date": "2026-12-07",
+    "text": "预期面（披露）进一步偏负：据 Reuters 转述 Semafor，部分董事希望推迟 12-09 截止的 10-Q 以厘清财务报告与内控问题，可能修改包括把 Megaspeed 相关收入重新分类；再延期将成为逾期申报者。风险从内控结论延伸到收入确认。",
+    "url": "https://whbl.com/2026/12/07/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay-semafor-reports/"
+   },
+   {
+    "date": "2026-12-07",
     "text": "产业面中性偏正：加入 Interoperable Context 工作组（agent 上下文通用格式），多 agent 串联若更顺畅将增加推理调用量（判断）；同日 AMD 收购 Robotec.ai，在机器人仿真层与 Isaac Sim 形成直接竞争。",
     "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/"
    },
@@ -20,11 +25,6 @@
     "date": "2026-12-07",
     "text": "财务披露线延续：周五 NT 10-Q 承认内控重大缺陷，周一盘前再跌约 4%，公司称周三前补交、以往报表未错报；预期面仍由 10-Q 内容决定。",
     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63881120/nvidia-stock-tumbles-amid-10-q-filing-delay-reports"
-   },
-   {
-    "date": "2026-12-06",
-    "text": "预期面（出口管制）偏负的慢变量：据标题，议员质询 Lutnick 对英伟达出口的监管并讨论收紧芯片管制，司法部调查 Megaspeed 前高管；英伟达在 Megaspeed 案中是证人而非对象，刑事风险叙事未再恶化。",
-    "url": "https://scmp.com/tech/tech-war/article/3374742/us-details-criminal-probe-nvidia-customer-megaspeed-over-potential-chip-diversion"
    }
   ],
   "ANET": [
@@ -592,6 +592,11 @@
   ],
   "SMCI": [
    {
+    "date": "2026-12-07",
+    "text": "预期面（监管）偏负：据 CNBC，英伟达法务总顾问在国会闭门问询中称记得的最早转运疑虑“可能”涉及 Supermicro，英伟达曾拦下多笔 Supermicro 潜在交易；联合创始人 Liaw 案已不认罪，起诉书未指控英伟达。收 23.08（−5.9%），处 2027 前瞻区间 18.90 / 26.55 / 37.46 的下沿~中值段。",
+    "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html"
+   },
+   {
     "date": "2026-11-23",
     "text": "基本面（价格）向上、客户关系承压：FT 称 SMCI 等在交付时要求比合同价高最多 45% 以转嫁内存成本。",
     "url": "https://www.datacenterdynamics.com/en/news/ai-server-oems-hiking-prices-by-45-as-memory-shortage-bites-report/"
@@ -610,11 +615,6 @@
     "date": "2026-11-14",
     "text": "监管面：据 TechCrunch，新加坡内政部称在调查 Megaspeed 服务器经马来西亚转运的申报问题时，美方在 Supermicro 相关信息上提供协助有限，针对 Megaspeed 及另外六人的调查仍在进行；目前未见对公司的指控，但服务器整机层的合规风险上升，监管面小幅偏负。",
     "url": "https://techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit/"
-   },
-   {
-    "date": "2026-11-12",
-    "text": "据彭博，司法部在查与 Alice Huang 有关的实体是否走私超微产品到中国；公司不是被告——监管风险重新上升（情绪面向下），股价 −11.3%。",
-    "url": "https://qz.com/justice-department-alice-huang-super-micro-smuggling-china-111226"
    }
   ],
   "SPCX": [
@@ -1809,7 +1809,7 @@
   "ai": [
    {
     "date": "2026-12-07",
-    "text": "预期面转负：BI 下调 neocloud 2027~2030 支出约 40%（至 7,548 亿美元），并预计云厂商 + neocloud 资本开支增速从 2027 年约 40% 降到 2028 年高个位数；摩根大通 / 瑞银 / 摩根士丹利的 2028 年增速口径约 10% / 6% / 12%。存储卖方分歧（Bernstein 看见顶 vs 高盛看多）。当日纳指 100 约 −2%。"
+    "text": "预期面转负：BI 下调 neocloud 2027~2030 支出约 40%（至 7,548 亿美元），并预计云厂商 + neocloud 资本开支增速从 2027 年约 40% 降到 2028 年高个位数；摩根大通 / 瑞银 / 摩根士丹利的 2028 年增速口径约 10% / 6% / 12%。存储卖方分歧（Bernstein 看见顶 vs 高盛看多）。当日纳指 100 约 −2%。 盘后 Semafor 称 NVDA 10-Q 可能再延期、或涉及 Megaspeed 相关收入重新分类。"
    },
    {
     "date": "2026-12-07",
@@ -1923,9 +1923,9 @@
  "daily": [
   {
    "date": "2026-12-07",
-   "market": "（收盘后完整研判，合并 06:28~13:28 各小时增量；之后 Summizer 新增 1 篇）行情已更新到 12-07 收盘：资金面得分 17“钱贵（紧缩）”不变（10 年期 5.0%、一年 +90bp，美元指数 104.6、一年 +5.7%），但据 Reuters 标题，今天收益率和美元在 FOMC（12-08~09）前小幅回落，钱变贵的趋势没有在今天加速；情绪热度 41“中性”，VIX 23.3（近一年 87% 分位）、CNN 恐贪 32（恐惧），情绪面在中性偏恐惧区间。今天是一轮集中的 AI 去风险：据 Bloomberg 标题纳指 100 跌约 2%、英伟达领跌，本站 510 家人工确认公司中 421 家下跌、中位数 −2.6%，84 家单日波动超过 6%（几乎都是下跌，存储、neocloud、电力设备、激光雷达最集中）。驱动来自三条线：① 预期面（需求侧）——Bloomberg Intelligence 把 2027~2030 年 neocloud 支出预测下调约 40% 到 7,548 亿美元，并预计云厂商 + neocloud 资本开支增速从 2027 年约 40% 降到 2028 年的高个位数（摩根大通、瑞银、摩根士丹利的 2028 年口径分别约 10%、6%、12%，各家都在说增速放缓、不是支出减少）；② 预期面（存储）——Bernstein 把 MU 下调为“与大市同步”、目标价从 1,300 降到 760，认为 NAND 约在 2027 年中、DRAM 约在 2027 年底见顶，MU −6.7%、SNDK −11.3%，而高盛刚给 MU 买入、目标 1,100，卖方分歧很大；③ 龙头的披露 / 监管风险——NVDA −5.7% 收 130.87（10-Q 延迟 + CBS 报道 2020 年 Mellanox 交易与北京的非公开承诺），副总统万斯称黄仁勋本人不在调查中，但国会对出口管制的追问在加码。另外 TSLA 因与 SpaceX 合并谈判终止 −10.4% 收 368.12；逆势的是 MOD（+32.6%，据彭博三星洽购进入后期谈判）。浪位：AI 二浪按规则由“价格先行财报待验证”升为“启动初期”（满足相对强度、收入增速、EBITDA、RPO 四项），但今天 neocloud 普跌，这个升级主要来自过去 3 个月的相对强度，和今天的价格方向相反，需要几天确认；早间推送的量子二浪、机器人一浪降级和航天三浪升级在收盘数据里都已回到原状态，属于临界值附近的来回跳动，不当作趋势变化。宏观博主（美投，2026-10-17）认为加息是预防性、2~3 次温和加息已被定价，唯一尾部风险是通胀失控冲击 AI 融资链；本站资金面“钱贵”与他一致，但今天的冲击来自 AI 需求与融资的预测下修，而不是加息——属于他提到的“AI 融资链”风险从另一个方向出现。整体结论：资金面偏紧 + 情绪中性偏恐惧 + AI 需求预期开始被下修（基本面数据尚未下修），本周验证点是 SNPS / AVAV（12-08）、FOMC 与 AVGO / ADBE（12-09）、NVDA 10-Q、CIEN / PL（12-10），以及 MU（12-17）。 【16:28 更新，含 Summizer 新增的 3 篇】三篇都是一级市场 / 产业面信息，没有改变五个面的结论：Blue Origin 融资细节已由 SiliconANGLE 正文确认（见航天板块），属产业面偏正；Viktor（企业共享 AI 员工）B 轮 1 亿美元、估值 20 亿美元、自述 ARR 5,000 万美元，以及 Instinct 接入 DoorDash 代下单，说明应用层资金仍在流入 agent，但文章引用 Uber CFO 称 3.2 亿笔订单中只有 500 位用户用 agent 下单，消费级 agent 需求仍很早期。新闻侧 TSLA 合并终止、CoreWeave 债务讨论已在上文覆盖，整体结论不变。 【17:28 更新】盘后据 Seeking Alpha 标题，AGCO（自动驾驶板块的非人工确认公司，属于矿山 / 农业机械自动化）称网络安全事件正在干扰运营，可能影响第四季度和全年业绩（细节未查证）。这件事只让单家公司的基本面 / 预期面偏负，不涉及板块的产业面；NVDA 方面万斯称黄仁勋本人不在调查中，上文已经写过。整体结论不变。 【18:28 更新，含 Summizer 新增的 2 篇】两条都是产业面信息，不改变五个面的结论：① AMD 收购波兰机器人仿真公司 Robotec.ai（金额未披露），补齐“端侧芯片（Kria / Ryzen AI Embedded）+ 世界模型（World Labs Marble）+ 仿真验证”三层，与英伟达 Jetson / Cosmos / Isaac 形成镜像布局，属机器人板块产业面小幅偏正、对 AMD 财务暂无可量化贡献；② 微软、英伟达、OpenAI、Notion 成立 Interoperable Context 工作组，为 agent 之间交接上下文制定通用格式（目前只有公开信、尚无规范），属 AI 应用层产业面的早期信号。另据 WSJ 标题，特斯拉与 SpaceX 合并在最后关头因估值分歧告吹，与上文 SEC 文件说法一致（细节未查证）。",
+   "market": "（收盘后完整研判，合并 06:28~13:28 各小时增量；之后 Summizer 新增 1 篇）行情已更新到 12-07 收盘：资金面得分 17“钱贵（紧缩）”不变（10 年期 5.0%、一年 +90bp，美元指数 104.6、一年 +5.7%），但据 Reuters 标题，今天收益率和美元在 FOMC（12-08~09）前小幅回落，钱变贵的趋势没有在今天加速；情绪热度 41“中性”，VIX 23.3（近一年 87% 分位）、CNN 恐贪 32（恐惧），情绪面在中性偏恐惧区间。今天是一轮集中的 AI 去风险：据 Bloomberg 标题纳指 100 跌约 2%、英伟达领跌，本站 510 家人工确认公司中 421 家下跌、中位数 −2.6%，84 家单日波动超过 6%（几乎都是下跌，存储、neocloud、电力设备、激光雷达最集中）。驱动来自三条线：① 预期面（需求侧）——Bloomberg Intelligence 把 2027~2030 年 neocloud 支出预测下调约 40% 到 7,548 亿美元，并预计云厂商 + neocloud 资本开支增速从 2027 年约 40% 降到 2028 年的高个位数（摩根大通、瑞银、摩根士丹利的 2028 年口径分别约 10%、6%、12%，各家都在说增速放缓、不是支出减少）；② 预期面（存储）——Bernstein 把 MU 下调为“与大市同步”、目标价从 1,300 降到 760，认为 NAND 约在 2027 年中、DRAM 约在 2027 年底见顶，MU −6.7%、SNDK −11.3%，而高盛刚给 MU 买入、目标 1,100，卖方分歧很大；③ 龙头的披露 / 监管风险——NVDA −5.7% 收 130.87（10-Q 延迟 + CBS 报道 2020 年 Mellanox 交易与北京的非公开承诺），副总统万斯称黄仁勋本人不在调查中，但国会对出口管制的追问在加码。另外 TSLA 因与 SpaceX 合并谈判终止 −10.4% 收 368.12；逆势的是 MOD（+32.6%，据彭博三星洽购进入后期谈判）。浪位：AI 二浪按规则由“价格先行财报待验证”升为“启动初期”（满足相对强度、收入增速、EBITDA、RPO 四项），但今天 neocloud 普跌，这个升级主要来自过去 3 个月的相对强度，和今天的价格方向相反，需要几天确认；早间推送的量子二浪、机器人一浪降级和航天三浪升级在收盘数据里都已回到原状态，属于临界值附近的来回跳动，不当作趋势变化。宏观博主（美投，2026-10-17）认为加息是预防性、2~3 次温和加息已被定价，唯一尾部风险是通胀失控冲击 AI 融资链；本站资金面“钱贵”与他一致，但今天的冲击来自 AI 需求与融资的预测下修，而不是加息——属于他提到的“AI 融资链”风险从另一个方向出现。整体结论：资金面偏紧 + 情绪中性偏恐惧 + AI 需求预期开始被下修（基本面数据尚未下修），本周验证点是 SNPS / AVAV（12-08）、FOMC 与 AVGO / ADBE（12-09）、NVDA 10-Q、CIEN / PL（12-10），以及 MU（12-17）。 【16:28 更新，含 Summizer 新增的 3 篇】三篇都是一级市场 / 产业面信息，没有改变五个面的结论：Blue Origin 融资细节已由 SiliconANGLE 正文确认（见航天板块），属产业面偏正；Viktor（企业共享 AI 员工）B 轮 1 亿美元、估值 20 亿美元、自述 ARR 5,000 万美元，以及 Instinct 接入 DoorDash 代下单，说明应用层资金仍在流入 agent，但文章引用 Uber CFO 称 3.2 亿笔订单中只有 500 位用户用 agent 下单，消费级 agent 需求仍很早期。新闻侧 TSLA 合并终止、CoreWeave 债务讨论已在上文覆盖，整体结论不变。 【17:28 更新】盘后据 Seeking Alpha 标题，AGCO（自动驾驶板块的非人工确认公司，属于矿山 / 农业机械自动化）称网络安全事件正在干扰运营，可能影响第四季度和全年业绩（细节未查证）。这件事只让单家公司的基本面 / 预期面偏负，不涉及板块的产业面；NVDA 方面万斯称黄仁勋本人不在调查中，上文已经写过。整体结论不变。 【18:28 更新，含 Summizer 新增的 2 篇】两条都是产业面信息，不改变五个面的结论：① AMD 收购波兰机器人仿真公司 Robotec.ai（金额未披露），补齐“端侧芯片（Kria / Ryzen AI Embedded）+ 世界模型（World Labs Marble）+ 仿真验证”三层，与英伟达 Jetson / Cosmos / Isaac 形成镜像布局，属机器人板块产业面小幅偏正、对 AMD 财务暂无可量化贡献；② 微软、英伟达、OpenAI、Notion 成立 Interoperable Context 工作组，为 agent 之间交接上下文制定通用格式（目前只有公开信、尚无规范），属 AI 应用层产业面的早期信号。另据 WSJ 标题，特斯拉与 SpaceX 合并在最后关头因估值分歧告吹，与上文 SEC 文件说法一致（细节未查证）。 【21:29 更新】据 Reuters 转述 Semafor，英伟达部分董事不愿赶在周三（12-09）的延期截止日提交 10-Q，希望先厘清财务报告与内控问题，可能的修改从扩充风险因素 / 内控披露，到把与 Megaspeed（被指向中国转运芯片的新加坡客户）相关的收入重新分类；若再延期将进入逾期申报状态，财务团队仍按周三完成推进、时间不确定。这把 NVDA 的风险从“内控表述”推向“收入确认是否要调整”，预期面（披露）进一步偏负；另据 CNBC，法务总顾问在闭门问询中称记得的最早转运疑虑“可能”涉及 Supermicro，并称公司曾拦下多笔 Supermicro 潜在交易，与黄仁勋此前关于 Megaspeed 的说法时间点不一致。整体结论不变（资金面偏紧、情绪中性偏恐惧、AI 预期下修），但 10-Q 能否按时提交成为本周最大的单一事件。",
    "sectors": {
-    "ai": "预期面转负、产业面分化。需求侧：BI 下调 neocloud 2027~2030 支出约 40%（融资、审批、电力、客户集中度），并给出资本开支增速 2027 年约 40% → 2028 年高个位数的路径，多家投行口径不同但方向一致——这是本轮第一次由多家机构同时把“2028 年增速断崖”写进模型（判断）。融资侧：CoreWeave 30 亿美元股权融资（Jane Street 以 60 美元 / 单位、溢价约 25% 认购，附 95 美元认股权证，8-K 确认）缓解了 2027 年交付的资金缺口，但约两成潜在稀释，CRWV −5.7%、NBIS −7.8%、IREN −8.4%。存储：Bernstein 看价格见顶 vs 高盛看多，SNDK −11.3%、MU −6.7%、STX −6.2%；供给侧 Solidigm 取消纽约 450 亿美元 NAND 厂（出口许可受阻）偏正，两者方向相反。龙头：NVDA 的 Mellanox 非公开承诺被 TechCrunch 进一步关联到 DeepSeek 用 InfiniBand 网卡补 H800 带宽，若管制范围从芯片扩到网络设备，NVDA 网络业务的中国收入受影响，以太网路线（AVGO、MRVL、ANET）相对受益（Summizer 文章判断，未证实违规）。散热：三星据报洽购 MOD 进入后期（全现金约 150 亿美元含债），数据中心散热被产业资本按战略资产定价。电力设备随 AI 一起回落（BE −9.4%、VRT −8.8%、GEV −6.9%），属情绪面而非订单变化。 【16:28】应用层：Viktor B 轮 1 亿美元（DST 领投、估值 20 亿美元，ARR 5,000 万美元为公司自述），企业 agent 的瓶颈从模型转向权限与数据整合；消费级 agent 渗透率仍很低（Uber 3.2 亿笔订单仅 500 位 agent 用户），不改变算力需求侧判断。 【18:28】微软、英伟达、OpenAI、Notion 成立 Interoperable Context 工作组，目标是 agent 间上下文（文件、指令、输出、skills / plugins）用通用格式交接、优先沿用 MCP 等现有协议；Anthropic 未在名单中。只是公开信阶段，若落地会降低多 agent 串联成本、间接增加推理调用量（判断），不改变今天的需求侧预期下修。",
+    "ai": "预期面转负、产业面分化。需求侧：BI 下调 neocloud 2027~2030 支出约 40%（融资、审批、电力、客户集中度），并给出资本开支增速 2027 年约 40% → 2028 年高个位数的路径，多家投行口径不同但方向一致——这是本轮第一次由多家机构同时把“2028 年增速断崖”写进模型（判断）。融资侧：CoreWeave 30 亿美元股权融资（Jane Street 以 60 美元 / 单位、溢价约 25% 认购，附 95 美元认股权证，8-K 确认）缓解了 2027 年交付的资金缺口，但约两成潜在稀释，CRWV −5.7%、NBIS −7.8%、IREN −8.4%。存储：Bernstein 看价格见顶 vs 高盛看多，SNDK −11.3%、MU −6.7%、STX −6.2%；供给侧 Solidigm 取消纽约 450 亿美元 NAND 厂（出口许可受阻）偏正，两者方向相反。龙头：NVDA 的 Mellanox 非公开承诺被 TechCrunch 进一步关联到 DeepSeek 用 InfiniBand 网卡补 H800 带宽，若管制范围从芯片扩到网络设备，NVDA 网络业务的中国收入受影响，以太网路线（AVGO、MRVL、ANET）相对受益（Summizer 文章判断，未证实违规）。散热：三星据报洽购 MOD 进入后期（全现金约 150 亿美元含债），数据中心散热被产业资本按战略资产定价。电力设备随 AI 一起回落（BE −9.4%、VRT −8.8%、GEV −6.9%），属情绪面而非订单变化。 【16:28】应用层：Viktor B 轮 1 亿美元（DST 领投、估值 20 亿美元，ARR 5,000 万美元为公司自述），企业 agent 的瓶颈从模型转向权限与数据整合；消费级 agent 渗透率仍很低（Uber 3.2 亿笔订单仅 500 位 agent 用户），不改变算力需求侧判断。 【18:28】微软、英伟达、OpenAI、Notion 成立 Interoperable Context 工作组，目标是 agent 间上下文（文件、指令、输出、skills / plugins）用通用格式交接、优先沿用 MCP 等现有协议；Anthropic 未在名单中。只是公开信阶段，若落地会降低多 agent 串联成本、间接增加推理调用量（判断），不改变今天的需求侧预期下修。 【21:29】NVDA 10-Q 可能再延期（Semafor）：潜在修改包括 Megaspeed 相关收入重新分类——若发生，是本轮第一次触及已报告收入本身，而非只是内控结论；Supermicro 被法务总顾问点名为最早的转运疑虑来源（SMCI 收 23.08，−5.9%）。板块层面仍以需求侧预期下修为主线。",
     "quantum": "产业面偏正但订单都在非美上市主体：英国 1.4 亿英镑支持下一代量子计算机（Quantum Motion、Infleqtion、ORCA 获采购），NEC 与 QuEra 签 MOU，Nord Quantique A 轮扩至 6,400 万美元、估值 14 亿美元；Rigetti 与 IBM 系代工厂 Anderon 签制造协议并完成首款流片（金额未披露），代工模式若成立会降低 RGTI 的资本开支压力（判断）。监管面：据 Reuters 标题，德国金融监管局敦促金融机构为量子计算风险做准备，韩国把 PQC 迁移期限提前到 2031，抗量子加密需求的时间表在前移。量子股今天逆势（RGTI +1.9%、IONQ +0.7%）。浪位：早间推送的二浪降级在收盘数据里已回到“财报已改善价格未反映”。",
     "robotics": "无重要新信息。浪位：早间推送的一浪降级在收盘数据里已回到“财报已改善价格未反映”，属临界值附近的来回跳动；今天的下跌（SERV −6.5%、KDK −11.0%）跟随整体风险偏好，没有对应的公司消息。 【18:28】AMD 收购 Robotec.ai（仿真与硬件在环测试，金额未披露）：芯片厂商争夺的是机器人开发者在仿真阶段选定的计算平台，AMD 由此形成端侧芯片 + 世界模型 + 仿真工具三层，对标英伟达 Isaac / Cosmos；产业面小幅偏正，但尚无机器人厂商公开采用 AMD 全套方案，浪位不变。",
     "aerospace": "产业面：Blue Origin 首轮外部融资超 100 亿美元、投资方据报道包括英伟达、OpenAI 等（估值超 1,400 亿美元，细节未查证），私营航天估值锚和 AI 资本进一步交叉；Archer 子公司 Insitu 获中东客户 8,000 万美元多年期 ScanEagle 合同；SpaceX 与特斯拉合并谈判终止。价格面：卫星股跟随下跌（SPIR −10.2%、BKSY −6.5%、PL −5.0%，PL 12-10 财报），航天三浪在收盘数据里回到“尚未启动”，早间的升级不成立。 【16:28】Blue Origin 融资细节确认（修正上文“未查证”）：首轮外部融资超 100 亿美元，Coatue 与 Bezos 领投，Amazon、Nvidia、OpenAI 等跟投，投后估值 1,400 亿美元；资金首先用于提高 New Glenn 发射频率（5 月爆炸后停飞，据 CNBC 预计下月复飞），Amazon 已为 Leo 星座预订 70 次 New Glenn 9×4 发射。对上市公司的含义：发射供给侧第二家竞争者获得充足资金，对 RKLB 的 Neutron（已推迟到 2027 年）构成更强的中重型发射竞争（判断）；AMZN 现价 255.26 处在 2027 前瞻区间中值（208.94）~上沿之间。",
@@ -1934,7 +1934,7 @@
    "watch": [
     {
      "t": "NVDA",
-     "why": "收 130.87（−5.7%，一周 −14%），处 2027 前瞻区间 88.83 / 160.28 / 235.72 的下沿~中值段，距中值约 +22%；10-Q 预计周三前补交、12-10 作证，Mellanox 非公开承诺被关联到 DeepSeek 的 InfiniBand 用法；万斯称黄仁勋本人不在调查中。"
+     "why": "收 130.87（−5.7%，一周 −14%），处 2027 前瞻区间 88.83 / 160.28 / 235.72 的下沿~中值段，距中值约 +22%；10-Q 预计周三前补交、12-10 作证，Mellanox 非公开承诺被关联到 DeepSeek 的 InfiniBand 用法；万斯称黄仁勋本人不在调查中。 盘后 Semafor 称部分董事倾向再延期 10-Q，可能涉及 Megaspeed 相关收入重新分类，再延期即进入逾期申报。"
     },
     {
      "t": "MU",
@@ -2125,6 +2125,14 @@
     [
      "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium（SiliconANGLE）",
      "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/"
+    ],
+    [
+     "Reuters/Semafor：Nvidia directors mull further delay in filing earnings report",
+     "https://whbl.com/2026/12/07/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay-semafor-reports/"
+    ],
+    [
+     "CNBC：Nvidia lawyer says earliest China chip diversion concern likely involved Supermicro",
+     "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html"
     ]
    ]
   },
@@ -4392,15 +4400,23 @@
    ]
   }
  ],
- "updated": "2026-12-07T19:28",
+ "updated": "2026-12-07T21:29",
  "trend": {
   "NVDA": {
    "date": "2026-12-07",
    "dir": "分化",
-   "text": "顺风仍是需求：三季度收入 1,158 亿美元（+103%）、数据中心 1,076 亿美元，四季度指引 1,300 亿美元 ±3% 且不含中国，云厂商资本开支仍在扩张。逆风从治理升级到财务披露：12-04 盘后提交 NT 10-Q，称此前内控有效的结论及 PwC 意见不应再依赖，独立董事 11-08 启动的调查范围包括黄仁勋与前 Megaspeed 高管的关系、前销售主管与 Super Micro 销售负责人的关系、可能的出口管制违规和台湾受管制产品出货；公司称以往财报没有错误，预计 12-09 前提交。同日 WSJ 报道 OpenAI 收入落后目标，需求侧出现第一个疑点。判断：短期定价由 10-Q 内容和调查结论决定，而不是需求。 12-06 司法部长 Blanche 公开称无犯罪证据、调查针对出口管制链条上的交易对手，刑事尾部风险下降，但内控与审计意见问题仍待 10-Q 说明。 12-07：收 −5.7% 至 130.87。TechCrunch 把 2020 年 Mellanox 交易中对北京的非公开承诺（含关键技术不迁往美国）与 DeepSeek 用 InfiniBand 网卡补 H800 带宽联系起来——风险从“芯片出口”扩展到“网络设备是否也要管”（文章未证实违规）；同日万斯称政府已告知黄仁勋本人不在调查中。需求侧 BI 预计云厂商 + neocloud 资本开支增速 2028 年降到高个位数，是第一次由多家机构同时下修远期增速（判断）。",
+   "text": "顺风仍是需求：三季度收入 1,158 亿美元（+103%）、数据中心 1,076 亿美元，四季度指引 1,300 亿美元 ±3% 且不含中国，云厂商资本开支仍在扩张。逆风从治理升级到财务披露：12-04 盘后提交 NT 10-Q，称此前内控有效的结论及 PwC 意见不应再依赖，独立董事 11-08 启动的调查范围包括黄仁勋与前 Megaspeed 高管的关系、前销售主管与 Super Micro 销售负责人的关系、可能的出口管制违规和台湾受管制产品出货；公司称以往财报没有错误，预计 12-09 前提交。同日 WSJ 报道 OpenAI 收入落后目标，需求侧出现第一个疑点。判断：短期定价由 10-Q 内容和调查结论决定，而不是需求。 12-06 司法部长 Blanche 公开称无犯罪证据、调查针对出口管制链条上的交易对手，刑事尾部风险下降，但内控与审计意见问题仍待 10-Q 说明。 12-07：收 −5.7% 至 130.87。TechCrunch 把 2020 年 Mellanox 交易中对北京的非公开承诺（含关键技术不迁往美国）与 DeepSeek 用 InfiniBand 网卡补 H800 带宽联系起来——风险从“芯片出口”扩展到“网络设备是否也要管”（文章未证实违规）；同日万斯称政府已告知黄仁勋本人不在调查中。需求侧 BI 预计云厂商 + neocloud 资本开支增速 2028 年降到高个位数，是第一次由多家机构同时下修远期增速（判断）。 12-07 盘后：据 Semafor（Reuters 转述），部分董事希望推迟 12-09 截止的 10-Q，可能修改包括扩充风险因素 / 内控披露，乃至把 Megaspeed 相关收入重新分类；再延期将成为逾期申报者。法务总顾问证词称最早的转运疑虑可能涉及 Supermicro，与黄仁勋的说法存在时间差。",
    "miss": "前瞻区间假设毛利率 70% 以上、份额大体不变、合规不影响出货；没有反映内控重大缺陷若导致重述或审计意见变化的信任折价、出口管制调查对东南亚渠道收入的影响、S&P 负面观察可能的评级下调，以及大客户（OpenAI 等）收入不及预期对 2027 年订单的传导（判断）。 若出口管制扩到 InfiniBand / 高速网卡，网络业务的中国收入和合规成本；2028 年资本开支增速放缓对 2028 年订单的影响（一致预期 2028 年为外推值，判断）。",
-   "watch": "10-Q 是否在 12-09 前提交及是否含重述；12-10 作证；商务部是否把高速网络设备纳入管制；云厂商 2027 年资本开支指引与 2028 年口径；四季度毛利率。",
+   "watch": "10-Q 是否在 12-09 前提交、是否对 Megaspeed 相关收入重新分类或重述；12-10 作证；商务部是否把高速网络设备纳入管制；云厂商 2027 年资本开支指引与 2028 年口径；四季度毛利率。",
    "src": [
+    [
+     "Reuters/Semafor：Nvidia directors mull further delay in filing",
+     "https://whbl.com/2026/12/07/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay-semafor-reports/"
+    ],
+    [
+     "CNBC：Nvidia lawyer on Supermicro",
+     "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html"
+    ],
     [
      "US News/Reuters：Vance says Huang not under investigation",
      "https://www.usnews.com/news/top-news/articles/2026-12-07/vance-says-us-told-nvidias-jensen-huang-he-is-not-under-investigation"
