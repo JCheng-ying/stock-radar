@@ -3,6 +3,11 @@
   "NVDA": [
    {
     "date": "2026-12-08",
+    "text": "预期面（合规）偏负：据 CNBC 标题，又一名中国籍 CEO 被控共谋将英伟达技术转运到中国（细节未查证），非美渠道合规压力继续累积，未见指控公司本身。",
+    "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+   },
+   {
+    "date": "2026-12-08",
     "text": "预期面（披露）：10-Q 宽限期 12-09 截止，据 Seeking Alpha 标题公司在考虑进一步推迟（未证实）；若再延期，按 Motley Fool 的说法需向纳斯达克提交合规计划。",
     "url": "https://www.fool.com/investing/2026/12/08/nvidia-is-supposed-to-submit-its-10-q-filing-by-dec-9-here-s-what-would-happen-if-it-misses-the-deadline/"
    },
@@ -20,11 +25,6 @@
     "date": "2026-12-07",
     "text": "预期面（披露）进一步偏负：据 Reuters 转述 Semafor，部分董事希望推迟 12-09 截止的 10-Q 以厘清财务报告与内控问题，可能修改包括把 Megaspeed 相关收入重新分类；再延期将成为逾期申报者。风险从内控结论延伸到收入确认。",
     "url": "https://whbl.com/2026/12/07/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay-semafor-reports/"
-   },
-   {
-    "date": "2026-12-07",
-    "text": "产业面中性偏正：加入 Interoperable Context 工作组（agent 上下文通用格式），多 agent 串联若更顺畅将增加推理调用量（判断）；同日 AMD 收购 Robotec.ai，在机器人仿真层与 Isaac Sim 形成直接竞争。",
-    "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/"
    }
   ],
   "ANET": [
@@ -383,6 +383,11 @@
   ],
   "TSLA": [
    {
+    "date": "2026-12-08",
+    "text": "预期面偏负（观点）：据 MarketWatch 标题，有分析师认为 SpaceX 合并告吹后股价还可能再跌 26%（细节未查证）；不涉及基本面新事实。",
+    "url": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982"
+   },
+   {
     "date": "2026-12-07",
     "text": "预期面：合并终止当日收 −10.4%（368.12）；产业面同日 Robotaxi 迈阿密服务区扩大一倍以上（据报道），定价回到 Cybercab / Robotaxi 数据。",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRkxNZlQwaHRLV2dyYmJ4TGJlUGQ0bDNLZHo1Sl9ka1FHY183SWtZVzNZRHMwVHJqN3paUUZRbDNfaG8zV0NvS0t3bURLZEVOTGljQnRTMTVqNnpEUi01NkVuNGtkNTdESS1xbGlqUG5VelJnbC0ydHhfZ2hWZHBGRFdmYVpPaWV5ZFd2S0JxcGdVXzRKdFJDR0ZVMVlxaVBXZmxJVXphVQ?oc=5"
@@ -401,14 +406,14 @@
     "date": "2026-12-06",
     "text": "产业面偏正、预期面不变：奥斯汀 Robotaxi 服务区扩至约 690 平方英里（+56%，一个月内第二次扩区），但车队规模未披露，扩区不等于运营量增长（判断）。",
     "url": "https://www.basenor.com/blogs/news/tesla-expands-austin-robotaxi-zone-56-to-690-square-miles"
-   },
-   {
-    "date": "2026-12-04",
-    "text": "预期面：中国 FSD 批准据 Electrek 仅为“部分”批准、旧版 v14，早间正面影响打折（细节未查证）。",
-    "url": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/"
    }
   ],
   "MSFT": [
+   {
+    "date": "2026-12-08",
+    "text": "预期面（监管）：Nadella 与 Brad Smith 呼吁对危险 AI 能力立法，提出政府外部评估前沿模型、云厂商对 AI 客户做 KYC，后者会直接增加 Azure 的合规成本（据 TechCrunch）。",
+    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+   },
    {
     "date": "2026-12-08",
     "text": "预期面小幅偏负：欧盟认定 Azure 为 DMA 云服务守门人，6 个月合规期；微软批评未同时纳入 Google Cloud（据 DCD）。",
@@ -428,11 +433,6 @@
     "date": "2026-11-19",
     "text": "产业面 / 情绪面小幅向下：Agent Framework 官方 PyPI 包被用内部发布证书推送两个窃取凭证的恶意版本（约 1 小时撤下，确认 3 次成功窃取），企业 agent 推广中的信任成本上升，单一事件不改基本面。",
     "url": "https://siliconangle.com/2026/11/19/wiz-ties-microsoft-agent-framework-package-compromise-to-release-pipeline-certificate/"
-   },
-   {
-    "date": "2026-11-18",
-    "text": "政策面偏负（待查证）：据 Reuters 标题，美国议员要求微软就其与字节跳动 AI 合作谈判的报道做简报（细节未查证）；同日微软参与认购 Anthropic 同步私募（TechCrunch），模型层敞口增加。",
-    "url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/"
    }
   ],
   "QBTS": [
@@ -1972,13 +1972,13 @@
  "daily": [
   {
    "date": "2026-12-08",
-   "market": "（收盘后完整研判，合并 06:28~13:28 各小时增量；含 13:28 之后 Summizer 新增的 2 篇）行情已更新到 12-08 收盘。资金面得分 17“钱贵（紧缩）”不变：10 年期 5.0%（一年 +87bp）、3 个月美债 4.25%（近一年最高分位）、美元指数 104.74（一年 +5.8%）、HYG 相对 TLT 近 3 个月 −1.7%。FOMC 明天（12-09）公布决议，据 CNBC 等报道市场几乎完全定价加息 25bp 到 4.00%~4.25%，分歧在 2027 年还要加几次。信用端是今天新增的压力信号：据 Gotrade / Motley Fool，甲骨文 2065 年到期债券跌到 67 美分、收益率约 9%（不同来源的价格口径和时点不一致），AI 融资链的风险正在从股票转到债券。情绪热度 42“中性”：VIX 21.8（近一年 85% 分位，比昨天 23.3 回落）、CNN 恐贪 31（恐惧）、三倍杠杆 ETF 成交占比在 79% 分位。今天是昨日 AI 抛售后的技术性修复而非反转：本站 511 家人工确认公司里 265 家上涨、中位数 +0.1%，上涨集中在网络安全和软件（FTNT +9.6%、OKTA +7.1%、RBRK +8.4%、DDOG +8.2%），据 Yahoo Finance / Motley Fool，驱动是 NSA 上周的密码学警示和 AI agent 安全需求；而 NVDA（−0.8%，收 129.86）、MU（−1.9%）、neocloud 继续走弱。NVDA 的预期面不确定性集中在明天：10-Q 宽限期 12-09 截止，据 Seeking Alpha 标题公司在考虑进一步推迟（未证实），叠加纽约 Megaspeed 案和台湾 B300 走私案两条合规线。盘后两份财报都偏正：SNPS 四季度收入 26.1 亿美元、非 GAAP EPS 4.42（一致预期约 4.12），积压订单 140 亿美元（环比增加超过 30 亿），据 Benzinga Q1 指引高于预期；AVAV 二季度收入 5.495 亿美元（+16%）、订单 12 亿美元（订单出货比 2.2）、在手资金订单 20 亿美元，全年指引上调。浪位：AI 二浪仍为“启动初期”、AI 一浪“财报已改善，价格未反映”；量子一浪收盘为“尚未启动”、二浪“财报已改善，价格未反映”；航天二浪“启动初期”、三浪“价格先行，财报待验证”——今天盘中各板块推送来回切换，以收盘为准，较昨天没有趋势性变化。宏观博主（美投，2026-10-17，最新一期）认为加息是预防性、2~3 次温和加息已被定价，尾部风险是通胀失控冲击 AI 融资链；本站资金面“钱贵”与之一致，不一致的是今天的压力来自信用市场对 AI 举债的重新定价（甲骨文债券），而不是通胀本身。整体结论：资金面偏紧 + 情绪中性偏恐惧 + AI 需求 / 融资预期被下修，但财报层面（SNPS、AVAV）仍在兑现；明天的 FOMC、AVGO / ADBE 财报和 NVDA 10-Q 是三个集中验证点。",
+   "market": "（收盘后完整研判，合并 06:28~13:28 各小时增量；含 13:28 之后 Summizer 新增的 2 篇）行情已更新到 12-08 收盘。资金面得分 17“钱贵（紧缩）”不变：10 年期 5.0%（一年 +87bp）、3 个月美债 4.25%（近一年最高分位）、美元指数 104.74（一年 +5.8%）、HYG 相对 TLT 近 3 个月 −1.7%。FOMC 明天（12-09）公布决议，据 CNBC 等报道市场几乎完全定价加息 25bp 到 4.00%~4.25%，分歧在 2027 年还要加几次。信用端是今天新增的压力信号：据 Gotrade / Motley Fool，甲骨文 2065 年到期债券跌到 67 美分、收益率约 9%（不同来源的价格口径和时点不一致），AI 融资链的风险正在从股票转到债券。情绪热度 42“中性”：VIX 21.8（近一年 85% 分位，比昨天 23.3 回落）、CNN 恐贪 31（恐惧）、三倍杠杆 ETF 成交占比在 79% 分位。今天是昨日 AI 抛售后的技术性修复而非反转：本站 511 家人工确认公司里 265 家上涨、中位数 +0.1%，上涨集中在网络安全和软件（FTNT +9.6%、OKTA +7.1%、RBRK +8.4%、DDOG +8.2%），据 Yahoo Finance / Motley Fool，驱动是 NSA 上周的密码学警示和 AI agent 安全需求；而 NVDA（−0.8%，收 129.86）、MU（−1.9%）、neocloud 继续走弱。NVDA 的预期面不确定性集中在明天：10-Q 宽限期 12-09 截止，据 Seeking Alpha 标题公司在考虑进一步推迟（未证实），叠加纽约 Megaspeed 案和台湾 B300 走私案两条合规线。盘后两份财报都偏正：SNPS 四季度收入 26.1 亿美元、非 GAAP EPS 4.42（一致预期约 4.12），积压订单 140 亿美元（环比增加超过 30 亿），据 Benzinga Q1 指引高于预期；AVAV 二季度收入 5.495 亿美元（+16%）、订单 12 亿美元（订单出货比 2.2）、在手资金订单 20 亿美元，全年指引上调。浪位：AI 二浪仍为“启动初期”、AI 一浪“财报已改善，价格未反映”；量子一浪收盘为“尚未启动”、二浪“财报已改善，价格未反映”；航天二浪“启动初期”、三浪“价格先行，财报待验证”——今天盘中各板块推送来回切换，以收盘为准，较昨天没有趋势性变化。宏观博主（美投，2026-10-17，最新一期）认为加息是预防性、2~3 次温和加息已被定价，尾部风险是通胀失控冲击 AI 融资链；本站资金面“钱贵”与之一致，不一致的是今天的压力来自信用市场对 AI 举债的重新定价（甲骨文债券），而不是通胀本身。整体结论：资金面偏紧 + 情绪中性偏恐惧 + AI 需求 / 融资预期被下修，但财报层面（SNPS、AVAV）仍在兑现；明天的 FOMC、AVGO / ADBE 财报和 NVDA 10-Q 是三个集中验证点。\n【15:28 更新，含 Summizer 新增的 3 篇】收盘后新增信息以预期面 / 监管为主，不改变整体结论。① 据 TechCrunch，微软 CEO Nadella 与总裁 Brad Smith 公开呼吁对最危险的 AI 能力立法限制，主张政府对前沿模型做外部评估、云厂商对访问 AI 模型的客户做 KYC——继 Anthropic 之后平台方也站出来，AI 板块的监管预期面偏负，KYC 一旦落地会抬高云厂商合规成本；② 据 CNBC 标题，又一名中国籍 CEO 被控共谋将英伟达技术转运到中国（细节未查证，是否与已报道的 Megaspeed 案相关不明），NVDA 合规线再添一条，但仍未见指控英伟达本身；③ 据 MarketWatch 标题，有分析师认为 SpaceX 合并告吹后 TSLA 还可能再跌 26%（分析师与目标价细节未查证），属预期面偏负的观点而非新事实。明天 FOMC、AVGO / ADBE 财报和 NVDA 10-Q 仍是集中验证点。",
    "sectors": {
-    "ai": "预期面分化：① SNPS 盘后财报超预期、积压订单 140 亿美元（公司口径，环比 +30 亿以上），说明芯片设计侧的需求没有跟着 AI 资本开支预测下修，属基本面 / 预期面偏正；② 甲骨文长债跌到 67 美分（据 Gotrade / Motley Fool），云厂商的融资能力成为资金面的新约束，对依赖举债扩产的 neocloud（CRWV、NBIS）偏负；③ NVDA 10-Q 12-09 截止、两起转运案（纽约 Megaspeed、台湾 B300）都没有指控英伟达，但非美渠道合规成本持续上升。软件 / 安全侧：网络安全股反弹（FTNT、OKTA、RBRK），Summizer 新增 White Circle 融资 6,000 万美元、估值 5 亿美元（与 F5 收购 Zenity 同一方向），agent 安全正在变成独立的基础设施层，属产业面偏正。供给侧延续：Clean Holding 德州 125 亿美元数据中心 + 燃气电厂、Digital Realty 德国诺伊斯 264MW 园区，电力与已接电土地仍是约束。",
+    "ai": "预期面分化：① SNPS 盘后财报超预期、积压订单 140 亿美元（公司口径，环比 +30 亿以上），说明芯片设计侧的需求没有跟着 AI 资本开支预测下修，属基本面 / 预期面偏正；② 甲骨文长债跌到 67 美分（据 Gotrade / Motley Fool），云厂商的融资能力成为资金面的新约束，对依赖举债扩产的 neocloud（CRWV、NBIS）偏负；③ NVDA 10-Q 12-09 截止、两起转运案（纽约 Megaspeed、台湾 B300）都没有指控英伟达，但非美渠道合规成本持续上升。软件 / 安全侧：网络安全股反弹（FTNT、OKTA、RBRK），Summizer 新增 White Circle 融资 6,000 万美元、估值 5 亿美元（与 F5 收购 Zenity 同一方向），agent 安全正在变成独立的基础设施层，属产业面偏正。供给侧延续：Clean Holding 德州 125 亿美元数据中心 + 燃气电厂、Digital Realty 德国诺伊斯 264MW 园区，电力与已接电土地仍是约束。【15:28】微软公开呼吁前沿 AI 立法（外部评估 + 云厂商 KYC，据 TechCrunch），监管预期面偏负；Summizer 新增 Formal 获 a16z 领投 3,500 万美元 A 轮（据 SiliconANGLE，网络层最小权限代理，客户含 Cursor、Notion），与 White Circle、F5 收购 Zenity 同一方向，agent 安全基础设施层的产业面继续偏正；据 CNBC 标题又一起英伟达技术转运起诉（细节未查证）。",
     "quantum": "产业面偏正但价格不认：D-Wave 收购国防承包商 Davidson（年收入超 1 亿美元）、IonQ 拿到 Notch Compute 整机订单、Atom Computing 以 59 亿美元估值融资 3.55 亿美元；NSF 启动 3,300 万美元 Quantum+X 竞赛。但后量子密码小盘股今天大跌（LAES −21.2%、BTQ −13.5%、ARQQ −11.3%），Anthropic 限制用 Claude 破解密码之后的主题溢价在回吐。Summizer 新增一篇量子比特路线科普（含赞助商内容），没有新事实。一浪收盘回到“尚未启动”，属临界值附近的反复。",
     "robotics": "无重要新信息。据 TechTarget 标题人形机器人出货量超过 3.8 万台、以服务机器人为主，Amazon 在奥斯汀测试四足送货机器人（CNBC 标题），都属早期产业面信号，不改变“三浪均未启动”的判断。",
-    "aerospace": "基本面偏正：AVAV 二季度收入 5.495 亿美元（+16%）、订单出货比 2.2、在手资金订单 20 亿美元（4 月底为 12 亿），全年收入指引上调到 21.75~22.75 亿美元，印证了无人机 / 巡飞弹需求的订单面。RKLB +4.9%（据 IBD 标题，太空军同时选中 SpaceX 与 Rocket Lab 执行任务）。SpaceX 解禁和股价跌破 IPO 价（据 Protos 标题）是情绪面压力。航天三浪“价格先行，财报待验证”，二浪“启动初期”。",
-    "autonomous": "产业面偏正：Waymo 12-01 与 AMD 签多年协议，在第六代自动驾驶计算平台中使用 AMD 嵌入式 x86 处理器（金额未披露），Waymo 今天又在德州 / 佛州五个城市扩大服务面积（据多家地方媒体）；同时 Waymo 空驶里程占比 49%（SFGATE 标题）显示运营效率仍是问题。TSLA 合并终止后继续走弱（−0.9%，收 364.7）。三浪仍“尚未启动”。"
+    "aerospace": "基本面偏正：AVAV 二季度收入 5.495 亿美元（+16%）、订单出货比 2.2、在手资金订单 20 亿美元（4 月底为 12 亿），全年收入指引上调到 21.75~22.75 亿美元，印证了无人机 / 巡飞弹需求的订单面。RKLB +4.9%（据 IBD 标题，太空军同时选中 SpaceX 与 Rocket Lab 执行任务）。SpaceX 解禁和股价跌破 IPO 价（据 Protos 标题）是情绪面压力。航天三浪“价格先行，财报待验证”，二浪“启动初期”。【15:28】Summizer 新增：NASA 核动力飞船 SR-1 Freedom 落地两份部件合同（Aitech 反应堆控制盒 1,538 万美元单一来源合同、APL 散热系统，据 NASASpaceflight），核电模块、电源转换、桁架、散热器仍在招标，2027 年 2~3 月有公开更新；太空核能开始按部件外包，属早期产业面信号，不改变浪位判断。",
+    "autonomous": "产业面偏正：Waymo 12-01 与 AMD 签多年协议，在第六代自动驾驶计算平台中使用 AMD 嵌入式 x86 处理器（金额未披露），Waymo 今天又在德州 / 佛州五个城市扩大服务面积（据多家地方媒体）；同时 Waymo 空驶里程占比 49%（SFGATE 标题）显示运营效率仍是问题。TSLA 合并终止后继续走弱（−0.9%，收 364.7）。三浪仍“尚未启动”。【15:28】据 MarketWatch 标题，有分析师认为合并告吹后 TSLA 还可能再跌 26%（细节未查证），属预期面偏负观点；TSLA 收 364.7，位于 2027 前瞻区间（106.5 / 298.5 / 740.3）的中值~上沿。"
    },
    "watch": [
     {
@@ -1991,7 +1991,7 @@
     },
     {
      "t": "NVDA",
-     "why": "10-Q 宽限期 12-09 截止，据 Seeking Alpha 标题公司在考虑进一步推迟（未证实）；纽约 Megaspeed 案、台湾 B300 走私案都未指控英伟达。收盘 129.86（−0.8%），在 2027 前瞻区间 88.1 / 159.1 / 233.9 的下沿~中值之间，距 52 周低点 125.33 约 3.6%。"
+     "why": "10-Q 宽限期 12-09 截止，据 Seeking Alpha 标题公司在考虑进一步推迟（未证实）；纽约 Megaspeed 案、台湾 B300 走私案都未指控英伟达。收盘 129.86（−0.8%），在 2027 前瞻区间 88.1 / 159.1 / 233.9 的下沿~中值之间，距 52 周低点 125.33 约 3.6%。 15:28：据 CNBC 标题又一名中国籍 CEO 被控共谋转运英伟达技术（细节未查证）。"
     },
     {
      "t": "FTNT",
@@ -2016,6 +2016,10 @@
     {
      "t": "AMD",
      "why": "Waymo 第六代自动驾驶计算平台采用 AMD 嵌入式处理器（多年协议、金额未披露），汽车业务多一个标志性客户；现价 418.96（−2.3%），在 2027 前瞻区间 317 / 513 / 896 的下沿~中值之间。"
+    },
+    {
+     "t": "TSLA",
+     "why": "合并终止后继续承压（今日 −0.9%，收 364.7），据 MarketWatch 标题有分析师看再跌 26%；现价位于 2027 前瞻区间中值 298.5 与上沿 740.3 之间，估值仍偏高。"
     }
    ],
    "sources": [
@@ -2194,6 +2198,26 @@
     [
      "Nothing's $199 notetaking earbuds (TechCrunch)",
      "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-company-s-first-bet-at-ai-productivity/"
+    ],
+    [
+     "Microsoft: AI agents evade humans… calls for laws (TechCrunch)",
+     "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+    ],
+    [
+     "Formal raises $35M (SiliconANGLE)",
+     "https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-netwo/"
+    ],
+    [
+     "Aitech and APL join SR-1 Freedom (NASASpaceflight)",
+     "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/"
+    ],
+    [
+     "Chinese CEO charged with conspiracy to divert Nvidia tech to China (CNBC)",
+     "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+    ],
+    [
+     "Tesla’s stock could fall another 26% (MarketWatch)",
+     "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982"
     ]
    ]
   },
@@ -4501,7 +4525,7 @@
    ]
   }
  ],
- "updated": "2026-12-08T14:27",
+ "updated": "2026-12-08T15:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-08",
