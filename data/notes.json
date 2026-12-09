@@ -384,6 +384,11 @@
   "TSLA": [
    {
     "date": "2026-12-08",
+    "text": "预期面（分析）：TechCrunch 复盘合并告吹——卡在治理、溢价与 SpaceX 逾 1 万亿美元资本开支的融资来源；Terafab 等合作不受影响，不涉及新事实。",
+    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
+   },
+   {
+    "date": "2026-12-08",
     "text": "预期面偏负（观点）：据 MarketWatch 标题，有分析师认为 SpaceX 合并告吹后股价还可能再跌 26%（细节未查证）；不涉及基本面新事实。",
     "url": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982"
    },
@@ -401,11 +406,6 @@
     "date": "2026-12-06",
     "text": "供应链（基本面）短期扰动：据 Seeking Alpha 标题，电池供应商 LG 新能源因网络攻击停产（细节未查证，公开报道仅涉及单一海外工厂），待公司公告确认范围。",
     "url": "https://therecord.media/lg-energy-solution-ransomware-incident-battery-maker"
-   },
-   {
-    "date": "2026-12-06",
-    "text": "产业面偏正、预期面不变：奥斯汀 Robotaxi 服务区扩至约 690 平方英里（+56%，一个月内第二次扩区），但车队规模未披露，扩区不等于运营量增长（判断）。",
-    "url": "https://www.basenor.com/blogs/news/tesla-expands-austin-robotaxi-zone-56-to-690-square-miles"
    }
   ],
   "MSFT": [
@@ -689,6 +689,11 @@
    }
   ],
   "MOD": [
+   {
+    "date": "2026-12-08",
+    "text": "资金面 / 产业面确定：三星正式宣布每股 267.35 美元全现金收购（约 145 亿美元，较 12-08 收盘 204.57 溢价约 31%），董事会一致通过、无融资条件，预计 2027 年年中交割，保留管理层与总部；后续变量是审批。",
+    "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
+   },
    {
     "date": "2026-12-07",
     "text": "资金面 / 产业面向上：据彭博，三星洽购进入后期（全现金约 150 亿美元含债，11 月为早期谈判），+32.6% 收 189.06；尚未宣布，不保证成交。",
@@ -1291,6 +1296,11 @@
   ],
   "META": [
    {
+    "date": "2026-12-08",
+    "text": "产业面 / 预期面：发布 Muse Ember 1.1，自报 Terminal-Bench 4.1 得分 54%、单价比前代降 30% 并取消长上下文溢价（评测未经独立验证），agent 执行层模型价格战转向推理效率。",
+    "url": "https://siliconangle.com/2026/12/08/meta-launches-muse-ember-1-1-with-major-efficiency-improvements/"
+   },
+   {
     "date": "2026-12-07",
     "text": "产业面（电力）偏正：德州 PUC 批准埃尔帕索园区旁 366MW 燃气电厂，成本由 Meta 承担、2027 年运营；园区满负荷需 >1GW，BlackRock 基金持股 80%、Meta 回租，资本开支部分移出表外。",
     "url": "https://www.datacenterdynamics.com/en/news/texas-puc-approves-366mw-natural-gas-facility-for-up-to-1gw-meta-data-center-in-el-paso-texas/"
@@ -1858,7 +1868,7 @@
   "ai": [
    {
     "date": "2026-12-08",
-    "text": "AI 融资链压力从股票转到债券：甲骨文 2065 年到期债券跌到 67 美分、收益率约 9%（据 Gotrade / Yahoo Finance），同日 SNPS 财报超预期、积压订单 140 亿美元——需求端数据仍在兑现，压力集中在资金面。"
+    "text": "AI 融资链压力从股票转到债券：甲骨文 2065 年到期债券跌到 67 美分、收益率约 9%（据 Gotrade / Yahoo Finance），同日 SNPS 财报超预期、积压订单 140 亿美元——需求端数据仍在兑现，压力集中在资金面。 同日三星正式宣布 145 亿美元现金收购 MOD（溢价约 31%），产业资本给 AI 散热定了明确价格。"
    },
    {
     "date": "2026-12-07",
@@ -1972,13 +1982,13 @@
  "daily": [
   {
    "date": "2026-12-08",
-   "market": "（收盘后完整研判，合并 06:28~13:28 各小时增量；含 13:28 之后 Summizer 新增的 2 篇）行情已更新到 12-08 收盘。资金面得分 17“钱贵（紧缩）”不变：10 年期 5.0%（一年 +87bp）、3 个月美债 4.25%（近一年最高分位）、美元指数 104.74（一年 +5.8%）、HYG 相对 TLT 近 3 个月 −1.7%。FOMC 明天（12-09）公布决议，据 CNBC 等报道市场几乎完全定价加息 25bp 到 4.00%~4.25%，分歧在 2027 年还要加几次。信用端是今天新增的压力信号：据 Gotrade / Motley Fool，甲骨文 2065 年到期债券跌到 67 美分、收益率约 9%（不同来源的价格口径和时点不一致），AI 融资链的风险正在从股票转到债券。情绪热度 42“中性”：VIX 21.8（近一年 85% 分位，比昨天 23.3 回落）、CNN 恐贪 31（恐惧）、三倍杠杆 ETF 成交占比在 79% 分位。今天是昨日 AI 抛售后的技术性修复而非反转：本站 511 家人工确认公司里 265 家上涨、中位数 +0.1%，上涨集中在网络安全和软件（FTNT +9.6%、OKTA +7.1%、RBRK +8.4%、DDOG +8.2%），据 Yahoo Finance / Motley Fool，驱动是 NSA 上周的密码学警示和 AI agent 安全需求；而 NVDA（−0.8%，收 129.86）、MU（−1.9%）、neocloud 继续走弱。NVDA 的预期面不确定性集中在明天：10-Q 宽限期 12-09 截止，据 Seeking Alpha 标题公司在考虑进一步推迟（未证实），叠加纽约 Megaspeed 案和台湾 B300 走私案两条合规线。盘后两份财报都偏正：SNPS 四季度收入 26.1 亿美元、非 GAAP EPS 4.42（一致预期约 4.12），积压订单 140 亿美元（环比增加超过 30 亿），据 Benzinga Q1 指引高于预期；AVAV 二季度收入 5.495 亿美元（+16%）、订单 12 亿美元（订单出货比 2.2）、在手资金订单 20 亿美元，全年指引上调。浪位：AI 二浪仍为“启动初期”、AI 一浪“财报已改善，价格未反映”；量子一浪收盘为“尚未启动”、二浪“财报已改善，价格未反映”；航天二浪“启动初期”、三浪“价格先行，财报待验证”——今天盘中各板块推送来回切换，以收盘为准，较昨天没有趋势性变化。宏观博主（美投，2026-10-17，最新一期）认为加息是预防性、2~3 次温和加息已被定价，尾部风险是通胀失控冲击 AI 融资链；本站资金面“钱贵”与之一致，不一致的是今天的压力来自信用市场对 AI 举债的重新定价（甲骨文债券），而不是通胀本身。整体结论：资金面偏紧 + 情绪中性偏恐惧 + AI 需求 / 融资预期被下修，但财报层面（SNPS、AVAV）仍在兑现；明天的 FOMC、AVGO / ADBE 财报和 NVDA 10-Q 是三个集中验证点。\n【15:28 更新，含 Summizer 新增的 3 篇】收盘后新增信息以预期面 / 监管为主，不改变整体结论。① 据 TechCrunch，微软 CEO Nadella 与总裁 Brad Smith 公开呼吁对最危险的 AI 能力立法限制，主张政府对前沿模型做外部评估、云厂商对访问 AI 模型的客户做 KYC——继 Anthropic 之后平台方也站出来，AI 板块的监管预期面偏负，KYC 一旦落地会抬高云厂商合规成本；② 据 CNBC 标题，又一名中国籍 CEO 被控共谋将英伟达技术转运到中国（细节未查证，是否与已报道的 Megaspeed 案相关不明），NVDA 合规线再添一条，但仍未见指控英伟达本身；③ 据 MarketWatch 标题，有分析师认为 SpaceX 合并告吹后 TSLA 还可能再跌 26%（分析师与目标价细节未查证），属预期面偏负的观点而非新事实。明天 FOMC、AVGO / ADBE 财报和 NVDA 10-Q 仍是集中验证点。",
+   "market": "（收盘后完整研判，合并 06:28~13:28 各小时增量；含 13:28 之后 Summizer 新增的 2 篇）行情已更新到 12-08 收盘。资金面得分 17“钱贵（紧缩）”不变：10 年期 5.0%（一年 +87bp）、3 个月美债 4.25%（近一年最高分位）、美元指数 104.74（一年 +5.8%）、HYG 相对 TLT 近 3 个月 −1.7%。FOMC 明天（12-09）公布决议，据 CNBC 等报道市场几乎完全定价加息 25bp 到 4.00%~4.25%，分歧在 2027 年还要加几次。信用端是今天新增的压力信号：据 Gotrade / Motley Fool，甲骨文 2065 年到期债券跌到 67 美分、收益率约 9%（不同来源的价格口径和时点不一致），AI 融资链的风险正在从股票转到债券。情绪热度 42“中性”：VIX 21.8（近一年 85% 分位，比昨天 23.3 回落）、CNN 恐贪 31（恐惧）、三倍杠杆 ETF 成交占比在 79% 分位。今天是昨日 AI 抛售后的技术性修复而非反转：本站 511 家人工确认公司里 265 家上涨、中位数 +0.1%，上涨集中在网络安全和软件（FTNT +9.6%、OKTA +7.1%、RBRK +8.4%、DDOG +8.2%），据 Yahoo Finance / Motley Fool，驱动是 NSA 上周的密码学警示和 AI agent 安全需求；而 NVDA（−0.8%，收 129.86）、MU（−1.9%）、neocloud 继续走弱。NVDA 的预期面不确定性集中在明天：10-Q 宽限期 12-09 截止，据 Seeking Alpha 标题公司在考虑进一步推迟（未证实），叠加纽约 Megaspeed 案和台湾 B300 走私案两条合规线。盘后两份财报都偏正：SNPS 四季度收入 26.1 亿美元、非 GAAP EPS 4.42（一致预期约 4.12），积压订单 140 亿美元（环比增加超过 30 亿），据 Benzinga Q1 指引高于预期；AVAV 二季度收入 5.495 亿美元（+16%）、订单 12 亿美元（订单出货比 2.2）、在手资金订单 20 亿美元，全年指引上调。浪位：AI 二浪仍为“启动初期”、AI 一浪“财报已改善，价格未反映”；量子一浪收盘为“尚未启动”、二浪“财报已改善，价格未反映”；航天二浪“启动初期”、三浪“价格先行，财报待验证”——今天盘中各板块推送来回切换，以收盘为准，较昨天没有趋势性变化。宏观博主（美投，2026-10-17，最新一期）认为加息是预防性、2~3 次温和加息已被定价，尾部风险是通胀失控冲击 AI 融资链；本站资金面“钱贵”与之一致，不一致的是今天的压力来自信用市场对 AI 举债的重新定价（甲骨文债券），而不是通胀本身。整体结论：资金面偏紧 + 情绪中性偏恐惧 + AI 需求 / 融资预期被下修，但财报层面（SNPS、AVAV）仍在兑现；明天的 FOMC、AVGO / ADBE 财报和 NVDA 10-Q 是三个集中验证点。\n【15:28 更新，含 Summizer 新增的 3 篇】收盘后新增信息以预期面 / 监管为主，不改变整体结论。① 据 TechCrunch，微软 CEO Nadella 与总裁 Brad Smith 公开呼吁对最危险的 AI 能力立法限制，主张政府对前沿模型做外部评估、云厂商对访问 AI 模型的客户做 KYC——继 Anthropic 之后平台方也站出来，AI 板块的监管预期面偏负，KYC 一旦落地会抬高云厂商合规成本；② 据 CNBC 标题，又一名中国籍 CEO 被控共谋将英伟达技术转运到中国（细节未查证，是否与已报道的 Megaspeed 案相关不明），NVDA 合规线再添一条，但仍未见指控英伟达本身；③ 据 MarketWatch 标题，有分析师认为 SpaceX 合并告吹后 TSLA 还可能再跌 26%（分析师与目标价细节未查证），属预期面偏负的观点而非新事实。明天 FOMC、AVGO / ADBE 财报和 NVDA 10-Q 仍是集中验证点。\n【16:28 更新，含 Summizer 新增的 2 篇】产业面 / 资金面的确定事件：三星正式宣布以每股 267.35 美元全现金收购 MOD（Modexus，原 Modine），总价约 145 亿美元，较 12-08 收盘 204.57 溢价约 31%，双方董事会一致通过、无融资条件，预计 2027 年年中完成（据 CNBC / Investing.com）——从“传闻洽购”变成“已签约”，产业资本给 AI 数据中心散热定了一个明确的价格。另据 Reuters 标题，美方指控一名中国籍 CEO 与 Megaspeed 合作转运英伟达技术（细节未查证），把 15:28 提到的起诉与 Megaspeed 案联系起来，NVDA 合规线偏负但仍未指控公司本身。Summizer 新增两篇：TechCrunch 复盘 TSLA-SpaceX 合并告吹（核心是 SpaceX 未来五年逾 1 万亿美元资本开支的融资来源，而非技术协同；Terafab 等合作不受影响），Meta 发布 Muse Ember 1.1（自报 Terminal-Bench 得分 54%，单价降 30%、取消长上下文溢价）。整体结论不变，明天 FOMC、AVGO / ADBE 财报和 NVDA 10-Q 仍是验证点。",
    "sectors": {
-    "ai": "预期面分化：① SNPS 盘后财报超预期、积压订单 140 亿美元（公司口径，环比 +30 亿以上），说明芯片设计侧的需求没有跟着 AI 资本开支预测下修，属基本面 / 预期面偏正；② 甲骨文长债跌到 67 美分（据 Gotrade / Motley Fool），云厂商的融资能力成为资金面的新约束，对依赖举债扩产的 neocloud（CRWV、NBIS）偏负；③ NVDA 10-Q 12-09 截止、两起转运案（纽约 Megaspeed、台湾 B300）都没有指控英伟达，但非美渠道合规成本持续上升。软件 / 安全侧：网络安全股反弹（FTNT、OKTA、RBRK），Summizer 新增 White Circle 融资 6,000 万美元、估值 5 亿美元（与 F5 收购 Zenity 同一方向），agent 安全正在变成独立的基础设施层，属产业面偏正。供给侧延续：Clean Holding 德州 125 亿美元数据中心 + 燃气电厂、Digital Realty 德国诺伊斯 264MW 园区，电力与已接电土地仍是约束。【15:28】微软公开呼吁前沿 AI 立法（外部评估 + 云厂商 KYC，据 TechCrunch），监管预期面偏负；Summizer 新增 Formal 获 a16z 领投 3,500 万美元 A 轮（据 SiliconANGLE，网络层最小权限代理，客户含 Cursor、Notion），与 White Circle、F5 收购 Zenity 同一方向，agent 安全基础设施层的产业面继续偏正；据 CNBC 标题又一起英伟达技术转运起诉（细节未查证）。",
+    "ai": "预期面分化：① SNPS 盘后财报超预期、积压订单 140 亿美元（公司口径，环比 +30 亿以上），说明芯片设计侧的需求没有跟着 AI 资本开支预测下修，属基本面 / 预期面偏正；② 甲骨文长债跌到 67 美分（据 Gotrade / Motley Fool），云厂商的融资能力成为资金面的新约束，对依赖举债扩产的 neocloud（CRWV、NBIS）偏负；③ NVDA 10-Q 12-09 截止、两起转运案（纽约 Megaspeed、台湾 B300）都没有指控英伟达，但非美渠道合规成本持续上升。软件 / 安全侧：网络安全股反弹（FTNT、OKTA、RBRK），Summizer 新增 White Circle 融资 6,000 万美元、估值 5 亿美元（与 F5 收购 Zenity 同一方向），agent 安全正在变成独立的基础设施层，属产业面偏正。供给侧延续：Clean Holding 德州 125 亿美元数据中心 + 燃气电厂、Digital Realty 德国诺伊斯 264MW 园区，电力与已接电土地仍是约束。【15:28】微软公开呼吁前沿 AI 立法（外部评估 + 云厂商 KYC，据 TechCrunch），监管预期面偏负；Summizer 新增 Formal 获 a16z 领投 3,500 万美元 A 轮（据 SiliconANGLE，网络层最小权限代理，客户含 Cursor、Notion），与 White Circle、F5 收购 Zenity 同一方向，agent 安全基础设施层的产业面继续偏正；据 CNBC 标题又一起英伟达技术转运起诉（细节未查证）。【16:28】三星正式宣布 145 亿美元现金收购 MOD（每股 267.35 美元、溢价约 31%，2027 年年中交割），继 FläktGroup 后再加码 AI 散热，散热环节的产业面偏正；据 Reuters 标题美方指控中国籍 CEO 与 Megaspeed 合作转运英伟达技术（细节未查证）；Meta Muse Ember 1.1 单价再降 30%（自报评测），agent 执行层模型价格战转向推理效率。",
     "quantum": "产业面偏正但价格不认：D-Wave 收购国防承包商 Davidson（年收入超 1 亿美元）、IonQ 拿到 Notch Compute 整机订单、Atom Computing 以 59 亿美元估值融资 3.55 亿美元；NSF 启动 3,300 万美元 Quantum+X 竞赛。但后量子密码小盘股今天大跌（LAES −21.2%、BTQ −13.5%、ARQQ −11.3%），Anthropic 限制用 Claude 破解密码之后的主题溢价在回吐。Summizer 新增一篇量子比特路线科普（含赞助商内容），没有新事实。一浪收盘回到“尚未启动”，属临界值附近的反复。",
     "robotics": "无重要新信息。据 TechTarget 标题人形机器人出货量超过 3.8 万台、以服务机器人为主，Amazon 在奥斯汀测试四足送货机器人（CNBC 标题），都属早期产业面信号，不改变“三浪均未启动”的判断。",
     "aerospace": "基本面偏正：AVAV 二季度收入 5.495 亿美元（+16%）、订单出货比 2.2、在手资金订单 20 亿美元（4 月底为 12 亿），全年收入指引上调到 21.75~22.75 亿美元，印证了无人机 / 巡飞弹需求的订单面。RKLB +4.9%（据 IBD 标题，太空军同时选中 SpaceX 与 Rocket Lab 执行任务）。SpaceX 解禁和股价跌破 IPO 价（据 Protos 标题）是情绪面压力。航天三浪“价格先行，财报待验证”，二浪“启动初期”。【15:28】Summizer 新增：NASA 核动力飞船 SR-1 Freedom 落地两份部件合同（Aitech 反应堆控制盒 1,538 万美元单一来源合同、APL 散热系统，据 NASASpaceflight），核电模块、电源转换、桁架、散热器仍在招标，2027 年 2~3 月有公开更新；太空核能开始按部件外包，属早期产业面信号，不改变浪位判断。",
-    "autonomous": "产业面偏正：Waymo 12-01 与 AMD 签多年协议，在第六代自动驾驶计算平台中使用 AMD 嵌入式 x86 处理器（金额未披露），Waymo 今天又在德州 / 佛州五个城市扩大服务面积（据多家地方媒体）；同时 Waymo 空驶里程占比 49%（SFGATE 标题）显示运营效率仍是问题。TSLA 合并终止后继续走弱（−0.9%，收 364.7）。三浪仍“尚未启动”。【15:28】据 MarketWatch 标题，有分析师认为合并告吹后 TSLA 还可能再跌 26%（细节未查证），属预期面偏负观点；TSLA 收 364.7，位于 2027 前瞻区间（106.5 / 298.5 / 740.3）的中值~上沿。"
+    "autonomous": "产业面偏正：Waymo 12-01 与 AMD 签多年协议，在第六代自动驾驶计算平台中使用 AMD 嵌入式 x86 处理器（金额未披露），Waymo 今天又在德州 / 佛州五个城市扩大服务面积（据多家地方媒体）；同时 Waymo 空驶里程占比 49%（SFGATE 标题）显示运营效率仍是问题。TSLA 合并终止后继续走弱（−0.9%，收 364.7）。三浪仍“尚未启动”。【15:28】据 MarketWatch 标题，有分析师认为合并告吹后 TSLA 还可能再跌 26%（细节未查证），属预期面偏负观点；TSLA 收 364.7，位于 2027 前瞻区间（106.5 / 298.5 / 740.3）的中值~上沿。【16:28】Summizer 新增 TechCrunch 复盘：合并卡在治理（SpaceX 双重股权）、溢价（RBC 曾估约 480 美元/股）和融资（SpaceX 五年资本开支逾 1 万亿美元），Terafab（德州至少 168 亿美元）等合作不受影响；属已知事件的分析，不改变判断。"
    },
    "watch": [
     {
@@ -2020,6 +2030,10 @@
     {
      "t": "TSLA",
      "why": "合并终止后继续承压（今日 −0.9%，收 364.7），据 MarketWatch 标题有分析师看再跌 26%；现价位于 2027 前瞻区间中值 298.5 与上沿 740.3 之间，估值仍偏高。"
+    },
+    {
+     "t": "MOD",
+     "why": "三星正式宣布每股 267.35 美元现金收购（约 145 亿美元、溢价约 31%，2027 年年中交割）；12-08 收 204.57，位于 2027 前瞻区间 134.01 / 250.55 / 382.39 的下沿~中值段，收购价在中值之上；之后价格主要锚定交易价与审批进度。"
     }
    ],
    "sources": [
@@ -2218,6 +2232,22 @@
     [
      "Tesla’s stock could fall another 26% (MarketWatch)",
      "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982"
+    ],
+    [
+     "CNBC：Samsung shares fall after $14.5 billion Modexus buyout deal",
+     "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
+    ],
+    [
+     "Investing.com：Samsung to acquire Modexus Solutions in $14.5 billion cash deal",
+     "https://za.investing.com/news/stock-market-news/samsung-to-acquire-modexus-solutions-in-145-billion-cash-deal-for-ai-cooling-4618288"
+    ],
+    [
+     "TechCrunch：Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+     "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
+    ],
+    [
+     "SiliconANGLE：Meta launches Muse Ember 1.1",
+     "https://siliconangle.com/2026/12/08/meta-launches-muse-ember-1-1-with-major-efficiency-improvements/"
     ]
    ]
   },
@@ -4525,7 +4555,7 @@
    ]
   }
  ],
- "updated": "2026-12-08T15:28",
+ "updated": "2026-12-08T16:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-08",
@@ -5428,12 +5458,20 @@
    ]
   },
   "MOD": {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "dir": "顺风",
-   "text": "数据中心散热成了主业的增长引擎：上季数据中心销售同比 +95%，并获一家超大规模客户到 2027 年底超 4 亿美元的定制空气处理单元订单；三星据报正洽购（早期谈判），继 FläktGroup 之后再押注 AI 散热，11-13 单日 +27.9%。逆风是利润率受原材料和关税挤压。 12-07：据彭博，三星洽购进入后期谈判，全现金、含债约 150 亿美元（周五市值约 76 亿美元），股价 +32.6% 收 189.06，仍在 2027 前瞻区间 123.85 / 231.55 / 353.40 的下沿~中值段；上季数据中心散热收入 4.397 亿美元、同比 +95%。公司已改名 Modexus Solutions。",
-   "miss": "前瞻区间按 EPS 一致预期算，没有反映收购溢价（若成交）或谈判破裂后的回落；也没有反映液冷普及后空气处理设备份额的变化，以及大客户订单集中的风险（判断）。 现价已部分计入收购溢价，谈判破裂时会回吐；监管审批（外资收购美国工业资产）风险也不在区间里（判断）。",
-   "watch": "是否正式宣布、报价与条款、审批；数据中心收入占比与利润率。",
+   "text": "数据中心散热成了主业的增长引擎：上季数据中心销售同比 +95%，并获一家超大规模客户到 2027 年底超 4 亿美元的定制空气处理单元订单；三星据报正洽购（早期谈判），继 FläktGroup 之后再押注 AI 散热，11-13 单日 +27.9%。逆风是利润率受原材料和关税挤压。 12-07：据彭博，三星洽购进入后期谈判，全现金、含债约 150 亿美元（周五市值约 76 亿美元），股价 +32.6% 收 189.06，仍在 2027 前瞻区间 123.85 / 231.55 / 353.40 的下沿~中值段；上季数据中心散热收入 4.397 亿美元、同比 +95%。公司已改名 Modexus Solutions。 12-08：三星正式宣布每股 267.35 美元全现金收购（约 145 亿美元，较 12-08 收盘 204.57 溢价约 31%），双方董事会一致通过、无融资条件，预计 2027 年年中交割，Modexus 作为独立子公司保留管理层和威斯康星总部。",
+   "miss": "交易已签约，股价之后主要锚定 267.35 美元交易价与审批进度（外资收购美国工业资产的审查、反垄断），2027 前瞻区间的意义下降；交易失败才会回到基本面定价（判断）。",
+   "watch": "审批进度（CFIUS / 反垄断）、股东投票、交易价差；交割前的数据中心收入与利润率。",
    "src": [
+    [
+     "CNBC：Samsung shares fall after $14.5 billion Modexus buyout deal",
+     "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
+    ],
+    [
+     "Investing.com：Samsung to acquire Modexus Solutions in $14.5 billion cash deal",
+     "https://za.investing.com/news/stock-market-news/samsung-to-acquire-modexus-solutions-in-145-billion-cash-deal-for-ai-cooling-4618288"
+    ],
     [
      "Investing.com：Why is Modine Manufacturing stock surging today?",
      "https://www.investing.com/news/stock-market-news/why-is-modine-manufacturing-stock-surging-today-93CH-5070302"
@@ -5441,10 +5479,6 @@
     [
      "Motley Fool：Why Modexus Solutions Stock Is Soaring Today",
      "https://www.fool.com/investing/2026/12/07/why-modexus-solutions-stock-is-soaring-today/"
-    ],
-    [
-     "DCD：三星据报洽购 Modine",
-     "https://www.datacenterdynamics.com/en/news/samsung-in-talks-to-acquire-data-center-cooling-company-modine-manufacturing-report/"
     ]
    ]
   },
