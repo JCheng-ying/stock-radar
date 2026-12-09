@@ -2297,3 +2297,10 @@
 {"ts": "2026-12-08T22:30:19+00:00", "title": "📝 今日研判 2026-12-08", "body": "资金面“钱贵”（得分17）不变，FOMC 12-09 几乎确定加息25bp；甲骨文长债跌到67美分，AI融资压力转向债市。情绪热度42中性、VIX 21.8回落，网安股反弹、NVDA续弱，10-Q 12-09截止。SNPS、AVAV盘后财报均超预期。 关注：SNPS, AVAV, NVDA, FTNT, ORCL, AVGO, ADBE, QBTS, AMD", "priority": "normal", "sent": true}
 {"ts": "2026-12-09T00:29:09+00:00", "title": "📝 研判更新 16:29", "body": "三星正式宣布每股 267.35 美元全现金收购 MOD（约 145 亿美元，溢价约 31%，2027 年年中交割），AI 散热产业面偏正；另有 Megaspeed 转运起诉新标题。涉及：MOD NVDA", "priority": "normal", "sent": true}
 {"ts": "2026-12-09T01:33:48+00:00", "title": "🔄 数据已追上，期间共 32 条变化", "body": "💥 28 条：AAOI、AI、AMBA、AMPX、APLD、BE、CHPT、CRWD、ENVX、HTZ、IREN、KDK…\n🔴 3 条：EPAM、GEHC、LAES\n🌊 1 条：航空航天\n详情见网页「推送记录」和各公司页面。", "priority": "normal", "sent": true}
+{"ts": "2026-12-09T04:04:27+00:00", "title": "🌊 航空航天 二浪：启动初期", "body": "此前：财报已改善，价格未反映。已满足：上涨广度、收入增速、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-09T04:04:27+00:00", "title": "🔴 CRWD 进入「回调风险」", "body": "CrowdStrike Holdings, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 57；处于52周区间的 89% 位置；偏离200日线 +40%", "priority": "normal", "sent": true}
+{"ts": "2026-12-09T04:04:27+00:00", "title": "🔴 IOT 进入「回调风险」", "body": "Samsara Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 60；处于52周区间的 92% 位置；偏离200日线 +21%", "priority": "normal", "sent": true}
+{"ts": "2026-12-09T04:04:28+00:00", "title": "🔴 RBRK 进入「回调风险」", "body": "Rubrik, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 54；处于52周区间的 82% 位置；偏离200日线 +43%", "priority": "normal", "sent": true}
+{"ts": "2026-12-09T04:04:28+00:00", "title": "🔴 SAIL 进入「回调风险」", "body": "SailPoint, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 62；处于52周区间的 93% 位置；偏离200日线 +56%", "priority": "normal", "sent": true}
+{"ts": "2026-12-09T04:04:28+00:00", "title": "🔴 WLY 进入「回调风险」", "body": "John Wiley & Sons, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：中性）\nRSI 68；处于52周区间的 93% 位置；偏离200日线 +17%", "priority": "normal", "sent": true}
+{"ts": "2026-12-09T04:04:29+00:00", "title": "🔴 XMTR 进入「回调风险」", "body": "Xometry, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 53；处于52周区间的 90% 位置；偏离200日线 +37%", "priority": "normal", "sent": true}
