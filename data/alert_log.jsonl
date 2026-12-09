@@ -2345,3 +2345,7 @@
 {"ts": "2026-12-09T17:08:44+00:00", "title": "💥 SMR 单日 -8.2%", "body": "NuScale Power Corporation 收于 2.96。信号：观察。", "priority": "low", "sent": true}
 {"ts": "2026-12-09T17:08:44+00:00", "title": "🚀 SNPS 单日 +8.3%", "body": "Synopsys, Inc. 收于 454.6。信号：中性。", "priority": "low", "sent": true}
 {"ts": "2026-12-09T17:14:22+00:00", "title": "💥 WLY 单日 -8.1%", "body": "John Wiley & Sons, Inc. 收于 48.99。信号：中性。", "priority": "low", "sent": true}
+{"ts": "2026-12-09T17:38:41+00:00", "title": "🔴 CR 进入「回调风险」", "body": "Crane Company：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 62；处于52周区间的 95% 位置；偏离200日线 +13%", "priority": "normal", "sent": true}
+{"ts": "2026-12-09T17:38:42+00:00", "title": "🔴 DD 进入「回调风险」", "body": "DuPont de Nemours, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 61；处于52周区间的 94% 位置；偏离200日线 +14%", "priority": "normal", "sent": true}
+{"ts": "2026-12-09T17:38:42+00:00", "title": "🔴 TRV 进入「回调风险」", "body": "The Travelers Companies, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 58；处于52周区间的 99% 位置；偏离200日线 +18%", "priority": "normal", "sent": true}
+{"ts": "2026-12-09T18:08:57+00:00", "title": "🚀 AGLT 单日 +8.8%", "body": "Agility Robotics, Inc. 收于 9.62。信号：中性。", "priority": "low", "sent": true}
