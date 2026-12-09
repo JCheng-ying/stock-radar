@@ -356,6 +356,11 @@
   ],
   "GOOGL": [
    {
+    "date": "2026-12-09",
+    "text": "产业面偏正：Gemini agent 全面开放，内置第三方模型选择（Claude Opus/Sonnet 5.5，OpenAI 下周接入），Google 把锁定点放在 Workspace 工作流、记忆与权限治理上（据 SiliconANGLE，公司口径，效果未独立验证）。",
+    "url": "https://siliconangle.com/2026/12/09/google-just-unleashed-gemini-agent-to-transform-the-way-people-get-work-done/"
+   },
+   {
     "date": "2026-12-06",
     "text": "监管面：Reuters 称 Google 11 月起已应 NSA 要求暂停 AI 密码学研究，NSA 草案考虑安全许可与“先看重大发现”；对搜索 / 云收入没有直接影响，属模型研发边界的约束（判断）。",
     "url": "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735"
@@ -374,11 +379,6 @@
     "date": "2026-11-19",
     "text": "产业面小幅向上：Mac 版 Gemini 上线 computer use（本机操作、执行前人工批准，仅美国英文付费用户），补齐云端 Task / 家庭 Agent CC / 本机 Agent 三层产品，但属追赶、无使用量数据。",
     "url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/"
-   },
-   {
-    "date": "2026-11-19",
-    "text": "预期面向上：ANT 首日开盘 +34%、估值约 2 万亿美元，谷歌所持 Anthropic 股权按市价重估。",
-    "url": "https://siliconangle.com/2026/11/18/after-anthropic-prices-ipo-higher-than-expected-shares-shoot-up-34-trading-debut/"
    }
   ],
   "TSLA": [
@@ -1895,7 +1895,7 @@
   "quantum": [
    {
     "date": "2026-12-09",
-    "text": "后量子迁移时间表继续提前：以太坊基金会进入“war mode”、支持 2027Q1 升级，印度央行专家组提出 2029 年前完成金融业迁移；Google 首台本地部署量子计算机将进驻 MIT（2028）。产业面偏正。"
+    "text": "后量子迁移时间表继续提前：以太坊基金会进入“war mode”、支持 2027Q1 升级，印度央行专家组提出 2029 年前完成金融业迁移；Google 首台本地部署量子计算机将进驻 MIT（2028）。产业面偏正。 量子二浪转为“启动初期”；Google 等预印本把未来容错机群恢复比特币私钥的估计压到约 21 秒（未经同行评审），迁移紧迫性继续上升。"
    },
    {
     "date": "2026-12-08",
@@ -1987,12 +1987,12 @@
  "daily": [
   {
    "date": "2026-12-09",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 15 篇】隔夜没有改变五个面结论的新事实，今天的主线仍是 FOMC 议息结果与 AVGO / ADBE 财报、NVDA 10-Q。情绪面偏负：VIX 升到 23.0（近一年 86% 分位、期限结构倒挂，短期恐慌高于远期，历史上往往接近情绪底）；资金面得分 19“钱贵（紧缩）”不变。预期面：据 Seeking Alpha 标题，摩根士丹利在 ORCL 二季度财报前下调目标价但态度“建设性”（新目标价细节未查证），Truist 则以估值过低给出买入——ORCL 现价 97.18，位于 2027 前瞻区间（72.65 / 119.02 / 178.67）的下沿~中值，AI 融资链的分歧集中在它的财报上。产业面：Summizer 新增以数据中心供电 / 选址（意大利 1GW 园区开工推迟到 2027Q3、新西兰 300MW 园区自购变压器、TerraFlow 250MWh 液流电池试点、Viettel 60MW 主权 AI 机房）和后量子迁移（以太坊基金会把升级提前到 2027Q1、印度央行专家组提出 2029 年完成金融业迁移）为主，方向与此前一致；伊朗威胁打击海湾地区美国数据中心一文转述的是 11-30 CNN 采访，属旧闻再报道，但提示中东 AI 园区的地缘风险溢价。浪位：航天二浪由“启动初期”变为“价格先行，财报待验证”（AVAV 财报后 +5.1%），其余不变。整体结论不变。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 15 篇】隔夜没有改变五个面结论的新事实，今天的主线仍是 FOMC 议息结果与 AVGO / ADBE 财报、NVDA 10-Q。情绪面偏负：VIX 升到 23.0（近一年 86% 分位、期限结构倒挂，短期恐慌高于远期，历史上往往接近情绪底）；资金面得分 19“钱贵（紧缩）”不变。预期面：据 Seeking Alpha 标题，摩根士丹利在 ORCL 二季度财报前下调目标价但态度“建设性”（新目标价细节未查证），Truist 则以估值过低给出买入——ORCL 现价 97.18，位于 2027 前瞻区间（72.65 / 119.02 / 178.67）的下沿~中值，AI 融资链的分歧集中在它的财报上。产业面：Summizer 新增以数据中心供电 / 选址（意大利 1GW 园区开工推迟到 2027Q3、新西兰 300MW 园区自购变压器、TerraFlow 250MWh 液流电池试点、Viettel 60MW 主权 AI 机房）和后量子迁移（以太坊基金会把升级提前到 2027Q1、印度央行专家组提出 2029 年完成金融业迁移）为主，方向与此前一致；伊朗威胁打击海湾地区美国数据中心一文转述的是 11-30 CNN 采访，属旧闻再报道，但提示中东 AI 园区的地缘风险溢价。浪位：航天二浪由“启动初期”变为“价格先行，财报待验证”（AVAV 财报后 +5.1%），其余不变。整体结论不变。【07:28 更新，含 Summizer 新增的 5 篇】浪位有两处变化：航天二浪在 06:42 又回到“启动初期”（06:28 刚变为“价格先行，财报待验证”，说明边界条件在来回切换，需等收盘确认）；量子二浪由“财报已改善，价格未反映”变为“启动初期”（上涨广度、收入增速、RPO 三项满足，IONQ 现价 32.94、日内 +6.1%，位于 2027 前瞻区间 17.30 / 27.32 / 38.94 的中值~上沿）。产业面：Google 的 Gemini agent 全面开放并允许选用 Claude、OpenAI 等第三方模型（据 SiliconANGLE，公司口径），企业 AI 的锁定点从模型转向 agent 平台；Google Quantum AI 等的预印本把未来容错机群恢复比特币私钥的估计压到约 21 秒（未经同行评审），继续抬高后量子迁移的紧迫性。资金面、情绪面无新数据，FOMC 与 AVGO / ADBE 财报仍是今日主线，整体结论不变。",
    "sectors": {
-    "ai": "【06:28】Summizer 新增：Zscaler 在终端扩展 AI 检测与响应并推出 Agent Time Machine（公司自述，据 SiliconANGLE 评论），agent 安全层继续偏正；数据中心供电约束推动开发商自建变电站 / 自购变压器、长时储能入场，电力设备环节的产业面偏正。据 Seeking Alpha 标题 Megaspeed 称涉案高管从未是其员工，NVDA 合规线无新事实。ORCL 财报前出现目标价下调与“太便宜”两种声音（细节未查证）。",
-    "quantum": "【06:28】Google Quantum AI 将在 MIT 新建的量子系统实验室安装其首台本地部署量子计算机（预计 2028 年可用，据 The Quantum Insider），交付形态从云调用走向整机进驻；Infleqtion 与斯特拉斯克莱德大学合作下一代 Sqale、memQ 选用其磁光阱做量子网络测试平台（均为公司新闻稿）。后量子迁移时间表继续提前（以太坊 2027Q1、印度金融业 2029）。据 Seeking Alpha 标题 Wedbush 称 QBTS 收购 Davidson 为“适度正面”。产业面偏正，浪位不变。",
+    "ai": "【06:28】Summizer 新增：Zscaler 在终端扩展 AI 检测与响应并推出 Agent Time Machine（公司自述，据 SiliconANGLE 评论），agent 安全层继续偏正；数据中心供电约束推动开发商自建变电站 / 自购变压器、长时储能入场，电力设备环节的产业面偏正。据 Seeking Alpha 标题 Megaspeed 称涉案高管从未是其员工，NVDA 合规线无新事实。ORCL 财报前出现目标价下调与“太便宜”两种声音（细节未查证）。 【07:28】Gemini agent 全面开放、可在同一界面选用 Claude Opus/Sonnet 5.5，OpenAI 模型下周接入（据 SiliconANGLE，公司口径），模型层可替换性上升、平台层价值上升（产业面，判断）。中国电信启用首座境外自建 AI 数据中心（香港，规划 100MW、五年投资超 100 亿港元），与汕头昇腾机房的“token 出口”模式相呼应；RCG 拟在越南同奈建 260MW AI 数据中心（仅为不具完全约束力的意向条款，计划投资约 28 亿美元），选址继续向“先拿到电”的新兴市场扩散（均据 DCD）。",
+    "quantum": "【06:28】Google Quantum AI 将在 MIT 新建的量子系统实验室安装其首台本地部署量子计算机（预计 2028 年可用，据 The Quantum Insider），交付形态从云调用走向整机进驻；Infleqtion 与斯特拉斯克莱德大学合作下一代 Sqale、memQ 选用其磁光阱做量子网络测试平台（均为公司新闻稿）。后量子迁移时间表继续提前（以太坊 2027Q1、印度金融业 2029）。据 Seeking Alpha 标题 Wedbush 称 QBTS 收购 Davidson 为“适度正面”。产业面偏正，浪位不变。 【07:28】量子二浪由“财报已改善，价格未反映”变为“启动初期”，IONQ +6.1%。Google Quantum AI 与 KTH 的预印本估算未来容错量子机群并行可在约 21 秒内由比特币公钥恢复私钥（此前单机约 292 秒，未经同行评审，不代表现有硬件能力，据 The Quantum Insider），强化后量子迁移的产业面逻辑。",
     "robotics": "【06:28】Reflection Robotics 发布 RM-1 基础模型，主打让现有工业机械臂看一次演示即可学会精密装配（种子轮 1,200 万美元、未上市，据 TechCrunch，性能为公司自述）；属早期产业面信号，不改变“三浪均未启动”。",
-    "aerospace": "【06:28】航天二浪由“启动初期”变为“价格先行，财报待验证”，AVAV 财报后 +5.1% 收 104.64（2027 前瞻区间 74.75 / 128.16 / 216.56 的下沿~中值）。AnySignal 发布可接入太空军 Space Data Network 的软件定义无线电（公司新闻稿），属早期产业面信号。",
+    "aerospace": "【06:28】航天二浪由“启动初期”变为“价格先行，财报待验证”，AVAV 财报后 +5.1% 收 104.64（2027 前瞻区间 74.75 / 128.16 / 216.56 的下沿~中值）。AnySignal 发布可接入太空军 Space Data Network 的软件定义无线电（公司新闻稿），属早期产业面信号。 【07:28】航天二浪在 06:42 又回到“启动初期”，与 06:28 的“价格先行”来回切换，以收盘后为准。法国初创 ALATYR 计划 2028 年发射在轨测试卫星、2030 年底前部署多兆瓦级轨道数据中心，CEO 预计 2030 年轨道算力成本为地面 2~3 倍、2040 年追平（公司自述，据 DCD 转述路透），属轨道算力叙事的远期信号。",
     "autonomous": "【06:28】无重要新信息。据 Barron's 标题 TSLA 因 SpaceX 合并告吹继续承压，已在 12-08 覆盖。"
    },
    "watch": [
@@ -2007,6 +2007,14 @@
     {
      "t": "NVDA",
      "why": "今天 10-Q 是合规线验证点；现价 129.86，位于 2027 前瞻区间 88.14 / 159.05 / 233.9 的下沿~中值。"
+    },
+    {
+     "t": "GOOGL",
+     "why": "Gemini agent 全面开放并接入 Claude / OpenAI 等第三方模型，押注 agent 平台而非单一模型；Google Quantum AI 同日有 MIT 本地量子机与比特币密钥估算预印本两条消息。现价 284.67，位于 2027 前瞻区间（150.82 / 233.01 / 371.97）的中值~上沿。"
+    },
+    {
+     "t": "IONQ",
+     "why": "量子二浪转为“启动初期”当天 +6.1% 至 32.94，已处 2027 前瞻区间（17.30 / 27.32 / 38.94）的中值~上沿，价格开始反映财报改善。"
     }
    ],
    "sources": [
@@ -2033,6 +2041,26 @@
     [
      "CNN: Iran says attacks on data centers would threaten a great depression (via KEYT)",
      "https://keyt.com/news/national-world/cnn-world/2026/12/01/iran-says-attacks-on-data-centers-would-threaten-a-great-depression-experts-disagree"
+    ],
+    [
+     "Google unleashes Gemini agent to transform the way people get work done (SiliconANGLE)",
+     "https://siliconangle.com/2026/12/09/google-just-unleashed-gemini-agent-to-transform-the-way-people-get-work-done/"
+    ],
+    [
+     "Quantum Computing Study Cuts Bitcoin Key-Recovery Estimate to 21 Seconds (The Quantum Insider)",
+     "https://thequantuminsider.com/2026/12/09/quantum-computing-study-cuts-bitcoin-key-recovery-estimate-to-21-seconds/"
+    ],
+    [
+     "China Telecom launches Hong Kong data center (DCD)",
+     "https://www.datacenterdynamics.com/en/news/china-telecom-launches-hong-kong-data-center/"
+    ],
+    [
+     "Reech Corporations Group plans 260MW data center in Dong Nai, Vietnam (DCD)",
+     "https://www.datacenterdynamics.com/en/news/reech-corporations-group-plans-260mw-data-center-in-dong-nai-vietnam/"
+    ],
+    [
+     "Alatyr plans first data center in space by 2030 (DCD)",
+     "https://www.datacenterdynamics.com/en/news/alatyr-plans-first-data-center-in-space-by-2030/"
     ]
    ]
   },
@@ -4348,7 +4376,7 @@
    ]
   }
  ],
- "updated": "2026-12-09T06:28",
+ "updated": "2026-12-09T07:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-08",
