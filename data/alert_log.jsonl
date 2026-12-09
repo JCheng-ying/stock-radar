@@ -2349,3 +2349,10 @@
 {"ts": "2026-12-09T17:38:42+00:00", "title": "🔴 DD 进入「回调风险」", "body": "DuPont de Nemours, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 61；处于52周区间的 94% 位置；偏离200日线 +14%", "priority": "normal", "sent": true}
 {"ts": "2026-12-09T17:38:42+00:00", "title": "🔴 TRV 进入「回调风险」", "body": "The Travelers Companies, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 58；处于52周区间的 99% 位置；偏离200日线 +18%", "priority": "normal", "sent": true}
 {"ts": "2026-12-09T18:08:57+00:00", "title": "🚀 AGLT 单日 +8.8%", "body": "Agility Robotics, Inc. 收于 9.62。信号：中性。", "priority": "low", "sent": true}
+{"ts": "2026-12-09T18:38:45+00:00", "title": "🔴 AJG 进入「回调风险」", "body": "Arthur J. Gallagher & Co.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 57；处于52周区间的 96% 位置；偏离200日线 +21%", "priority": "normal", "sent": true}
+{"ts": "2026-12-09T18:38:45+00:00", "title": "🔴 ATI 进入「回调风险」", "body": "ATI Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 64；处于52周区间的 83% 位置；偏离200日线 +16%", "priority": "normal", "sent": true}
+{"ts": "2026-12-09T18:38:45+00:00", "title": "🔴 TRV 进入「回调风险」", "body": "The Travelers Companies, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 57；处于52周区间的 98% 位置；偏离200日线 +18%", "priority": "normal", "sent": true}
+{"ts": "2026-12-09T18:38:46+00:00", "title": "🚀 CBRS 单日 +8.1%", "body": "Cerebras Systems Inc. 收于 103.95。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-09T18:38:46+00:00", "title": "🚀 INDI 单日 +8.2%", "body": "indie Semiconductor, Inc. 收于 1.64。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-09T18:38:46+00:00", "title": "🚀 LUMN 单日 +8.1%", "body": "Lumen Technologies, Inc. 收于 4.61。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-09T18:38:46+00:00", "title": "🚀 VELO 单日 +11.3%", "body": "Velo3D, Inc. 收于 2.95。信号：弱势。", "priority": "low", "sent": true}
