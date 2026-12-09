@@ -8770,5 +8770,267 @@
     ]
    }
   ]
+ },
+ "ai/assistant/cloud": {
+  "updated": "2026-12-09",
+  "note": "五家超大规模云在同一笔 AI 算力需求上走了不同路线：AWS 体量最大、增速最慢；Azure 绑定 OpenAI 等模型公司、增速居中；Google Cloud 靠自研 TPU 增速最快；Oracle OCI 靠超大单把 RPO 做到最大、但自由现金流为负；阿里云是中国市场的对应者。各家积压订单（backlog / RPO）口径不同，不能直接横比。",
+  "companies": {
+   "AMZN": {
+    "products": "AWS（EC2 GPU 实例、自研 Trainium 训练芯片、Bedrock 模型平台）",
+    "what": "把机房里的服务器、GPU 和自研芯片按小时租给企业和模型公司，客户不用自己建机房就能训练和运行 AI 模型。",
+    "diff": "规模最大：2026 年三季度收入约 460 亿美元、同比 +39%，积压订单约 5,780 亿美元（二季度约 4,960 亿）；增速低于 Azure 和 Google Cloud，靠 Trainium 降低对英伟达的依赖。",
+    "ties": "Anthropic（主要训练云伙伴）、Corning（光纤长期供货协议）",
+    "src": [
+     [
+      "Cloud Market Share Q3 2026: AWS vs Azure vs Google（二手汇总，以 10-Q 为准）",
+      "https://tech-insider.org/cloud-market-share-aws-azure-google-cloud-q3-2026-growth-gap-2026/"
+     ],
+     [
+      "AWS Statistics 2026: Revenue, Backlog and AI Growth",
+      "https://sqmagazine.co.uk/aws-statistics/"
+     ]
+    ]
+   },
+   "MSFT": {
+    "products": "Azure（Azure OpenAI 服务、Maia 自研芯片、AI Foundry）",
+    "what": "微软的云，把 GPU 算力和 OpenAI 等模型做成云服务卖给企业，同时承载 Microsoft 365 Copilot。",
+    "diff": "增速居中：三季度 Azure 约 +48%；微软商业 RPO 约 6,770 亿美元，但这是全部商业合同口径，不只是 Azure。12-09 欧盟把 Azure 列为《数字市场法》守门人，客户切换云会更容易。",
+    "ties": "OpenAI、Anthropic（据报道承诺采购 Azure 算力）",
+    "src": [
+     [
+      "Google Cloud vs AWS vs Azure 2026（二手汇总）",
+      "https://shattered.io/google-cloud-earnings-aws-azure-2026/"
+     ],
+     [
+      "StockAnalysis：Microsoft sinks 4% on cybersecurity fears and new EU cloud rules",
+      "https://stockanalysis.com/news/microsoft-stock-falls-cybersecurity-eu-cloud-rules/"
+     ]
+    ]
+   },
+   "GOOGL": {
+    "products": "Google Cloud（TPU 算力、Vertex AI / Gemini Enterprise、Workspace）",
+    "what": "谷歌的云，除了出租 GPU，还出租自研的 TPU 芯片算力，并把 Gemini 模型和 agent 平台卖给企业。",
+    "diff": "增速最快：三季度收入约 307 亿美元、同比约 +103%，积压订单约 5,610 亿美元、其中略超 55% 预计 24 个月内确认；注意该分部含 Workspace，会高估纯基础设施增速。",
+    "ties": "Anthropic（TPU 大客户，据报道）、Gemini agent 平台接入第三方模型",
+    "src": [
+     [
+      "Google Cloud Revenue Grows 103% in Q3 2026（二手汇总）",
+      "https://windowsforum.com/news/google-cloud-revenue-grows-103-in-q3-2026-outpacing-azure-and-aws-on-growth.452342/"
+     ],
+     [
+      "Amazon, Microsoft and Alphabet Cloud Comparison（TradingKey）",
+      "https://www.tradingkey.com/analysis/stocks/us-stocks/262298399-amazon-microsoft-alphabet-cloud-business-performance-comparison-google-cloud-tradingkey"
+     ]
+    ]
+   },
+   "ORCL": {
+    "products": "Oracle Cloud Infrastructure（OCI，大规模 GPU 集群出租）",
+    "what": "甲骨文的云，专门给模型公司建超大 GPU 机房并按长期合同出租，是近两年新进入的“第四朵云”。",
+    "diff": "RPO 弹性最大：2027 财年一季度（截至 2026-08）OCI 收入 74 亿美元、+121%，RPO 6,640 亿美元，约一半预计 36 个月内确认；代价是自由现金流 −50 亿美元，高度依赖客户（模型公司）的融资能力。二季度财报 12-14 前后发布。",
+    "ties": "OpenAI 等大型 AI 合同",
+    "src": [
+     [
+      "Oracle Q1 FY27 财报新闻稿",
+      "https://s23.q4cdn.com/440135859/files/content_files/1q27-pressrelease-September_FINAL.pdf"
+     ],
+     [
+      "Oracle Q1 2027 Earnings Call Highlights（GuruFocus）",
+      "https://www.gurufocus.com/news/9077336/oracle-corp-orcl-q1-2027-earnings-call-highlights-record-revenue-121-cloud-infrastructure-surge-and-30-billion-in-new-ai-contracts"
+     ]
+    ]
+   },
+   "BABA": {
+    "products": "阿里云（AI Cloud and Compute Services、通义千问模型）",
+    "what": "中国最大的云，把算力和自家通义千问模型卖给中国企业，在美国芯片出口管制下更多依赖国产芯片。",
+    "diff": "9 月季度 AI 云与算力服务收入 609.7 亿元人民币、同比 +53%（6 月季度 +45%），外部客户收入 +64%，AI 相关产品连续 13 个季度三位数增长；据报道管理层在评估明年 30%~45% 的云增长目标。",
+    "ties": "中国企业客户、国产 AI 芯片",
+    "src": [
+     [
+      "Alibaba AI Cloud Revenue Rises 53% in September Quarter",
+      "https://letsdatascience.com/news/alibaba-ai-cloud-revenue-rises-53-in-september-quarter-3bbc1227"
+     ],
+     [
+      "Alibaba Cloud 官方博客：Full-Stack AI Drives Continued Cloud Growth",
+      "https://www.alibabacloud.com/blog/alibabas-full-stack-ai-drives-continued-cloud-growth-acceleration-as-adoption-deepens_603826"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "AMZN",
+    "b": "MSFT",
+    "type": "竞争",
+    "desc": "AWS 与 Azure 争夺企业 AI 工作负载；三季度 AWS +39%、Azure +48%（二手汇总数据）。",
+    "src": [
+     "Cloud Market Share Q3 2026",
+     "https://tech-insider.org/cloud-market-share-aws-azure-google-cloud-q3-2026-growth-gap-2026/"
+    ]
+   },
+   {
+    "a": "GOOGL",
+    "b": "AMZN",
+    "type": "竞争",
+    "desc": "Google Cloud 增速约 +103%，积压订单约 5,610 亿美元，已接近 AWS 的约 5,780 亿美元（口径不同）。",
+    "src": [
+     "Google Cloud vs AWS: 103% Growth Outpaces Azure",
+     "https://shattered.io/google-cloud-earnings-aws-azure-2026/"
+    ]
+   },
+   {
+    "a": "AMZN",
+    "b": "GLW",
+    "type": "供应",
+    "desc": "Amazon 2026-06 与康宁签订多年、数十亿美元的数据中心光纤 / 光缆 / 连接件供货协议。",
+    "src": [
+     "Corning (GLW) jumps as Amazon locks in AI data center fiber",
+     "https://business-news-today.com/corning-glw-jumps-as-amazon-becomes-the-latest-tech-giant-to-lock-in-its-ai-data-center-fiber/"
+    ]
+   },
+   {
+    "a": "ORCL",
+    "b": "OpenAI",
+    "type": "客户",
+    "desc": "OCI 的 RPO 主要来自大型 AI 合同，一季度新增超过 300 亿美元 AI 云合同，RPO 达 6,640 亿美元。",
+    "src": [
+     "Oracle books $30 billion more AI cloud contracts",
+     "https://www.centerconsulting.com/ai-library/milestones/2026-oracle-q1-fy2027-earnings"
+    ]
+   }
+  ]
+ },
+ "ai/assistant/fiber": {
+  "updated": "2026-12-09",
+  "note": "AI 机房之间的光纤分成三类生意：卖光纤和光缆的制造商（康宁，靠和超大规模云签长期供货协议）、卖光传输设备的（Ciena，在同一根光纤里塞进更多带宽）、出租或新建光纤线路的运营商（Lumen、Cogent），以及卖机房内外配线产品的小厂（Clearfield）。前两类已有大额合同兑现，运营商一边吃 AI 新需求、一边被传统业务下滑和债务拖累。",
+  "companies": {
+   "GLW": {
+    "products": "光纤、光缆与数据中心连接件（Optical Communications 部门）",
+    "what": "生产玻璃光纤和成捆的光缆，数据中心里和机房之间的高速连接都靠它；AI 机房需要的光纤密度比普通机房高很多。",
+    "diff": "用长期供货协议锁定超大规模客户：Meta 最高 60 亿美元多年协议（含北卡新光缆厂），另有两家未具名超大规模客户签了同等规模协议，Amazon 6 月签多年数十亿美元协议，Verizon 9 月签 2027~2032 年 8,000 万英里光纤协议；一季度光通信销售 +36%。",
+    "ties": "Meta、Amazon、NVIDIA（扩产合作，据报道）、Verizon",
+    "src": [
+     [
+      "Corning and Meta Announce up to $6 Billion Agreement（公司 IR）",
+      "https://investor.corning.com/news-and-events/news/news-details/2026/Corning-and-Meta-Announce-Multiyear-up-to-6-Billion-Agreement-to-Accelerate-US-Data-Center-Buildout/default.aspx"
+     ],
+     [
+      "Verizon and Corning supply agreement（公司新闻稿）",
+      "https://www.corning.com/worldwide/en/about-us/news-events/news-releases/2026/09/verizon-and-corning-announce-multi-year-multi-billion-dollar-supply-agreement-for-broadband-expansion-and-next-gen-ai-infrastructure.html"
+     ]
+    ]
+   },
+   "CIEN": {
+    "products": "WaveLogic 6 Extreme 相干光模块（1.6T）、WaveLogic 6 Nano 可插拔模块、光传输平台；收购 Nubis（机房内互连）",
+    "what": "装在光纤两端的“调制解调器”，决定一根光纤能跑多少带宽、跑多远；数据中心之间互联（DCI）是它增长最快的场景。",
+    "diff": "FQ3 收入 16.7 亿美元、+37%，管理层称 WaveLogic 6 Extreme 仍是市场上唯一的 1.6T 高性能模块，可插拔收入翻倍，“数据中心内外”机会同比扩大三倍；12-10 盘前发 FQ4，一致预期收入约 17.6 亿美元、EPS 约 2.05 美元。",
+    "ties": "超大规模云、电信运营商",
+    "src": [
+     [
+      "Ciena Fiscal Q3 2026 Results Call Transcript",
+      "https://s25.q4cdn.com/550667411/files/doc_financials/2026/q3/Ciena-Fiscal-Q3-2026-Financial-Results-Call_Transcript.pdf"
+     ],
+     [
+      "Finviz：Ciena's $10 billion backlog promise faces a skeptical market",
+      "https://finviz.com/news/429297/cienas-10-billion-backlog-promise-faces-a-skeptical-market-after-a-steep-stock-slide"
+     ]
+    ]
+   },
+   "LUMN": {
+    "products": "Private Connectivity Fabric（PCF，为 AI / 云客户新建专用光纤线路）、Waves 波长业务",
+    "what": "美国大型光纤网络运营商，给超大规模云和 AI 公司铺设、出租专用光纤，连接各地的数据中心。",
+    "diff": "三季度新签约约 7 亿美元 PCF 合同，累计超过 135 亿美元，提前两个多月完成全年 500 万英里新光纤目标；AI 公司在新 Waves 上的安装量增至 5 倍。但总收入约 27.1 亿美元、同比下滑（传统业务剥离 / 萎缩），仍在亏损。",
+    "ties": "超大规模云、neocloud",
+    "src": [
+     [
+      "Lumen Technologies' $700M PCF Win（Nasdaq / Zacks）",
+      "https://nasdaq.com/articles/lumen-technologies-700m-pcf-win-can-orders-keep-climbing"
+     ],
+     [
+      "Futurum：Lumen Q3 FY 2026",
+      "https://futurumgroup.com/insights/lumen-technologies-q3-fy-2026-digital-growth-faces-legacy-revenue-pressure/"
+     ]
+    ]
+   },
+   "CCOI": {
+    "products": "互联网骨干网传输、波长服务、暗光纤",
+    "what": "互联网骨干网运营商，出租长途光纤带宽和整条“暗光纤”，近年把 AI 训练集群之间的波长连接作为增长点。",
+    "diff": "波长收入同比 +60%，AI 训练约占波长需求的 25%；但整体长期增长目标只有 6%~8%，正出售数据中心物业（6 月卖 10 处得 2.25 亿美元）并为 2027 年 6 月到期的 7 亿美元票据寻求再融资，属相关但不纯正。",
+    "ties": "AI 训练集群客户（未披露）",
+    "src": [
+     [
+      "Investing.com：Cogent at Wells Fargo TMT Summit",
+      "https://www.investing.com/news/transcripts/cogent-at-wells-fargo-tmt-summit-data-centers-debt-and-ai-growth-93CH-5077119"
+     ],
+     [
+      "Investing.com：Cogent at technology leadership forum 2026",
+      "https://www.investing.com/news/transcripts/cogent-at-technology-leadership-forum-2026-growth-slows-ai-lifts-outlook-93CH-4850011"
+     ]
+    ]
+   },
+   "CLFD": {
+    "products": "光纤配线箱、光纤管理与连接产品",
+    "what": "做光纤接入和配线的“收纳与连接”硬件，原本主要卖给宽带运营商，现在开始进入数据中心。",
+    "diff": "拿到一笔 2,200 万美元的超大规模数据中心订单并已开始发货；2027 财年收入指引 1.95~2.05 亿美元，管理层提示数据中心项目制、收入会波动；FY2026 净利润下滑 66%。",
+    "ties": "宽带运营商、一家超大规模数据中心客户（未具名）",
+    "src": [
+     [
+      "Clearfield Q4 2026 Earnings Call Transcript（Motley Fool）",
+      "https://www.fool.com/earnings/call-transcripts/2026/11/11/clearfield-clfd-q4-2026-earnings-call-transcript/"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "GLW",
+    "b": "META",
+    "type": "供应",
+    "desc": "多年、最高 60 亿美元的光纤 / 光缆 / 连接件协议，配套新建北卡光缆厂。",
+    "src": [
+     "Corning and Meta up to $6 Billion Agreement",
+     "https://investor.corning.com/news-and-events/news/news-details/2026/Corning-and-Meta-Announce-Multiyear-up-to-6-Billion-Agreement-to-Accelerate-US-Data-Center-Buildout/default.aspx"
+    ]
+   },
+   {
+    "a": "GLW",
+    "b": "AMZN",
+    "type": "供应",
+    "desc": "2026-06 多年、数十亿美元的数据中心光纤供货协议。",
+    "src": [
+     "Amazon Signs Multibillion-Dollar Corning Deal",
+     "https://www.whatjobs.com/news/amazon-signs-multibillion-dollar-corning-deal-for-data-center-optical-fiber/"
+    ]
+   },
+   {
+    "a": "GLW",
+    "b": "VZ",
+    "type": "供应",
+    "desc": "2027~2032 年 8,000 万英里以上高密度光纤及连接产品，用于宽带和 AI 基础设施。",
+    "src": [
+     "Verizon and Corning supply agreement",
+     "https://www.nasdaq.com/press-release/verizon-and-corning-announce-multi-year-multi-billion-dollar-supply-agreement"
+    ]
+   },
+   {
+    "a": "LUMN",
+    "b": "CCOI",
+    "type": "竞争",
+    "desc": "两家都在出租长途波长 / 光纤给 AI 客户：Lumen 靠新建专用光纤（PCF），Cogent 靠既有骨干网的波长与暗光纤。",
+    "src": [
+     "Lumen says neoclouds now fuel its enterprise growth",
+     "https://www.fierce-network.com/broadband/lumen-says-neoclouds-now-fuel-its-enterprise-growth"
+    ]
+   },
+   {
+    "a": "CIEN",
+    "b": "NOK",
+    "type": "竞争",
+    "desc": "相干光传输设备的主要对手：诺基亚（并入 Infinera）预计 2027 年光网络 + IP 增长 25%~30%，新一代 DSP 2027 下半年交付。",
+    "src": [
+     "Nokia sees up to 30% IP and optical growth in 2027",
+     "https://finance.yahoo.com/technology/ai/articles/nokia-sees-30-ip-optical-171553530.html"
+    ]
+   }
+  ]
  }
 }
