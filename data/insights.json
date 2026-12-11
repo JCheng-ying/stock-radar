@@ -9032,5 +9032,266 @@
     ]
    }
   ]
+ },
+ "ai/chip/fab": {
+  "updated": "2026-12-10",
+  "note": "先进制程（2nm/3nm）仍几乎只有台积电一家能大规模交付，英特尔 18A/14A 还在争第一批外部客户；格芯、Tower、联电这些成熟制程代工厂则在硅光、射频、硅锗等“特色工艺”上找到了 AI 增量——光模块需求让硅光产能成了新的稀缺资源。",
+  "companies": {
+   "TSM": {
+    "products": "N3 / N2（2nm）先进制程、CoWoS 先进封装；亚利桑那 Fab 21",
+    "what": "替英伟达、苹果、博通、AMD 等设计公司把芯片真正“造出来”的工厂，全球最先进的芯片绝大多数出自它。",
+    "diff": "11 月营收约 5,619 亿新台币，同比约 +63.5%、环比约 −4.3%，1~11 月累计 +45.3%；三季度 2nm 已占晶圆收入约 8%，四季度收入指引 523~543 亿美元；计划在亚利桑那累计投资 2,650 亿美元。",
+    "ties": "NVDA、AAPL、AVGO、AMD；与 GFS 签约由格芯在美国供应硅中介层",
+    "src": [
+     [
+      "TSMC 6-K：November 2026 Revenue Report（SEC）",
+      "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000870/tsm-revenue20261210.htm"
+     ],
+     [
+      "Tom's Hardware：TSMC ups revenue guidance and capex",
+      "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-ups-revenue-guidance-and-capex-buoyed-by-multiyear-ai-megatrend-warns-middle-east-conflict-may-impact-profitability-as-costs-increase"
+     ]
+    ]
+   },
+   "INTC": {
+    "products": "Intel 18A / 18A-P / 18A-PT（支持 3D 堆叠）、14A；Intel 4（Fortinet SP6）",
+    "what": "英特尔想从“只给自己造芯片”变成也替别人代工，18A 是它追赶台积电的关键制程。",
+    "diff": "CEO 11-18 称“刚签下 18A 第一个客户”（技术负责人称签的是 18A-P，未披露客户名和金额）；14A 时间表来源有分歧：一说 2027 年底风险试产，Morgan Stanley 会议上的说法是 2028 年风险试产、2029 年量产；公司表示拿到客户承诺前不为 14A 投产能。据 TweakTown 报道 Tesla 选了 14A，未获第二来源证实。",
+    "ties": "Fortinet（Intel 4）、未具名 18A-P 客户；与 UMC 合作 12nm（亚利桑那，2027 年起）",
+    "src": [
+     [
+      "247 Wall St：Intel's CEO says it just signed the first customer for 18A",
+      "https://247wallst.com/investing/2026/11/19/intels-ceo-says-it-just-signed-the-first-customer-for-18a/"
+     ],
+     [
+      "TweakTown：Intel 14A risk production in 2028",
+      "https://www.tweaktown.com/news/111778/intels-14a-node-will-enter-risk-production-in-2028-while-10a-and-7a-nodes-are-on-the-roadmap/index.html"
+     ]
+    ]
+   },
+   "GFS": {
+    "products": "硅光平台（Fotonix）、硅锗（SiGe）、FD-SOI；美国产硅中介层",
+    "what": "不追最先进制程，专做射频、硅光、功率这类“特色工艺”的代工厂；硅光芯片是光模块里把电信号变成光信号的核心。",
+    "diff": "Q3 收入 18.99 亿美元、+13%，非 IFRS 毛利率创纪录 31.4%；预计 2026 年硅光收入约 5 亿美元，2027 年底达到约 10 亿美元年化（比原计划提前一年），硅光产能一年内约扩三倍、2027 年已基本订满；与台积电签约约 20 亿美元的美国产硅中介层供货（2028 上半年放量）。2027 年净资本开支约 40 亿美元，约三分之一来自客户预付款。",
+    "ties": "Marvell（扩大 SiGe 产能）、TSM、前十大光模块厂中的 7 家、PsiQuantum",
+    "src": [
+     [
+      "GlobalFoundries Reports Third Quarter 2026 Financial Results（TechPowerUp 转载）",
+      "https://www.techpowerup.com/354513/globalfoundries-reports-third-quarter-2026-financial-results"
+     ],
+     [
+      "247 Wall St：GlobalFoundries Q3 2026",
+      "https://247wallst.com/cards/globalfoundries-q3-2026-earnings-gfs-01m6k7qqa5why13p60hfm4bqc7"
+     ]
+    ]
+   },
+   "TSEM": {
+    "products": "硅光（SiPho）、硅锗、射频 SOI；日本 300mm 产线",
+    "what": "以色列特色工艺代工厂，现在最主要的增长来自给 AI 光模块造硅光芯片。",
+    "diff": "Q3 收入 5.26 亿美元、+33%，其中硅光约 2.4 亿美元（约 10 亿美元年化）；四季度收入指引约 6 亿美元，硅光年化目标 11 亿美元以上；四个厂区同时扩硅光，年底产能约为三季度出货水平的两倍，并称扩产自筹资金、客户合同延至 2029 年。",
+    "ties": "光模块厂（未逐一披露）",
+    "src": [
+     [
+      "Proactive Investors：Tower beats third-quarter estimates as revenue jumps 33%",
+      "https://www.proactiveinvestors.com/companies/news/1101086/tower-semiconductor-beats-third-quarter-estimates-as-revenue-jumps-33-1101086.html"
+     ],
+     [
+      "Securities.io：Tower Q3 revenue climbs 33% to record $526 million",
+      "https://www.securities.io/tower-semiconductor-q3-revenue-climbs-33-to-record-526-million/"
+     ]
+    ]
+   },
+   "UMC": {
+    "products": "22/28nm 等成熟制程、特色工艺；与英特尔合作的 12nm",
+    "what": "台湾第二大代工厂，主做成熟制程芯片（显示驱动、电源管理、通信芯片等），不参与最先进制程竞争。",
+    "diff": "Q3 收入 742.4 亿新台币、环比 +8.0%，毛利率 34.0%，晶圆出货创纪录；是否超预期来源有分歧（Zacks、Benzinga 称低于预期）；董事会追加约 32 亿美元资本开支。与英特尔的 12nm 合作计划 2027 年起在亚利桑那投产。",
+    "ties": "INTC（12nm）",
+    "src": [
+     [
+      "UMC Reports Third Quarter 2026 Results",
+      "https://stockanalysis.com/news/pr/290511-umc-reports-third-quarter-2026-results/"
+     ],
+     [
+      "Zacks：UMC Q3 earnings miss estimates",
+      "https://zacks.com/stock/news/3018733/umc-q3-earnings-miss-estimates-despite-higher-wafer-shipments"
+     ]
+    ]
+   },
+   "~Samsung Foundry": {
+    "products": "SF2（2nm GAA）",
+    "what": "三星的代工部门，先进制程上台积电唯一的规模化对手。",
+    "diff": "本次未查到当日来源。",
+    "ties": "",
+    "src": [],
+    "unverified": true
+   }
+  },
+  "relations": [
+   {
+    "a": "GFS",
+    "b": "TSM",
+    "type": "供应",
+    "desc": "格芯与台积电签约约 20 亿美元、多年期，在美国生产硅中介层供台积电使用，2028 上半年放量。",
+    "src": [
+     "GlobalFoundries Q3 2026（247 Wall St）",
+     "https://247wallst.com/cards/globalfoundries-q3-2026-earnings-gfs-01m6k7qqa5why13p60hfm4bqc7"
+    ]
+   },
+   {
+    "a": "GFS",
+    "b": "MRVL",
+    "type": "客户",
+    "desc": "Marvell 扩大与格芯的合作，在佛蒙特厂增加硅锗产能。",
+    "src": [
+     "GlobalFoundries Q3 2026（TechPowerUp 转载新闻稿）",
+     "https://www.techpowerup.com/354513/globalfoundries-reports-third-quarter-2026-financial-results"
+    ]
+   },
+   {
+    "a": "GFS",
+    "b": "TSEM",
+    "type": "竞争",
+    "desc": "两家都在扩硅光代工产能：格芯预计 2027 年底年化约 10 亿美元，Tower 四季度年化目标已在 11 亿美元以上。",
+    "src": [
+     "Proactive Investors：Tower Q3 2026",
+     "https://www.proactiveinvestors.com/companies/news/1101086/tower-semiconductor-beats-third-quarter-estimates-as-revenue-jumps-33-1101086.html"
+    ]
+   },
+   {
+    "a": "INTC",
+    "b": "UMC",
+    "type": "合作",
+    "desc": "英特尔与联电合作开发 12nm 平台，在英特尔亚利桑那厂生产，计划 2027 年起投产。",
+    "src": [
+     "Intel and UMC Announce New Foundry Collaboration（Intel）",
+     "https://www.intc.com/news-events/press-releases/detail/1671/intel-and-umc-announce-new-foundry-collaboration"
+    ]
+   },
+   {
+    "a": "INTC",
+    "b": "FTNT",
+    "type": "客户",
+    "desc": "Fortinet 是英特尔代工的首个外部客户，用 Intel 4 生产 SP6 安全芯片。",
+    "src": [
+     "247 Wall St：Intel signed first 18A customer",
+     "https://247wallst.com/investing/2026/11/19/intels-ceo-says-it-just-signed-the-first-customer-for-18a/"
+    ]
+   }
+  ]
+ },
+ "ai/chip/facility": {
+  "updated": "2026-12-10",
+  "note": "建一座晶圆厂要设计院（Jacobs、Fluor 做设计和工程管理）、机电总包（EMCOR 装洁净室、管道、电气）和超纯水系统（Ecolab 收购 Ovivo 电子业务、Xylem）。这些公司同时吃数据中心建设，近期订单增长主要来自数据中心而不是晶圆厂——美国晶圆厂开工潮有快有慢，个别项目被业主暂停。",
+  "companies": {
+   "EME": {
+    "products": "机电安装（电气、暖通、管道、洁净室）",
+    "what": "替业主把厂房里的电、水、气、空调和洁净室装好的承包商，晶圆厂和数据中心都是它的大客户。",
+    "diff": "9 月底剩余履约义务创纪录 185.7 亿美元（一年前 126.1 亿）；增量主要来自数据中心，数据中心 RPO 约 87.4 亿美元、超过一年前两倍。半导体单项三季度未单列，2025 年报称高科技制造 RPO 因部分晶圆厂项目完工而下降。",
+    "ties": "超大规模云、晶圆厂业主（未披露）",
+    "src": [
+     [
+      "EMCOR 10-Q（2026-09-30，SEC）",
+      "https://www.sec.gov/Archives/edgar/data/0000105634/000010563426000130/eme-20260930.htm"
+     ],
+     [
+      "Zacks：EMCOR raises 2026 outlook as record RPOs strengthen growth visibility",
+      "https://zacks.com/stock/news/3024693/emcor-raises-2026-outlook-as-record-rpos-strengthen-growth-visibility"
+     ]
+    ]
+   },
+   "J": {
+    "products": "晶圆厂 / 先进制造设施设计与工程",
+    "what": "工程设计公司，负责晶圆厂的整体设计和工程管理。",
+    "diff": "公司称设计了美国、欧洲、中东过半的大型新建晶圆厂，代表项目是英特尔 Fab 52；公司称数据中心和半导体设施推动先进制造收入增长，在手订单创新高。",
+    "ties": "INTC（Fab 52）",
+    "src": [
+     [
+      "Jacobs：Advanced Manufacturing",
+      "https://jacobs.com/capabilities/advanced-facilities"
+     ],
+     [
+      "Construction Dive：Jacobs fiscal Q3 2026 data center backlog",
+      "https://www.constructiondive.com/news/jacobs-earnings-data-center-backlog-fiscal-q3-2026/827261/"
+     ]
+    ]
+   },
+   "FLR": {
+    "products": "半导体厂 EPC / 业主代表施工管理",
+    "what": "大型工程总包商，替芯片厂业主管理建厂施工。",
+    "diff": "做过马来西亚槟城 70 万平方英尺洁净室先进封装厂的施工管理；2025 年报提到一个美国晶圆厂在设计开始后被客户暂停，说明这条线受业主资本开支节奏影响大。",
+    "ties": "未披露",
+    "src": [
+     [
+      "Fluor：Semiconductors",
+      "https://www.fluor.com/market-reach/industries/technology/semiconductors"
+     ],
+     [
+      "Fluor Integrated Report 2025",
+      "https://flipbook.fluor.com/ir-2025/18"
+     ]
+    ]
+   },
+   "ECL": {
+    "products": "Ovivo 电子超纯水（UPW）业务、水处理化学品",
+    "what": "芯片制造每一步都要用极纯的水冲洗晶圆，Ecolab 提供造这种超纯水的整套系统和后续化学品服务。",
+    "diff": "已完成收购 Ovivo 电子超纯水业务（报道金额约 18 亿美元），公司称这让其高科技业务规模翻倍以上，累计装机 200 多套 UPW 系统。2026 年分部增速本次未查到。",
+    "ties": "晶圆厂、数据中心",
+    "src": [
+     [
+      "Ecolab：Ovivo Ultra Pure Water",
+      "https://www.ecolab.com/about/our-businesses/ovivo-ultra-pure-water-by-ecolab"
+     ],
+     [
+      "Star Tribune：Ecolab–Ovivo deal",
+      "https://www.startribune.com/ecolab-ovivo-billion-dollar-deal-ultra-pure-water-semiconductor-data-centers-ai/601454337"
+     ]
+    ]
+   },
+   "XYL": {
+    "products": "超纯水处理与回收设备（微电子）",
+    "what": "做水泵、过滤、水处理设备的公司，其中一块是给晶圆厂供应超纯水和废水回收设备。",
+    "diff": "公司强调回收率（IRDS 长期目标晶圆厂回用率超过 75%）；本次未查到 2026 年微电子业务的具体增速。",
+    "ties": "晶圆厂",
+    "src": [
+     [
+      "Xylem：Microelectronics",
+      "https://www.xylem.com/en-lt/markets/microelectronics/"
+     ]
+    ],
+    "unverified": true
+   }
+  },
+  "relations": [
+   {
+    "a": "J",
+    "b": "INTC",
+    "type": "客户",
+    "desc": "Jacobs 设计了英特尔 Fab 52，该项目获 ENR 年度项目。",
+    "src": [
+     "Jacobs：Advanced Manufacturing",
+     "https://jacobs.com/capabilities/advanced-facilities"
+    ]
+   },
+   {
+    "a": "ECL",
+    "b": "Ovivo",
+    "type": "收购",
+    "desc": "Ecolab 收购 Ovivo 的电子超纯水业务，进入晶圆厂 UPW 系统。",
+    "src": [
+     "Ecolab：Ovivo Ultra Pure Water",
+     "https://www.ecolab.com/about/our-businesses/ovivo-ultra-pure-water-by-ecolab"
+    ]
+   },
+   {
+    "a": "ECL",
+    "b": "XYL",
+    "type": "竞争",
+    "desc": "两家都向晶圆厂供应超纯水与回收系统。",
+    "src": [
+     "Xylem：Microelectronics",
+     "https://www.xylem.com/en-lt/markets/microelectronics/"
+    ]
+   }
+  ]
  }
 }
