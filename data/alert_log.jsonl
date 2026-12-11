@@ -2427,3 +2427,10 @@
 {"ts": "2026-12-11T15:08:31+00:00", "title": "💥 CMTL 单日 -8.1%", "body": "Comtech Telecommunications Corp 收于 0.91。信号：弱势。", "priority": "low", "sent": true}
 {"ts": "2026-12-11T15:08:31+00:00", "title": "💥 IREN 单日 -9.6%", "body": "IREN LIMITED 收于 12.43。信号：观察。", "priority": "low", "sent": true}
 {"ts": "2026-12-11T15:08:31+00:00", "title": "💥 WULF 单日 -9.0%", "body": "TeraWulf Inc. 收于 9.28。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-11T15:37:02+00:00", "title": "🔴 HEI 进入「回调风险」", "body": "Heico Corporation：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 63；处于52周区间的 90% 位置；偏离200日线 +14%", "priority": "normal", "sent": true}
+{"ts": "2026-12-11T15:37:02+00:00", "title": "🔴 LSCC 进入「回调风险」", "body": "Lattice Semiconductor Corporati：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 65；处于52周区间的 86% 位置；偏离200日线 +20%", "priority": "normal", "sent": true}
+{"ts": "2026-12-11T15:37:03+00:00", "title": "🔴 MRNA 进入「回调风险」", "body": "Moderna, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 52；处于52周区间的 87% 位置；偏离200日线 +109%", "priority": "normal", "sent": true}
+{"ts": "2026-12-11T15:37:03+00:00", "title": "🚀 SERV 单日 +8.4%", "body": "Serve Robotics Inc. 收于 2.13。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-11T15:37:03+00:00", "title": "🚀 VSEC 单日 +10.3%", "body": "VSE Corporation 收于 185.07。信号：中性。", "priority": "low", "sent": true}
+{"ts": "2026-12-11T16:14:04+00:00", "title": "🔴 CHKP 进入「回调风险」", "body": "Check Point Software Technologi：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 63；处于52周区间的 74% 位置；偏离200日线 +26%", "priority": "normal", "sent": true}
+{"ts": "2026-12-11T16:14:04+00:00", "title": "🚀 ZPTA 单日 +10.8%", "body": "Zapata Quantum Inc 收于 0.51。信号：弱势。", "priority": "low", "sent": true}
