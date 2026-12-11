@@ -268,6 +268,11 @@
   ],
   "RKLB": [
    {
+    "date": "2026-12-11",
+    "text": "产业面（并购整合）推进中：据 SpaceNews 标题，公司向 FCC 敦促批准 Iridium 收购并披露星座升级计划（细节未查证）；FCC 意见期 11-09 已结束，目标 2027 年年中交割。估值面不变，现价高于 2027 前瞻中值约 19%。",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQzBCSkp3ajlPWTBOM2ktZWZCeUN4enNpSjdjMEFVcUx4SWlvVVBJOV9sUWwzSXdUeHY1Vnk4TXp0eGFyZkRMMndSZ0lPSGI1ZV9CaFZoVzVHM3ZkbmxMbDE4cVZJZ1JIQ203Z0RkRWlPSDRMQjIxc1VfMzV6cFBHR1ZYeXFUNWpUTTdYOHcwd0Z2Vmg0N2twS0RRS1RHSUtN?oc=5"
+   },
+   {
     "date": "2026-12-10",
     "text": "产业面小幅偏正：NASA 选 Rocket Lab 为 GDC 空间天气星座首批供应商，制造并用 Electron 发射首颗全电推 Photon 卫星，最早 2027 年底。",
     "url": "https://nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation"
@@ -286,11 +291,6 @@
     "date": "2026-11-17",
     "text": "产业面小幅向上：Electron 第 100 次任务完成，积压订单 35.7 亿美元（三季度新签 8 次 Neutron 任务），Neutron 二级与推力模块已进 LC-3 做集成测试，首飞不早于 2027 年。",
     "url": "https://www.nasaspaceflight.com/2026/11/rocket-lab-update-1126/"
-   },
-   {
-    "date": "2026-11-13",
-    "text": "更正：第 100 次发射定于 11-14（此前记为已完成）；当日 −4.0%，Neutron 首飞仍是核心变量。",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaHRJak5LbWpldzc5ZGZSWXQtdzVCN3ZPU0dHTW9fQ2k4dDJLeld1QnNMZEphdS1lT2ptTm9TcUlLeVJWU2stYjlfbkluUzRfU3dOSkJfTDhGTW5RY0hzOXlHWlY4alVDbTdlRHBfOG1icnpxM1NIWkFsc0FmUmlyZm1mT0MtQXRDa3JNcW4yaXNCTkNxZFhtWF83am1KZXpyZEd6WWpvWFpzQXNITXhaeQ?oc=5"
    }
   ],
   "ASTS": [
@@ -1945,6 +1945,13 @@
     "text": "产业面外溢（偏负，情绪层面）：彭博称 Nscale 停工引发 AI 交易担忧，CAT −7.8% 收 530.2；但三季度积压创纪录 780 亿美元，约 58% 预计 12 个月内转化，订单本身没有变化。",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSHZsN2NnRXQ2ellRS2Q5cWFfdDR0VjVxQ1RWaDJmVTFWQUJxZHp5b3VxYm1jOF9tTkRaOVlTUEYyMFlMS1ExMTdfeGp5S2tETVBoUEV3WUdjblNzZ1pSc3JHZHdtZGtXMFBzZEEtUlFKR1QySWxfNkxldm9OeHhTMF9wTWlGRWpyanFsc0d3by1zSkgyR0xSeGIzb2s1alI0NFV5alJhcFh0amszcndTZkZn?oc=5"
    }
+  ],
+  "IRDM": [
+   {
+    "date": "2026-12-11",
+    "text": "产业面（被收购）推进中：Rocket Lab 收购（每股 27 美元现金 + 0.24~0.4 股 RKLB）在 FCC 审批阶段，据 SpaceNews 标题 RKLB 已敦促 FCC 批准（细节未查证），SpaceX 此前要求 FCC 严格审查；股价主要锚定交易对价。",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQzBCSkp3ajlPWTBOM2ktZWZCeUN4enNpSjdjMEFVcUx4SWlvVVBJOV9sUWwzSXdUeHY1Vnk4TXp0eGFyZkRMMndSZ0lPSGI1ZV9CaFZoVzVHM3ZkbmxMbDE4cVZJZ1JIQ203Z0RkRWlPSDRMQjIxc1VfMzV6cFBHR1ZYeXFUNWpUTTdYOHcwd0Z2Vmg0N2twS0RRS1RHSUtN?oc=5"
+   }
   ]
  },
  "sectors": {
@@ -2065,12 +2072,12 @@
  "daily": [
   {
    "date": "2026-12-11",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:29 更新，含 Summizer 新增的 16 篇】隔夜没有新的宏观数据，资金面“钱贵（紧缩）”、情绪面“偏悲观”沿用 12-10 收盘读数，行情仍是 12-10 收盘价。新增信息主要落在两处：一是 NVDA 的监管 / 治理压力继续发酵——据 Tom's Hardware 标题，又一次闭门听证后有议员称黄仁勋不应继续担任 CEO（细节未查证；12-01 约 12 小时闭门问询、议员批评其在走私问题上“故意视而不见”已有 Axios 等报道），属于预期面偏负、与基本面无关；CNBC 标题称 Nscale 签了约 1,000 亿美元 AI 合同、正在四处找融资，与 12-09/10 的“融资链”主线一致，不是新方向。二是产业面有对冲信号：Synergy 数据显示 2026 Q3 全球托管收入 200 亿美元、过去 12 个月同比 +18%（此前多年约 10%），需求在向资产负债表强的超大规模厂商集中；AWS 在 Aurora 暂停令区外买地、Google 锚定的 400MW 燃气 + 碳捕集电厂获 29 亿美元融资（2030 年投运），说明“地 + 电”仍在推进。整体结论不变：资金面偏紧、情绪面恐惧，AI 一浪“财报已改善，价格未反映”、二浪“启动初期”不变，压力集中在 neocloud 融资端而非需求端。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:29 更新，含 Summizer 新增的 16 篇】隔夜没有新的宏观数据，资金面“钱贵（紧缩）”、情绪面“偏悲观”沿用 12-10 收盘读数，行情仍是 12-10 收盘价。新增信息主要落在两处：一是 NVDA 的监管 / 治理压力继续发酵——据 Tom's Hardware 标题，又一次闭门听证后有议员称黄仁勋不应继续担任 CEO（细节未查证；12-01 约 12 小时闭门问询、议员批评其在走私问题上“故意视而不见”已有 Axios 等报道），属于预期面偏负、与基本面无关；CNBC 标题称 Nscale 签了约 1,000 亿美元 AI 合同、正在四处找融资，与 12-09/10 的“融资链”主线一致，不是新方向。二是产业面有对冲信号：Synergy 数据显示 2026 Q3 全球托管收入 200 亿美元、过去 12 个月同比 +18%（此前多年约 10%），需求在向资产负债表强的超大规模厂商集中；AWS 在 Aurora 暂停令区外买地、Google 锚定的 400MW 燃气 + 碳捕集电厂获 29 亿美元融资（2030 年投运），说明“地 + 电”仍在推进。整体结论不变：资金面偏紧、情绪面恐惧，AI 一浪“财报已改善，价格未反映”、二浪“启动初期”不变，压力集中在 neocloud 融资端而非需求端。【07:28 更新】盘中快照（07:08）下 AI 二浪由“启动初期”回到“财报已改善，价格未反映”（仍满足收入增速、RPO，不再满足相对强度 / EBITDA 两项）：这是 12-07 那次升级的回撤，和本周 neocloud 融资链连续下跌方向一致，说明预期面 / 情绪面的压力已传到二浪的价格条件上，但财报条件没有变；仍属临界值附近的跳动，以收盘数据为准。新闻端：NVDA 盘中约 124.91（−0.5%），治理 / 出口管制议题已在 06:29 写入，无新事实；据 SpaceNews 标题，Rocket Lab 向 FCC 敦促批准收购 Iridium 并披露卫星升级计划（细节未查证），属并购审批的常规推进。整体结论不变。",
    "sectors": {
-    "ai": "【06:29】产业面中性偏正：Synergy 称 Q3 全球托管收入 200 亿美元、TTM 673 亿美元同比 +18%，超大规模厂商约占 42%，批发托管份额每季上升超 1 个百分点；AWS 以 7,865 万美元在 Aurora 暂停令区外买下约 150 英亩；Google 锚定的 LCI 400MW 燃气 + CCS 电厂做出最终投资决定（29 亿美元建设融资，2030 年投运）。与 Bloomberg Intelligence 下调 neocloud 支出 40% 并不矛盾：需求在、融资分化。预期面偏负：NVDA 治理 / 出口管制议题持续（见 watch）。",
+    "ai": "【06:29】产业面中性偏正：Synergy 称 Q3 全球托管收入 200 亿美元、TTM 673 亿美元同比 +18%，超大规模厂商约占 42%，批发托管份额每季上升超 1 个百分点；AWS 以 7,865 万美元在 Aurora 暂停令区外买下约 150 英亩；Google 锚定的 LCI 400MW 燃气 + CCS 电厂做出最终投资决定（29 亿美元建设融资，2030 年投运）。与 Bloomberg Intelligence 下调 neocloud 支出 40% 并不矛盾：需求在、融资分化。预期面偏负：NVDA 治理 / 出口管制议题持续（见 watch）。 【07:28】浪位：AI 二浪回到“财报已改善，价格未反映”（此前“启动初期”），失去的是价格类条件，基本面条件（收入增速、RPO）仍在，预期面偏负的读数在向价格传导。",
     "quantum": "【06:29】基本面偏正（小盘）：LAES 把 FY2026 收入指引收窄到至少 2,850 万美元（原 2,700~3,600 万，同比 +56%），首次给 2027 年 4,500~5,500 万美元（不含并购），高于本站快照里 2 位分析师 4,000~4,260 万美元的一致预期；均为公司新闻稿口径。产业面小幅偏正：IonQ 与 Honeywell Aerospace 签新 MoU，推进 GPS 拒止环境下的量子惯性导航（考虑在 E170 二次飞测及军机测试），量子传感比量子计算更接近商用；NSF 启动 3,300 万美元 Quantum-X 研究挑战。量子二浪仍“财报已改善，价格未反映”。",
     "robotics": "无重要新信息。",
-    "aerospace": "【06:29】产业面小幅偏正：AT&T 博客称与 AST SpaceMobile 在得州完成首批原生 VoLTE 通话在地面网络与 BlueBird 卫星之间来回切换不掉线（公司自述，成功率未独立验证），D2D 从“应急短信”向“无感覆盖”迈一步；FirstNet 公共安全网络可能先付费。航天二浪“财报已改善，价格未反映”、三浪“尚未启动”不变。",
+    "aerospace": "【06:29】产业面小幅偏正：AT&T 博客称与 AST SpaceMobile 在得州完成首批原生 VoLTE 通话在地面网络与 BlueBird 卫星之间来回切换不掉线（公司自述，成功率未独立验证），D2D 从“应急短信”向“无感覆盖”迈一步；FirstNet 公共安全网络可能先付费。航天二浪“财报已改善，价格未反映”、三浪“尚未启动”不变。 【07:28】据 SpaceNews 标题，Rocket Lab 敦促 FCC 批准收购 Iridium、并披露对 Iridium 星座的升级计划（细节未查证）；FCC 意见征集期已于 11-09 结束（GN 26-257），HSR 等待期 8 月已到期，目标 2027 年年中交割。属产业面整合的常规推进，不改航天浪位。",
     "autonomous": "无重要新信息（据 WSJ 标题复盘 SpaceX—特斯拉合并告吹，属 12-07 旧事）。"
    },
    "watch": [
@@ -2089,6 +2096,10 @@
     {
      "t": "IONQ",
      "why": "产业面小幅偏正：与 Honeywell Aerospace 新 MoU 推进量子导航。12-10 收 30.02（−6.7%），处 2027 前瞻区间 15.76 / 24.90 / 35.49 的中值~上沿之间，高于中值约 21%。"
+    },
+    {
+     "t": "RKLB",
+     "why": "据 SpaceNews 标题向 FCC 敦促批准 Iridium 收购（细节未查证）；现价 54.69 位于 2027 前瞻区间 33.29/45.93/65.43 的中值~上沿，高于中值约 19%，Neutron 推迟仍是主要逆风。"
     }
    ],
    "sources": [
@@ -2123,6 +2134,14 @@
     [
      "DCD：LCI reaches FID on 400MW Google-linked gas and CCS plant",
      "https://www.datacenterdynamics.com/en/news/i-squared-backed-lci-reaches-fid-on-400mw-google-linked-gas-and-ccs-plant-in-illinois/"
+    ],
+    [
+     "SpaceNews（经 Google 新闻）：Rocket Lab urges FCC to approve Iridium deal, details satellite upgrade plans",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQzBCSkp3ajlPWTBOM2ktZWZCeUN4enNpSjdjMEFVcUx4SWlvVVBJOV9sUWwzSXdUeHY1Vnk4TXp0eGFyZkRMMndSZ0lPSGI1ZV9CaFZoVzVHM3ZkbmxMbDE4cVZJZ1JIQ203Z0RkRWlPSDRMQjIxc1VfMzV6cFBHR1ZYeXFUNWpUTTdYOHcwd0Z2Vmg0N2twS0RRS1RHSUtN?oc=5"
+    ],
+    [
+     "FCC 公告 DA 26-985（Rocket Lab / Iridium 申请受理，GN 26-257）",
+     "https://docs.fcc.gov/public/attachments/DA-26-985A1.pdf"
     ]
    ]
   },
@@ -4458,7 +4477,7 @@
    ]
   }
  ],
- "updated": "2026-12-11T06:29",
+ "updated": "2026-12-11T07:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-10",
