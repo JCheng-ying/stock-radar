@@ -3,6 +3,11 @@
   "NVDA": [
    {
     "date": "2026-12-11",
+    "text": "产业面变化：对部分区域云改为自持整机出租（Vera Rubin 起），收入可能从一次性确认变为按期收租；大型云不受影响。今天 +1.6%，与 neocloud 走势背离。",
+    "url": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/"
+   },
+   {
+    "date": "2026-12-11",
     "text": "预期面偏负（政策）：国会审视从英伟达扩展到行政部门的出口管制执行，NDAA 芯片出口条款谈判中，Lutnick 预计 12-17 参院作证；尚无新法规生效。",
     "url": "https://www.scmp.com/tech/tech-war/article/3373940/us-lawmakers-push-tougher-china-export-controls-defence-bill-amid-nvidia-scrutiny"
    },
@@ -20,11 +25,6 @@
     "date": "2026-12-10",
     "text": "产业面（下游部署）偏负、预期面偏负：Nscale 停工引发 AI 融资链抛售，NVDA −5.5% 收 125.57、接近 52 周低点；Reuters 称这是七个交易日里第六次下跌。需求面没有新的负面数据。",
     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
-   },
-   {
-    "date": "2026-12-09",
-    "text": "产业面偏负（下游部署）：据 WSJ 等标题，英伟达投资的 Nscale 因融资受阻暂停 Anthropic 西弗吉尼亚园区建设，neocloud 股价随 10-Q 风险披露下跌；10-Q 所说的融资瓶颈落到具体项目（细节未查原文）。",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZDhrMjhFVHZBWkVLNVBNQ1lfNUhNNjZlWUN3NjZrWFZqa0dnRHlQOVdQVEpxRl92ZjZnWER5Y2wwNmNrbFV0SlpfZWxTY1BqaVRaZUt1ME1zX2dSVzRfZjhqTG5SX191UmJOcXpCcXhudVFzUTF0cnA2TjhTOEVNcjhKY0UwRUJqVjJ2eGQ2WDVYZW5xQkhZVTdzOVRtS0lHUkdFeWZoMmdzeEQ5QmR5bjRQZw?oc=5"
    }
   ],
   "ANET": [
@@ -63,6 +63,11 @@
   ],
   "MU": [
    {
+    "date": "2026-12-11",
+    "text": "情绪面偏正：随芯片股 +6.6%；12-17 财报是存储周期能否延续的验证点。",
+    "url": "https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch"
+   },
+   {
     "date": "2026-12-09",
     "text": "资金面偏正：+11.1% 收 739.08，据报道回购限制在 12 月解除、资金回流存储；基本面待 12-17 财报验证。",
     "url": "https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories"
@@ -81,11 +86,6 @@
     "date": "2026-12-07",
     "text": "产业面偏正（供给侧）：SK 海力士子公司 Solidigm 因出口许可受阻放弃纽约 450 亿美元 NAND 厂，美国本土新增存储供给减少；但报道同时提到 NAND 需求放缓，与 Bernstein“存储价格见顶”判断形成多空并存。",
     "url": "https://www.koreatimes.co.kr/business/20261204/sk-hynix-drops-45-bil-plus-new-york-chip-factory-sources-say"
-   },
-   {
-    "date": "2026-12-07",
-    "text": "预期面向下修正（卖方分歧）：据 Seeking Alpha 标题 Bernstein 下调评级、认为存储价格 6~12 个月内见顶（细节未查证），盘中跌约 8%；与 12-03 高盛上调相反，下周财报为验证点。",
-    "url": "https://seekingalpha.com/symbol/MU/news?source=feed_symbol_MU"
    }
   ],
   "INTC": [
@@ -118,6 +118,11 @@
   "IONQ": [
    {
     "date": "2026-12-11",
+    "text": "预期面偏负（政策）：BIS 对量子上游（大型氦制冷、Cryo-ECAD、超稳谐振腔）实施全球出口许可，海外交付和合作多一道审批。",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ3R1d1FoNUhPVlZIZVRrUkgxLWEtbXlDbXFVNkZfQV8yZGpvOVh1bzhHNjRBY0JmbHpjWEY0SzBrLTB2X1B6OTlvY3FkTlUzcXhqWU9tcEVEejdJeFpGQ2l2YlBRMWwwX3lkRm9veGl2dTVmSHdfSUtvcndjSDc1WUFsOHRrdzREUlhUMUJRWGYzYWVtaFV2VTJjd0Qzb2dHN1o3NWtYcXdWMFRJbHN4cXBn?oc=5"
+   },
+   {
+    "date": "2026-12-11",
     "text": "预期面偏负：BIS 对大型氦制冷系统、Cryo-ECAD 软件等量子上游技术实施全球出口许可，海外交付 / 合作需多一道审批；基本面暂无变化。",
     "url": "https://www.yahoo.com/news/articles/us-impose-export-licensing-requirement-191432095.html"
    },
@@ -135,11 +140,6 @@
     "date": "2026-12-05",
     "text": "产业面小幅偏正：入选英国 ProQure 第一阶段，1290 万英镑、24 个月建 256 比特 OCTET 并部署于 NQCC，第二阶段单笔最高 7500 万英镑；金额相对收入体量小，基本面影响有限（新闻稿口径）。",
     "url": "https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program/"
-   },
-   {
-    "date": "2026-12-04",
-    "text": "情绪面回落：前一日后量子主题 +20.3%，今天随科技股 −10.5% 收 30.99，主题溢价开始回吐；基本面无新信息。",
-    "url": "https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme/"
    }
   ],
   "QNT": [
@@ -214,6 +214,11 @@
   ],
   "AVGO": [
    {
+    "date": "2026-12-11",
+    "text": "预期面偏正：财报后反弹 +8.7%；分析师猜测 AI 芯片新客户可能是 SpaceX（未经公司确认）。",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQlZRTU8yTTVLbjFxbU83VjNUSlhOVzJ6S3g1LUlTdjVmalNtTkxfZzdqel9qRkIxbzJfdFM1UHlmand3Z2tTU2VBYnVXcGJ2Nkh5bVlxY01xaUt6Q1lkUVFjdG05alVQM0dpRmVNMnYwSEF3ODNCQnJUTUVfMzN4bE4tUURkbkRURE1OYkFjX0R0akpMWkJ2bGZrQS00OVRKaXhGdlBPdXJ2ZXVFLWFCX25iY1FuVVYxQnNmM0lkcV8"
+   },
+   {
     "date": "2026-12-10",
     "text": "预期面偏正：在三大指数跌约 3% 的一天逆势 +2.0% 收 322.66（Reuters 称是少数上涨股），市场把定制 ASIC 与 GPU + neocloud 融资链区分定价。",
     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
@@ -232,14 +237,14 @@
     "date": "2026-12-09",
     "text": "基本面 / 预期面偏正：FQ4 AI 半导体收入 223 亿美元（+245%）超 217 亿指引，总收入约 354 亿美元（+97%）；FQ1 2027 指引 AI 半导体收入 260 亿美元，资本开支放缓预期下定制 ASIC 仍在加速。",
     "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
-   },
-   {
-    "date": "2026-12-08",
-    "text": "预期面：12-09 盘后财报，是 AI 资本开支增速预测下修后第一份 AI 芯片龙头财报，重点看 AI 收入指引是否维持。",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
    }
   ],
   "CRWV": [
+   {
+    "date": "2026-12-11",
+    "text": "预期面 / 资金面偏负：再跌 7.2% 至 40.75、三个月 −51%；英伟达新供货方式可能削弱其对 GPU 资产的所有权与抵押能力（据 TrendForce 点名，未经确认）。",
+    "url": "https://seekingalpha.com/symbol/CRWV/news?source=feed_symbol_CRWV"
+   },
    {
     "date": "2026-12-11",
     "text": "情绪面偏负：12-11 收盘 −7.2%（40.75），neocloud 融资链连续下跌；英伟达对区域云改为自持出租的政策让 GPU 资产所有权和抵押能力多了一层不确定，这一天没有公司级新消息。",
@@ -259,11 +264,6 @@
     "date": "2026-12-07",
     "text": "资金面缓解、预期面受压：30 亿美元股权融资已由 8-K 确认（覆盖到 2027 年订单交付），但 BI 下调 neocloud 支出 40%，收 45.23（−5.7%）。",
     "url": "https://www.sec.gov/Archives/edgar/data/0001769628/000176962826000167/ex991.htm"
-   },
-   {
-    "date": "2026-12-07",
-    "text": "资金面偏正（修正此前“未查证”）：8-K 确认 Jane Street 全额认购约 30 亿美元股票加认股权证，每单位 60 美元（溢价约 25%），附 95 美元行权的认股权证，公司称可覆盖到 2027 年的订单；代价是约两成的潜在稀释，当日股价仍约 -4%。",
-    "url": "https://www.investing.com/news/stock-market-news/coreweave-prices-3-billion-equity-offering-to-fund-backlog-through-2027-5071268"
    }
   ],
   "RKLB": [
@@ -727,6 +727,11 @@
   ],
   "DELL": [
    {
+    "date": "2026-12-11",
+    "text": "基本面 / 预期面偏负：Reuters 称 Nscale 融资困难使一个 AI 数据中心项目暂停，DELL −8.8%；客户融资能力开始直接影响 AI 服务器积压的转化节奏。",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc1JfM3hOS240T1BkQTdwYjktWFRTMHNRcXl5RjJzODBFRkpfejNhWTBmaERvcEwyX08tNUpNaHo2bThPa3BxQnpUWE5WZHY3bWpjNm5Qa3cxa213UGMzb082SXJudkFROXdXOXpXTGpKVzByRDc5ME5yTHp1RmZKejVqNjlmVndxTnp2eFM3ekNCTlp6M19EWGJ0NjBWeHpJdEp0Y2l4TjF6NUF6UWRXaXMzcTFYRGc?oc=5"
+   },
+   {
     "date": "2026-11-24",
     "text": "基本面分化：PC 业务（CSG）收入 128.9 亿美元，低于预期的 143.3 亿美元，PC 被存储涨价拖累；AI 服务器收入 220 亿美元（+291%），客户超过 7,500 家，COO 称积压订单都核查过资金来源和电力落地情况。",
     "url": "https://siliconangle.com/2026/11/24/dell-and-hp-beat-expectations-but-their-fortunes-are-diverging-as-ai-dynamics-crush-the-pc-market/"
@@ -745,11 +750,6 @@
     "date": "2026-11-23",
     "text": "基本面（价格）向上、客户关系承压：FT 称 DELL 等在交付时要求比合同价高最多 45% 以转嫁内存成本。",
     "url": "https://www.datacenterdynamics.com/en/news/ai-server-oems-hiking-prices-by-45-as-memory-shortage-bites-report/"
-   },
-   {
-    "date": "2026-11-23",
-    "text": "情绪面向上：随英伟达复任 CEO 带动的科技股反弹盘中 +22.6%（340.90），11-24 财报前预期面先修复，积压转化仍待验证。",
-    "url": "https://seekingalpha.com/"
    }
   ],
   "PANW": [
@@ -1367,6 +1367,11 @@
   ],
   "ORCL": [
    {
+    "date": "2026-12-11",
+    "text": "预期面：12-14 盘后发 Q2 FY2027 财报，公司指引总收入 +30~34%、云收入 +65~71%；焦点是云收入与现金消耗。",
+    "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+   },
+   {
     "date": "2026-12-09",
     "text": "预期面分歧：财报前摩根士丹利下调目标价但态度“建设性”（细节未查证），Truist 以估值过低给出买入；方向待二季度财报验证。",
     "url": "https://finance.yahoo.com/news/morgan-stanley-rbc-capital-lower-115536485.html"
@@ -1385,11 +1390,6 @@
     "date": "2026-11-25",
     "text": "资金面偏负未变：盘中逼近三年低位后反弹，收 −4.9%；信用利差走阔反映 AI 融资链压力，产业面需求未变。",
     "url": "https://www.marketwatch.com/story/oracles-stock-sinks-toward-a-3-year-low-as-the-ai-trade-continues-to-unravel-d4698d77?mod=mw_rss_topstories"
-   },
-   {
-    "date": "2026-11-25",
-    "text": "资金面偏负：据 Seeking Alpha 标题，ORCL 与 CRWV 的 CDS 利差创纪录，市场对其 AI 资本开支融资的信用定价继续恶化（细节未查证）。",
-    "url": ""
    }
   ],
   "ADI": [
@@ -1939,6 +1939,11 @@
   ],
   "RIVN": [
    {
+    "date": "2026-12-11",
+    "text": "产业面偏正：D2 Robotaxi 揭幕后 Uber 释放 2.5 亿美元投资，2028 年起首批 1 万辆；无定价、无监管批准。",
+    "url": "https://electrek.co/2026/12/09/rivian-unveils-d2-its-lidar-equipped-uber-set-to-debut-in-2028/"
+   },
+   {
     "date": "2026-12-09",
     "text": "产业面略偏正、预期面偏负：发布 Uber 专用 D2 Robotaxi（基于 R2、带激光雷达，2028 年投放）并小范围推送 Point-to-Point 辅助驾驶，股价 −8.7%，落地时点偏远。",
     "url": "https://electrek.co/2026/12/09/rivian-unveils-d2-its-lidar-equipped-uber-set-to-debut-in-2028/"
@@ -1957,10 +1962,21 @@
     "text": "产业面（被收购）推进中：Rocket Lab 收购（每股 27 美元现金 + 0.24~0.4 股 RKLB）在 FCC 审批阶段，据 SpaceNews 标题 RKLB 已敦促 FCC 批准（细节未查证），SpaceX 此前要求 FCC 严格审查；股价主要锚定交易对价。",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQzBCSkp3ajlPWTBOM2ktZWZCeUN4enNpSjdjMEFVcUx4SWlvVVBJOV9sUWwzSXdUeHY1Vnk4TXp0eGFyZkRMMndSZ0lPSGI1ZV9CaFZoVzVHM3ZkbmxMbDE4cVZJZ1JIQ203Z0RkRWlPSDRMQjIxc1VfMzV6cFBHR1ZYeXFUNWpUTTdYOHcwd0Z2Vmg0N2twS0RRS1RHSUtN?oc=5"
    }
+  ],
+  "HEI": [
+   {
+    "date": "2026-12-11",
+    "text": "情绪面偏热：进入“回调风险”，现价高于 2027 前瞻中值；12-15 盘后财报。",
+    "url": "https://www.accessnewswire.com/viewarticle.aspx?id=1548135"
+   }
   ]
  },
  "sectors": {
   "ai": [
+   {
+    "date": "2026-12-11",
+    "text": "资金在算力链内部分化：芯片龙头（AVGO、MU）反弹，neocloud 与矿企转型股（CRWV、IREN、CIFR、WULF）和服务器 OEM（DELL）继续下跌；压力来自融资端（Nscale 项目暂停）与英伟达供货方式改变，需求侧没有新的负面数据。"
+   },
    {
     "date": "2026-12-11",
     "text": "产业面：Q3 全球托管收入 200 亿美元、TTM 同比 +18%（Synergy），超大规模厂商约占 42%；需求向付得起溢价、签得了长约的客户集中，压力在 neocloud 融资端而非需求端。 新增：NVDA 对部分区域云改为自持整机、出租式供货（Vera Rubin 起），出口管制从罚款风险变成商业模式改变，neocloud 的资产所有权与融资方式面临重估。"
@@ -1976,13 +1992,13 @@
    {
     "date": "2026-12-09",
     "text": "token 用量 +89% 但单价 -47%、支出持平（Citadel Securities / Ramp）：杰文斯悖论在用量层成立、在模型厂商收入层暂未成立；利好推理算力与成本治理层，压制模型层与 SaaS 定价权。 AVGO FQ4 AI 收入 223 亿美元（+245%）、FQ1 指引 260 亿美元，AI 芯片基本面在资本开支放缓预期下仍加速；同日 Hawley 提出联邦数据中心暂停法案，社会许可 / 电价阻力跨党派化。"
-   },
-   {
-    "date": "2026-12-08",
-    "text": "AI 融资链压力从股票转到债券：甲骨文 2065 年到期债券跌到 67 美分、收益率约 9%（据 Gotrade / Yahoo Finance），同日 SNPS 财报超预期、积压订单 140 亿美元——需求端数据仍在兑现，压力集中在资金面。 同日三星正式宣布 145 亿美元现金收购 MOD（溢价约 31%），产业资本给 AI 散热定了明确价格。"
    }
   ],
   "quantum": [
+   {
+    "date": "2026-12-11",
+    "text": "BIS 对量子硬件上游（大型氦制冷、Cryo-ECAD、超稳谐振腔）和背面供电技术实施全球出口许可，无国家豁免。"
+   },
    {
     "date": "2026-12-11",
     "text": "美国 BIS 把量子硬件上游（大型氦制冷、Cryo-ECAD、超稳谐振腔）与背面供电技术纳入全球出口许可、无国家豁免，量子预期面偏负；同时欧洲国家队竞赛推进（Alice & Bob 进入法国 PROQCIMA 第二阶段）。"
@@ -1998,10 +2014,6 @@
    {
     "date": "2026-12-08",
     "text": "产业面偏正：D-Wave 收购年收入超 1 亿美元的国防承包商 Davidson、IonQ 获私营 neocloud 整机订单、Atom Computing 以 59 亿美元估值融资 3.55 亿美元、IQM 增发 8,250 万欧元——资本持续流入，但上市公司收入来源在向国防服务与打包方案偏移。"
-   },
-   {
-    "date": "2026-12-07",
-    "text": "英国一揽子量子采购（Quantum Motion / Infleqtion 各 1,400 万英镑、ORCA 1,180 万英镑）与 Rigetti 转向 Anderon 代工，产业面偏正；价格面浪位降为“尚未启动”。"
    }
   ],
   "robotics": [
@@ -2052,6 +2064,10 @@
   ],
   "autonomous": [
    {
+    "date": "2026-12-11",
+    "text": "Rivian D2 给 Uber 的 Robotaxi 2028 年起投放首批 1 万辆；Wells Fargo 以 Robotaxi 竞争为由下调 Uber、Lyft，市场开始把自动驾驶当作对网约车平台的替代。"
+   },
+   {
     "date": "2026-12-09",
     "text": "12-09：Rivian 发布 Uber 专用 D2 Robotaxi（2028 年投放）并推送 Point-to-Point 辅助驾驶，Robotaxi 赛道从 Waymo / 特斯拉扩展到整车厂 + 网约车平台的组合，但量产时点在 2028 年，股价 −8.7%。"
    },
@@ -2066,10 +2082,6 @@
    {
     "date": "2026-12-07",
     "text": "特斯拉 / SpaceX 合并谈判终止，TSLA 事件溢价移除（盘前约 −8%），Robotaxi 产业面不变。"
-   },
-   {
-    "date": "2026-12-06",
-    "text": "特斯拉奥斯汀 Robotaxi 服务区扩至约 690 平方英里（+56%），车队规模未披露；加州机场接客规则仍以 CPUC 正式公告为准。"
    }
   ]
  },
@@ -2077,152 +2089,112 @@
  "daily": [
   {
    "date": "2026-12-11",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:29 更新，含 Summizer 新增的 16 篇】隔夜没有新的宏观数据，资金面“钱贵（紧缩）”、情绪面“偏悲观”沿用 12-10 收盘读数，行情仍是 12-10 收盘价。新增信息主要落在两处：一是 NVDA 的监管 / 治理压力继续发酵——据 Tom's Hardware 标题，又一次闭门听证后有议员称黄仁勋不应继续担任 CEO（细节未查证；12-01 约 12 小时闭门问询、议员批评其在走私问题上“故意视而不见”已有 Axios 等报道），属于预期面偏负、与基本面无关；CNBC 标题称 Nscale 签了约 1,000 亿美元 AI 合同、正在四处找融资，与 12-09/10 的“融资链”主线一致，不是新方向。二是产业面有对冲信号：Synergy 数据显示 2026 Q3 全球托管收入 200 亿美元、过去 12 个月同比 +18%（此前多年约 10%），需求在向资产负债表强的超大规模厂商集中；AWS 在 Aurora 暂停令区外买地、Google 锚定的 400MW 燃气 + 碳捕集电厂获 29 亿美元融资（2030 年投运），说明“地 + 电”仍在推进。整体结论不变：资金面偏紧、情绪面恐惧，AI 一浪“财报已改善，价格未反映”、二浪“启动初期”不变，压力集中在 neocloud 融资端而非需求端。【07:28 更新】盘中快照（07:08）下 AI 二浪由“启动初期”回到“财报已改善，价格未反映”（仍满足收入增速、RPO，不再满足相对强度 / EBITDA 两项）：这是 12-07 那次升级的回撤，和本周 neocloud 融资链连续下跌方向一致，说明预期面 / 情绪面的压力已传到二浪的价格条件上，但财报条件没有变；仍属临界值附近的跳动，以收盘数据为准。新闻端：NVDA 盘中约 124.91（−0.5%），治理 / 出口管制议题已在 06:29 写入，无新事实；据 SpaceNews 标题，Rocket Lab 向 FCC 敦促批准收购 Iridium 并披露卫星升级计划（细节未查证），属并购审批的常规推进。整体结论不变。【08:29 更新，含 Summizer 新增的 5 篇】新事实一条、改变的是 NVDA 与 neocloud 的产业面 / 预期面：黄仁勋 12-10 在众议院情报委员会闭门听证上宣布，英伟达将停止向部分“区域云厂商”出售最新 GPU，改为提供自己保有所有权的整机系统，从 Vera Rubin 开始执行，配合定期实地检查和 Fleet Intelligence 软件核验位置、客户须披露最终用户并取得美国政府许可；大型云（AWS、微软、Google）不在范围内（DCD、The Register）。议员会后评价仍很负面，据 WSJ（经 TechCrunch 转述）调查范围正扩大到商务部的出口管制执行。这把出口管制问题从“罚款风险”变成“商业模式改变”：英伟达对 neocloud 的销售可能从一次性确认收入变成持有资产、按期收租，收入确认节奏和折旧都会变（Digitimes 判断）；neocloud 失去对 GPU 资产的所有权和转售 / 抵押能力，正好撞上本周的融资链压力。盘中 CRWV −5.7%、NBIS −6.1%、DELL −7.2%，NVDA 约持平。资金面“钱贵”、情绪面“偏悲观”不变，整体结论不变，AI 二浪的压力点仍在 neocloud 端，并且多了一层结构性不确定。【09:28 更新，含 Summizer 新增的 6 篇】没有改变结论的新事实，主要补充产业面里“地 + 电”约束的证据：ERCOT 预测 2032 年德州峰值负荷可能到 184.3GW、约为历史峰值 91.1GW 的两倍，增量主要来自数据中心；“Batch Zero”审查后 234 个大负荷项目被认定可行、18 个被取消（DCD）。CoreWeave 计划在佛州 Indiantown 一块 superfund 旧钢厂地块建 192.5MW 园区（仍需审批，且被列为不受当地一年暂停令影响的项目），说明土地 / 许可和电力一样成了真实约束。冷却侧，Karman Industries 完成 3.2 亿美元 B 轮（估值 16 亿美元，Google、微软参投），自称已有 3GW 以上需求。预期面：国会就出口管制的关注从英伟达扩展到行政部门本身（Seeking Alpha 标题；Vance 敦促国会加强管制，Lutnick 预计 12-17 在参院银行委员会作证），NDAA 里的芯片出口条款仍在谈判，尚未成法。资金面“钱贵”、情绪面“偏悲观”不变，整体结论不变。【10:28 更新，含 Summizer 新增的 1 篇】无改变结论的新事实。产业面小幅补充：Sea Limited 获批在新加坡裕廊岛数据中心园区自建 40MW 液冷 AI 数据中心（十年投资超 12 亿新元，2027 年初动工、2029 年投运），一半服务 Shopee / Garena / Monee 自身 AI 负载，一半给 2026 年 10 月推出的 Sea Cloud 做本地主权 / 受监管算力（DCD）。这类“有自有应用负载打底的区域云”正是英伟达新政策里可能被改为出租式供货的群体，供货方式待观察。NVDA 治理 / 出口管制议题无新事实。资金面“钱贵”、情绪面“偏悲观”不变，整体结论不变。【12:28 更新，含 Summizer 新增的 1 篇】新事实改变的是量子板块的预期面（偏负）：美国商务部 BIS 12-11 在联邦公报发布通知，对四类量子 / 半导体技术实施全球出口许可要求——大型氦制冷系统、低温电子设计自动化（Cryo-ECAD）软件、超稳谐振腔，以及背面供电（BSPD）软件与技术，不设国家豁免，盟友也须审批（Bloomberg、路透经 Yahoo）；生效日期各来源说法不一（有报道称 12-15 随公报正式发布生效）。这是对量子硬件上游“稀释制冷机 + 低温电子”的直接管制，对美国量子公司的海外交付和海外供应链都多一道审批，但不针对量子计算机整机或云服务。Summizer 新增的 Alice & Bob 进入法国 PROQCIMA 第二阶段（公司新闻稿）进一步说明各国把容错量子机当主权技术采购，产业面方向不变。量子股当天普遍下跌（IONQ −4.3%、QBTS −6.1%、RGTI −3.2%，现价均在 2027 前瞻区间中值~上沿），量子二浪仍“财报已改善，价格未反映”；资金面“钱贵”、情绪面“偏悲观”不变，整体结论不变。航空航天三浪盘中在“尚未启动”与“价格先行”之间来回跳动（仅上涨广度一项临界），以收盘为准。【13:28 更新，含 Summizer 新增的 1 篇】收盘快照落地，没有新的公司级事实。情绪面继续偏负：neocloud 融资链收盘跌幅扩大，CRWV −7.2%（40.75，2027 前瞻区间下沿~中值）、NBIS −6.6%、DELL −9.1%；NVDA 反而 +1.6%（127.53）。按 Seeking Alpha 标题，纳指本周累计跌近 3%。这几家当天的跌幅没查到当日专门报道，本站推测和 08:29 写的“英伟达对区域云改为自持出租”有关（属于推测、未查证），不是新事件。产业面有一条补充：据 TechCrunch，SpaceX 要在密西西比 Southaven 给 Colossus 供电的燃气电厂四周建约 64 英尺高的隔音墙（市长称 1 月底前完工），居民已就噪音起诉；文章引用的 MIT 研究称，Colossus 2 周边氮氧化物排放约为标准燃气轮机预期的 19 倍。这说明“表后自建发电”除了省下排队并网的时间，还带来社区和环保成本。航空航天三浪收盘读数从“尚未启动”变为“价格先行，财报待验证”（只满足上涨广度一项），属于临界值附近的升级，要看下一次财报确认。资金面“钱贵”、情绪面“偏悲观”不变，整体结论不变。",
+   "market": "资金面仍是“钱贵（紧缩）”（得分 17）：联储 12-09 一致加息并暗示明年再加两次（Fortune），10 年期美债 4.88%、美元指数 105.48 一年 +6.8%；情绪面“偏悲观”（热度 34），CNN 恐贪 24.4 进入极度恐惧（一周前 34）、VIX 23.2 处一年 86% 分位，据 Reuters 本周美股基金因 AI 与利率担忧净流出。今天盘面是分化而不是反转：Reuters 称纳指、标普在科技抛售暂停和油价下跌中收高，但纳指本周仍跌近 3%；资金回到有利润的芯片（AVGO +8.7%、MU +6.6%、COHR +7.0%、TER +6.8%），离开靠借钱扩张的一环——CRWV −7.2%、NBIS −6.6%、IREN −12.2%、CIFR −10.3%、WULF −9.4%、DELL −8.8%（Reuters 把 DELL 的下跌归因于 Nscale 融资困难导致 AI 数据中心项目暂停，Seeking Alpha 另提英伟达供货方式改变和 PC 前景转弱）。浪位：AI 一、二浪均为“财报已改善，价格未反映”（二浪早盘由“启动初期”回落），量子二浪同样，航空航天三浪收盘升到“价格先行，财报待验证”（只满足上涨广度），机器人与自动驾驶三浪均未启动。宏观博主（美投，11-28）认为议息若不转向就难免恐慌，与本站资金面、情绪面读数一致；不一致在于压力的直接来源是 AI 基建融资端而不是需求端。整体结论：需求端（芯片订单、托管收入）没有新的负面数据，压力集中在 neocloud 融资与英伟达对区域云改为自持出租这两件事上；下周 ORCL（12-14）、HEI（12-15）、MU（12-17）财报是验证点。全天含 Summizer 新增 30 篇（已在各次增量中写入）。",
    "sectors": {
-    "ai": "【06:29】产业面中性偏正：Synergy 称 Q3 全球托管收入 200 亿美元、TTM 673 亿美元同比 +18%，超大规模厂商约占 42%，批发托管份额每季上升超 1 个百分点；AWS 以 7,865 万美元在 Aurora 暂停令区外买下约 150 英亩；Google 锚定的 LCI 400MW 燃气 + CCS 电厂做出最终投资决定（29 亿美元建设融资，2030 年投运）。与 Bloomberg Intelligence 下调 neocloud 支出 40% 并不矛盾：需求在、融资分化。预期面偏负：NVDA 治理 / 出口管制议题持续（见 watch）。 【07:28】浪位：AI 二浪回到“财报已改善，价格未反映”（此前“启动初期”），失去的是价格类条件，基本面条件（收入增速、RPO）仍在，预期面偏负的读数在向价格传导。 【08:29】产业面 / 预期面偏负（neocloud 与服务器厂商）：NVDA 对部分区域云改为“自持整机、出租式供货”（Vera Rubin 起），TrendForce 点名可能受影响的有 CoreWeave、Nebius、Nscale、GMI Cloud、Yotta 等（英伟达未确认名单、也未定义“区域云”）；OEM / ODM 在这部分出货里的角色可能被削弱（Digitimes）。大型云不受影响，NVDA 略超一半收入来自大型云（SiliconANGLE）。另：Samsung 以 145 亿美元收购冷却公司 Modexus（据 SiliconANGLE 周报，细节未查证）。 【09:28】产业面中性偏正（电力 / 冷却需求侧）：ERCOT 预测 2032 年德州峰值负荷 184.3GW（约为历史峰值两倍），风险在于输电和发电建设速度；Karman 3.2 亿美元融资做 CO2 工质的涡轮式冷却（10MW/台，公司自称，2027 年夏首批量产），与 Rubin Ultra 约 600kW 机架的散热需求相呼应。CRWV 佛州 192.5MW 项目仍在审批，对本周融资链压力无直接缓解。另：Digital Realty 与 Goodman 合计拿到澳洲 NextDC 19.9% 权益，NextDC 董事会反对、并表示在接触其他方出售或引资——电网延误下，已拿到地 / 电 / 合同的运营商正成为被收购对象（DCD）。预期面偏负：国会对出口管制的审视扩展到行政部门（见 market）。 【10:28】产业面中性：Sea 在新加坡自建 40MW AI 数据中心（2029 年投运），从租用托管转向自建、并以 Sea Cloud 承接主权算力；体量小，但说明东南亚区域云在扩张，与英伟达对“区域云”改为自持出租的政策形成交集（DCD）。 【13:28】情绪面偏负：收盘 CRWV −7.2%、NBIS −6.6%、DELL −9.1%，NVDA +1.6%，资金在算力链里往大厂集中、离开 neocloud / OEM。产业面：SpaceX 给 Colossus 供电的 Southaven 燃气电厂要加建 64 英尺隔音墙，居民诉讼仍在进行；表后燃气发电的社区和排放约束正在变实（TechCrunch）。",
-    "quantum": "【06:29】基本面偏正（小盘）：LAES 把 FY2026 收入指引收窄到至少 2,850 万美元（原 2,700~3,600 万，同比 +56%），首次给 2027 年 4,500~5,500 万美元（不含并购），高于本站快照里 2 位分析师 4,000~4,260 万美元的一致预期；均为公司新闻稿口径。产业面小幅偏正：IonQ 与 Honeywell Aerospace 签新 MoU，推进 GPS 拒止环境下的量子惯性导航（考虑在 E170 二次飞测及军机测试），量子传感比量子计算更接近商用；NSF 启动 3,300 万美元 Quantum-X 研究挑战。量子二浪仍“财报已改善，价格未反映”。【12:28】预期面偏负：BIS 对大型氦制冷系统、Cryo-ECAD 软件、超稳谐振腔、背面供电技术实施全球出口许可（无国家豁免），量子硬件上游被纳入出口管制，美国量子公司海外交付 / 合作多一道审批；产业面上欧洲“国家队竞赛”继续——Alice & Bob 称进入法国 PROQCIMA 第二阶段（三家之一，目标 2032 年前 1000 逻辑比特原型，公司口径）。量子股当天 IONQ −4.3%、QBTS −6.1%。",
-    "robotics": "无重要新信息。",
-    "aerospace": "【06:29】产业面小幅偏正：AT&T 博客称与 AST SpaceMobile 在得州完成首批原生 VoLTE 通话在地面网络与 BlueBird 卫星之间来回切换不掉线（公司自述，成功率未独立验证），D2D 从“应急短信”向“无感覆盖”迈一步；FirstNet 公共安全网络可能先付费。航天二浪“财报已改善，价格未反映”、三浪“尚未启动”不变。 【07:28】据 SpaceNews 标题，Rocket Lab 敦促 FCC 批准收购 Iridium、并披露对 Iridium 星座的升级计划（细节未查证）；FCC 意见征集期已于 11-09 结束（GN 26-257），HSR 等待期 8 月已到期，目标 2027 年年中交割。属产业面整合的常规推进，不改航天浪位。 【08:29】Eutelsat 首批 32 颗新一代 OneWeb 卫星 12-07 由 SpaceX Falcon 9 发射，是 669 颗换代计划的第一批（卫星由 Airbus 制造）；低轨星座进入换代周期，发射与卫星制造需求是循环的而非一次性（DCD）。不改航天浪位。 【13:28】三浪收盘读数升到“价格先行，财报待验证”（只满足上涨广度），浪位升级但还没有财报确认；当天 RKLB −1.5%、ASTS −4.1%，现价都在 2027 前瞻区间中值~上沿。",
-    "autonomous": "无重要新信息（据 WSJ 标题复盘 SpaceX—特斯拉合并告吹，属 12-07 旧事）。"
+    "ai": "产业面分化：需求侧仍有支撑（Synergy 称 Q3 全球托管收入 200 亿美元、同比 +18%；ERCOT 预测 2032 年德州峰值负荷约为历史两倍），但 Bloomberg 称德州规划中的多数数据中心还没有客户，融资端继续收紧——Nscale 项目暂停拖累 DELL，英伟达对部分区域云改为“自持整机、出租式供货”（Vera Rubin 起，DCD）。预期面：芯片龙头反弹（AVGO +8.7%、MU +6.6%），neocloud / 矿企转型股继续下跌，资金在算力链内部从“借钱建”转向“有利润卖”。",
+    "quantum": "预期面偏负：美国商务部对大型氦制冷系统、Cryo-ECAD 软件、超稳谐振腔、背面供电技术实施全球出口许可、无国家豁免（Bloomberg、Anadolu），量子硬件上游的海外交付和供应链多一道审批；不针对整机或云服务。量子股 IONQ −3.4%、QBTS −6.5%，IQMX 逆势 +9.5%。量子二浪“财报已改善，价格未反映”不变。",
+    "robotics": "无重要新信息（AGLT 单日 +14.1%，未查到当日专门报道）。",
+    "aerospace": "浪位变化：三浪收盘读数升到“价格先行，财报待验证”（只满足上涨广度），盘中多次来回跳动，属临界升级、未经财报确认。产业面：Rocket Lab 敦促 FCC 批准收购 Iridium（SpaceNews 标题）；HEI 进入“回调风险”，12-15 盘后发财报。",
+    "autonomous": "产业面小幅偏正：Rivian 12-09 发布给 Uber 用的 D2 自动驾驶车（2028 年起首批 1 万辆、旧金山和迈阿密先行，Uber 追加释放 2.5 亿美元投资，Electrek），RIVN 今天 +8.8%；Wells Fargo 以 Tesla / Waymo 竞争为由下调 Uber、Lyft，说明市场开始把 Robotaxi 当成对网约车平台的替代而不是补充。自动驾驶三浪均未启动。"
    },
    "watch": [
     {
+     "t": "DELL",
+     "why": "−8.8% 收 300.80，一个月 −19.5%。Reuters 归因于 Nscale 融资困难导致 AI 数据中心项目暂停（Dell 是 Nscale 的 GB300 机柜供应商），Seeking Alpha 另提英伟达对区域云的供货改变和 PC 前景转弱。现价处 2027 前瞻区间 246.57 / 359.06 / 512.55 的下沿~中值之间，到中值约 +19%。"
+    },
+    {
      "t": "NVDA",
-     "why": "预期面偏负（治理 / 监管）：据 Tom's Hardware 标题，有议员在又一次闭门听证后称黄仁勋不应继续任 CEO（细节未查证）；Nscale 千亿合同找融资（CNBC 标题）。12-10 收 125.57，处 2027 前瞻区间 84.99 / 153.79 / 225.52 的下沿~中值之间，距中值约 +22%。 12-10 听证宣布对部分区域云改为自持整机供货（Vera Rubin 起），收入确认与资产负债表结构可能改变；现价约 125.72，位于 2027 前瞻区间 85.09/153.97/225.79 的下沿~中值之间。"
-    },
-    {
-     "t": "LAES",
-     "why": "基本面偏正：2027 收入指引 4,500~5,500 万美元，高于一致预期 4,000~4,260 万；FY2026 至少 2,850 万（+56%）。12-10 收 3.39（当日 +10.8%），处 2027 前瞻区间 3.29 / 3.60 / 3.99 的下沿~中值之间；若指引兑现，一致预期有上修空间。信号“回调风险”。"
-    },
-    {
-     "t": "ASTS",
-     "why": "产业面小幅偏正：AT&T 称完成原生 VoLTE 地面↔卫星无缝切换。12-10 收 24.93（−7.4%），处 2027 前瞻区间 7.37 / 19.81 / 45.49 的中值~上沿之间，已高于中值约 26%。"
-    },
-    {
-     "t": "IONQ",
-     "why": "产业面小幅偏正：与 Honeywell Aerospace 新 MoU 推进量子导航。12-10 收 30.02（−6.7%），处 2027 前瞻区间 15.76 / 24.90 / 35.49 的中值~上沿之间，高于中值约 21%。 12-11 BIS 对量子制冷 / 低温电子实施全球出口许可，当天 −4.3% 至 28.74，仍在 2027 前瞻区间中值~上沿。"
-    },
-    {
-     "t": "RKLB",
-     "why": "据 SpaceNews 标题向 FCC 敦促批准 Iridium 收购（细节未查证）；现价 54.69 位于 2027 前瞻区间 33.29/45.93/65.43 的中值~上沿，高于中值约 19%，Neutron 推迟仍是主要逆风。"
+     "why": "+1.6% 收 127.53，一个月 −26.5%。对部分区域云改为自持整机出租（Vera Rubin 起），收入确认方式可能改变；国会审视扩展到行政部门。处 2027 前瞻区间 86.31 / 156.19 / 229.04 下沿~中值，到中值约 +22%。"
     },
     {
      "t": "CRWV",
-     "why": "NVDA 对部分区域云改为自持整机供货，TrendForce 点名 CoreWeave 可能受影响（未经英伟达确认）；叠加本周 neocloud 融资链压力，盘中 −5.7% 至 41.44，位于 2027 前瞻区间 17.79/74.39/153.87 的下沿~中值之间、区间很宽，反映分歧大。 09:28：计划佛州 Indiantown 192.5MW 园区（superfund 旧址，仍需审批）；现价 41.61（−5.3%），处 2027 前瞻区间 17.86/74.69/154.5 的下沿~中值。 12-11 收盘 −7.2% 到 40.75，在 2027 前瞻区间 17.5/73.2/151.3 的下沿~中值。"
+     "why": "−7.2% 收 40.75，一个月 −32.9%、三个月 −50.9%。英伟达新供货方式可能让它失去对 GPU 资产的所有权与抵押能力（TrendForce 点名，英伟达未确认），佛州 192.5MW 新园区仍在审批。处 2027 前瞻区间 17.49 / 73.15 / 151.30 下沿~中值，区间很宽，说明分析师之间分歧极大。"
     },
     {
-     "t": "DLR",
-     "why": "与 Goodman 合计取得 NextDC 19.9% 权益（9.9% 通过总收益互换），NextDC 董事会反对并寻求其他出售 / 引资方案；DLR 称暂无要约意图。现价 164.29（+1.5%），处 2027 前瞻区间 67.64/134.48/235.28 的中值~上沿（仅 5 位分析师）。"
+     "t": "AVGO",
+     "why": "+8.7% 收 350.80，12-09 财报后反弹；据 Yahoo Finance，分析师猜测其新的 AI 芯片神秘客户可能是 SpaceX（未经公司确认）。处 2027 前瞻区间 259.68 / 429.64 / 621.53 下沿~中值，到中值约 +22%。"
     },
     {
-     "t": "DELL",
-     "why": "12-11 收盘 −9.1% 到 300.14，在 2027 前瞻区间 246.3/358.7/512.0 的下沿~中值；没有公司级新消息，跌幅可能和英伟达对区域云改为自持出租、OEM 角色被削弱有关（推测，未查证）。"
+     "t": "MU",
+     "why": "+6.6% 收 756.75，随芯片股反弹；12-17 盘后发 FY2027 Q1 财报，焦点是毛利率能否守住指引（Motley Fool、S&P Global 前瞻）。处 2027 前瞻区间 438.70 / 926.83 / 1985.51 下沿~中值。"
+    },
+    {
+     "t": "ORCL",
+     "why": "收 97.18（+0.4%），一个月 −24.3%；12-14 盘后发 Q2 FY2027 财报（公司公告），公司此前指引总收入 +30~34%、云收入 +65~71%，Seeking Alpha 前瞻称焦点是云收入与现金消耗。处 2027 前瞻区间 72.77 / 119.02 / 178.97 下沿~中值。"
+    },
+    {
+     "t": "IONQ",
+     "why": "−3.4% 收 29.00；BIS 对稀释制冷 / 低温电子等量子上游技术实施全球出口许可，海外交付多一道审批。处 2027 前瞻区间 15.37 / 24.10 / 34.23 的中值~上沿，前瞻估值已不便宜。"
+    },
+    {
+     "t": "RIVN",
+     "why": "+8.8% 收 11.98；D2 Robotaxi 揭幕后 Uber 释放第二笔 2.5 亿美元投资，Stifel 维持 22 美元目标价。处 2027 前瞻区间 9.10 / 14.66 / 21.17 下沿~中值。"
+    },
+    {
+     "t": "HEI",
+     "why": "进入“回调风险”（RSI 63，处 52 周区间 91% 位置），收 363.94；12-15 盘后发 Q4 FY2026 财报，Earnings Whispers 一致预期 EPS 约 1.62 美元、收入约 14.2 亿美元。现价已高于 2027 前瞻中值 297.90、低于上沿 410.77。"
     }
    ],
    "sources": [
     [
-     "Tom's Hardware：Lawmakers say Jensen Huang should not be Nvidia CEO after another closed-door hearing（标题）",
-     "https://www.tomshardware.com/tech-industry/policy/lawmakers-say-jensen-huang-should-not-be-nvidia-ceo-after-another-closed-door-hearing-house-permanent-select-committee-on-intelligence-reps-saddened-and-concerned-by-answers-to-questions-on-national-security-alice-huang"
+     "Fortune：Fed unanimously hikes rates, signals two more next year（12-09）",
+     "https://fortune.com/2026/12/09/fed-unanimously-hikes-rates-signals-two-more-next-year-defying-trump"
     ],
     [
-     "Axios：Nvidia CEO draws GOP rebuke after 12-hour grilling",
-     "https://axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling"
+     "Reuters：Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+     "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5"
     ],
     [
-     "The Quantum Insider：SEALSQ Expects at Least $28.5 Million in FY2026 Revenue, Forecasts $50 Million for 2027",
-     "https://thequantuminsider.com/2026/12/11/sealsq-forecasts-56-percent-revenue-growth-fy2026/"
+     "Reuters：US equity funds post weekly outflows on AI and rate concerns",
+     "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUk1VT2NELU5JZXB3Q3paZ3JEVWFIV21MUkx5WXdzXzNLdjhlNGloY0FBQkZyaFVQcFZjUDZuM1N2V1dCR21iX2JUSmEyWUx5YVY3S0V6aXhLNldPNUUzVkFnUG80R1NLUHh4UjFsbEtUMTBVT3dTS2Y2WTNOS2xVaUxmaHYxMnpELUhPblhPdUkwMlUtdzV5U3E2Q1Uta1FReUdETExiSzQzMGViMlE?oc=5"
     ],
     [
-     "The Quantum Insider：IonQ and Honeywell Aerospace Expand Quantum Navigation Collaboration",
-     "https://thequantuminsider.com/2026/12/11/ionq-honeywell-aerospace-quantum-navigation-collaboration/"
+     "Reuters：Dell shares slide as Nscale financing woes put AI data center project on hold",
+     "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc1JfM3hOS240T1BkQTdwYjktWFRTMHNRcXl5RjJzODBFRkpfejNhWTBmaERvcEwyX08tNUpNaHo2bThPa3BxQnpUWE5WZHY3bWpjNm5Qa3cxa213UGMzb082SXJudkFROXdXOXpXTGpKVzByRDc5ME5yTHp1RmZKejVqNjlmVndxTnp2eFM3ekNCTlp6M19EWGJ0NjBWeHpJdEp0Y2l4TjF6NUF6UWRXaXMzcTFYRGc?oc=5"
     ],
     [
-     "DCD：AT&T touts AST SpaceMobile VoLTE calls hand-off success",
-     "https://www.datacenterdynamics.com/en/news/att-touts-ast-spacemobile-volte-calls-hand-off-success/"
-    ],
-    [
-     "DCD：Global colocation revenues surpass $20bn in Q3 2026",
-     "https://www.datacenterdynamics.com/en/news/global-colocation-revenues-surpass-20bn-in-q3-2026/"
-    ],
-    [
-     "DCD：AWS buys 150 acres for data center project in Aurora, Colorado",
-     "https://www.datacenterdynamics.com/en/news/aws-buys-150-acres-for-data-center-project-in-aurora-colorado/"
-    ],
-    [
-     "DCD：LCI reaches FID on 400MW Google-linked gas and CCS plant",
-     "https://www.datacenterdynamics.com/en/news/i-squared-backed-lci-reaches-fid-on-400mw-google-linked-gas-and-ccs-plant-in-illinois/"
-    ],
-    [
-     "SpaceNews（经 Google 新闻）：Rocket Lab urges FCC to approve Iridium deal, details satellite upgrade plans",
-     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQzBCSkp3ajlPWTBOM2ktZWZCeUN4enNpSjdjMEFVcUx4SWlvVVBJOV9sUWwzSXdUeHY1Vnk4TXp0eGFyZkRMMndSZ0lPSGI1ZV9CaFZoVzVHM3ZkbmxMbDE4cVZJZ1JIQ203Z0RkRWlPSDRMQjIxc1VfMzV6cFBHR1ZYeXFUNWpUTTdYOHcwd0Z2Vmg0N2twS0RRS1RHSUtN?oc=5"
-    ],
-    [
-     "FCC 公告 DA 26-985（Rocket Lab / Iridium 申请受理，GN 26-257）",
-     "https://docs.fcc.gov/public/attachments/DA-26-985A1.pdf"
+     "Seeking Alpha：Dell falls nearly 8% amid Nvidia's supply shift, weakened PC market outlook",
+     "https://seekingalpha.com/symbol/DELL/news?source=feed_symbol_DELL"
     ],
     [
      "DCD：Nvidia to stop selling GPUs to some regional cloud providers",
      "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/"
     ],
     [
-     "The Register：Nvidia won't sell GPUs to regional cloud providers",
-     "https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995"
+     "Seeking Alpha：CoreWeave pushes further lower, drops another 7%",
+     "https://seekingalpha.com/symbol/CRWV/news?source=feed_symbol_CRWV"
     ],
     [
-     "TrendForce：NVIDIA eyes shift to AI hardware rentals for regional clouds",
-     "https://www.trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green"
+     "Yahoo Finance：Broadcom's mystery AI chip customer could be SpaceX, analysts say",
+     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQlZRTU8yTTVLbjFxbU83VjNUSlhOVzJ6S3g1LUlTdjVmalNtTkxfZzdqel9qRkIxbzJfdFM1UHlmand3Z2tTU2VBYnVXcGJ2Nkh5bVlxY01xaUt6Q1lkUVFjdG05alVQM0dpRmVNMnYwSEF3ODNCQnJUTUVfMzN4bE4tUURkbkRURE1OYkFjX0R0akpMWkJ2bGZrQS00OVRKaXhGdlBPdXJ2ZXVFLWFCX25iY1FuVVYxQnNmM0lkcV8"
     ],
     [
-     "Digitimes：Nvidia to keep ownership of AI systems sold to regional clouds",
-     "https://www.digitimes.com/news/a20261211VL200/nvidia-hardware-revenue-data-center-chips.html"
+     "Motley Fool：Micron Reports Dec. 17: The Memory-Cycle Number to Watch",
+     "https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch"
     ],
     [
-     "TechCrunch：Jensen Huang had another bad day in Congress",
-     "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+     "Oracle：Sets the Date for its Q2 FY2027 Earnings Announcement",
+     "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
     ],
     [
-     "DCD：Eutelsat launches 32 next gen OneWeb broadband satellites",
-     "https://www.datacenterdynamics.com/en/news/eutelsat-launches-32-next-gen-oneweb-broadband-satellites/"
+     "Bloomberg：US to Impose Export Curbs on Technology in Quantum Computing",
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ3R1d1FoNUhPVlZIZVRrUkgxLWEtbXlDbXFVNkZfQV8yZGpvOVh1bzhHNjRBY0JmbHpjWEY0SzBrLTB2X1B6OTlvY3FkTlUzcXhqWU9tcEVEejdJeFpGQ2l2YlBRMWwwX3lkRm9veGl2dTVmSHdfSUtvcndjSDc1WUFsOHRrdzREUlhUMUJRWGYzYWVtaFV2VTJjd0Qzb2dHN1o3NWtYcXdWMFRJbHN4cXBn?oc=5"
     ],
     [
-     "ERCOT projects Texas power demand could double by 2032 (DCD)",
-     "https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/"
+     "Electrek：Rivian unveils D2, its lidar-equipped Uber set to debut in 2028",
+     "https://electrek.co/2026/12/09/rivian-unveils-d2-its-lidar-equipped-uber-set-to-debut-in-2028/"
     ],
     [
-     "CoreWeave plans 192.5MW data center in Indiantown, Florida (DCD)",
-     "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/"
+     "Wells Fargo cuts Uber, Lyft on Tesla, Waymo robotaxi threat（Investing.com）",
+     "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcEhUekNycXFGWDNEdGtVU3dTdi0zbG5xQ0pyX2RrWlVSQjU4MHVqSXVUc3JERGFibl9hUTNSNTdaVWlwSnpNQVhUd05KWlBvdGRwaWlJNXJ4eWNkaTVqYmZ2aGZOS0x0V1p0Vl9YU1FFS05DUFUzVFVNbHd5ZC00czU3VWJyTzRhNDJkak5HZHV5OVNDYnlkcDF2S1dQZzdPTTFsZkh1cll1RVRMWDBqdDJNYkNtU1hIczJtbmZUWld"
     ],
     [
-     "NextDC board unimpressed with Digital Realty and Goodman (DCD)",
-     "https://www.datacenterdynamics.com/en/news/nextdc-board-unimpressed-with-digital-realty-and-goodman-attempts-at-stealth-takeover/"
+     "HEICO：Announces Regular Quarterly Conference Call（Q4 FY2026，12-15 盘后）",
+     "https://www.accessnewswire.com/viewarticle.aspx?id=1548135"
     ],
     [
-     "SpaceX-inspired heat pump startup raises $320M (TechCrunch)",
-     "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
-    ],
-    [
-     "US lawmakers push tougher China export controls in defence bill (SCMP)",
-     "https://www.scmp.com/tech/tech-war/article/3373940/us-lawmakers-push-tougher-china-export-controls-defence-bill-amid-nvidia-scrutiny"
-    ],
-    [
-     "Sea gets approval for 40MW data center in Singapore",
-     "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/"
-    ],
-    [
-     "US to impose export licensing requirement on some quantum, semiconductor technology (Reuters via Yahoo)",
-     "https://www.yahoo.com/news/articles/us-impose-export-licensing-requirement-191432095.html"
-    ],
-    [
-     "US to Impose Export Curbs on Technology for Quantum Computing (Bloomberg)",
-     "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing"
-    ],
-    [
-     "Alice & Bob Selected for Phase 2 of France’s PROQCIMA Programme",
-     "https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima/"
-    ],
-    [
-     "SpaceX is building a 64-foot wall around its data center (TechCrunch)",
-     "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+     "Bloomberg：Most Data Centers Planned for Texas Don't Yet Have Customers",
+     "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbDBtNWhWWml2YVNHTWRLdGF1am9Sa201eHJXR0dhSndXZV9OTEdLSEFFMUtLaGRHdmdPZWs3VWtTVmpNcWY4ejN0Qk05RzI3Nmh6YzF5bzBqUDVIUkszNXphdFVCSkt6QS1JUlBHbnFSVF9JY1pMTEFjc1c3WnJmUlI4TEpuQXp0TkdyemxQNy1aSm5PT0prLXg5UzVkeFlGdFdBRWxzS0NYdGhVcm9WaA?oc=5"
     ]
    ]
   },
@@ -4558,26 +4530,22 @@
    ]
   }
  ],
- "updated": "2026-12-11T13:28",
+ "updated": "2026-12-11T14:28",
  "trend": {
   "NVDA": {
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "dir": "分化",
-   "text": "顺风：数据中心需求本身没有新的负面数据，TSMC 11 月营收同比约 +63%、AVGO 与 CIEN 都在上调指引。逆风从“披露风险”转成“下游融资”：Nscale 因资金不到位暂停 Anthropic 园区（预计 2027 Q1 融资后复工），ERCOT 审核取消 18 个缺客户证明或财务担保的项目，NVDA 自己在 10-Q 里也写到 neocloud 融资、土地、电力受阻并为部分合作方提供担保。12-10 收 125.57（−5.5%），接近 52 周低点。合规调查（SEC、司法部、商务部）仍在进行。判断：需求端顺风、交付端逆风，短期由融资链主导股价。",
-   "miss": "前瞻区间按分析师 EPS 外推，没有反映：neocloud 客户融资失败导致订单推迟或取消、NVDA 自身担保敞口、利率继续上行时下游项目的可行性，以及调查结论可能带来的罚款与出口限制（判断）。",
-   "watch": "neocloud 客户（Nscale、CoreWeave、Nebius）的融资进展与项目复工；数据中心收入里大型云 vs neocloud 的占比；2027-02-24 财报指引；调查与罚款结论。",
+   "text": "顺风：数据中心需求没有新的负面数据，大型云（约占数据中心收入一半以上）不受出口管制新做法影响，AVGO / MU 等同链公司今天反弹。逆风从“下游融资”进一步变成“商业模式改变”：对部分区域云改为自持整机、按期出租（Vera Rubin 起），配合实地检查与位置核验；国会审视扩展到行政部门。12-11 收 127.53（+1.6%），一个月 −26.5%。判断：需求端顺风、交付和收入确认方式逆风，短期由政策与 neocloud 融资链主导。",
+   "miss": "前瞻区间按分析师 EPS 外推，没有反映：区域云业务改为出租后收入确认递延、资产留在自身资产负债表上带来的折旧与资金占用；neocloud 客户融资失败导致订单推迟；调查结论可能带来的罚款与出口限制（判断）。",
+   "watch": "2027-02-24 财报：数据中心收入里大型云与 neocloud 的占比、是否披露出租式供货的规模与会计处理；Lutnick 12-17 参院作证；Nscale / CoreWeave 融资与项目复工。",
    "src": [
     [
-     "Reuters（MarketScreener 转载）：Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
-     "https://www.marketscreener.com/news/nvidia-backed-nscale-halts-work-on-anthropic-data-center-over-funding-crunch-ce7850dbd08df225"
+     "DCD：Nvidia to stop selling GPUs to some regional cloud providers",
+     "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/"
     ],
     [
-     "Reuters（Yahoo 转载）：Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-     "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
-    ],
-    [
-     "InvestingLive：ERCOT disqualifies 18 Texas data center projects worth 11 GW",
-     "https://investinglive.com/stocks/ercot-disqualifies-18-texas-data-center-projects-worth-11-gw-in-abbott-ordered-audit/"
+     "Bloomberg：Huang Is Turning Nvidia Into World's Gatekeeper of AI Computing",
+     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUVfS2p5a2gxS3BfNjFlUFlNVVY0RUdfVEZqR1dFT1lSWS1YNDdPMXNNazJ6MkpHeHdwd0VLYlV1T2NVQzluLTRWUlQzdGQtcGl2OWJuQzlsMU5pLU1SWV9UOHh5WlFFdDg3XzlGNGlCek5zM3JjYnVQVGoybFhWVGRWTXIxcVJjQnVrUDdpMU5pbmJIaHhGbmJ3RDM5dEN2a3dWYmRjVXlFRUR1R2lYQ1NNa00?oc=5"
     ]
    ]
   },
@@ -4629,35 +4597,23 @@
    ]
   },
   "MU": {
-   "date": "2026-12-07",
+   "date": "2026-12-11",
    "dir": "分化",
-   "text": "存储进入价格驱动的上行周期：AI 服务器拉动 HBM 和高容量 DRAM，CoreWeave 积压 1325 亿美元被市场视为需求延续的证据；美光以 IPO 价认购 Anthropic 约 10 亿美元，和最大的模型客户绑定更深。股价一个月跌约 25% 后在 11-11 单日 +11.9%，仍比 52 周高点 1255 美元低约 35%。逆风是周期本身：价格涨得越快，越容易刺激扩产和下游砍单。 11-15 新增逆风：DRAM 价格操纵集体诉讼撤诉动议被驳回、进入取证（Tom's Hardware 标题，细节未查证）。 11-16：芯片板块抛售中收跌 7.6% 至 719.02，回到 2027 前瞻中值（748）下方；当天无需求侧负面消息，属资金面去风险（MarketWatch 标题）。 11-24：BNP Paribas 降为中性、目标价 1,700→775 美元，认为 DRAM/NAND 供需最早 2027 年中趋于平衡（此前判断 2028 年中）、云厂商需求可能被高估，股价 −11.0% 至 629.79，略低于 2027 前瞻中值 659。这是卖方对周期拐点时间的分歧，公司自身数据尚未变化；Dell 同日上调 AI 服务器指引属于需求侧反证。 11-25：随 SNDK 再跌 5.2% 至 596.90，接近 2027 前瞻中值 628.32；两天的下跌是对价格周期的预期修正，还没有基本面数据支撑（判断）。 12-07：Bernstein 下调至“与大市同步”、目标价 1,300→760，认为 NAND 约 2027 年中、DRAM 约 2027 年底见顶，并指出 MU 传统 DRAM 占比高、HBM 需求转移时不利；高盛几天前上调为买入、目标 1,100，46 位分析师中 29 位给买入（LSEG）。收 678.12（−6.7%），处 2027 前瞻中值 710.45 下方约 5%。供给侧 Solidigm 取消纽约 NAND 厂偏正。方向由“顺风”改为“分化”：需求仍在，但价格周期顶部的时间点成了主要分歧（判断）。",
-   "miss": "前瞻区间按一致预期 EPS 算，隐含高盈利能持续到 2027 年；存储是强周期行业，周期高点时市盈率看起来最便宜（判断）。客户自研 / 换供应商、三星 HBM 认证进度也影响份额。 反垄断诉讼的潜在赔偿和价格行为约束（集体诉讼刚进入取证，不代表认定违法）也不在前瞻估值里。 卖方开始讨论 2027 年中供需平衡，若成立，2027 年一致预期 EPS 有下修空间（判断）。 两家头部卖方（Bernstein、BNP）已把见顶时间放到 2027 年内，若成立，2027 年一致预期 EPS 偏高（判断）。据报道 CHIPS 法案相关的两年回购限制本周到期，资本回报可能成为新变量。",
-   "watch": "12-17 财报：HBM 收入与毛利率、DRAM / NAND 合约价指引、2027 财年资本开支、回购计划；三星 / SK 海力士扩产；云厂商 2028 年资本开支口径。",
+   "text": "存储仍在价格驱动的上行周期：公司称 FY2027 产能大部分已被锁定，HBM 份额目标向 DRAM 整体份额看齐。卖方分歧集中在拐点时间（BNP 认为供需最早 2027 年中平衡）。12-11 随芯片股 +6.6% 收 756.75，一个月 −6.7%。12-17 财报的核心问题是毛利率是“中途站还是高点”（Motley Fool），S&P Global 前瞻同样聚焦价格与资本开支。",
+   "miss": "前瞻 EPS 按当前价格外推，没有反映：价格上行刺激的扩产（上半财年资本开支约 250 亿美元，据前瞻文章）、下游 neocloud 融资收缩导致的需求放缓，以及 DRAM 价格操纵诉讼（判断）。",
+   "watch": "12-17 财报：毛利率与下季指引、HBM4 / HBM4E 量产时间、资本开支是否再上调、对 2027 供需的表述。",
    "src": [
     [
-     "CNBC：Micron has become a battleground stock",
-     "https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html"
+     "Motley Fool：Micron Reports Dec. 17: The Memory-Cycle Number to Watch",
+     "https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch"
     ],
     [
-     "CNBC：Micron downgraded by Bernstein on expected DRAM chip pricing peak",
-     "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html"
+     "S&P Global：Micron — a look at memory ahead of Q1 2027 earnings",
+     "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/micron-a-look-at-memory-ahead-of-q1-2027-earning"
     ],
     [
-     "Invezz：Why Micron, Sandisk and other memory stocks are plunging",
-     "https://invezz.com/sg/news/2026/11/24/why-micron-sandisk-and-other-memory-stocks-are-plunging-up-to-12percent-today/"
-    ],
-    [
-     "Motley Fool：Why Micron Stock Dove Today",
-     "https://www.fool.com/investing/2026/11/24/why-micron-stock-dove-today/"
-    ],
-    [
-     "MarketWatch：芯片股抛售加剧",
-     "https://www.marketwatch.com/story/micron-amd-and-other-ai-stocks-fall-as-the-chip-sectors-selloff-intensifies-48e38bdf"
-    ],
-    [
-     "GuruFocus：SanDisk 11-25 随科技股抛售大跌逾 12%",
-     "https://www.gurufocus.com/news/9220416/sandisk-sndk-shares-plunge-over-12-amid-tech-sector-selloff-on-november-25-2026"
+     "Seeking Alpha：Micron Technology climbs 7% as semiconductor stocks move higher",
+     "https://seekingalpha.com/symbol/MU/news?source=feed_symbol_MU"
     ]
    ]
   },
@@ -4793,19 +4749,27 @@
    ]
   },
   "CRWV": {
-   "date": "2026-12-04",
-   "dir": "分化",
-   "text": "订单面仍在改善：三季度收入 36.6 亿美元（+168%），积压 1325 亿美元，全年收入指引 130~133 亿美元。融资面是最大变量：债务近 470 亿美元、部分债券收益率超 16%，2027 年资金主要靠客户预付款和合同质押贷款。12-04 OpenAI 收入停滞报道后 −12.2% 收 47.94，市场把客户付款能力直接折进了股价。处 2027 前瞻区间下沿 22.25 ~ 中值 83.86 之间、靠近下沿。",
-   "miss": "前瞻区间扣了净债务，但没有反映再融资成本（12 月仍预期加息）、股权稀释和合同推迟的风险；客户集中于大模型公司，OpenAI / Anthropic 的收入与融资直接决定订单能否兑现（判断）。",
-   "watch": "合同质押贷款的利率、客户预付款金额、OpenAI 收入与融资进展、年底在运电力目标。",
+   "date": "2026-12-11",
+   "dir": "逆风",
+   "text": "订单面仍强（三季度收入 36.6 亿美元、+168%，积压 1325 亿美元），但融资面连续恶化：12-04 后又跌约 15%，12-11 收 40.75（−7.2%），三个月 −51%。新增逆风是英伟达对部分区域云改为自持整机出租——若适用，CoreWeave 将失去对 GPU 资产的所有权和用来抵押借款的能力（TrendForce 点名，英伟达未确认名单）；联储 12-09 加息并暗示明年再加两次，再融资成本难降。佛州 192.5MW 新园区仍在审批。方向由“分化”调为“逆风”（判断）。",
+   "miss": "前瞻区间（17.49 / 73.15 / 151.30）扣了净债务，但没有反映：GPU 资产所有权模式改变对抵押融资的影响、再融资利率、股权稀释、合同推迟；客户集中于大模型公司（判断）。",
+   "watch": "英伟达是否把 CoreWeave 列入出租式供货范围；合同质押贷款利率与新增债务；客户预付款；年底在运电力目标。",
    "src": [
     [
-     "CNBC：OpenAI revenue weakness hits neoclouds",
-     "https://cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+     "Seeking Alpha：CoreWeave pushes further lower, drops another 7%",
+     "https://seekingalpha.com/symbol/CRWV/news?source=feed_symbol_CRWV"
     ],
     [
-     "CNBC：CoreWeave 收入超预期并上调指引（11-10）",
-     "https://www.cnbc.com/2026/11/10/coreweave-crwv-q3-earnings-report-2026.html"
+     "DCD：Nvidia to stop selling GPUs to some regional cloud providers",
+     "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/"
+    ],
+    [
+     "DCD：CoreWeave plans 192.5MW data center in Indiantown, Florida",
+     "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/"
+    ],
+    [
+     "Fortune：Fed unanimously hikes rates, signals two more next year（12-09）",
+     "https://fortune.com/2026/12/09/fed-unanimously-hikes-rates-signals-two-more-next-year-defying-trump"
     ]
    ]
   },
@@ -4973,23 +4937,19 @@
    ]
   },
   "IONQ": {
-   "date": "2026-12-04",
+   "date": "2026-12-11",
    "dir": "分化",
-   "text": "收入大增、全年指引上调到 5.05~5.15 亿美元，但约一半来自收购的 SkyWater 晶圆代工。12-03 后量子密码警示带动 +20.3%，12-04 随科技股 −10.5% 收 30.99，两天回吐约一半；后量子迁移在扩展为多国主权项目（阿布扎比），但这类预算流向密码盘点和替换服务，不直接流向量子硬件（判断）。",
-   "miss": "市场按“量子公司”给倍数，但收入结构里有相当一部分是传统代工业务；主题情绪外溢带来的估值弹性大于基本面变化（判断）。",
-   "watch": "量子平台收入占比、代工客户数、纠错里程碑。",
+   "text": "收入大增、全年指引 5.05~5.15 亿美元，但约一半来自收购的 SkyWater 晶圆代工。12-11 新增政策逆风：BIS 对大型氦制冷系统、Cryo-ECAD 软件、超稳谐振腔、背面供电技术实施全球出口许可、无国家豁免，量子硬件上游被纳入管制，美国量子公司的海外交付和海外供应链多一道审批（不针对整机或云服务）。顺风是量子传感（与 Honeywell 推进量子惯性导航）和各国主权采购。12-11 收 29.00（−3.4%）。",
+   "miss": "市场按“量子公司”给倍数，但收入结构里有相当一部分是传统代工；出口许可可能拖慢海外整机交付和对盟友的销售节奏，前瞻收入未反映（判断）。",
+   "watch": "量子平台收入占比；海外合同（韩国、欧洲）是否因许可延迟；BIS 规则正式生效日与是否给盟友豁免。",
    "src": [
     [
-     "The Quantum Insider：Abu Dhabi post-quantum readiness programme",
-     "https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme/"
+     "Bloomberg：US to Impose Export Curbs on Technology in Quantum Computing",
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ3R1d1FoNUhPVlZIZVRrUkgxLWEtbXlDbXFVNkZfQV8yZGpvOVh1bzhHNjRBY0JmbHpjWEY0SzBrLTB2X1B6OTlvY3FkTlUzcXhqWU9tcEVEejdJeFpGQ2l2YlBRMWwwX3lkRm9veGl2dTVmSHdfSUtvcndjSDc1WUFsOHRrdzREUlhUMUJRWGYzYWVtaFV2VTJjd0Qzb2dHN1o3NWtYcXdWMFRJbHN4cXBn?oc=5"
     ],
     [
-     "CNBC：Tech giants urge post-quantum encryption after NSA warning",
-     "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
-    ],
-    [
-     "The Quantum Insider：IonQ 上调收入指引",
-     "https://thequantuminsider.com/2026/11/05/ionq-raises-revenue-forecast-as-quarterly-sales-climb-to-173-8-million/"
+     "Anadolu：US tightens export controls on quantum computing, semiconductor technology",
+     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQkFhdXNRaGp6ZEZQNWRZVllBSWxEcjI4RUt0VDdfOXRaRk9XRVZBcG1MajRYZlFtVFRrbERPZktvei02ekVXLWdNWU5qREFYRWJ1YkdITWJmUVp2N3hMMTU5eU5JTjNpQ2V1YjI4MzVYYjRlQTlnNXkycXp2Z1JkZjh0ZnRaOWJvZlVOazRXdEpleTdoOXVvVmN2S1VGWEhoOVpOQnYwbV9OTTVJT3U2LVEtQXk?oc=5"
     ]
    ]
   },
@@ -5424,31 +5384,23 @@
    ]
   },
   "DELL": {
-   "date": "2026-11-24",
-   "dir": "顺风",
-   "text": "AI 服务器是确定的顺风：上季 AI 服务器订单 609 亿美元、确认收入 164 亿，积压约 950 亿美元（前一季 513 亿），全年 AI 服务器指引从 600 亿上调到 740 亿、总收入指引约 1,920 亿。逆风是交付和利润率：存储芯片供给限制积压转化速度，AI 服务器毛利率低于传统业务，11-13 随板块 −7.2%。 11-22：11-24 财报市场预期收入约 506 亿美元（上年同期约 270 亿）、EPS 6.63；前瞻文章称传统服务器 +122%、存储 +26% 可部分对冲 AI 服务器较薄的利润率，股价已从约 596 的高点回落（11-20 收 278.02、−11.0%）。 11-24：三季度收入 549 亿美元（+103%），AI 服务器收入 220 亿美元、新单 602 亿美元、积压从约 950 亿升到 1,323 亿美元；全年收入指引上调到 2,020 亿美元、AI 服务器 780 亿美元、非 GAAP EPS 29.68（原 25.50）——积压转化好于 11-22 时担心的情形。Reuters 提示 PC 业务增速放缓。常规时段随芯片股 −11.8% 至 295.28。",
-   "miss": "前瞻估值按 EPS 一致预期算，假设积压按期转化；没有反映客户集中在新云 / 大模型公司（其融资成本上升）、存储涨价挤压毛利率，以及 AI 服务器周期高点之后的回落（判断）。",
-   "watch": "四季度收入指引 563 亿美元、EPS 8.40 的兑现；AI 服务器毛利率与存储成本转嫁；积压中新云 / 大模型客户占比及是否有延期。",
+   "date": "2026-12-11",
+   "dir": "分化",
+   "text": "顺风仍在：11-24 财报 AI 服务器新单 602 亿美元、积压约 1,323 亿美元，全年 AI 服务器收入指引 780 亿美元。逆风已经具体化：积压里有相当一部分来自 neocloud（Nscale 用 Dell 的 GB300 机柜），Reuters 称 Nscale 融资困难使项目暂停；英伟达对部分区域云改为自持整机供货，OEM 在这部分出货里的角色可能被削弱（Digitimes 判断）；PC 前景转弱。12-11 收 300.80（−8.8%），一个月 −19.5%。",
+   "miss": "前瞻 EPS 假设积压按期转化；没有反映 neocloud 客户融资失败导致积压推迟或取消、英伟达直供 / 自持模式对 OEM 份额的侵蚀，以及存储涨价对毛利率的挤压（判断）。",
+   "watch": "2027-02-25 财报：AI 服务器积压是否下降、客户结构（大型云 vs neocloud / 主权）、取消或推迟订单的披露；Nscale 融资进展。",
    "src": [
     [
-     "StockTitan：Dell 三季度 FY27 业绩（收入 549 亿美元、+103%）",
-     "https://www.stocktitan.net/news/DELL/dell-technologies-delivers-third-quarter-fiscal-2027-financial-1b9dmbjoh63j.html"
+     "Reuters：Dell shares slide as Nscale financing woes put AI data center project on hold",
+     "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc1JfM3hOS240T1BkQTdwYjktWFRTMHNRcXl5RjJzODBFRkpfejNhWTBmaERvcEwyX08tNUpNaHo2bThPa3BxQnpUWE5WZHY3bWpjNm5Qa3cxa213UGMzb082SXJudkFROXdXOXpXTGpKVzByRDc5ME5yTHp1RmZKejVqNjlmVndxTnp2eFM3ekNCTlp6M19EWGJ0NjBWeHpJdEp0Y2l4TjF6NUF6UWRXaXMzcTFYRGc?oc=5"
     ],
     [
-     "Reuters（Investing.com）：Dell lifts annual forecasts after record quarter",
-     "https://www.investing.com/news/stock-market-news/dell-lifts-annual-forecasts-after-record-quarter-on-surging-ai-server-demand-5049024"
-    ],
-    [
-     "Earnings Whispers / Finviz：戴尔需证明 950 亿美元 AI 积压能在存储受限下转化",
-     "https://finviz.com/news/423394/dell-must-prove-its-95-billion-ai-backlog-can-convert-despite-memory-constraints"
-    ],
-    [
-     "Converge Digest：戴尔 AI 服务器积压 950 亿美元",
-     "https://convergedigest.com/dell-ai-server-backlog-95-billion-q2-fy2027/"
-    ],
-    [
-     "Seeking Alpha：戴尔回吐近期涨幅（标题）",
+     "Seeking Alpha：Dell falls nearly 8% amid Nvidia's supply shift, weakened PC market outlook",
      "https://seekingalpha.com/symbol/DELL/news?source=feed_symbol_DELL"
+    ],
+    [
+     "Dell：Powering AI Infrastructure: Dell and Nscale's Shared Vision",
+     "https://www.dell.com/en-us/blog/powering-ai-infrastructure-dell-and-nscale-s-shared-vision"
     ]
    ]
   },
@@ -6988,6 +6940,57 @@
     [
      "Turbomachinery：Caterpillar Q3 2026 record $78 billion backlog",
      "https://www.turbomachinerymag.com/view/caterpillar-q3-2026-record-78-billion-backlog-power-generation-turbines"
+    ]
+   ]
+  },
+  "HEI": {
+   "date": "2026-12-11",
+   "dir": "顺风",
+   "text": "航空售后零部件（PMA 替代件、维修）和国防电子双轮驱动：航空客流与机队老化带来稳定的替代件需求，国防电子受益于预算。股价近三个月 +19.8%，12-11 收 363.94，进入“回调风险”（处 52 周区间 91% 位置）。12-15 盘后发 Q4 FY2026 财报，Earnings Whispers 一致预期 EPS 约 1.62 美元、收入约 14.2 亿美元；有前瞻文章提示过去两年数次收入不及预期。",
+   "miss": "现价已高于 2027 前瞻中值 297.90，估值已把增长计入；前瞻没有反映的是：航司若因经济放缓削减维修预算对售后件的冲击、OEM（发动机厂）对 PMA 件的限制与诉讼风险、持续并购带来的整合风险（判断）。",
+   "watch": "12-15 财报：飞行支持集团（FSG）有机增速、电子技术集团（ETG）国防订单、下财年指引。",
+   "src": [
+    [
+     "HEICO：Announces Regular Quarterly Conference Call（Q4 FY2026，12-15 盘后）",
+     "https://www.accessnewswire.com/viewarticle.aspx?id=1548135"
+    ],
+    [
+     "Earnings Whispers：HEICO 一致预期",
+     "https://www.earningswhispers.com/stocks/HEI"
+    ]
+   ]
+  },
+  "AMKR": {
+   "date": "2026-12-11",
+   "dir": "分化",
+   "text": "先进封装是顺风：Q3 收入 19.91 亿美元、毛利率 18.3%（同比 +400bp），计算类收入同比 +37%，与约十几家客户签了预付款协议锁定产能，亚利桑那一期 2027 年底完工、韩国产能 2028 年前扩 40%。逆风是通信（手机）和消费电子仍弱，Q3 收入同比持平并低于预期，Q4 指引 19~20 亿美元。",
+   "miss": "前瞻按一致预期 EPS 算，没有反映：最尖端 CoWoS 类封装仍主要在 TSMC 自己手里，OSAT 拿到的份额取决于 TSMC 外溢；美国新厂爬坡期折旧对毛利率的拖累；手机周期（判断）。",
+   "watch": "计算类收入增速与 2.5D / HBM 相关收入；预付款金额；亚利桑那厂进度；毛利率能否站稳 18% 以上。",
+   "src": [
+    [
+     "Amkor Q3 2026 8-K（SEC）",
+     "https://www.sec.gov/Archives/edgar/data/0001047127/000104712726000049/amkr9302026erex-991.htm"
+    ],
+    [
+     "Zacks：Amkor Q3 earnings call highlights AI growth and capacity expansion",
+     "https://www.zacks.com/stock/news/3015520/amkor-q3-earnings-call-highlights-ai-growth-and-capacity-expansion"
+    ]
+   ]
+  },
+  "GFS": {
+   "date": "2026-12-11",
+   "dir": "分化",
+   "text": "专用工艺代工：Q3 收入 18.99 亿美元（+13%）、非 IFRS 毛利率创纪录 31.4%，Q4 指引约 20 亿美元。顺风在硅光子：2026 年约 5 亿美元，目标 2027 年底年化 10 亿美元（提前一年），硅光与 SiGe 产能基本订满到 2027 年；与 TSMC 签约在美国生产硅中介层（2028 年上半年投产）。逆风是成熟制程整体价格竞争（尤其来自中国大陆代工厂）和向美国政府发股带来的非现金费用。",
+   "miss": "前瞻没有反映：成熟制程价格战对非 AI 业务的压力、2027 年约 40 亿美元净资本开支对自由现金流的消耗，以及硅光子目标兑现依赖少数 AI 网络客户（判断）。",
+   "watch": "硅光子收入与客户数；成熟制程平均售价；2027 资本开支与毛利率；对美国政府发股的后续摊薄。",
+   "src": [
+    [
+     "GlobalFoundries Reports Third Quarter 2026 Financial Results",
+     "https://www.techpowerup.com/354513/globalfoundries-reports-third-quarter-2026-financial-results"
+    ],
+    [
+     "Quartr：GLOBALFOUNDRIES Q3 2026 earnings summary",
+     "https://quartr.com/events/globalfoundries-inc-gfs-q3-2026_ojFuIMQi"
     ]
    ]
   }

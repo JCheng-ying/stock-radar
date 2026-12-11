@@ -9293,5 +9293,235 @@
     ]
    }
   ]
+ },
+ "ai/chip/metro": {
+  "updated": "2026-12-11",
+  "note": "量测 / 检测分两条线：前道晶圆（KLA 一家独大，Nova 专做膜厚 / 尺寸的光学与 X 射线量测，GAA 让量测步骤增加约三成）和先进封装（Onto、Camtek、KLA 抢 HBM 与 2.5D 封装的检测，2026 年各家都称封装相关收入增长 70~80%）。分歧在于封装检测会不会像前道一样被 KLA 吃掉大头。",
+  "companies": {
+   "KLAC": {
+    "products": "晶圆缺陷检测（宽带等离子、电子束）、光罩检测、量测、先进封装检测",
+    "what": "在芯片制造的每一步之后检查有没有缺陷、尺寸做得准不准，相当于晶圆厂的“质检部”。KLA 是这个领域最大的公司，几乎所有先进晶圆厂都离不开它。",
+    "diff": "前道检测份额最高、产品线最全；据 Zacks，预计 2026 年先进封装过程控制收入超过 11 亿美元、同比增长超 70%（二手来源，未核对公司原文）。",
+    "ties": "TSM、三星、英特尔、存储三大厂",
+    "src": [
+     [
+      "Zacks：Can advanced packaging demand drive KLAC's next growth phase",
+      "https://zacks.com/stock/news/3019652/can-advanced-packaging-demand-drive-klac-s-next-growth-phase"
+     ]
+    ]
+   },
+   "ONTO": {
+    "products": "Dragonfly G5 封装检测、光学量测、光刻（面板级封装）",
+    "what": "专做先进封装和特殊工艺检测的公司：HBM 堆叠和 2.5D 封装里有大量微小的凸点和连线，需要它的设备逐一检查。",
+    "diff": "Q2 检测收入环比 +30%，主要来自 2.5D 逻辑与 HBM；Dragonfly G5 获 HBM 厂和封测厂订单；把 2026 年先进封装增长预期从约 50% 上调到约 80%，Q3 电话会称将超过 80%。",
+    "ties": "HBM 厂商、OSAT（未具名）",
+    "src": [
+     [
+      "Onto Innovation Reports 2026 Second Quarter Results",
+      "https://investors.ontoinnovation.com/news/news-details/2026/Onto-Innovation-Reports-2026-Second-Quarter-Results/default.aspx"
+     ],
+     [
+      "Nasdaq：How is Onto Innovation capitalizing on advanced packaging demand",
+      "https://www.nasdaq.com/articles/how-innovation-capitalizing-advanced-packaging-demand"
+     ],
+     [
+      "Onto Innovation Q3 2026 Earnings Call Transcript（Webull）",
+      "https://www.webull.com/news/15896140904645632"
+     ]
+    ]
+   },
+   "NVMI": {
+    "products": "光学 / X 射线（XPS）/ 化学量测（尺寸、膜厚、成分）",
+    "what": "测量晶圆上每一层膜有多厚、线条有多宽、材料成分对不对。工艺越复杂（比如 GAA 晶体管），需要测的地方越多。",
+    "diff": "Q3 收入创纪录 2.878 亿美元（+28%）；称 GAA 量测强度比 FinFET 高约 30%，2024~2026 年 GAA 累计收入约 5 亿美元；2026 年收入预计超 10 亿美元；预计 2027 年下半年 XPS 量测出现新竞争者。",
+    "ties": "逻辑 / 代工约占产品收入 61%，存储 39%",
+    "src": [
+     [
+      "Nova Reports Record Third Quarter 2026 Financial Results（PR Newswire）",
+      "https://www.prnewswire.com/il/news-releases/nova-reports-record-third-quarter-2026-financial-results-302930609.html"
+     ],
+     [
+      "Nasdaq：Nova Q3 earnings call highlights",
+      "https://nasdaq.com/articles/nova-q3-earnings-call-highlights"
+     ]
+    ]
+   },
+   "CAMT": {
+    "products": "封装检测与 3D 量测（Hawk、Eagle 系列）",
+    "what": "检查芯片封装里的凸点高度、连线位置等三维结构，HBM 一层层堆叠时每层都要测。",
+    "diff": "Q3 收入 1.613 亿美元（+28%），Q4 指引约 1.8 亿美元，初步预计 2027 年收入超 8 亿美元；未单列 HBM 收入。2025 年曾称其设备是所有 HBM 厂商 HBM4 3D 量测的参考设备（公司口径）。",
+    "ties": "HBM 厂商、OSAT（未具名）",
+    "src": [
+     [
+      "Camtek Announces Results for the Third Quarter of 2026（PR Newswire）",
+      "https://www.prnewswire.com/il/news-releases/camtek-announces-results-for-the-third-quarter-of-2026-302929209.html"
+     ],
+     [
+      "CMC Markets：CAMT vs NVMI vs ONTO: The Chip Packaging Arms Race",
+      "https://www.cmcmarkets.com/en-au/opto/camt-vs-nvmi-vs-onto-the-chip-packaging-arms-race"
+     ]
+    ]
+   },
+   "TMO": {
+    "products": "Helios FIB-SEM 双束电镜、TEM、电性失效定位（ELITE、纳米探针）",
+    "what": "芯片出问题后，用电子显微镜把它切开、放大到原子级去找原因，是研发和良率分析用的工具，不是产线上逐片检查的设备。",
+    "diff": "半导体只是 Thermo Fisher 很小的一部分业务，对公司整体业绩影响小；本条为产品介绍，未查到当日业务数据。",
+    "ties": "晶圆厂失效分析实验室",
+    "src": [
+     [
+      "Thermo Fisher：Semiconductor metrology, defect and failure analysis tools",
+      "https://www.thermofisher.com/mx/es/home/semiconductors/advanced-logic-devices/products.html"
+     ]
+    ],
+    "unverified": true
+   }
+  },
+  "relations": [
+   {
+    "a": "ONTO",
+    "b": "KLAC",
+    "type": "竞争",
+    "desc": "两家都把 2026 年先进封装增长指向约 80%，在 HBM / 2.5D 封装检测上正面竞争。",
+    "src": [
+     "Zacks：Can advanced packaging demand drive KLAC's next growth phase",
+     "https://zacks.com/stock/news/3019652/can-advanced-packaging-demand-drive-klac-s-next-growth-phase"
+    ]
+   },
+   {
+    "a": "CAMT",
+    "b": "ONTO",
+    "type": "竞争",
+    "desc": "封装 3D 量测与检测的直接对手，都押注 HBM 与芯粒封装。",
+    "src": [
+     "CMC Markets：CAMT vs NVMI vs ONTO: The Chip Packaging Arms Race",
+     "https://www.cmcmarkets.com/en-au/opto/camt-vs-nvmi-vs-onto-the-chip-packaging-arms-race"
+    ]
+   },
+   {
+    "a": "NVMI",
+    "b": "KLAC",
+    "type": "竞争",
+    "desc": "Nova 在尺寸 / 膜厚量测上与 KLA 竞争，并预计 2027 年下半年 XPS 量测出现新对手。",
+    "src": [
+     "Nasdaq：Nova Q3 earnings call highlights",
+     "https://nasdaq.com/articles/nova-q3-earnings-call-highlights"
+    ]
+   }
+  ]
+ },
+ "ai/chip/test": {
+  "updated": "2026-12-11",
+  "note": "芯片做好后要过三关：探针卡在晶圆上测（FormFactor）、自动测试机测功能（Teradyne、Advantest）、老化筛选剔除早夭品（Aehr）。AI 芯片面积大、HBM 堆叠多，单颗测试时间和老化需求都在增加，这一层 2026 年增速明显高于设备整体；分歧在于 HBM 测试需求是否被 DDR5 涨价挤出（FormFactor 本季就出现了这种切换）。",
+  "companies": {
+   "TER": {
+    "products": "UltraFLEXplus SoC 测试机、Magnum 存储测试机、Titan HP 系统级测试",
+    "what": "芯片出厂前的“考试机”：给芯片通电跑一遍，看功能和速度是否合格。AI 芯片和 HBM 越复杂，考试时间越长、需要的考试机越多。",
+    "diff": "Q1 称约 70% 收入与 AI 相关；Q2 连续第二个季度创纪录，半导体测试收入 +128%、计算类近 +600%（Futurum），Q3 指引 12~13 亿美元。主要对手是日本 Advantest（未在美股上市，未纳入）。",
+    "ties": "AI 加速器与 HBM 客户（未具名）",
+    "src": [
+     [
+      "Futurum：Teradyne Q2 FY2026 doubles semiconductor test revenue on AI compute and memory demand",
+      "https://futurumgroup.com/insights/teradyne-q2-fy-2026-doubles-semiconductor-test-revenue-on-ai-compute-and-memory-demand/"
+     ],
+     [
+      "Futurum：Teradyne Q1 FY2026 earnings credit revenue growth to AI test demand",
+      "https://futurumgroup.com/insights/teradyne-q1-fy-2026-earnings-credit-revenue-growth-to-ai-test-demand/"
+     ]
+    ]
+   },
+   "FORM": {
+    "products": "晶圆级探针卡（DRAM / HBM / 逻辑）、工程测试系统、硅光子测试",
+    "what": "探针卡是一块布满极细探针的板子，压在整片晶圆上，把每颗芯片的触点接通做电测。每种芯片设计都要定制探针卡，用久了要换，所以是耗材型生意。",
+    "diff": "Q3 收入创纪录 2.805 亿美元（+38.4%），探针卡 2.211 亿美元；本季 HBM 收入下降、被 DDR5 设计增加抵消（客户追逐 DDR 涨价），管理层仍看好 HBM4E / HBM5；新厂到 2027 年底约 4 亿美元年产能；财报后股价 −10.5%。",
+    "ties": "存储三大厂、逻辑客户（未具名）",
+    "src": [
+     [
+      "FormFactor Q3 2026 deep dive（StockStory）",
+      "https://stockstory.org/us/stocks/nasdaq/form/news/earnings-call/form-q3-deep-dive-capacity-constraints-and-photonics-growth-shape-cautious-outlook"
+     ],
+     [
+      "Quartr：FormFactor Q3 2026 earnings summary",
+      "https://quartr.com/events/formfactor-inc-form-q3-2026_ozoY2CsK"
+     ]
+    ]
+   },
+   "AEHR": {
+    "products": "Sonoma 封装级老化系统、FOX 晶圆级老化系统、WaferPak 耗材",
+    "what": "“老化测试”：把芯片放在高温高压下连续跑几小时，把容易早期坏掉的挑出来。AI 芯片很贵、装进数据中心后坏了代价大，所以越来越多地做老化筛选。",
+    "diff": "FY2027 Q1 收入 3,300 万美元（+200%），订单 4,670 万美元，有效积压 1.093 亿美元；全年指引上调到 1.5 亿美元；为首家超大规模客户的第一款 AI 处理器每月出货十多台 Sonoma，第二款已通过验证。客户高度集中。",
+    "ties": "一家超大规模云的自研 AI 处理器（未具名）",
+    "src": [
+     [
+      "Aehr Test Systems 8-K（SEC，FY2027 Q1）",
+      "https://www.sec.gov/Archives/edgar/data/0001040470/000165495426009385/aehr_ex991.htm"
+     ],
+     [
+      "Aehr reports record Q1 FY2027 revenue of $33.0M, raises FY outlook to $150M（Finviz）",
+      "https://finviz.com/news/413485/aehr-test-systems-reports-record-first-quarter-fiscal-2027-revenue-of-330-million-raises-full-year-revenue-outlook-to-150-million-triple-fiscal-2026-revenue"
+     ]
+    ]
+   },
+   "COHU": {
+    "products": "测试分选机、接触器、自动测试机、HBM 检测与软件",
+    "what": "把芯片一颗颗夹起来送到测试机上、测完按结果分类的机器，以及接触芯片引脚的耗材。",
+    "diff": "体量小于 TER；Zacks 提到其在 AI 计算、HBM 检测与软件上的布局在改善，但未查到当期分项数据。",
+    "ties": "未披露",
+    "src": [
+     [
+      "Zacks：Teradyne strengthens AI test portfolio — can it beat KLAC, COHU",
+      "https://www.zacks.com/stock/news/2995341/teradyne-strengthens-ai-test-portfolio-can-it-beat-klac-cohu"
+     ]
+    ],
+    "unverified": true
+   },
+   "KEYS": {
+    "products": "224G / 1.6T 光电一致性测试、AresONE 1600GE 网络仿真",
+    "what": "不测芯片本身，而是测高速信号和网络：验证 1.6T 光模块、铜缆和交换机能不能跑满速度，AI 集群组网前要用它把关。",
+    "diff": "2026 年 3 月发布 224G 光电测试方案和 AresONE 1600GE，并把 1.6T 验证扩展到无源铜缆与低功耗光模块；公司引用预测称 AI 互连市场到 2030 年接近 2,000 亿美元（公司口径）。",
+    "ties": "网络设备与芯片厂、超大规模云",
+    "src": [
+     [
+      "Keysight Introduces New 224G Test Solutions to Enable 1.6T Optical Network Validation",
+      "https://www.nasdaq.com/press-release/keysight-introduces-new-224g-test-solutions-enable-16t-optical-network-validation"
+     ],
+     [
+      "Keysight Expands 1.6T Interconnect Validation to Passive Copper and Low Power Optics",
+      "https://www.nasdaq.com/press-release/keysight-expands-16t-interconnect-validation-technology-include-passive-copper-and"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "FORM",
+    "b": "存储厂商（未具名）",
+    "type": "供应",
+    "desc": "FormFactor 为存储厂提供 DRAM / HBM 探针卡；本季 HBM 收入下降、DDR5 设计增加，反映存储厂的产能取舍。",
+    "src": [
+     "FormFactor Q3 2026 deep dive（StockStory）",
+     "https://stockstory.org/us/stocks/nasdaq/form/news/earnings-call/form-q3-deep-dive-capacity-constraints-and-photonics-growth-shape-cautious-outlook"
+    ]
+   },
+   {
+    "a": "TER",
+    "b": "COHU",
+    "type": "竞争",
+    "desc": "在 AI 与 HBM 测试设备上存在重叠竞争（Zacks 对比）。",
+    "src": [
+     "Zacks：Teradyne strengthens AI test portfolio — can it beat KLAC, COHU",
+     "https://www.zacks.com/stock/news/2995341/teradyne-strengthens-ai-test-portfolio-can-it-beat-klac-cohu"
+    ]
+   },
+   {
+    "a": "AEHR",
+    "b": "超大规模云 AI 处理器客户",
+    "type": "客户",
+    "desc": "Aehr 为其首款 AI 处理器每月出货十多台 Sonoma，第二款已完成验证并追加订单。",
+    "src": [
+     "Aehr Test Systems 8-K（SEC，FY2027 Q1）",
+     "https://www.sec.gov/Archives/edgar/data/0001040470/000165495426009385/aehr_ex991.htm"
+    ]
+   }
+  ]
  }
 }
