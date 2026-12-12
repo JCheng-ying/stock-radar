@@ -241,6 +241,11 @@
   ],
   "CRWV": [
    {
+    "date": "2026-12-12",
+    "text": "资金面偏负：据 Seeking Alpha 标题，CoreWeave 将在 Nasdaq 年度调整中调出纳指 100（12-21 前后生效，官方名单未查证），被动基金需卖出；同日 Anthropic 进入。J.P. Morgan 此前已预测，部分可能已定价。",
+    "url": "https://seekingalpha.com/symbol/CRWV/news?source=feed_symbol_CRWV"
+   },
+   {
     "date": "2026-12-11",
     "text": "预期面 / 资金面偏负：再跌 7.2% 至 40.75、三个月 −51%；英伟达新供货方式可能削弱其对 GPU 资产的所有权与抵押能力（据 TrendForce 点名，未经确认）。",
     "url": "https://seekingalpha.com/symbol/CRWV/news?source=feed_symbol_CRWV"
@@ -259,11 +264,6 @@
     "date": "2026-12-11",
     "text": "产业面偏负：NVDA 对部分区域云改为自持整机供货，TrendForce 点名 CoreWeave 可能受影响（英伟达未确认名单）；若适用，GPU 资产所有权与抵押融资模式都会变，叠加本周融资链压力。",
     "url": "https://www.trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green"
-   },
-   {
-    "date": "2026-12-07",
-    "text": "资金面缓解、预期面受压：30 亿美元股权融资已由 8-K 确认（覆盖到 2027 年订单交付），但 BI 下调 neocloud 支出 40%，收 45.23（−5.7%）。",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001769628/000176962826000167/ex991.htm"
    }
   ],
   "RKLB": [
@@ -1974,6 +1974,10 @@
  "sectors": {
   "ai": [
    {
+    "date": "2026-12-12",
+    "text": "资金面内部换位：Anthropic 12-21 进入纳指 100，据报 CoreWeave 同期调出——被动资金从 neocloud 转向模型公司，延续“从借钱建转向有利润卖”的分化。"
+   },
+   {
     "date": "2026-12-11",
     "text": "资金在算力链内部分化：芯片龙头（AVGO、MU）反弹，neocloud 与矿企转型股（CRWV、IREN、CIFR、WULF）和服务器 OEM（DELL）继续下跌；压力来自融资端（Nscale 项目暂停）与英伟达供货方式改变，需求侧没有新的负面数据。 16:28 补充：OpenAI 产品收入据报比目标少 42%（Bloomberg 标题，未查证）、Nscale 暂停 Anthropic 工程（WSJ 标题，未查证），收入端与融资端疑点同步加深。"
    },
@@ -1988,10 +1992,6 @@
    {
     "date": "2026-12-09",
     "text": "12-09：同一天出现“硬件强、软件弱”的三条证据——AVGO FQ1 收入指引约 387 亿美元超预期；ADBE 2027 收入指引低于预期约 10 亿美元（个人用户流量与转化走弱）；MSFT 因欧盟把 Azure 列为 DMA 守门人 −4%。联储加息至 4.00%~4.25%，资金面对长久期软件估值继续是压力。 晚间补充：Nscale 因融资暂停 Anthropic 园区建设，GPU + neocloud 融资链的弱势从披露落到停工。"
-   },
-   {
-    "date": "2026-12-09",
-    "text": "token 用量 +89% 但单价 -47%、支出持平（Citadel Securities / Ramp）：杰文斯悖论在用量层成立、在模型厂商收入层暂未成立；利好推理算力与成本治理层，压制模型层与 SaaS 定价权。 AVGO FQ4 AI 收入 223 亿美元（+245%）、FQ1 指引 260 亿美元，AI 芯片基本面在资本开支放缓预期下仍加速；同日 Hawley 提出联邦数据中心暂停法案，社会许可 / 电价阻力跨党派化。"
    }
   ],
   "quantum": [
@@ -2087,6 +2087,41 @@
  },
  "margin_debt": null,
  "daily": [
+  {
+   "date": "2026-12-12",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:29 更新】周六休市，无新行情；资金面与情绪面沿用 12-11 收盘读数（钱贵 / 紧缩，偏悲观）。新信息集中在资金面的被动资金流：Nasdaq 年度调整后，Anthropic（ANT）按 Fast Entry 规则于 12-21 开盘前进入纳指 100（Nasdaq 12-03 公告，Bloomberg Government 等报道），据 Seeking Alpha 标题 CoreWeave 同期调出（Nasdaq 官方名单本站未查到原文；此前 J.P. Morgan 已预测 CRWV、NBIS 排名跌出前 125）。这对 AI 板块是资金在内部换位——指数资金买入模型公司、卖出 neocloud——与本周“从借钱建转向有利润卖”的主线一致，不改变五个面的整体结论。另据 Military Times，美国空军部长 12-05 确认在轨武器测试（此前中国实践-33 号据报进行在轨拦截试验），属航空航天产业面的国防需求背景，非新财务数据。",
+   "sectors": {
+    "ai": "【06:29】资金面偏负（针对 neocloud）：CoreWeave 据 Seeking Alpha 标题将在 12-21 前后调出纳指 100（官方名单未查证），QQQ 等被动资金需被动卖出；Anthropic 同日进入，被动买盘据 Dealroom 估计最高约 120 亿美元。CRWV 现价 40.75 位于 2027 前瞻区间下沿~中值（16.42 / 74.65 / 156.43），三个月已跌约一半，调出预期此前已有 J.P. Morgan 预测、部分可能已被定价（判断）。",
+    "quantum": "无重要新信息",
+    "robotics": "无重要新信息",
+    "aerospace": "【06:29】产业面背景：美国空军部长 Meink 12-05 确认美国正在测试在轨武器（Military Times），此前 Reuters 报道中国实践-33 号卫星 10 月进行在轨拦截试验（中方未承认）；太空攻防进入公开阶段，对 Golden Dome 等国防太空预算是支撑性叙事，无新合同或财务数据。",
+    "autonomous": "无重要新信息（Tesla 与 SpaceX 合并谈判告吹后的后续报道属评论，12-11 已覆盖）"
+   },
+   "watch": [
+    {
+     "t": "CRWV",
+     "why": "据 Seeking Alpha 标题将调出纳指 100（12-21 生效前后，官方名单未查证），被动资金卖压；现价 40.75 位于 2027 前瞻区间下沿~中值（16.42 / 74.65 / 156.43），距中值约 +83%，12-11 收盘 −7.2%。"
+    }
+   ],
+   "sources": [
+    [
+     "Anthropic to join Nasdaq 100 effective Dec. 21; CoreWeave to exit（Seeking Alpha 标题）",
+     "https://seekingalpha.com/symbol/CRWV/news?source=feed_symbol_CRWV"
+    ],
+    [
+     "Anthropic to Join Nasdaq 100, Paving Way for Passive Fund Buying（Bloomberg Government）",
+     "https://news.bgov.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review"
+    ],
+    [
+     "Anthropic seen joining Nasdaq 100 in annual reshuffle, J.P. Morgan says（Zawya）",
+     "https://www.zawya.com/en/capital-markets/anthropic-seen-joining-nasdaq-100-in-annual-reshuffle-j.p.-morgan-says-2669045"
+    ],
+    [
+     "US Air Force confirms space weapons testing amid China's own acceleration（Military Times）",
+     "https://www.militarytimes.com/news/your-air-force/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-china-s-own-acceleration/"
+    ]
+   ]
+  },
   {
    "date": "2026-12-11",
    "market": "资金面仍是“钱贵（紧缩）”（得分 17）：联储 12-09 一致加息并暗示明年再加两次（Fortune），10 年期美债 4.88%、美元指数 105.48 一年 +6.8%；情绪面“偏悲观”（热度 34），CNN 恐贪 24.4 进入极度恐惧（一周前 34）、VIX 23.2 处一年 86% 分位，据 Reuters 本周美股基金因 AI 与利率担忧净流出。今天盘面是分化而不是反转：Reuters 称纳指、标普在科技抛售暂停和油价下跌中收高，但纳指本周仍跌近 3%；资金回到有利润的芯片（AVGO +8.7%、MU +6.6%、COHR +7.0%、TER +6.8%），离开靠借钱扩张的一环——CRWV −7.2%、NBIS −6.6%、IREN −12.2%、CIFR −10.3%、WULF −9.4%、DELL −8.8%（Reuters 把 DELL 的下跌归因于 Nscale 融资困难导致 AI 数据中心项目暂停，Seeking Alpha 另提英伟达供货方式改变和 PC 前景转弱）。浪位：AI 一、二浪均为“财报已改善，价格未反映”（二浪早盘由“启动初期”回落），量子二浪同样，航空航天三浪收盘升到“价格先行，财报待验证”（只满足上涨广度），机器人与自动驾驶三浪均未启动。宏观博主（美投，11-28）认为议息若不转向就难免恐慌，与本站资金面、情绪面读数一致；不一致在于压力的直接来源是 AI 基建融资端而不是需求端。整体结论：需求端（芯片订单、托管收入）没有新的负面数据，压力集中在 neocloud 融资与英伟达对区域云改为自持出租这两件事上；下周 ORCL（12-14）、HEI（12-15）、MU（12-17）财报是验证点。全天含 Summizer 新增 30 篇（已在各次增量中写入）。\n【16:28 更新，含 Summizer 新增的 1 篇】两条预期面信息、方向都偏负，但都延续本周已写入的主线：① 据 Bloomberg 标题，OpenAI 产品收入比目标少 42%（细节未查证；12-03 WSJ 的口径是四季度收入落后内部目标近 20%，两者口径可能不同）；② 据 WSJ 标题，Nscale 因融资卡住暂停给 Anthropic 的数据中心工程（细节未查证；此前报道称 Monarch 园区 460MW、合同 446 亿美元，Anthropic 在融资或交付不达标时可解约）。产业面另有一条中性偏正的：据 SiliconANGLE，Anthropic 披露内部未发布模型 Model 7 已能写出达到生产标准的训练改进，下一代模型预训练推迟到 1 月，并要把更多训练放进受限计算集群——长期算力需求不减，但前沿模型节奏受安全约束。整体结论不变：需求侧疑点（大客户收入）和融资端收紧仍是 AI 板块主要压力，下周 ORCL 财报（12-14）是验证点。\n【17:28 更新，含 Summizer 新增的 1 篇】盘后浪位读数回摆：AI 二浪由“财报已改善，价格未反映”回到“启动初期”（相对强度、收入增速、RPO 三项满足），航空航天三浪由“价格先行，财报待验证”退回“尚未启动”——两者都是本周反复跳动的临界读数，未经新财报或新数据确认，不改变五个面的判断。另据 TechCrunch，前 Zoox CEO 创办的 Hyprlabs 展示配送机器人 Roobot（公司自称每单成本约 20 美分、明年在美国一城市用 40 台试点），属产业面早期信息、无商业运营数据。整体结论不变，下周 ORCL（12-14）、HEI（12-15）、MU（12-17）财报仍是验证点。\n【18:28 更新，含 Summizer 新增的 1 篇】据 SiliconANGLE，OpenAI 推送新旗舰 GPT-6.3 Astra：OpenAI 自测在 Terminal-Bench 4.1 上完成 67.3%、每题成本约 4.4 美元，对比 Fable 5.2 的 65.8%、约 50 美元（公司自测，未经独立验证；上一代 GPT-6.2 Astra 自测优势在第三方评测中明显缩水）；同时 ChatGPT 付费用量上限提高到三倍，API/Codex 新增可连续运行一天以上的 persistent mode。属产业面信息：单位任务成本下降、长任务放开，方向上推高总推理用量（对算力需求偏正），但模型层价格战加剧、对模型公司收入端（本周 OpenAI 收入落后目标的报道）帮助有限。整体结论不变，资金面紧缩和 AI 基建融资端仍是主要压力。",
@@ -4517,40 +4552,9 @@
      "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/"
     ]
    ]
-  },
-  {
-   "date": "2026-11-28",
-   "market": "（周末增量，周六休市；完整研判下一个交易日 14:20 发布）五个面里只有政策 / 合规面和浪位有新读数，整体结论不变。浪位：本站 AI 板块二浪信号在 11-28 02:27 由“财报已改善，价格未反映”回落到“尚未启动”，EBITDA 利润率一项不再满足，只剩收入增速和 RPO 两项，说明基本面确认的力度比两天前弱。资金面仍是“钱贵”（10 年期美债 4.85%，一年上行 81bp），情绪面仍是极端恐惧（CNN 恐贪 25，VIX 26.8、期限结构倒挂）。据 Seeking Alpha 标题，纳指感恩节当周上涨约 7%，主要靠黄仁勋复任带动（细节未查证），价格先修复了治理面，但资金面和情绪面读数还没有跟着转向。合规面仍偏负：据 Bloomberg / Tom's Hardware 标题，被禁售的 Blackwell 整机出现在中国一处与 Alice Huang 相关、涉及 1,400 万美元贷款的数据中心；另据 Seeking Alpha 标题，英伟达正在准备国会听证（两条细节都未查证）。这和东南亚暂停发运、“过半算力租给非中国客户”的要求是同一条线：管制只会从渠道这一侧继续收紧。据 Bloomberg 标题，特朗普称 SEC 将要求使用“Super Intelligence”这个说法；白宫 9 月的行政令已经要求联邦机构改用这一术语，SEC 这一步是否落地还没查证，对基本面没有影响。",
-   "sectors": {
-    "ai": "合规面偏负：据 Bloomberg / Tom's Hardware 标题，被禁售的 Blackwell 整机出现在中国一处与 Alice Huang 相关的数据中心（细节未查证），英伟达正在准备国会听证（Seeking Alpha 标题）。浪位：AI 二浪信号由“财报已改善，价格未反映”回落到“尚未启动”（EBITDA 利润率项不再满足）。据 Seeking Alpha 标题，IFRA 一文认为抛售打到了“卖铲人”，但约 9,200 亿美元的资本开支管线没有变，产业面判断不变。OpenAI 起诉 Apple 窃取商业机密（Reuters / FT 标题），属 AI 应用层竞争，不涉及算力链。",
-    "quantum": "无重要新信息",
-    "robotics": "无重要新信息",
-    "aerospace": "无重要新信息",
-    "autonomous": "无重要新信息"
-   },
-   "watch": [
-    {
-     "t": "NVDA",
-     "why": "现价 149.3（周五 -3.9%），处在 2027 前瞻区间下沿 101 与中值 183 之间，距中值约 +22%；Blackwell 出现在中国涉 Alice Huang 的数据中心、国会听证准备（均为标题，细节未查证），合规面仍是主要折价。"
-    }
-   ],
-   "sources": [
-    [
-     "Tom's Hardware：被禁 Blackwell 机架出现在中国（标题）",
-     "https://www.tomshardware.com/"
-    ],
-    [
-     "Reuters：OpenAI 反诉 Apple 窃取商业机密（标题）",
-     "https://www.reuters.com/"
-    ],
-    [
-     "White House：Inaugurating the Era of Super Intelligence（2026-09 行政令）",
-     "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/"
-    ]
-   ]
   }
  ],
- "updated": "2026-12-11T21:28",
+ "updated": "2026-12-12T06:29",
  "trend": {
   "NVDA": {
    "date": "2026-12-11",
