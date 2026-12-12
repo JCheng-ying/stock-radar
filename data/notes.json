@@ -2042,6 +2042,10 @@
   ],
   "aerospace": [
    {
+    "date": "2026-12-12",
+    "text": "预期面偏负：据 SpaceNews 标题，Golden Dome 资金请求未纳入临时拨款协议（细节未查证）；此前白宫称无例外拨款将无法继续生产，参院草案已将 171 亿美元压到 90 亿美元。国防太空预算节奏后移风险上升。"
+   },
+   {
     "date": "2026-12-10",
     "text": "PL 全年收入指引上沿下调、盘后大跌；普跌后航天二浪退回“财报已改善，价格未反映”、三浪退回“尚未启动”。RKLB 获 NASA GDC 首批合同。"
    },
@@ -2056,10 +2060,6 @@
    {
     "date": "2026-12-07",
     "text": "产业面偏正：Blue Origin 首轮外部融资超 100 亿美元（Coatue、Bezos 领投，Amazon、Nvidia、OpenAI 跟投，估值 1,400 亿美元），用于提升 New Glenn 发射频率；私营航天与 AI 资本交叉加深，中重型发射竞争加剧（对 RKLB 偏负，判断）。"
-   },
-   {
-    "date": "2026-12-05",
-    "text": "五角大楼证实中国测试在轨动能反卫星武器（Reuters 首报），太空防务需求叙事偏正；SpaceX 规划 4.3GW Bloom 燃料电池（许可申请，非合同）。"
    }
   ],
   "autonomous": [
@@ -2089,12 +2089,12 @@
  "daily": [
   {
    "date": "2026-12-12",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:29 更新】周六休市，无新行情；资金面与情绪面沿用 12-11 收盘读数（钱贵 / 紧缩，偏悲观）。新信息集中在资金面的被动资金流：Nasdaq 年度调整后，Anthropic（ANT）按 Fast Entry 规则于 12-21 开盘前进入纳指 100（Nasdaq 12-03 公告，Bloomberg Government 等报道），据 Seeking Alpha 标题 CoreWeave 同期调出（Nasdaq 官方名单本站未查到原文；此前 J.P. Morgan 已预测 CRWV、NBIS 排名跌出前 125）。这对 AI 板块是资金在内部换位——指数资金买入模型公司、卖出 neocloud——与本周“从借钱建转向有利润卖”的主线一致，不改变五个面的整体结论。另据 Military Times，美国空军部长 12-05 确认在轨武器测试（此前中国实践-33 号据报进行在轨拦截试验），属航空航天产业面的国防需求背景，非新财务数据。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:29 更新】周六休市，无新行情；资金面与情绪面沿用 12-11 收盘读数（钱贵 / 紧缩，偏悲观）。新信息集中在资金面的被动资金流：Nasdaq 年度调整后，Anthropic（ANT）按 Fast Entry 规则于 12-21 开盘前进入纳指 100（Nasdaq 12-03 公告，Bloomberg Government 等报道），据 Seeking Alpha 标题 CoreWeave 同期调出（Nasdaq 官方名单本站未查到原文；此前 J.P. Morgan 已预测 CRWV、NBIS 排名跌出前 125）。这对 AI 板块是资金在内部换位——指数资金买入模型公司、卖出 neocloud——与本周“从借钱建转向有利润卖”的主线一致，不改变五个面的整体结论。另据 Military Times，美国空军部长 12-05 确认在轨武器测试（此前中国实践-33 号据报进行在轨拦截试验），属航空航天产业面的国防需求背景，非新财务数据。\n\n【08:28 更新】据 SpaceNews 标题，Golden Dome（金穹）资金请求未被纳入 12-11 前后的避免停摆临时拨款协议（细节未查证）。白宫此前在 12 月初申请约 50 亿美元的例外拨款，称没有这项例外“Golden Dome 将无法继续生产”（SatNews）；参议院拨款委员会草案也已把 171 亿美元请求压到 90 亿美元。这是航天/国防太空板块预期面、产业面的短期负面（资金节奏延后，而不是项目取消），不改变其它板块和整体结论。",
    "sectors": {
     "ai": "【06:29】资金面偏负（针对 neocloud）：CoreWeave 据 Seeking Alpha 标题将在 12-21 前后调出纳指 100（官方名单未查证），QQQ 等被动资金需被动卖出；Anthropic 同日进入，被动买盘据 Dealroom 估计最高约 120 亿美元。CRWV 现价 40.75 位于 2027 前瞻区间下沿~中值（16.42 / 74.65 / 156.43），三个月已跌约一半，调出预期此前已有 J.P. Morgan 预测、部分可能已被定价（判断）。",
     "quantum": "无重要新信息",
     "robotics": "无重要新信息",
-    "aerospace": "【06:29】产业面背景：美国空军部长 Meink 12-05 确认美国正在测试在轨武器（Military Times），此前 Reuters 报道中国实践-33 号卫星 10 月进行在轨拦截试验（中方未承认）；太空攻防进入公开阶段，对 Golden Dome 等国防太空预算是支撑性叙事，无新合同或财务数据。",
+    "aerospace": "【06:29】产业面背景：美国空军部长 Meink 12-05 确认美国正在测试在轨武器（Military Times），此前 Reuters 报道中国实践-33 号卫星 10 月进行在轨拦截试验（中方未承认）；太空攻防进入公开阶段，对 Golden Dome 等国防太空预算是支撑性叙事，无新合同或财务数据。 【08:28】预期面偏负：据 SpaceNews 标题，Golden Dome 资金未进临时拨款协议（细节未查证）；白宫此前称没有例外拨款将无法继续生产（SatNews 12-01），reconciliation 的 171 亿美元也仍卡在国会。上午提到的在轨攻防叙事仍在，但近期合同落地节奏可能后移（判断），需等正式法案文本确认。",
     "autonomous": "无重要新信息（Tesla 与 SpaceX 合并谈判告吹后的后续报道属评论，12-11 已覆盖）"
    },
    "watch": [
@@ -2119,6 +2119,18 @@
     [
      "US Air Force confirms space weapons testing amid China's own acceleration（Military Times）",
      "https://www.militarytimes.com/news/your-air-force/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-china-s-own-acceleration/"
+    ],
+    [
+     "Golden Dome funding request left out of shutdown deal（SpaceNews 标题）",
+     "https://news.google.com/search?q=Golden%20Dome%20funding%20request%20left%20out%20of%20shutdown%20deal"
+    ],
+    [
+     "White House seeks $5 billion Golden Dome spending exception ahead of Dec 11 stopgap bill（SatNews）",
+     "https://satnews.com/2026/12/01/white-house-seeks-5-billion-golden-dome-spending-exception-ahead-of-dec-11-stopgap-bill/"
+    ],
+    [
+     "Appropriators slash Trump’s $17B Golden Dome request in draft bill",
+     "https://www.washingtontechnology.com/contracts/2026/11/appropriators-slash-trumps-17b-golden-dome-request-draft-bill/417346/"
     ]
    ]
   },
@@ -4554,7 +4566,7 @@
    ]
   }
  ],
- "updated": "2026-12-12T06:29",
+ "updated": "2026-12-12T08:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-11",
