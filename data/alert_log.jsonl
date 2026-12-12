@@ -2468,3 +2468,15 @@
 {"ts": "2026-12-11T21:07:31+00:00", "title": "🚀 RIVN 单日 +8.8%", "body": "Rivian Automotive, Inc. 收于 11.98。信号：观察。", "priority": "low", "sent": true}
 {"ts": "2026-12-11T21:07:31+00:00", "title": "🚀 SITM 单日 +8.7%", "body": "SiTime Corporation 收于 147.71。信号：观察。", "priority": "low", "sent": true}
 {"ts": "2026-12-11T22:30:58+00:00", "title": "📝 今日研判 2026-12-11", "body": "资金面“钱贵”、情绪面极度恐惧（CNN 24.4）；芯片反弹、neocloud/DELL 续跌。需求端（芯片订单、托管收入）没有新的负面数据，压力集中在 neocloud 融资与英伟达对区域云改为自持出租这两件事上；下周 ORCL（12-14）、HEI（12-15）、MU（12-17）财报是验证点。 关注：DELL, NVDA, CRWV, AVGO, MU, ORCL, IONQ, RIVN, HEI", "priority": "normal", "sent": true}
+{"ts": "2026-12-12T01:13:50+00:00", "title": "🌊 AI 二浪：启动初期", "body": "此前：财报已改善，价格未反映。已满足：相对强度、收入增速、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-12T01:13:51+00:00", "title": "🌊 航空航天 三浪：尚未启动", "body": "此前：价格先行，财报待验证。已满足：无", "priority": "high", "sent": true}
+{"ts": "2026-12-12T01:13:51+00:00", "title": "🔴 LAES 进入「回调风险」", "body": "SEALSQ Corp：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 68；处于52周区间的 58% 位置；偏离200日线 +30%", "priority": "normal", "sent": true}
+{"ts": "2026-12-12T01:13:51+00:00", "title": "🔴 MRNA 进入「回调风险」", "body": "Moderna, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 52；处于52周区间的 87% 位置；偏离200日线 +111%", "priority": "normal", "sent": true}
+{"ts": "2026-12-12T01:13:51+00:00", "title": "🔴 ZS 进入「回调风险」", "body": "Zscaler, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 56；处于52周区间的 78% 位置；偏离200日线 +52%", "priority": "normal", "sent": true}
+{"ts": "2026-12-12T01:13:52+00:00", "title": "💥 APLD 单日 -10.8%", "body": "Applied Digital Corporation 收于 11.64。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-12T01:13:52+00:00", "title": "💥 CLFD 单日 -9.0%", "body": "Clearfield, Inc. 收于 26.33。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-12T01:13:52+00:00", "title": "💥 GETY 单日 -33.3%", "body": "Getty Images Holdings, Inc. 收于 0.0。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-12T01:13:53+00:00", "title": "💥 KVHI 单日 -10.6%", "body": "KVH Industries, Inc. 收于 6.81。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-12T01:13:53+00:00", "title": "💥 SERV 单日 -9.0%", "body": "Serve Robotics Inc. 收于 1.97。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-12T01:13:53+00:00", "title": "💥 VSEC 单日 -10.1%", "body": "VSE Corporation 收于 167.8。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-12T01:13:53+00:00", "title": "💥 WULF 单日 -8.8%", "body": "TeraWulf Inc. 收于 10.2。信号：观察。", "priority": "low", "sent": true}
