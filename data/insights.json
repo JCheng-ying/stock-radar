@@ -9523,5 +9523,233 @@
     ]
    }
   ]
+ },
+ "aerospace/rocket/engine": {
+  "updated": "2026-12-12",
+  "note": "发动机是火箭最难、最贵、最拖进度的部分。路线分歧在燃料：液氧甲烷（SpaceX Raptor、Blue Origin BE-4、Rocket Lab Archimedes）利于重复使用，液氧煤油（Firefly Miranda）成熟但积碳，液氢（L3Harris RS-25 / RL10）性能高但贵。2026 年的瓶颈其实不全在发动机：Neutron 两次推迟都出在复合材料贮箱，Vulcan 的问题出在固体助推器。",
+  "companies": {
+   "RKLB": {
+    "products": "Rutherford（Electron 用，电泵循环）；Archimedes（Neutron 一级，9 台，液氧甲烷）",
+    "what": "Rutherford 用电池驱动的电动泵把燃料压进燃烧室，结构简单，适合小火箭；Archimedes 是为可回收中型火箭 Neutron 设计的甲烷发动机，目标是多次复用。",
+    "diff": "自研自产发动机，垂直整合程度在美股上市公司中最高；但 Neutron 首飞已从 2026 Q4 推迟到 2027，原因是一级贮箱前穹顶复合材料出现空隙（不是发动机本身），公司未给出新日期。",
+    "ties": "Neutron 主要面向国防（NSSL 等）和星座部署；6 月宣布约 80 亿美元收购 Iridium（预计 2027 年中完成）。",
+    "src": [
+     [
+      "Via Satellite：Rocket Lab's Neutron Debut Now Delayed to 2027",
+      "https://www.satellitetoday.com/launch/2026/10/15/rocket-labs-neutron-debut-now-delayed-to-2027/"
+     ],
+     [
+      "Light Reading：Another Neutron rocket delay slows Rocket Lab's SpaceX chase",
+      "https://lightreading.com/satellite/rocket-lab-s-first-neutron-rocket-launch-delayed-to-2027"
+     ],
+     [
+      "Rocket Lab to Acquire Iridium（Nasdaq 新闻稿）",
+      "https://www.nasdaq.com/press-release/rocket-lab-acquire-iridium-historic-deal-creating-fully-vertically-integrated-space-0"
+     ]
+    ]
+   },
+   "FLY": {
+    "products": "Reaver（Alpha 一级，液氧煤油）；Lightning（Alpha 二级）；Miranda（Eclipse 一级，与 Northrop 合作）",
+    "what": "Reaver 和 Lightning 是 Firefly 小型火箭 Alpha 的一、二级发动机；Miranda 是更大的发动机，给与 Northrop Grumman 合作的中型火箭 Eclipse 用，也用于升级 Antares 330。",
+    "diff": "Alpha 2026-03 复飞成功（此前 2025 年发射失败和地面试验事故），Block 2 首飞推迟到 2026 Q4；Miranda 已完成 150 次以上热试车、含 226 秒任务时长试车，Eclipse 首飞推迟到 2027。",
+    "ties": "Northrop Grumman（Eclipse / Antares 330 合作伙伴），Lockheed Martin（Alpha 复飞任务的载荷客户）。",
+    "src": [
+     [
+      "Spaceflight Now：Firefly pushes debut of Alpha Block 2 to Q4 2026",
+      "https://spaceflightnow.com/2026/08/11/firefly-aerospace-pushes-debut-of-alpha-block-2-rocket-to-the-fourth-quarter-of-2026/"
+     ],
+     [
+      "AIAA：Firefly's Alpha Rocket Resumes Flights, Successfully Reaches Orbit",
+      "https://aiaa.org/2026/03/18/fireflys-alpha-rocket-resumes-flights-successfully-reaches-orbit/"
+     ],
+     [
+      "NewSpace Economy：Firefly's Alpha, Antares 330 and Eclipse launch programs",
+      "https://newspaceeconomy.ca/2026/11/14/firefly-aerospace-s-alpha-antares-330-and-eclipse-launch-programs/"
+     ]
+    ]
+   },
+   "LHX": {
+    "products": "RS-25（SLS 芯级，液氢）；RL10（上面级，液氢）；战术导弹固体火箭发动机（原 Aerojet Rocketdyne）",
+    "what": "RS-25 是航天飞机主发动机的后代，现在给 NASA 的 SLS 登月火箭用，一次性使用、单台很贵；RL10 是经典的上面级发动机。L3Harris 的发动机收入更大一块其实是导弹用的固体发动机。",
+    "diff": "2026-07 交付 Artemis III 的四台 RS-25，新生产批次用 3D 打印零件降低成本和周期；固体发动机方面在扩建 Huntsville、Camden 产能（国防部 2.156 亿美元 DPA 资助）。航天发动机只是 L3Harris 很小的一部分，属“相关但不纯正”。",
+    "ties": "NASA（SLS / Artemis）、ULA（RL10 用于 Vulcan 上面级）、美国陆军与导弹主承包商。",
+    "src": [
+     [
+      "L3Harris delivers SLS core stage engines for Artemis III",
+      "https://www.l3harris.com/newsroom/press-release/2026/07/l3harris-delivers-sls-core-stage-engines-artemis-iii-mission"
+     ],
+     [
+      "L3Harris expanding Huntsville solid rocket motor facility",
+      "https://l3harris.com/newsroom/press-release/2025/08/l3harris-expanding-huntsville-solid-rocket-motor-facility"
+     ]
+    ]
+   },
+   "GE": {
+    "products": "（航空发动机为主，火箭发动机无明确在产产品）",
+    "what": "GE 航空航天的主业是飞机发动机；它在知识库里列为“相关”，主要因为高超声速 / 旋转爆震等推进研究，目前没有查到在售的火箭主发动机。",
+    "diff": "今天没有查到 GE 与火箭一级发动机相关的当期来源，保留为“相关但不纯正”。",
+    "ties": "—",
+    "src": [],
+    "unverified": true
+   }
+  },
+  "relations": [
+   {
+    "a": "RKLB",
+    "b": "Iridium",
+    "type": "收购",
+    "desc": "Rocket Lab 6 月宣布以每股 54 美元（现金 + 股票）收购 Iridium，约 80 亿美元，预计 2027 年中完成，从发射商走向“火箭 + 星座运营”。",
+    "src": [
+     "Rocket Lab to Acquire Iridium（Nasdaq 新闻稿）",
+     "https://www.nasdaq.com/press-release/rocket-lab-acquire-iridium-historic-deal-creating-fully-vertically-integrated-space-0"
+    ]
+   },
+   {
+    "a": "FLY",
+    "b": "NOC",
+    "type": "合作",
+    "desc": "Firefly 与 Northrop Grumman 合作研制中型火箭 Eclipse（Miranda 发动机），并为 Antares 330 提供一级，Eclipse 首飞推迟到 2027。",
+    "src": [
+     "NewSpace Economy：Firefly's Alpha, Antares 330 and Eclipse launch programs",
+     "https://newspaceeconomy.ca/2026/11/14/firefly-aerospace-s-alpha-antares-330-and-eclipse-launch-programs/"
+    ]
+   },
+   {
+    "a": "Ursa Major",
+    "b": "AFRL",
+    "type": "客户",
+    "desc": "未上市发动机公司 Ursa Major 获美国空军研究实验室 1,090 万美元合同选项，继续开发 Draper 液体发动机（高超声速 / 导弹方向）。",
+    "src": [
+     "ASD News：Ursa Major awarded $10.9M USAF contract option for hypersonic engine",
+     "https://asdnews.com/news/defense/2026/11/12/ursa-major-awarded-109m-usaf-contract-options-continue-hypersonic-engine-development"
+    ]
+   },
+   {
+    "a": "SpaceX",
+    "b": "RKLB",
+    "type": "竞争",
+    "desc": "SpaceX 2026-05 首飞 Starship V3（Raptor 3，飞行中一台发动机失效、助推器回收失败），在可复用重型运载上领先；Neutron 推迟到 2027 让 Rocket Lab 追赶的时间窗口后移。",
+    "src": [
+     "TechCrunch：SpaceX launches Starship V3 for the first time but loses booster on return",
+     "https://techcrunch.com/2026/05/22/spacex-launches-starship-v3-for-the-first-time-but-loses-booster-on-return/"
+    ]
+   }
+  ]
+ },
+ "aerospace/rocket/lsp": {
+  "updated": "2026-12-12",
+  "note": "发射服务商卖的是“把多少公斤送到哪条轨道、多少钱、多快排上队”。SpaceX 一家占绝大多数美国发射；2026 年挑战者普遍不顺——New Glenn 5 月地面试验爆炸、Vulcan 固体助推器异常、Neutron 与 Eclipse 都推迟到 2027。分歧在于：国防部“保证进入太空”的第二供应商需求，能否在可靠性尚未建立前就给挑战者足够订单。",
+  "companies": {
+   "RKLB": {
+    "products": "Electron（小型，部分回收）；HASTE（亚轨道高超声速试验）；Neutron（中型可复用，2027 首飞）",
+    "what": "Rocket Lab 用 Electron 专门给小卫星“包车”发射，比搭 SpaceX 拼车贵但时间和轨道自己定；Neutron 是要和 Falcon 9 正面竞争的中型可回收火箭。",
+    "diff": "美股唯一有稳定发射纪录的纯发射商（累计 90 多次 Electron 发射，据 Space.com 报道），同时做卫星部件，收购 Iridium 后走向垂直整合；Neutron 推迟是当前最大的执行风险。",
+    "ties": "NASA、美国国防部（HASTE）、国际卫星客户；Iridium（收购中）。",
+    "src": [
+     [
+      "Via Satellite：Rocket Lab's Neutron Debut Now Delayed to 2027",
+      "https://www.satellitetoday.com/launch/2026/10/15/rocket-labs-neutron-debut-now-delayed-to-2027/"
+     ],
+     [
+      "Rocket Lab to Acquire Iridium（Nasdaq 新闻稿）",
+      "https://www.nasdaq.com/press-release/rocket-lab-acquire-iridium-historic-deal-creating-fully-vertically-integrated-space-0"
+     ]
+    ]
+   },
+   "FLY": {
+    "products": "Alpha（小型，约 1 吨级）；Eclipse（中型，与 Northrop 合作，2027）",
+    "what": "Firefly 的 Alpha 是比 Electron 更大一点的小火箭，主打国防快速响应发射；Eclipse 是下一代中型火箭。",
+    "diff": "2025 年发射失败后 2026-03 复飞成功，Block 2 首飞推迟到 Q4；可靠性纪录仍短，Eclipse 2027 才首飞。",
+    "ties": "Northrop Grumman、Lockheed Martin、美国太空军快速响应任务。",
+    "src": [
+     [
+      "Spaceflight Now：Firefly pushes debut of Alpha Block 2 to Q4 2026",
+      "https://spaceflightnow.com/2026/08/11/firefly-aerospace-pushes-debut-of-alpha-block-2-rocket-to-the-fourth-quarter-of-2026/"
+     ],
+     [
+      "AIAA：Firefly's Alpha Rocket Resumes Flights, Successfully Reaches Orbit",
+      "https://aiaa.org/2026/03/18/fireflys-alpha-rocket-resumes-flights-successfully-reaches-orbit/"
+     ],
+     [
+      "NewSpace Economy：Firefly's Alpha, Antares 330 and Eclipse launch programs",
+      "https://newspaceeconomy.ca/2026/11/14/firefly-aerospace-s-alpha-antares-330-and-eclipse-launch-programs/"
+     ]
+    ]
+   },
+   "BA": {
+    "products": "ULA（Vulcan / Atlas V，Boeing 与 Lockheed 各持 50%）",
+    "what": "ULA 是美国国防部重型发射的老牌供应商，Vulcan 是它的新一代火箭。对 Boeing 来说只是很小一块权益收益。",
+    "diff": "ULA 年初预计 2026 年发射 18~22 次，但 2 月 USSF-87 出现固体助推器异常，之后据 Spaceflight Now 10 月完成第二次认证任务；2025 年也曾预计高发射数、最终只发 6 次。出售传闻（Sierra Space、Blue Origin）均来自 2023~2024 年报道，未见成交。",
+    "ties": "美国太空军 NSSL、Amazon Kuiper。",
+    "src": [
+     [
+      "Spaceflight Now：ULA sets sights on ramping up launch cadence in 2026",
+      "https://spaceflightnow.com/2026/02/11/ula-sets-sights-on-ramping-up-launch-cadence-in-2026/"
+     ],
+     [
+      "NASASpaceflight：ULA launches first mission of 2026 with USSF-87 aboard Vulcan – SRB issue observed",
+      "https://www.nasaspaceflight.com/2026/02/ussf-87-launch/"
+     ]
+    ]
+   },
+   "LMT": {
+    "products": "ULA 50% 股权（同上）",
+    "what": "与 Boeing 各持 ULA 一半；同时是卫星和导弹主承包商，也是 Firefly Alpha 复飞任务的载荷客户。",
+    "diff": "发射只占 Lockheed 很小一部分，属“相关但不纯正”。",
+    "ties": "ULA、Firefly（载荷客户）。",
+    "src": [
+     [
+      "Spaceflight Now：ULA sets sights on ramping up launch cadence in 2026",
+      "https://spaceflightnow.com/2026/02/11/ula-sets-sights-on-ramping-up-launch-cadence-in-2026/"
+     ],
+     [
+      "AIAA：Firefly's Alpha Rocket Resumes Flights, Successfully Reaches Orbit",
+      "https://aiaa.org/2026/03/18/fireflys-alpha-rocket-resumes-flights-successfully-reaches-orbit/"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "SpaceX",
+    "b": "Blue Origin",
+    "type": "竞争",
+    "desc": "Blue Origin New Glenn 2026-04 第三次发射回收了复用一级但载荷入错轨道，5 月发射台测试中爆炸，公司称年底前复飞；SpaceX 在重型发射上继续领先。",
+    "src": [
+     "AIAA：After Launch Pad Setback, Blue Origin Eyes New Glenn Return in 2026",
+     "https://aiaa.org/2026/06/03/after-launch-pad-setback-blue-origin-eyes-new-glenn-return-in-2026/"
+    ]
+   },
+   {
+    "a": "ULA",
+    "b": "美国太空军",
+    "type": "客户",
+    "desc": "Vulcan 2026-02 执行 USSF-87 时出现固体助推器异常，国防部 2026 年发射计划受影响；ULA 计划全年 16~18 次 Vulcan。",
+    "src": [
+     "NASASpaceflight：ULA launches first mission of 2026 with USSF-87 aboard Vulcan – SRB issue observed",
+     "https://www.nasaspaceflight.com/2026/02/ussf-87-launch/"
+    ]
+   },
+   {
+    "a": "FLY",
+    "b": "LMT",
+    "type": "客户",
+    "desc": "Firefly Alpha 2026-03 复飞任务搭载 Lockheed Martin 的技术验证载荷并成功入轨。",
+    "src": [
+     "AIAA：Firefly's Alpha Rocket Resumes Flights, Successfully Reaches Orbit",
+     "https://aiaa.org/2026/03/18/fireflys-alpha-rocket-resumes-flights-successfully-reaches-orbit/"
+    ]
+   },
+   {
+    "a": "RKLB",
+    "b": "SpaceX",
+    "type": "竞争",
+    "desc": "Neutron 定位对标 Falcon 9 中型市场，但首飞推迟到 2027（贮箱穹顶缺陷），短期内中型发射仍由 SpaceX 主导。",
+    "src": [
+     "Light Reading：Another Neutron rocket delay slows Rocket Lab's SpaceX chase",
+     "https://lightreading.com/satellite/rocket-lab-s-first-neutron-rocket-launch-delayed-to-2027"
+    ]
+   }
+  ]
  }
 }

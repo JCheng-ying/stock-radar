@@ -63,6 +63,11 @@
   ],
   "MU": [
    {
+    "date": "2026-12-12",
+    "text": "预期面：公司指引 Q1 毛利率约 86.25%（Q4 约 87%），S&P Global 提示 2027 年后新增供给可能压价；财报检验价格周期是否见顶。",
+    "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/micron-a-look-at-memory-ahead-of-q1-2027-earning"
+   },
+   {
     "date": "2026-12-11",
     "text": "情绪面偏正：随芯片股 +6.6%；12-17 财报是存储周期能否延续的验证点。",
     "url": "https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch"
@@ -81,11 +86,6 @@
     "date": "2026-12-07",
     "text": "预期面卖方分歧加大（已查证）：Bernstein 下调至“与大市同步”、目标价 1,300→760，看 NAND 2027 年中、DRAM 2027 年底见顶；高盛买入、目标 1,100。收 678.12（−6.7%），12-17 财报验证。",
     "url": "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html"
-   },
-   {
-    "date": "2026-12-07",
-    "text": "产业面偏正（供给侧）：SK 海力士子公司 Solidigm 因出口许可受阻放弃纽约 450 亿美元 NAND 厂，美国本土新增存储供给减少；但报道同时提到 NAND 需求放缓，与 Bernstein“存储价格见顶”判断形成多空并存。",
-    "url": "https://www.koreatimes.co.kr/business/20261204/sk-hynix-drops-45-bil-plus-new-york-chip-factory-sources-say"
    }
   ],
   "INTC": [
@@ -242,6 +242,11 @@
   "CRWV": [
    {
     "date": "2026-12-12",
+    "text": "资金面偏负：Nasdaq 官方确认 12-21 调出纳指 100，被动资金卖出；同时 Anthropic 调入，指数资金在 AI 链内部换位。",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/nasdaq-announces-annual-reconstitution-nasdaq-010000347.html"
+   },
+   {
+    "date": "2026-12-12",
     "text": "预期面偏负（细化）：TechCrunch 转述 WSJ，OpenAI 企业产品销售比目标低 42%、企业收入环比仅 +1%，消费环比 +6%；OpenAI 作为大客户的付费能力继续受质疑（细分数字仅单一来源）。",
     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
    },
@@ -259,11 +264,6 @@
     "date": "2026-12-11",
     "text": "情绪面偏负：12-11 收盘 −7.2%（40.75），neocloud 融资链连续下跌；英伟达对区域云改为自持出租的政策让 GPU 资产所有权和抵押能力多了一层不确定，这一天没有公司级新消息。",
     "url": ""
-   },
-   {
-    "date": "2026-12-11",
-    "text": "产业面小幅偏正、资金面未变：计划在佛州 Indiantown superfund 旧钢厂地块建 192.5MW AI 园区（Project Growler，仍需审批与公用事业评估），绕开当地一年暂停令；扩张仍依赖融资。",
-    "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/"
    }
   ],
   "RKLB": [
@@ -603,11 +603,6 @@
     "date": "2026-11-19",
     "text": "产业面偏正（厂商自述）：BMO 称在 IBM 量子计算机（含 Nighthawk r2）上实现机器学习特征选择的“量子效用”，样本量少一到两个数量级，经 IBM 审阅、非独立同行评审。",
     "url": "https://thequantuminsider.com/2026/11/19/bmo-reports-quantum-utility-in-machine-learning-application-using-ibm-quantum-computers/"
-   },
-   {
-    "date": "2026-11-16",
-    "text": "产业面偏正：与英伟达、Fermilab 计划共建模块化量子计算协同设计平台（The Quantum Insider），量子 + 经典混合路线再添国家实验室合作。",
-    "url": "https://thequantuminsider.com/2026/11/16/ibm-nvidia-fermilab-modular-quantum-computing-platform/"
    }
   ],
   "SMCI": [
@@ -1368,6 +1363,11 @@
   "ORCL": [
    {
     "date": "2026-12-12",
+    "text": "预期面待验证：12-14 盘后财报，公司指引云收入 +65~71%；Morningstar 把外部融资上限 200 亿美元计划是否不变列为首要看点，OpenAI 收入失速报道使 RPO 兑现节奏成为焦点（判断）。",
+    "url": "https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries"
+   },
+   {
+    "date": "2026-12-12",
     "text": "预期面偏负（细化）：TechCrunch 转述 WSJ，OpenAI 企业产品销售比目标低 42%、企业收入环比仅 +1%，消费环比 +6%；OpenAI 作为大客户的付费能力继续受质疑（细分数字仅单一来源）。",
     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
    },
@@ -1385,11 +1385,6 @@
     "date": "2026-12-09",
     "text": "预期面分歧：财报前摩根士丹利下调目标价但态度“建设性”（细节未查证），Truist 以估值过低给出买入；方向待二季度财报验证。",
     "url": "https://finance.yahoo.com/news/morgan-stanley-rbc-capital-lower-115536485.html"
-   },
-   {
-    "date": "2026-12-08",
-    "text": "资金面偏负：2065 年到期债券跌到 67 美分、收益率约 9%（据 Gotrade / Yahoo Finance，口径不一），信用市场对其 AI 举债的定价继续恶化，融资能力成为前瞻估值以外的约束。",
-    "url": "https://www.heygotrade.com/en/news/ai-bubble-bond-market-oracle-nvidia-notes/"
    }
   ],
   "ADI": [
@@ -1965,14 +1960,44 @@
   ],
   "HEI": [
    {
+    "date": "2026-12-12",
+    "text": "预期面：公司确认 12-15 盘后发 Q4 FY2026，12-16 电话会；现处回调风险区，价格已在 2027 前瞻中值之上。",
+    "url": "https://www.accessnewswire.com/viewarticle.aspx?id=1548135"
+   },
+   {
     "date": "2026-12-11",
     "text": "情绪面偏热：进入“回调风险”，现价高于 2027 前瞻中值；12-15 盘后财报。",
     "url": "https://www.accessnewswire.com/viewarticle.aspx?id=1548135"
+   }
+  ],
+  "ACN": [
+   {
+    "date": "2026-12-12",
+    "text": "预期面：12-17 发 Q1 FY2027，公司已不再单列 AI 订单，上季新签 +4%；系统集成与应用开发占收入近半，被 AI 编程替代是市场担忧（Susquehanna）。",
+    "url": "https://news.ifyouspent.com/en/news/accenture-earnings-what-to-watch-december-2026"
+   }
+  ],
+  "JBL": [
+   {
+    "date": "2026-12-12",
+    "text": "产业面 / 预期面：公司指引 FY27 AI 相关收入约 221 亿美元（+54%）、核心营业利润率 6.1%；12 月中旬 Q1 财报检验 AI 机柜订单是否受 neocloud 融资收缩影响。",
+    "url": "https://finviz.com/news/396941/jabil-posts-fourth-quarter-and-fiscal-year-2026-results"
+   }
+  ],
+  "MCHP": [
+   {
+    "date": "2026-12-12",
+    "text": "资金面偏负（被动）：Nasdaq 官方确认 12-21 调出纳指 100；基本面无新信息。",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/nasdaq-announces-annual-reconstitution-nasdaq-010000347.html"
    }
   ]
  },
  "sectors": {
   "ai": [
+   {
+    "date": "2026-12-12",
+    "text": "纳指 100 年度调整官方确认：Anthropic 调入、CoreWeave 调出（12-21 生效），被动资金在 AI 链内部从 neocloud 流向模型公司；下周 ORCL、MU 财报分别检验融资端与价格端。"
+   },
    {
     "date": "2026-12-12",
     "text": "资金面内部换位：Anthropic 12-21 进入纳指 100，据报 CoreWeave 同期调出——被动资金从 neocloud 转向模型公司，延续“从借钱建转向有利润卖”的分化。 预期面：OpenAI 11 月企业收入环比仅 +1%（TechCrunch 转述 WSJ），下游收入失速从单点数据变成连续趋势；产业面远期出现“限制前沿研发算力”的州级立法提案（SB 27 / RAISE Act 2.0）。"
@@ -1988,10 +2013,6 @@
    {
     "date": "2026-12-10",
     "text": "12-10 普跌（纳指 −3.03%）的主线是 AI 融资链：Nscale 停工、NVDA 10-Q 的 neocloud 风险披露、ERCOT 取消 18 个项目（约 11.2GW）三件事叠加，抛售从 GPU / neocloud 扩散到设备、电力和建设；AVGO 逆势 +2.0%，CIEN、TSMC 的收入数据仍在加速。判断：产业面的瓶颈已从芯片供给转到融资与电力。"
-   },
-   {
-    "date": "2026-12-09",
-    "text": "12-09：同一天出现“硬件强、软件弱”的三条证据——AVGO FQ1 收入指引约 387 亿美元超预期；ADBE 2027 收入指引低于预期约 10 亿美元（个人用户流量与转化走弱）；MSFT 因欧盟把 Azure 列为 DMA 守门人 −4%。联储加息至 4.00%~4.25%，资金面对长久期软件估值继续是压力。 晚间补充：Nscale 因融资暂停 Anthropic 园区建设，GPU + neocloud 融资链的弱势从披露落到停工。"
    }
   ],
   "quantum": [
@@ -2043,6 +2064,10 @@
   "aerospace": [
    {
     "date": "2026-12-12",
+    "text": "中型可复用火箭首飞普遍推迟到 2027（Rocket Lab Neutron 10 月宣布，Firefly / Northrop Eclipse 同样在 2027），发射服务环节的主升浪触发点后移；HEI 12-15 财报是三浪价格先行能否被财报确认的第一个样本。"
+   },
+   {
+    "date": "2026-12-12",
     "text": "预期面偏负：据 SpaceNews 标题，Golden Dome 资金请求未纳入临时拨款协议（细节未查证）；此前白宫称无例外拨款将无法继续生产，参院草案已将 171 亿美元压到 90 亿美元。国防太空预算节奏后移风险上升。"
    },
    {
@@ -2056,10 +2081,6 @@
    {
     "date": "2026-12-08",
     "text": "AVAV FQ2 订单出货比 2.2、在手资金订单 20 亿美元、全年指引上调，无人机 / 巡飞弹需求在订单层面得到确认。"
-   },
-   {
-    "date": "2026-12-07",
-    "text": "产业面偏正：Blue Origin 首轮外部融资超 100 亿美元（Coatue、Bezos 领投，Amazon、Nvidia、OpenAI 跟投，估值 1,400 亿美元），用于提升 New Glenn 发射频率；私营航天与 AI 资本交叉加深，中重型发射竞争加剧（对 RKLB 偏负，判断）。"
    }
   ],
   "autonomous": [
@@ -2089,25 +2110,89 @@
  "daily": [
   {
    "date": "2026-12-12",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:29 更新】周六休市，无新行情；资金面与情绪面沿用 12-11 收盘读数（钱贵 / 紧缩，偏悲观）。新信息集中在资金面的被动资金流：Nasdaq 年度调整后，Anthropic（ANT）按 Fast Entry 规则于 12-21 开盘前进入纳指 100（Nasdaq 12-03 公告，Bloomberg Government 等报道），据 Seeking Alpha 标题 CoreWeave 同期调出（Nasdaq 官方名单本站未查到原文；此前 J.P. Morgan 已预测 CRWV、NBIS 排名跌出前 125）。这对 AI 板块是资金在内部换位——指数资金买入模型公司、卖出 neocloud——与本周“从借钱建转向有利润卖”的主线一致，不改变五个面的整体结论。另据 Military Times，美国空军部长 12-05 确认在轨武器测试（此前中国实践-33 号据报进行在轨拦截试验），属航空航天产业面的国防需求背景，非新财务数据。\n\n【08:28 更新】据 SpaceNews 标题，Golden Dome（金穹）资金请求未被纳入 12-11 前后的避免停摆临时拨款协议（细节未查证）。白宫此前在 12 月初申请约 50 亿美元的例外拨款，称没有这项例外“Golden Dome 将无法继续生产”（SatNews）；参议院拨款委员会草案也已把 171 亿美元请求压到 90 亿美元。这是航天/国防太空板块预期面、产业面的短期负面（资金节奏延后，而不是项目取消），不改变其它板块和整体结论。\n\n【10:28 更新，含 Summizer 新增的 2 篇】TechCrunch 12-12 转述 WSJ，补充了 OpenAI 11 月收入失速的细节：企业产品销售比目标低 42%、企业收入环比仅 +1%，消费订阅环比 +6% 也未达标，GitHub、Jane Street、OpenRouter 等大客户支出明显下降（这些细分数字本站只查到 TechCrunch 一处来源；多家媒体一致报道的是年化约 500 亿美元、比 Q4 内部目标低近 20%，OpenAI 首席营收官则称企业业务势头强劲，口径有分歧）。这是 12-11 已写入的预期面利空的细化，没有新的方向：AI 板块预期面继续偏负，压力集中在模型层估值和以 OpenAI 为大客户的 neocloud / RPO（CRWV、ORCL），整体结论不变。另一篇说前 OpenAI / Anthropic 安全员工加入 Encode，推动加州 SB 27、纽约 RAISE Act 2.0 等“可限制前沿研发算力”的法案，属产业面的远期政策风险，目前还是提案，不改变结论。\n\n【13:28 更新，含 Summizer 新增的 2 篇】SiliconANGLE（theCUBE Research）拆解了 IBM 12-10 给出的“十年约 300 亿美元量子营收潜力”：它是“用户价值中值 2350 亿 × 供应商拿 40% × IBM 拿 30%”的自上而下连乘，把两个份额改成 30% / 20% 就只剩约 141 亿；2030 年约 50 亿美元是在手合同（book of business）而非营收。这是对量子板块预期面的降温性解读，不是新数据，不改变结论。另据 TechCrunch 转述 Forbes（匿名信源，Google 未置评），Google 可能已暂停与数据标注公司 Mercor 的合作，背景是围绕“后训练数据流向中国实验室”的争议；属 AI 板块产业面的数据供应链可信度问题，Mercor 未上市，对五个面整体结论无影响。",
+   "market": "【14:20 完整研判】周六休市，行情沿用 12-11 收盘：资金面得分 17（钱贵 / 紧缩：10 年期美债 4.88%、一年 +72bp，3 个月美债 4.24% 处一年最高，美元指数 105.51 一年 +6.7%，高收益债相对长债近 3 个月 −3.9%）；情绪面热度 34（偏悲观：CNN 恐贪 24.5 极度恐惧、VIX 23.2）。浪位：AI 一、二浪“财报已改善，价格未反映”，量子二浪同样，航空航天三浪“价格先行，财报待验证”（临界读数、本周反复跳动），机器人与自动驾驶未启动。今天唯一新确认的事实是 Nasdaq 12-11 盘后公布纳指 100 年度调整（12-21 开盘前生效）：Anthropic、GM、Hilton、Kimberly-Clark、Medline 调入，CoreWeave、Microchip、Alnylam、DexCom、Old Dominion 调出——上午按 Seeking Alpha 标题写的“CRWV 调出”已由官方名单确认；这是资金面的被动换位，AI 板块内部从 neocloud 流向模型公司，不改变需求面。整体结论不变：压力来自紧缩的资金面和 AI 基建融资端，需求端没有新的负面数据；下周是验证周——ORCL（12-14 盘后）、HEI（12-15 盘后）、JBL（据日历 12-16，公司未确认）、MU（12-17 前后，公司未正式公告）、ACN（12-17 盘前电话会）。本段之前的四次增量更新（含 Summizer 新增 4 篇）见下。宏观博主（美投，11-28）认为议息不转向就难免恐慌，与本站资金面、情绪面读数一致，本周无新一期。\n\n【06:29 更新】周六休市，无新行情；资金面与情绪面沿用 12-11 收盘读数（钱贵 / 紧缩，偏悲观）。新信息集中在资金面的被动资金流：Nasdaq 年度调整后，Anthropic（ANT）按 Fast Entry 规则于 12-21 开盘前进入纳指 100（Nasdaq 12-03 公告，Bloomberg Government 等报道），据 Seeking Alpha 标题 CoreWeave 同期调出（Nasdaq 官方名单本站未查到原文；此前 J.P. Morgan 已预测 CRWV、NBIS 排名跌出前 125）。这对 AI 板块是资金在内部换位——指数资金买入模型公司、卖出 neocloud——与本周“从借钱建转向有利润卖”的主线一致，不改变五个面的整体结论。另据 Military Times，美国空军部长 12-05 确认在轨武器测试（此前中国实践-33 号据报进行在轨拦截试验），属航空航天产业面的国防需求背景，非新财务数据。\n\n【08:28 更新】据 SpaceNews 标题，Golden Dome（金穹）资金请求未被纳入 12-11 前后的避免停摆临时拨款协议（细节未查证）。白宫此前在 12 月初申请约 50 亿美元的例外拨款，称没有这项例外“Golden Dome 将无法继续生产”（SatNews）；参议院拨款委员会草案也已把 171 亿美元请求压到 90 亿美元。这是航天/国防太空板块预期面、产业面的短期负面（资金节奏延后，而不是项目取消），不改变其它板块和整体结论。\n\n【10:28 更新，含 Summizer 新增的 2 篇】TechCrunch 12-12 转述 WSJ，补充了 OpenAI 11 月收入失速的细节：企业产品销售比目标低 42%、企业收入环比仅 +1%，消费订阅环比 +6% 也未达标，GitHub、Jane Street、OpenRouter 等大客户支出明显下降（这些细分数字本站只查到 TechCrunch 一处来源；多家媒体一致报道的是年化约 500 亿美元、比 Q4 内部目标低近 20%，OpenAI 首席营收官则称企业业务势头强劲，口径有分歧）。这是 12-11 已写入的预期面利空的细化，没有新的方向：AI 板块预期面继续偏负，压力集中在模型层估值和以 OpenAI 为大客户的 neocloud / RPO（CRWV、ORCL），整体结论不变。另一篇说前 OpenAI / Anthropic 安全员工加入 Encode，推动加州 SB 27、纽约 RAISE Act 2.0 等“可限制前沿研发算力”的法案，属产业面的远期政策风险，目前还是提案，不改变结论。\n\n【13:28 更新，含 Summizer 新增的 2 篇】SiliconANGLE（theCUBE Research）拆解了 IBM 12-10 给出的“十年约 300 亿美元量子营收潜力”：它是“用户价值中值 2350 亿 × 供应商拿 40% × IBM 拿 30%”的自上而下连乘，把两个份额改成 30% / 20% 就只剩约 141 亿；2030 年约 50 亿美元是在手合同（book of business）而非营收。这是对量子板块预期面的降温性解读，不是新数据，不改变结论。另据 TechCrunch 转述 Forbes（匿名信源，Google 未置评），Google 可能已暂停与数据标注公司 Mercor 的合作，背景是围绕“后训练数据流向中国实验室”的争议；属 AI 板块产业面的数据供应链可信度问题，Mercor 未上市，对五个面整体结论无影响。",
    "sectors": {
-    "ai": "【06:29】资金面偏负（针对 neocloud）：CoreWeave 据 Seeking Alpha 标题将在 12-21 前后调出纳指 100（官方名单未查证），QQQ 等被动资金需被动卖出；Anthropic 同日进入，被动买盘据 Dealroom 估计最高约 120 亿美元。CRWV 现价 40.75 位于 2027 前瞻区间下沿~中值（16.42 / 74.65 / 156.43），三个月已跌约一半，调出预期此前已有 J.P. Morgan 预测、部分可能已被定价（判断）。 【10:28】预期面偏负（细化）：据 TechCrunch 转述 WSJ，OpenAI 企业产品销售比目标低 42%、企业收入环比 +1%，OpenRouter 等路由渠道支出下降，说明价格战下份额流向更便宜的模型；算力需求要看 token 用量，但最大买家收入停滞会让市场持续质疑长期算力合同的交易对手信用（判断）。产业面远期风险：加州 SB 27、纽约 RAISE Act 2.0 提案允许监管者限制前沿研发可用算力，是唯一直接针对算力需求的监管工具，仍处提案阶段。 【13:28】产业面（数据供应链）：据 TechCrunch 转述 Forbes，Google 可能暂停与 Mercor 的合作（匿名信源，称与中国业务无关；Google 未置评），Mercor CEO 称对华收入不到 1% 并正收缩中国业务。后训练数据的“可信度”正在成为新瓶颈，前沿实验室把标注与评测内化的倾向会加强（判断），对上市公司直接影响有限。",
-    "quantum": "【13:28】预期面降温（解读，非新数据）：SiliconANGLE 指出 IBM 300 亿美元量子营收潜力依赖两层份额假设，敏感性测算可减半至约 141 亿；2030 年约 50 亿是在手合同而非营收。作者认为真正的拐点是出现可重复付费的生产工作负载，以及 2028 年底 Starling 容错演示能否按期兑现；PQC 迁移不依赖量子计算机成熟，确定性更高（判断）。",
-    "robotics": "无重要新信息",
-    "aerospace": "【06:29】产业面背景：美国空军部长 Meink 12-05 确认美国正在测试在轨武器（Military Times），此前 Reuters 报道中国实践-33 号卫星 10 月进行在轨拦截试验（中方未承认）；太空攻防进入公开阶段，对 Golden Dome 等国防太空预算是支撑性叙事，无新合同或财务数据。 【08:28】预期面偏负：据 SpaceNews 标题，Golden Dome 资金未进临时拨款协议（细节未查证）；白宫此前称没有例外拨款将无法继续生产（SatNews 12-01），reconciliation 的 171 亿美元也仍卡在国会。上午提到的在轨攻防叙事仍在，但近期合同落地节奏可能后移（判断），需等正式法案文本确认。",
-    "autonomous": "无重要新信息（Tesla 与 SpaceX 合并谈判告吹后的后续报道属评论，12-11 已覆盖）"
+    "ai": "【14:20】资金面（被动资金）：纳指 100 官方名单确认 CRWV 调出、Anthropic 以 Fast Entry 调入（12-21 生效），据 JPMorgan 估算指数资金买入 Anthropic 约 127 亿美元（单一来源）；MCHP 同时调出。下周两份财报直接检验 AI 基建的两端：ORCL（融资端——Morningstar 称焦点是外部融资上限 200 亿美元的计划是否不变，预计云基础设施收入同比约 +122%）与 MU（价格端——公司指引 Q1 收入约 615 亿美元、毛利率约 86.25%，S&P Global 提示 2027 年后新增供给压价的风险）。 【06:29】资金面偏负（针对 neocloud）：CoreWeave 据 Seeking Alpha 标题将在 12-21 前后调出纳指 100（官方名单未查证），QQQ 等被动资金需被动卖出；Anthropic 同日进入，被动买盘据 Dealroom 估计最高约 120 亿美元。CRWV 现价 40.75 位于 2027 前瞻区间下沿~中值（16.42 / 74.65 / 156.43），三个月已跌约一半，调出预期此前已有 J.P. Morgan 预测、部分可能已被定价（判断）。 【10:28】预期面偏负（细化）：据 TechCrunch 转述 WSJ，OpenAI 企业产品销售比目标低 42%、企业收入环比 +1%，OpenRouter 等路由渠道支出下降，说明价格战下份额流向更便宜的模型；算力需求要看 token 用量，但最大买家收入停滞会让市场持续质疑长期算力合同的交易对手信用（判断）。产业面远期风险：加州 SB 27、纽约 RAISE Act 2.0 提案允许监管者限制前沿研发可用算力，是唯一直接针对算力需求的监管工具，仍处提案阶段。 【13:28】产业面（数据供应链）：据 TechCrunch 转述 Forbes，Google 可能暂停与 Mercor 的合作（匿名信源，称与中国业务无关；Google 未置评），Mercor CEO 称对华收入不到 1% 并正收缩中国业务。后训练数据的“可信度”正在成为新瓶颈，前沿实验室把标注与评测内化的倾向会加强（判断），对上市公司直接影响有限。",
+    "quantum": "【14:20】无新信息；MCHP（量子 / 机器人篮子成员）调出纳指 100，属被动资金面，不影响量子板块判断。 【13:28】预期面降温（解读，非新数据）：SiliconANGLE 指出 IBM 300 亿美元量子营收潜力依赖两层份额假设，敏感性测算可减半至约 141 亿；2030 年约 50 亿是在手合同而非营收。作者认为真正的拐点是出现可重复付费的生产工作负载，以及 2028 年底 Starling 容错演示能否按期兑现；PQC 迁移不依赖量子计算机成熟，确定性更高（判断）。",
+    "robotics": "【14:20】无重要新信息。",
+    "aerospace": "【14:20】下周 HEI 12-15 盘后发 Q4 FY2026（公司公告，12-16 电话会），它处“回调风险”（热度 80），财报是三浪“价格先行，财报待验证”能否被财报确认的第一个样本。产业面：Rocket Lab Neutron 首飞已推迟到 2027（10 月公告），Firefly Eclipse 也在 2027，中型可复用火箭的“主升浪触发点”至少推迟到明年。 【06:29】产业面背景：美国空军部长 Meink 12-05 确认美国正在测试在轨武器（Military Times），此前 Reuters 报道中国实践-33 号卫星 10 月进行在轨拦截试验（中方未承认）；太空攻防进入公开阶段，对 Golden Dome 等国防太空预算是支撑性叙事，无新合同或财务数据。 【08:28】预期面偏负：据 SpaceNews 标题，Golden Dome 资金未进临时拨款协议（细节未查证）；白宫此前称没有例外拨款将无法继续生产（SatNews 12-01），reconciliation 的 171 亿美元也仍卡在国会。上午提到的在轨攻防叙事仍在，但近期合同落地节奏可能后移（判断），需等正式法案文本确认。",
+    "autonomous": "【14:20】GM 调入纳指 100（12-21 生效，被动买盘）；属资金面，不改变自动驾驶板块“尚未启动”的读数。"
    },
    "watch": [
     {
+     "t": "ORCL",
+     "why": "12-14 盘后发 Q2 FY2027（公司公告）。公司指引总收入 +30~34%、云收入 +65~71%、non-GAAP EPS 1.85~1.93；Morningstar 预计 OCI 收入同比约 +122%，焦点是资本开支与外部融资上限 200 亿美元的计划是否不变。收 97.18、一年 −55.8%，处 2027 前瞻区间 72.77 / 119.02 / 178.97 的下沿~中值，到中值约 +22%。"
+    },
+    {
+     "t": "MU",
+     "why": "FY2027 Q1 财报（12-17 前后，公司尚未正式公告日期）。公司指引收入约 615 亿美元、毛利率约 86.25%（Q4 约 87%）；一份前瞻列出一致预期收入 572 亿美元，低于公司指引——口径有分歧。收 756.75，处 2027 前瞻区间 438.70 / 926.83 / 1985.51 的下沿~中值，到中值约 +22%。"
+    },
+    {
+     "t": "HEI",
+     "why": "12-15 盘后发 Q4 FY2026（公司公告，Earnings Whispers 一致预期 EPS 1.62）；现处“回调风险”（热度 80），收 363.94，已在 2027 前瞻区间 214.87 / 297.90 / 410.77 的中值~上沿，高于中值约 22%。"
+    },
+    {
+     "t": "ACN",
+     "why": "12-17 美东 8:00 电话会公布 Q1 FY2027（公司公告）。公司指引 Q1 收入 189.5~196 亿美元、FY27 调整后 EPS 14.39~14.81；自 FY26 Q1 起不再单列 AI 订单。上季新签 222 亿美元、同比 +4%。收 238.93，处 2027 前瞻区间 203.11 / 277.18 / 377.26 下沿~中值，到中值约 +16%。"
+    },
+    {
+     "t": "JBL",
+     "why": "Q1 FY2027 财报预计在 12 月中旬（日历显示 12-16，公司未确认）。9-30 公司指引 Q1 收入 106~114 亿美元、FY27 AI 相关收入约 221 亿美元（+54%）。DELL 因 Nscale 融资问题大跌后，机柜组装一环的订单能见度是焦点。收 233.01，一个月 −10%，处 2027 前瞻区间 198.60 / 285.38 / 395.47 下沿~中值。"
+    },
+    {
      "t": "CRWV",
-     "why": "据 Seeking Alpha 标题将调出纳指 100（12-21 生效前后，官方名单未查证），被动资金卖压；现价 40.75 位于 2027 前瞻区间下沿~中值（16.42 / 74.65 / 156.43），距中值约 +83%，12-11 收盘 −7.2%。 12-12：TechCrunch 转述 WSJ 称 OpenAI 企业收入环比仅 +1%，对以 OpenAI 为主要客户的 neocloud 是交易对手信用层面的进一步压力。"
+     "why": "Nasdaq 官方名单确认 12-21 调出纳指 100（此前仅有 Seeking Alpha 标题），QQQ 等被动资金需卖出；收 40.75、三个月 −50.9%，处 2027 前瞻区间 16.42 / 74.65 / 156.43 下沿~中值，区间极宽说明分析师分歧极大。"
+    },
+    {
+     "t": "MCHP",
+     "why": "同批调出纳指 100（Nasdaq 公告，12-21 生效）；12-11 收 59.50（+4.0%），处 2027 前瞻区间 50.15 / 72.87 / 102.02 下沿~中值。被动卖压属资金面，基本面无新信息。"
     },
     {
      "t": "IBM",
-     "why": "IBM 现价 275.3（12-11 收盘 −1.1%），位于 2027 前瞻区间中值~上沿（181.71 / 260.81 / 350.07）；SiliconANGLE 对其 300 亿美元量子营收潜力做了敏感性拆解（可减半至约 141 亿），量子叙事的预期面需要用具名客户的重复付费来验证。"
+     "why": "收 275.30，处 2027 前瞻区间 181.71 / 260.81 / 350.07 的中值~上沿；SiliconANGLE 对其 300 亿美元量子营收潜力的敏感性拆解（可降至约 141 亿）属预期面降温解读，验证点是具名客户的重复付费工作负载。"
     }
    ],
    "sources": [
+    [
+     "Nasdaq Announces Annual Reconstitution of the Nasdaq-100 Index（Yahoo Finance 转载 Nasdaq 公告）",
+     "https://finance.yahoo.com/markets/world-indices/articles/nasdaq-announces-annual-reconstitution-nasdaq-010000347.html"
+    ],
+    [
+     "Anthropic, GM and Hilton Join the Nasdaq-100 in the December 2026 Reconstitution（Stock Titan）",
+     "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed"
+    ],
+    [
+     "Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement",
+     "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+    ],
+    [
+     "Morningstar：What to Watch in Oracle Earnings Amid AI Financing Worries",
+     "https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries"
+    ],
+    [
+     "S&P Global：Micron — a look at memory ahead of Q1 2027 earnings",
+     "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/micron-a-look-at-memory-ahead-of-q1-2027-earning"
+    ],
+    [
+     "Micron Q4 FY26 Prepared Remarks",
+     "https://s25.q4cdn.com/621799436/files/doc_financials/2026/q4/Q4-FY26-Prepared-Remarks.pdf"
+    ],
+    [
+     "HEICO Corporation Announces Regular Quarterly Conference Call（ACCESS Newswire）",
+     "https://www.accessnewswire.com/viewarticle.aspx?id=1548135"
+    ],
+    [
+     "Accenture Schedules First-Quarter Fiscal 2027 Earnings Call（Finviz）",
+     "https://finviz.com/news/428333/accenture-to-announce-first-quarter-fiscal-2027-results"
+    ],
+    [
+     "Accenture earnings: what to watch, December 2026",
+     "https://news.ifyouspent.com/en/news/accenture-earnings-what-to-watch-december-2026"
+    ],
+    [
+     "Jabil posts fourth quarter and fiscal year 2026 results（Finviz）",
+     "https://finviz.com/news/396941/jabil-posts-fourth-quarter-and-fiscal-year-2026-results"
+    ],
     [
      "Anthropic to join Nasdaq 100 effective Dec. 21; CoreWeave to exit（Seeking Alpha 标题）",
      "https://seekingalpha.com/symbol/CRWV/news?source=feed_symbol_CRWV"
@@ -4590,7 +4675,7 @@
    ]
   }
  ],
- "updated": "2026-12-12T13:28",
+ "updated": "2026-12-12T14:27",
  "trend": {
   "NVDA": {
    "date": "2026-12-11",
@@ -7051,6 +7136,138 @@
     [
      "Quartr：GLOBALFOUNDRIES Q3 2026 earnings summary",
      "https://quartr.com/events/globalfoundries-inc-gfs-q3-2026_ojFuIMQi"
+    ]
+   ]
+  },
+  "ACN": {
+   "date": "2026-12-12",
+   "dir": "分化",
+   "text": "顺风是企业 AI 落地需要咨询与集成（FY26 全年新签 845 亿美元、订单出货比 1.1），逆风是 AI 编程压缩传统应用开发与系统集成的工时——这块占收入近半（Susquehanna）。增长已放缓：上季新签同比 +4%，公司自 FY26 Q1 起不再单列 AI 订单，外部难以单独验证 AI 业务的规模。",
+   "miss": "一致预期按历史利润率外推，没有反映按工时计价的业务被 AI 工具替代后的定价压力，以及客户把预算从外包转向自建 AI 平台的可能（判断）。",
+   "watch": "12-17 Q1 FY27：新签金额与同比、咨询 vs 托管的新签结构、人员数量、FY27 收入指引是否维持。",
+   "src": [
+    [
+     "Accenture earnings: what to watch, December 2026",
+     "https://news.ifyouspent.com/en/news/accenture-earnings-what-to-watch-december-2026"
+    ],
+    [
+     "Accenture Schedules First-Quarter Fiscal 2027 Earnings Call（Finviz）",
+     "https://finviz.com/news/428333/accenture-to-announce-first-quarter-fiscal-2027-results"
+    ]
+   ]
+  },
+  "JBL": {
+   "date": "2026-12-12",
+   "dir": "顺风",
+   "text": "AI 数据中心是主引擎：公司指引 FY27 收入 445 亿美元（+24%）、AI 相关收入约 221 亿美元（+54%）、云与数据中心基础设施收入 175 亿美元（+52%），核心营业利润率由 5.8% 升至 6.1%。代工模式利润率薄，增长质量取决于产能利用率和客户采购决策。",
+   "miss": "前瞻估值没有反映客户集中在少数超大规模云与 neocloud、后者融资收缩（如 Nscale 项目暂停拖累 DELL）可能推迟机柜订单，以及英伟达改变供货方式后整机组装分工的变化（判断）。",
+   "watch": "Q1 FY27：AI 相关收入、云与数据中心收入、核心营业利润率、全年指引是否上调；新产能利用率。",
+   "src": [
+    [
+     "Jabil posts fourth quarter and fiscal year 2026 results（Finviz）",
+     "https://finviz.com/news/396941/jabil-posts-fourth-quarter-and-fiscal-year-2026-results"
+    ],
+    [
+     "Zacks：Jabil's FY27 AI revenue surge could redefine its growth story in 2027",
+     "https://www.zacks.com/stock/news/3003104/jabils-fy27-ai-revenue-surge-could-redefine-its-growth-story-in-2027"
+    ]
+   ]
+  },
+  "PEGA": {
+   "date": "2026-12-12",
+   "dir": "逆风",
+   "text": "企业流程软件正在被 AI 原生工具重新定价：Q2 收入 4.207 亿美元低于预期，管理层称客户因 AI 市场变化推迟采购；之后总 ACV 增速降到 7%（固定汇率），公司放弃 15% ACV 目标，Pega Cloud ACV 增速从 28% 逐季降到 20%。Blueprint（设计期 AI）是公司的应对，但转化为 ACV 的节奏落后于预期。",
+   "miss": "前瞻估值按分析师预期推算，没有反映“AI 代理替代低代码 / 流程平台”的终局风险，以及客户预算向 AI 原生工具迁移导致的续约议价压力。",
+   "watch": "Q4 与 2027 指引：总 ACV 和 Pega Cloud ACV 增速、Blueprint 带来的新客户数量、净留存。",
+   "src": [
+    [
+     "Pegasystems misses badly and abandons its 15% ACV target（Finviz）",
+     "https://finviz.com/news/405548/pegasystems-misses-badly-and-abandons-its-15-acv-target-as-best-bookings-quarter-of-2026-arrives-too-late"
+    ],
+    [
+     "Pegasystems shares tumble after Q2 earnings miss and weaker AI demand outlook（Finviz）",
+     "https://finviz.com/news/370872/pegasystems-shares-tumble-after-q2-earnings-miss-and-weaker-ai-demand-outlook-nasdaq-pega"
+    ]
+   ]
+  },
+  "INOD": {
+   "date": "2026-12-12",
+   "dir": "分化",
+   "text": "AI 训练数据需求带来高增长：Q3 收入 9,560 万美元、同比 +53%，全年增长指引上调到至少 42%，新的超大规模云客户预计 2027 年贡献超过 2,000 万美元。逆风是客户高度集中且项目制：一个大客户项目 10 月结束，Q4 约 1,200 万美元收入缺口，替代工作预计 Q1 到位但没有确定时间。",
+   "miss": "前瞻估值没有反映：前沿实验室把后训练数据与评测内化的趋势（本周 Google 据报暂停 Mercor 合作即是数据供应链可信度问题），以及客户名单不披露、单一客户切换带来的收入波动（判断）。",
+   "watch": "Q4 财报与 2027 指引：前五大客户占比、新超大规模客户的实际收入、毛利率。",
+   "src": [
+    [
+     "Innodata (INOD) Q3 2026 earnings call transcript（Nasdaq）",
+     "https://nasdaq.com/articles/innodata-inod-q3-2026-earnings-call-transcript"
+    ],
+    [
+     "Innodata shares fall despite 53% revenue growth as AI margins face scrutiny",
+     "https://business-news-today.com/innodata-nasdaq-inod-shares-fall-despite-53-revenue-growth-as-ai-margins-face-scrutiny/"
+    ]
+   ]
+  },
+  "WDC": {
+   "date": "2026-12-12",
+   "dir": "顺风",
+   "text": "AI 推动的数据存储需求让机械硬盘进入卖方市场：公司称 2026 年产能基本售罄，与两家客户签了 2027 年、一家签了 2028 年的量价长约，管理层预计长期 EB 增速超过 25% CAGR；价格环境改善，零售型号平均涨价约 46%（TechRadar）。",
+   "miss": "前瞻估值按当前价格外推，没有反映价格上涨刺激的扩产与 SSD（QLC）替代温数据的速度，以及周期高点上利润率的可持续性（判断）。",
+   "watch": "下一季（1 月底）：EB 出货增速、每 TB 价格、长约覆盖比例、资本开支是否上调。",
+   "src": [
+    [
+     "Tom's Hardware：Western Digital is already sold out of hard drives for all of 2026",
+     "https://www.tomshardware.com/pc-components/hdds/western-digital-is-already-sold-out-of-hard-drives-for-all-of-2026-chief-says-some-long-term-agreements-for-2027-and-2028-already-in-place"
+    ]
+   ]
+  },
+  "VICR": {
+   "date": "2026-12-12",
+   "dir": "分化",
+   "text": "AI 服务器的 48V / 垂直供电是顺风：Q3 收入 1.971 亿美元、同比 +78.5%，毛利率 68.3%，积压订单 4.06 亿美元（同比 +166%），首个 VPD 授权给 AI OEM。逆风是收入集中且授权收入波动大（Q4 授权基线至少 4,300 万美元，低于 Q3 的 6,660 万美元），Fab-2 设备要到 2027 Q2 才开始部署。",
+   "miss": "前瞻估值没有反映 ITC 专利调查结果的双向风险（胜诉带来授权、败诉则授权策略落空），以及 800V 高压直流架构可能改变板级电源的价值分配（判断）。",
+   "watch": "Q4：授权收入是否超过 4,300 万美元基线、积压订单、ITC 调查进展、Fab-2 时间表。",
+   "src": [
+    [
+     "Vicor Q3 2026 results（SEC 8-K Ex.99.1）",
+     "https://www.sec.gov/Archives/edgar/data/0000751978/000119312526425697/d153882dex991.htm"
+    ],
+    [
+     "Vicor (VICR) Q3 2026 earnings summary（Quartr）",
+     "https://quartr.com/events/vicor-corporation-vicr-q3-2026_3YdksFvi"
+    ]
+   ]
+  },
+  "ACMR": {
+   "date": "2026-12-12",
+   "dir": "分化",
+   "text": "中国本土晶圆厂扩产带来订单：Q3 收入 3.677 亿美元、同比 +36.6%，全年指引上调到 12.4~12.8 亿美元（+38~42%），并在大陆以外拓展客户、交付首台面板级电镀设备。逆风是利润端：Q3 归母净利仅 150 万美元（去年同期 3,590 万），毛利率略低于 42~48% 的长期目标。",
+   "miss": "前瞻估值没有反映美中出口管制与实体清单的政策风险（公司只笼统提到贸易政策影响），以及中国晶圆厂资本开支周期见顶后的需求回落（判断）。",
+   "watch": "Q4：毛利率能否回到 42% 以上、大陆以外客户收入占比、2027 指引。",
+   "src": [
+    [
+     "ACM Research Reports Third Quarter 2026 Results（Morningstar / GlobeNewswire）",
+     "https://www.morningstar.com/news/globe-newswire/9870989/acm-research-reports-third-quarter-2026-results"
+    ]
+   ]
+  },
+  "FLY": {
+   "date": "2026-12-12",
+   "dir": "分化",
+   "text": "Alpha 已于 2026-03 复飞入轨，Block 2 首飞推迟到 2026 Q4，与 Northrop 合作的 Eclipse 中型火箭推迟到 2027；Miranda 发动机已完成 150 次以上热试车。顺风是国防与国家安全小型发射需求，逆风是可靠性纪录短、多次推迟。",
+   "miss": "前瞻估值按分析师收入预期计算，没有反映发射失败或进一步推迟对收入确认的冲击，以及 SpaceX、Rocket Lab 在小型与中型发射上的价格压力（判断）。",
+   "watch": "Alpha Block 2 首飞结果与年度发射次数、Eclipse 首飞时间、积压订单。",
+   "src": [
+    [
+     "Spaceflight Now：Firefly Aerospace pushes debut of Alpha Block 2 rocket to the fourth quarter of 2026",
+     "https://spaceflightnow.com/2026/08/11/firefly-aerospace-pushes-debut-of-alpha-block-2-rocket-to-the-fourth-quarter-of-2026/"
+    ],
+    [
+     "AIAA：Firefly's Alpha Rocket Resumes Flights, Successfully Reaches Orbit",
+     "https://aiaa.org/2026/03/18/fireflys-alpha-rocket-resumes-flights-successfully-reaches-orbit/"
+    ],
+    [
+     "NewSpace Economy：Firefly Aerospace's Alpha, Antares 330 and Eclipse launch programs",
+     "https://newspaceeconomy.ca/2026/11/14/firefly-aerospace-s-alpha-antares-330-and-eclipse-launch-programs/"
     ]
    ]
   }
