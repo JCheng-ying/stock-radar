@@ -585,6 +585,11 @@
   ],
   "IBM": [
    {
+    "date": "2026-12-12",
+    "text": "预期面降温（解读）：SiliconANGLE 拆解 IBM 300 亿美元量子营收潜力为份额假设连乘，敏感性下可减半至约 141 亿；2030 年约 50 亿为在手合同而非营收。叙事需等具名客户重复付费与 2028 年 Starling 容错演示来验证。",
+    "url": "https://siliconangle.com/2026/12/12/from-mips-to-qubits-can-quantum-become-a-30b-business-for-ibm/"
+   },
+   {
     "date": "2026-12-10",
     "text": "预期面偏正（量子）：IBM 量子日称量子业务十年内年收入潜力约 300 亿美元（CEO 称保守），2030 年在手合同约 50 亿美元/年，约 350 家机构在其网络上运行量子任务；股价 −1.8%，明显好于大盘。",
     "url": "https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade"
@@ -603,11 +608,6 @@
     "date": "2026-11-16",
     "text": "产业面偏正：与英伟达、Fermilab 计划共建模块化量子计算协同设计平台（The Quantum Insider），量子 + 经典混合路线再添国家实验室合作。",
     "url": "https://thequantuminsider.com/2026/11/16/ibm-nvidia-fermilab-modular-quantum-computing-platform/"
-   },
-   {
-    "date": "2026-11-11",
-    "text": "Nighthawk r3：520 个可编程比特上 1 万次操作，2027 年 1040 比特系统（厂商口径）——量子路线图领先，产业面向上。",
-    "url": "https://thequantuminsider.com/2026/11/11/ibm-nighthawk-r3-processor-520-programmable-qubits/"
    }
   ],
   "SMCI": [
@@ -2089,10 +2089,10 @@
  "daily": [
   {
    "date": "2026-12-12",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:29 更新】周六休市，无新行情；资金面与情绪面沿用 12-11 收盘读数（钱贵 / 紧缩，偏悲观）。新信息集中在资金面的被动资金流：Nasdaq 年度调整后，Anthropic（ANT）按 Fast Entry 规则于 12-21 开盘前进入纳指 100（Nasdaq 12-03 公告，Bloomberg Government 等报道），据 Seeking Alpha 标题 CoreWeave 同期调出（Nasdaq 官方名单本站未查到原文；此前 J.P. Morgan 已预测 CRWV、NBIS 排名跌出前 125）。这对 AI 板块是资金在内部换位——指数资金买入模型公司、卖出 neocloud——与本周“从借钱建转向有利润卖”的主线一致，不改变五个面的整体结论。另据 Military Times，美国空军部长 12-05 确认在轨武器测试（此前中国实践-33 号据报进行在轨拦截试验），属航空航天产业面的国防需求背景，非新财务数据。\n\n【08:28 更新】据 SpaceNews 标题，Golden Dome（金穹）资金请求未被纳入 12-11 前后的避免停摆临时拨款协议（细节未查证）。白宫此前在 12 月初申请约 50 亿美元的例外拨款，称没有这项例外“Golden Dome 将无法继续生产”（SatNews）；参议院拨款委员会草案也已把 171 亿美元请求压到 90 亿美元。这是航天/国防太空板块预期面、产业面的短期负面（资金节奏延后，而不是项目取消），不改变其它板块和整体结论。\n\n【10:28 更新，含 Summizer 新增的 2 篇】TechCrunch 12-12 转述 WSJ，补充了 OpenAI 11 月收入失速的细节：企业产品销售比目标低 42%、企业收入环比仅 +1%，消费订阅环比 +6% 也未达标，GitHub、Jane Street、OpenRouter 等大客户支出明显下降（这些细分数字本站只查到 TechCrunch 一处来源；多家媒体一致报道的是年化约 500 亿美元、比 Q4 内部目标低近 20%，OpenAI 首席营收官则称企业业务势头强劲，口径有分歧）。这是 12-11 已写入的预期面利空的细化，没有新的方向：AI 板块预期面继续偏负，压力集中在模型层估值和以 OpenAI 为大客户的 neocloud / RPO（CRWV、ORCL），整体结论不变。另一篇说前 OpenAI / Anthropic 安全员工加入 Encode，推动加州 SB 27、纽约 RAISE Act 2.0 等“可限制前沿研发算力”的法案，属产业面的远期政策风险，目前还是提案，不改变结论。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:29 更新】周六休市，无新行情；资金面与情绪面沿用 12-11 收盘读数（钱贵 / 紧缩，偏悲观）。新信息集中在资金面的被动资金流：Nasdaq 年度调整后，Anthropic（ANT）按 Fast Entry 规则于 12-21 开盘前进入纳指 100（Nasdaq 12-03 公告，Bloomberg Government 等报道），据 Seeking Alpha 标题 CoreWeave 同期调出（Nasdaq 官方名单本站未查到原文；此前 J.P. Morgan 已预测 CRWV、NBIS 排名跌出前 125）。这对 AI 板块是资金在内部换位——指数资金买入模型公司、卖出 neocloud——与本周“从借钱建转向有利润卖”的主线一致，不改变五个面的整体结论。另据 Military Times，美国空军部长 12-05 确认在轨武器测试（此前中国实践-33 号据报进行在轨拦截试验），属航空航天产业面的国防需求背景，非新财务数据。\n\n【08:28 更新】据 SpaceNews 标题，Golden Dome（金穹）资金请求未被纳入 12-11 前后的避免停摆临时拨款协议（细节未查证）。白宫此前在 12 月初申请约 50 亿美元的例外拨款，称没有这项例外“Golden Dome 将无法继续生产”（SatNews）；参议院拨款委员会草案也已把 171 亿美元请求压到 90 亿美元。这是航天/国防太空板块预期面、产业面的短期负面（资金节奏延后，而不是项目取消），不改变其它板块和整体结论。\n\n【10:28 更新，含 Summizer 新增的 2 篇】TechCrunch 12-12 转述 WSJ，补充了 OpenAI 11 月收入失速的细节：企业产品销售比目标低 42%、企业收入环比仅 +1%，消费订阅环比 +6% 也未达标，GitHub、Jane Street、OpenRouter 等大客户支出明显下降（这些细分数字本站只查到 TechCrunch 一处来源；多家媒体一致报道的是年化约 500 亿美元、比 Q4 内部目标低近 20%，OpenAI 首席营收官则称企业业务势头强劲，口径有分歧）。这是 12-11 已写入的预期面利空的细化，没有新的方向：AI 板块预期面继续偏负，压力集中在模型层估值和以 OpenAI 为大客户的 neocloud / RPO（CRWV、ORCL），整体结论不变。另一篇说前 OpenAI / Anthropic 安全员工加入 Encode，推动加州 SB 27、纽约 RAISE Act 2.0 等“可限制前沿研发算力”的法案，属产业面的远期政策风险，目前还是提案，不改变结论。\n\n【13:28 更新，含 Summizer 新增的 2 篇】SiliconANGLE（theCUBE Research）拆解了 IBM 12-10 给出的“十年约 300 亿美元量子营收潜力”：它是“用户价值中值 2350 亿 × 供应商拿 40% × IBM 拿 30%”的自上而下连乘，把两个份额改成 30% / 20% 就只剩约 141 亿；2030 年约 50 亿美元是在手合同（book of business）而非营收。这是对量子板块预期面的降温性解读，不是新数据，不改变结论。另据 TechCrunch 转述 Forbes（匿名信源，Google 未置评），Google 可能已暂停与数据标注公司 Mercor 的合作，背景是围绕“后训练数据流向中国实验室”的争议；属 AI 板块产业面的数据供应链可信度问题，Mercor 未上市，对五个面整体结论无影响。",
    "sectors": {
-    "ai": "【06:29】资金面偏负（针对 neocloud）：CoreWeave 据 Seeking Alpha 标题将在 12-21 前后调出纳指 100（官方名单未查证），QQQ 等被动资金需被动卖出；Anthropic 同日进入，被动买盘据 Dealroom 估计最高约 120 亿美元。CRWV 现价 40.75 位于 2027 前瞻区间下沿~中值（16.42 / 74.65 / 156.43），三个月已跌约一半，调出预期此前已有 J.P. Morgan 预测、部分可能已被定价（判断）。 【10:28】预期面偏负（细化）：据 TechCrunch 转述 WSJ，OpenAI 企业产品销售比目标低 42%、企业收入环比 +1%，OpenRouter 等路由渠道支出下降，说明价格战下份额流向更便宜的模型；算力需求要看 token 用量，但最大买家收入停滞会让市场持续质疑长期算力合同的交易对手信用（判断）。产业面远期风险：加州 SB 27、纽约 RAISE Act 2.0 提案允许监管者限制前沿研发可用算力，是唯一直接针对算力需求的监管工具，仍处提案阶段。",
-    "quantum": "无重要新信息",
+    "ai": "【06:29】资金面偏负（针对 neocloud）：CoreWeave 据 Seeking Alpha 标题将在 12-21 前后调出纳指 100（官方名单未查证），QQQ 等被动资金需被动卖出；Anthropic 同日进入，被动买盘据 Dealroom 估计最高约 120 亿美元。CRWV 现价 40.75 位于 2027 前瞻区间下沿~中值（16.42 / 74.65 / 156.43），三个月已跌约一半，调出预期此前已有 J.P. Morgan 预测、部分可能已被定价（判断）。 【10:28】预期面偏负（细化）：据 TechCrunch 转述 WSJ，OpenAI 企业产品销售比目标低 42%、企业收入环比 +1%，OpenRouter 等路由渠道支出下降，说明价格战下份额流向更便宜的模型；算力需求要看 token 用量，但最大买家收入停滞会让市场持续质疑长期算力合同的交易对手信用（判断）。产业面远期风险：加州 SB 27、纽约 RAISE Act 2.0 提案允许监管者限制前沿研发可用算力，是唯一直接针对算力需求的监管工具，仍处提案阶段。 【13:28】产业面（数据供应链）：据 TechCrunch 转述 Forbes，Google 可能暂停与 Mercor 的合作（匿名信源，称与中国业务无关；Google 未置评），Mercor CEO 称对华收入不到 1% 并正收缩中国业务。后训练数据的“可信度”正在成为新瓶颈，前沿实验室把标注与评测内化的倾向会加强（判断），对上市公司直接影响有限。",
+    "quantum": "【13:28】预期面降温（解读，非新数据）：SiliconANGLE 指出 IBM 300 亿美元量子营收潜力依赖两层份额假设，敏感性测算可减半至约 141 亿；2030 年约 50 亿是在手合同而非营收。作者认为真正的拐点是出现可重复付费的生产工作负载，以及 2028 年底 Starling 容错演示能否按期兑现；PQC 迁移不依赖量子计算机成熟，确定性更高（判断）。",
     "robotics": "无重要新信息",
     "aerospace": "【06:29】产业面背景：美国空军部长 Meink 12-05 确认美国正在测试在轨武器（Military Times），此前 Reuters 报道中国实践-33 号卫星 10 月进行在轨拦截试验（中方未承认）；太空攻防进入公开阶段，对 Golden Dome 等国防太空预算是支撑性叙事，无新合同或财务数据。 【08:28】预期面偏负：据 SpaceNews 标题，Golden Dome 资金未进临时拨款协议（细节未查证）；白宫此前称没有例外拨款将无法继续生产（SatNews 12-01），reconciliation 的 171 亿美元也仍卡在国会。上午提到的在轨攻防叙事仍在，但近期合同落地节奏可能后移（判断），需等正式法案文本确认。",
     "autonomous": "无重要新信息（Tesla 与 SpaceX 合并谈判告吹后的后续报道属评论，12-11 已覆盖）"
@@ -2101,6 +2101,10 @@
     {
      "t": "CRWV",
      "why": "据 Seeking Alpha 标题将调出纳指 100（12-21 生效前后，官方名单未查证），被动资金卖压；现价 40.75 位于 2027 前瞻区间下沿~中值（16.42 / 74.65 / 156.43），距中值约 +83%，12-11 收盘 −7.2%。 12-12：TechCrunch 转述 WSJ 称 OpenAI 企业收入环比仅 +1%，对以 OpenAI 为主要客户的 neocloud 是交易对手信用层面的进一步压力。"
+    },
+    {
+     "t": "IBM",
+     "why": "IBM 现价 275.3（12-11 收盘 −1.1%），位于 2027 前瞻区间中值~上沿（181.71 / 260.81 / 350.07）；SiliconANGLE 对其 300 亿美元量子营收潜力做了敏感性拆解（可减半至约 141 亿），量子叙事的预期面需要用具名客户的重复付费来验证。"
     }
    ],
    "sources": [
@@ -2143,6 +2147,14 @@
     [
      "OpenAI's revenue stalls 20% below its internal target, WSJ reports (TNW)",
      "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall"
+    ],
+    [
+     "From MIPs to qubits: Can quantum become a $30B business for IBM?",
+     "https://siliconangle.com/2026/12/12/from-mips-to-qubits-can-quantum-become-a-30b-business-for-ibm/"
+    ],
+    [
+     "Google may have paused its work with data labeling startup Mercor",
+     "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
     ]
    ]
   },
@@ -4578,7 +4590,7 @@
    ]
   }
  ],
- "updated": "2026-12-12T10:28",
+ "updated": "2026-12-12T13:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-11",
