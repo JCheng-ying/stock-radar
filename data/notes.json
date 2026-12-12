@@ -242,6 +242,11 @@
   "CRWV": [
    {
     "date": "2026-12-12",
+    "text": "预期面偏负（细化）：TechCrunch 转述 WSJ，OpenAI 企业产品销售比目标低 42%、企业收入环比仅 +1%，消费环比 +6%；OpenAI 作为大客户的付费能力继续受质疑（细分数字仅单一来源）。",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+   },
+   {
+    "date": "2026-12-12",
     "text": "资金面偏负：据 Seeking Alpha 标题，CoreWeave 将在 Nasdaq 年度调整中调出纳指 100（12-21 前后生效，官方名单未查证），被动基金需卖出；同日 Anthropic 进入。J.P. Morgan 此前已预测，部分可能已定价。",
     "url": "https://seekingalpha.com/symbol/CRWV/news?source=feed_symbol_CRWV"
    },
@@ -259,11 +264,6 @@
     "date": "2026-12-11",
     "text": "产业面小幅偏正、资金面未变：计划在佛州 Indiantown superfund 旧钢厂地块建 192.5MW AI 园区（Project Growler，仍需审批与公用事业评估），绕开当地一年暂停令；扩张仍依赖融资。",
     "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/"
-   },
-   {
-    "date": "2026-12-11",
-    "text": "产业面偏负：NVDA 对部分区域云改为自持整机供货，TrendForce 点名 CoreWeave 可能受影响（英伟达未确认名单）；若适用，GPU 资产所有权与抵押融资模式都会变，叠加本周融资链压力。",
-    "url": "https://www.trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green"
    }
   ],
   "RKLB": [
@@ -1367,6 +1367,11 @@
   ],
   "ORCL": [
    {
+    "date": "2026-12-12",
+    "text": "预期面偏负（细化）：TechCrunch 转述 WSJ，OpenAI 企业产品销售比目标低 42%、企业收入环比仅 +1%，消费环比 +6%；OpenAI 作为大客户的付费能力继续受质疑（细分数字仅单一来源）。",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+   },
+   {
     "date": "2026-12-11",
     "text": "预期面偏负：据 Bloomberg 标题 OpenAI 产品收入比目标少 42%（细节未查证），OpenAI 是 RPO 最大来源，订单兑现节奏的不确定性继续上升；12-14 财报验证。",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb2VBUjFVaV8yWVpsd3hUdm5rOFpCaUxKSUllcFhWRmZaMEgtaGZjREdHdUFfS2g4YmtJNGdPeWQtZ1lLbFhsZnh6ZGxpVGZib2VDVEVCc2hMb3h1cWFHdC1vM2o4ZW10cDBBTjQzX2F2RXRiOG5WUjBCenp5bFJHeFZGOXJwZzNhemxUV203S1EycENWX05femlJM3RjOW1nUXc?oc=5"
@@ -1385,11 +1390,6 @@
     "date": "2026-12-08",
     "text": "资金面偏负：2065 年到期债券跌到 67 美分、收益率约 9%（据 Gotrade / Yahoo Finance，口径不一），信用市场对其 AI 举债的定价继续恶化，融资能力成为前瞻估值以外的约束。",
     "url": "https://www.heygotrade.com/en/news/ai-bubble-bond-market-oracle-nvidia-notes/"
-   },
-   {
-    "date": "2026-12-04",
-    "text": "预期面转负：WSJ 称 OpenAI 收入两个月持平、落后内部目标近 20%，OpenAI 是 RPO 最大来源，订单兑现节奏的不确定性上升；收 97.52（−9.4%）。",
-    "url": "https://cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
    }
   ],
   "ADI": [
@@ -1975,7 +1975,7 @@
   "ai": [
    {
     "date": "2026-12-12",
-    "text": "资金面内部换位：Anthropic 12-21 进入纳指 100，据报 CoreWeave 同期调出——被动资金从 neocloud 转向模型公司，延续“从借钱建转向有利润卖”的分化。"
+    "text": "资金面内部换位：Anthropic 12-21 进入纳指 100，据报 CoreWeave 同期调出——被动资金从 neocloud 转向模型公司，延续“从借钱建转向有利润卖”的分化。 预期面：OpenAI 11 月企业收入环比仅 +1%（TechCrunch 转述 WSJ），下游收入失速从单点数据变成连续趋势；产业面远期出现“限制前沿研发算力”的州级立法提案（SB 27 / RAISE Act 2.0）。"
    },
    {
     "date": "2026-12-11",
@@ -2089,9 +2089,9 @@
  "daily": [
   {
    "date": "2026-12-12",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:29 更新】周六休市，无新行情；资金面与情绪面沿用 12-11 收盘读数（钱贵 / 紧缩，偏悲观）。新信息集中在资金面的被动资金流：Nasdaq 年度调整后，Anthropic（ANT）按 Fast Entry 规则于 12-21 开盘前进入纳指 100（Nasdaq 12-03 公告，Bloomberg Government 等报道），据 Seeking Alpha 标题 CoreWeave 同期调出（Nasdaq 官方名单本站未查到原文；此前 J.P. Morgan 已预测 CRWV、NBIS 排名跌出前 125）。这对 AI 板块是资金在内部换位——指数资金买入模型公司、卖出 neocloud——与本周“从借钱建转向有利润卖”的主线一致，不改变五个面的整体结论。另据 Military Times，美国空军部长 12-05 确认在轨武器测试（此前中国实践-33 号据报进行在轨拦截试验），属航空航天产业面的国防需求背景，非新财务数据。\n\n【08:28 更新】据 SpaceNews 标题，Golden Dome（金穹）资金请求未被纳入 12-11 前后的避免停摆临时拨款协议（细节未查证）。白宫此前在 12 月初申请约 50 亿美元的例外拨款，称没有这项例外“Golden Dome 将无法继续生产”（SatNews）；参议院拨款委员会草案也已把 171 亿美元请求压到 90 亿美元。这是航天/国防太空板块预期面、产业面的短期负面（资金节奏延后，而不是项目取消），不改变其它板块和整体结论。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:29 更新】周六休市，无新行情；资金面与情绪面沿用 12-11 收盘读数（钱贵 / 紧缩，偏悲观）。新信息集中在资金面的被动资金流：Nasdaq 年度调整后，Anthropic（ANT）按 Fast Entry 规则于 12-21 开盘前进入纳指 100（Nasdaq 12-03 公告，Bloomberg Government 等报道），据 Seeking Alpha 标题 CoreWeave 同期调出（Nasdaq 官方名单本站未查到原文；此前 J.P. Morgan 已预测 CRWV、NBIS 排名跌出前 125）。这对 AI 板块是资金在内部换位——指数资金买入模型公司、卖出 neocloud——与本周“从借钱建转向有利润卖”的主线一致，不改变五个面的整体结论。另据 Military Times，美国空军部长 12-05 确认在轨武器测试（此前中国实践-33 号据报进行在轨拦截试验），属航空航天产业面的国防需求背景，非新财务数据。\n\n【08:28 更新】据 SpaceNews 标题，Golden Dome（金穹）资金请求未被纳入 12-11 前后的避免停摆临时拨款协议（细节未查证）。白宫此前在 12 月初申请约 50 亿美元的例外拨款，称没有这项例外“Golden Dome 将无法继续生产”（SatNews）；参议院拨款委员会草案也已把 171 亿美元请求压到 90 亿美元。这是航天/国防太空板块预期面、产业面的短期负面（资金节奏延后，而不是项目取消），不改变其它板块和整体结论。\n\n【10:28 更新，含 Summizer 新增的 2 篇】TechCrunch 12-12 转述 WSJ，补充了 OpenAI 11 月收入失速的细节：企业产品销售比目标低 42%、企业收入环比仅 +1%，消费订阅环比 +6% 也未达标，GitHub、Jane Street、OpenRouter 等大客户支出明显下降（这些细分数字本站只查到 TechCrunch 一处来源；多家媒体一致报道的是年化约 500 亿美元、比 Q4 内部目标低近 20%，OpenAI 首席营收官则称企业业务势头强劲，口径有分歧）。这是 12-11 已写入的预期面利空的细化，没有新的方向：AI 板块预期面继续偏负，压力集中在模型层估值和以 OpenAI 为大客户的 neocloud / RPO（CRWV、ORCL），整体结论不变。另一篇说前 OpenAI / Anthropic 安全员工加入 Encode，推动加州 SB 27、纽约 RAISE Act 2.0 等“可限制前沿研发算力”的法案，属产业面的远期政策风险，目前还是提案，不改变结论。",
    "sectors": {
-    "ai": "【06:29】资金面偏负（针对 neocloud）：CoreWeave 据 Seeking Alpha 标题将在 12-21 前后调出纳指 100（官方名单未查证），QQQ 等被动资金需被动卖出；Anthropic 同日进入，被动买盘据 Dealroom 估计最高约 120 亿美元。CRWV 现价 40.75 位于 2027 前瞻区间下沿~中值（16.42 / 74.65 / 156.43），三个月已跌约一半，调出预期此前已有 J.P. Morgan 预测、部分可能已被定价（判断）。",
+    "ai": "【06:29】资金面偏负（针对 neocloud）：CoreWeave 据 Seeking Alpha 标题将在 12-21 前后调出纳指 100（官方名单未查证），QQQ 等被动资金需被动卖出；Anthropic 同日进入，被动买盘据 Dealroom 估计最高约 120 亿美元。CRWV 现价 40.75 位于 2027 前瞻区间下沿~中值（16.42 / 74.65 / 156.43），三个月已跌约一半，调出预期此前已有 J.P. Morgan 预测、部分可能已被定价（判断）。 【10:28】预期面偏负（细化）：据 TechCrunch 转述 WSJ，OpenAI 企业产品销售比目标低 42%、企业收入环比 +1%，OpenRouter 等路由渠道支出下降，说明价格战下份额流向更便宜的模型；算力需求要看 token 用量，但最大买家收入停滞会让市场持续质疑长期算力合同的交易对手信用（判断）。产业面远期风险：加州 SB 27、纽约 RAISE Act 2.0 提案允许监管者限制前沿研发可用算力，是唯一直接针对算力需求的监管工具，仍处提案阶段。",
     "quantum": "无重要新信息",
     "robotics": "无重要新信息",
     "aerospace": "【06:29】产业面背景：美国空军部长 Meink 12-05 确认美国正在测试在轨武器（Military Times），此前 Reuters 报道中国实践-33 号卫星 10 月进行在轨拦截试验（中方未承认）；太空攻防进入公开阶段，对 Golden Dome 等国防太空预算是支撑性叙事，无新合同或财务数据。 【08:28】预期面偏负：据 SpaceNews 标题，Golden Dome 资金未进临时拨款协议（细节未查证）；白宫此前称没有例外拨款将无法继续生产（SatNews 12-01），reconciliation 的 171 亿美元也仍卡在国会。上午提到的在轨攻防叙事仍在，但近期合同落地节奏可能后移（判断），需等正式法案文本确认。",
@@ -2100,7 +2100,7 @@
    "watch": [
     {
      "t": "CRWV",
-     "why": "据 Seeking Alpha 标题将调出纳指 100（12-21 生效前后，官方名单未查证），被动资金卖压；现价 40.75 位于 2027 前瞻区间下沿~中值（16.42 / 74.65 / 156.43），距中值约 +83%，12-11 收盘 −7.2%。"
+     "why": "据 Seeking Alpha 标题将调出纳指 100（12-21 生效前后，官方名单未查证），被动资金卖压；现价 40.75 位于 2027 前瞻区间下沿~中值（16.42 / 74.65 / 156.43），距中值约 +83%，12-11 收盘 −7.2%。 12-12：TechCrunch 转述 WSJ 称 OpenAI 企业收入环比仅 +1%，对以 OpenAI 为主要客户的 neocloud 是交易对手信用层面的进一步压力。"
     }
    ],
    "sources": [
@@ -2131,6 +2131,18 @@
     [
      "Appropriators slash Trump’s $17B Golden Dome request in draft bill",
      "https://www.washingtontechnology.com/contracts/2026/11/appropriators-slash-trumps-17b-golden-dome-request-draft-bill/417346/"
+    ],
+    [
+     "OpenAI reportedly sees major revenue slowdown (TechCrunch)",
+     "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    ],
+    [
+     "Ex-OpenAI and Anthropic safety insiders turn to lawmakers (TechCrunch)",
+     "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    ],
+    [
+     "OpenAI's revenue stalls 20% below its internal target, WSJ reports (TNW)",
+     "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall"
     ]
    ]
   },
@@ -4566,7 +4578,7 @@
    ]
   }
  ],
- "updated": "2026-12-12T08:28",
+ "updated": "2026-12-12T10:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-11",
