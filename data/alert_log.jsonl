@@ -2493,3 +2493,6 @@
 {"ts": "2026-12-12T04:04:30+00:00", "title": "💥 WULF 单日 -9.4%", "body": "TeraWulf Inc. 收于 9.24。信号：观察。", "priority": "low", "sent": true}
 {"ts": "2026-12-12T18:22:21+00:00", "title": "📅 HEI 3 天后发财报", "body": "Heico Corporation 2026-12-15，一致预期 EPS 1.64。当前信号：回调风险，情绪热度 80。", "priority": "normal", "sent": true}
 {"ts": "2026-12-12T18:22:21+00:00", "title": "📅 NDSN 3 天后发财报", "body": "Nordson Corporation 2026-12-15，一致预期 EPS 3.46。当前信号：谨慎，情绪热度 66。", "priority": "normal", "sent": true}
+{"ts": "2026-12-12T22:30:09+00:00", "title": "📝 今日研判 2026-12-12", "body": "周六休市，资金面 17（钱贵/紧缩）、情绪热度 34（偏悲观），浪位不变。新确认：纳指 100 年度调整官方名单——Anthropic、GM 等调入，CoreWeave、Microchip 等调出（12-21 生效），属资金面被动换位。整体结论不变，下周 ORCL（12-14）、HEI（12-15）、JBL、MU、ACN（12-17）财报是验证点。 关注：ORCL, MU, HEI, ACN, JBL, CRWV, MCHP, IBM", "priority": "normal", "sent": true}
+{"ts": "2026-12-13T14:18:49+00:00", "title": "📅 JBL 3 天后发财报", "body": "Jabil Inc. 2026-12-16，一致预期 EPS 4.05。当前信号：观察，情绪热度 20。", "priority": "normal", "sent": true}
+{"ts": "2026-12-13T14:18:49+00:00", "title": "📅 TTC 3 天后发财报", "body": "Toro Company (The) 2026-12-16，一致预期 EPS 0.97。当前信号：中性，情绪热度 55。", "priority": "normal", "sent": true}

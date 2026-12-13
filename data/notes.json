@@ -2,6 +2,11 @@
  "companies": {
   "NVDA": [
    {
+    "date": "2026-12-13",
+    "text": "预期面偏负（出口管制执行，未证实）：据 FourWeekMBA / Tom's Hardware，百度开源仓库中引用的“B30Z”芯片对应 sm_103（B300 / GB300），一份已清空的报告称用约 6,144 颗训练文心模型；来源与芯片身份未证实，英伟达未表态。",
+    "url": "https://fourweekmba.com/ai-baidus-paddle-repos-cite-b30z-34-times-13-with-sm-10-3/"
+   },
+   {
     "date": "2026-12-11",
     "text": "产业面变化：对部分区域云改为自持整机出租（Vera Rubin 起），收入可能从一次性确认变为按期收租；大型云不受影响。今天 +1.6%，与 neocloud 走势背离。",
     "url": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/"
@@ -20,11 +25,6 @@
     "date": "2026-12-11",
     "text": "预期面偏负（治理 / 监管）：据 Tom's Hardware 标题，又一次闭门听证后有议员称黄仁勋不应继续任 CEO（细节未查证）；12-01 闭门问询后两党议员批评其在走私问题上“故意视而不见”。不涉及需求与财报。",
     "url": "https://axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling"
-   },
-   {
-    "date": "2026-12-10",
-    "text": "产业面（下游部署）偏负、预期面偏负：Nscale 停工引发 AI 融资链抛售，NVDA −5.5% 收 125.57、接近 52 周低点；Reuters 称这是七个交易日里第六次下跌。需求面没有新的负面数据。",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
    }
   ],
   "ANET": [
@@ -836,6 +836,11 @@
    }
   ],
   "BIDU": [
+   {
+    "date": "2026-12-13",
+    "text": "预期面偏负（监管风险，未证实）：开源仓库被指引用约 6,144 颗疑似 B300 级 GPU 训练文心模型，若证实可能招致美方出口管制追责（判断）；公司未回应。",
+    "url": "https://fourweekmba.com/ai-baidus-paddle-repos-cite-b30z-34-times-13-with-sm-10-3/"
+   },
    {
     "date": "2026-11-16",
     "text": "基本面 / 预期面：三季度营收 46 亿美元、调整后每 ADS 1.01 美元小幅超预期，AI 云收入 +94%；但总收入连续第六季下滑（Seeking Alpha / Bloomberg 标题，细节未查证）——AI 云向上、广告拖累仍在。",
@@ -2108,6 +2113,37 @@
  },
  "margin_debt": null,
  "daily": [
+  {
+   "date": "2026-12-13",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）周日休市，资金面与情绪面沿用 12-11 收盘读数（钱贵 / 紧缩，偏悲观）。【06:28 更新，含 Summizer 新增的 1 篇】据 Tom's Hardware 标题与 FourWeekMBA，百度 PaddlePaddle 开源仓库中一份已被清空的 bug 报告提到在 768 个“B30Z”节点（约 6,144 颗 GPU）上训练文心模型，13 个帖子同时引用 sm_103（英伟达 B300 / GB300 的算力代号）；芯片来源和真实身份均未证实，属单一来源报道。这是 NVDA 预期面（出口管制执行）的又一条偏负线索，正好落在 12-17 Lutnick 参院作证之前，可能强化国会收紧执行的声音（判断），但没有新法规或新财务数据。航天方面，NASASpaceflight 称 Starship Flight 16 最早 12-20 发射、Booster 24 已运抵肯尼迪航天中心，第二发射场 LC-39A 预计 2027 年 2 月中旬后激活，属产业面小幅偏正。五个面的整体结论不变。",
+   "sectors": {
+    "ai": "【06:28】预期面偏负（政策线索，未证实）：据 FourWeekMBA，百度员工在开源仓库引用“B30Z”芯片（sm_103 对应 B300 / GB300）共 34 次，一份已清空的报告称用约 6,144 颗训练文心模型；英伟达、百度未表态。若被证实，出口管制执行的审查会从行政部门扩到芯片流向，NVDA 的“交付和收入确认方式逆风”多一项（判断）。",
+    "quantum": "无重要新信息",
+    "robotics": "无重要新信息",
+    "aerospace": "【06:28】产业面小幅偏正：Starship Flight 16 的 Ship 43、Booster 23 均已完成静态点火（Pad 2 喷水系统故障修复耗时 5 天），最早 12-20 发射，年内可用窗口 12-20~23、12-28~30；Booster 24 已运抵 KSC，LC-39A 激活与首发约 2027 年 2 月中旬或更晚。发射节奏的瓶颈正从生产转向发射场与地面设施，第二发射场能分散单点故障（Summizer 文章观点）。SpaceX 未上市，对公开市场是情绪与边际订单传导。",
+    "autonomous": "无重要新信息"
+   },
+   "watch": [
+    {
+     "t": "NVDA",
+     "why": "据单一来源报道百度可能用约 6,144 颗 B300 级 GPU 训练模型（未证实）；12-11 收 127.53，处 2027 前瞻区间下沿~中值（86.31 / 156.19 / 229.04），低于中值约 18%。看 12-17 Lutnick 参院作证是否提及。"
+    },
+    {
+     "t": "BIDU",
+     "why": "同一报道的另一方，若证实将面临美方出口管制追责风险（判断）；12-11 收 65.84（+6.9%），处 2027 前瞻区间下沿~中值（33.15 / 80.64 / 176.93）。"
+    }
+   ],
+   "sources": [
+    [
+     "FourWeekMBA：Baidu's Paddle Repos Cite 'B30Z' 34 Times, 13 With SM 10.3",
+     "https://fourweekmba.com/ai-baidus-paddle-repos-cite-b30z-34-times-13-with-sm-10-3/"
+    ],
+    [
+     "NASASpaceflight：Starship Flight 16 completes pre-flight testing as Booster 24 arrives at KSC",
+     "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/"
+    ]
+   ]
+  },
   {
    "date": "2026-12-12",
    "market": "【14:20 完整研判】周六休市，行情沿用 12-11 收盘：资金面得分 17（钱贵 / 紧缩：10 年期美债 4.88%、一年 +72bp，3 个月美债 4.24% 处一年最高，美元指数 105.51 一年 +6.7%，高收益债相对长债近 3 个月 −3.9%）；情绪面热度 34（偏悲观：CNN 恐贪 24.5 极度恐惧、VIX 23.2）。浪位：AI 一、二浪“财报已改善，价格未反映”，量子二浪同样，航空航天三浪“价格先行，财报待验证”（临界读数、本周反复跳动），机器人与自动驾驶未启动。今天唯一新确认的事实是 Nasdaq 12-11 盘后公布纳指 100 年度调整（12-21 开盘前生效）：Anthropic、GM、Hilton、Kimberly-Clark、Medline 调入，CoreWeave、Microchip、Alnylam、DexCom、Old Dominion 调出——上午按 Seeking Alpha 标题写的“CRWV 调出”已由官方名单确认；这是资金面的被动换位，AI 板块内部从 neocloud 流向模型公司，不改变需求面。整体结论不变：压力来自紧缩的资金面和 AI 基建融资端，需求端没有新的负面数据；下周是验证周——ORCL（12-14 盘后）、HEI（12-15 盘后）、JBL（据日历 12-16，公司未确认）、MU（12-17 前后，公司未正式公告）、ACN（12-17 盘前电话会）。本段之前的四次增量更新（含 Summizer 新增 4 篇）见下。宏观博主（美投，11-28）认为议息不转向就难免恐慌，与本站资金面、情绪面读数一致，本周无新一期。\n\n【06:29 更新】周六休市，无新行情；资金面与情绪面沿用 12-11 收盘读数（钱贵 / 紧缩，偏悲观）。新信息集中在资金面的被动资金流：Nasdaq 年度调整后，Anthropic（ANT）按 Fast Entry 规则于 12-21 开盘前进入纳指 100（Nasdaq 12-03 公告，Bloomberg Government 等报道），据 Seeking Alpha 标题 CoreWeave 同期调出（Nasdaq 官方名单本站未查到原文；此前 J.P. Morgan 已预测 CRWV、NBIS 排名跌出前 125）。这对 AI 板块是资金在内部换位——指数资金买入模型公司、卖出 neocloud——与本周“从借钱建转向有利润卖”的主线一致，不改变五个面的整体结论。另据 Military Times，美国空军部长 12-05 确认在轨武器测试（此前中国实践-33 号据报进行在轨拦截试验），属航空航天产业面的国防需求背景，非新财务数据。\n\n【08:28 更新】据 SpaceNews 标题，Golden Dome（金穹）资金请求未被纳入 12-11 前后的避免停摆临时拨款协议（细节未查证）。白宫此前在 12 月初申请约 50 亿美元的例外拨款，称没有这项例外“Golden Dome 将无法继续生产”（SatNews）；参议院拨款委员会草案也已把 171 亿美元请求压到 90 亿美元。这是航天/国防太空板块预期面、产业面的短期负面（资金节奏延后，而不是项目取消），不改变其它板块和整体结论。\n\n【10:28 更新，含 Summizer 新增的 2 篇】TechCrunch 12-12 转述 WSJ，补充了 OpenAI 11 月收入失速的细节：企业产品销售比目标低 42%、企业收入环比仅 +1%，消费订阅环比 +6% 也未达标，GitHub、Jane Street、OpenRouter 等大客户支出明显下降（这些细分数字本站只查到 TechCrunch 一处来源；多家媒体一致报道的是年化约 500 亿美元、比 Q4 内部目标低近 20%，OpenAI 首席营收官则称企业业务势头强劲，口径有分歧）。这是 12-11 已写入的预期面利空的细化，没有新的方向：AI 板块预期面继续偏负，压力集中在模型层估值和以 OpenAI 为大客户的 neocloud / RPO（CRWV、ORCL），整体结论不变。另一篇说前 OpenAI / Anthropic 安全员工加入 Encode，推动加州 SB 27、纽约 RAISE Act 2.0 等“可限制前沿研发算力”的法案，属产业面的远期政策风险，目前还是提案，不改变结论。\n\n【13:28 更新，含 Summizer 新增的 2 篇】SiliconANGLE（theCUBE Research）拆解了 IBM 12-10 给出的“十年约 300 亿美元量子营收潜力”：它是“用户价值中值 2350 亿 × 供应商拿 40% × IBM 拿 30%”的自上而下连乘，把两个份额改成 30% / 20% 就只剩约 141 亿；2030 年约 50 亿美元是在手合同（book of business）而非营收。这是对量子板块预期面的降温性解读，不是新数据，不改变结论。另据 TechCrunch 转述 Forbes（匿名信源，Google 未置评），Google 可能已暂停与数据标注公司 Mercor 的合作，背景是围绕“后训练数据流向中国实验室”的争议；属 AI 板块产业面的数据供应链可信度问题，Mercor 未上市，对五个面整体结论无影响。",
@@ -4562,120 +4598,9 @@
      "https://siliconangle.com/2026/11/30/at-reinvent-aws-accelerates-agentic-coding-with-mathematical-bug-hunting-tools-and-self-learning-agents/"
     ]
    ]
-  },
-  {
-   "date": "2026-11-29",
-   "market": "（周日休市；行情已更新到 11-27 周五半日交易收盘，含今天 Summizer 新增的 14 篇：早间 10 篇、下午 4 篇）资金面没有转向：10 年期美债 4.94%，一年上行 93bp（11-28 研判时为 4.85%），美元指数 104.2，资金面得分 20，仍是“钱贵”。情绪面从极端恐惧稍有回暖：VIX 从 26.8 降到 23.8，期限结构从倒挂回到持平（VIX ÷ 3 个月 VIX = 1.0），CNN 恐贪 25（一周前 19），本站情绪热度 35，属于“偏悲观”；站上 200 日线的公司只有 31%。周五半日交易里小盘 AI 硬件、光通信、量子、太空股普遍上涨 6%~14%（COHR +14%、AAOI +10%、CRDO +8%、MRVL +7%、RGTI +9%），但按快照近一周 SMH −1.7%、QQQ +0.9%、IGV +1.5%，近一月 SMH −22%，所以这是低位反弹，还不是趋势反转。浪位：AI 一浪读数为“财报已改善，价格未反映”，二浪“尚未启动”；量子二浪、航天一二浪为“财报已改善，价格未反映”；自动驾驶三浪都“尚未启动”。整体结论：基本面和预期面没有变坏，价格因为资金面紧还没有跟上；下周要看的是 MRVL / CRDO（12-01）和 CRM / SNOW（12-02）财报能不能确认需求。宏观博主（美投，2026-10-17）认为市场怕的不是通胀本身而是被迫激进加息，“2~3 次温和加息已定价”；与本站资金面读数一致的是长端利率仍在上行（一年 +93bp），不一致在于本站显示 3 个月美债一年只上行 42bp，资金面压力主要来自长端而不是政策利率。",
-   "sectors": {
-    "ai": "合规面偏负，影响在延伸：据 SiliconAngle 转述 CBS / C4ADS 调查，英伟达美国本土 preferred partner RiCloud AI 被指为深圳公司子公司；Bloomberg 把 Alice Huang 关联公司与园区内的 H200 服务器、GB200 / GB300 机柜联系起来，这些设备还被用作贷款抵押。多方报道称国会听证在 12 月初，日期未经一手来源确认。产业面偏正：SpaceX 在 Starbase 数据中心地块装 Megapack（2.5 亿美元金额未确认），储能正在成为 AI 数据中心供电的一部分；卢森堡开发商 Lian 计划 2027 上半年在伦敦 IPO 募资约 5 亿美元，“已签约电力 + 已签约租户”开始在公开市场定价。周五光通信 / 互连股领涨，预期面要等 12-01 MRVL、CRDO 财报确认。",
-    "quantum": "产业面偏正但偏远期：英格兰银行把后量子密码迁移列为“当务之急”，以太坊计划改用哈希签名；后量子迁移已经排进监管和工程计划，受益方先是安全厂商（PANW、ZS 等已在防火墙 / 云代理上支持 ML-KEM），而不是量子计算机。基本面：D-Wave 三季度 QCaaS 收入 220 万美元，云收入规模仍很小。周五量子股反弹（RGTI +8.7%、QBTS +8.3%、IONQ +6.1%），但近一月 QTUM −16%。",
-    "robotics": "无重要新信息。周五 ENVX +13.5%（无人机电池，公司已搁置手机电池推进、2027 收入指引 6,500 万~8,500 万美元），属于反弹，没有新的基本面消息。",
-    "aerospace": "预期面：据 Bloomberg（11-12）与周日 WSJ 报道，SpaceX 与特斯拉在谈全股票合并，最快 12 月宣布、也可能拖到 2027 年初，特斯拉中国业务如何拆分是主要障碍，尚无已宣布的协议；若成行，太空板块最大的私有资产将第一次有公开定价。产业面偏正：据 Novaspace 新闻稿，2025 年全球政府太空国防与安全投入约 718 亿美元，约 336 亿美元以合同流向产业界（数据未经独立验证）；Stoke Space 的 Nova 一级已进驻 SLC-14，首飞目标 2027 年初。",
-    "autonomous": "预期面：特斯拉与 SpaceX 的合并若成行，Robotaxi / Optimus 将和 SpaceX 的算力、数据中心、星链合并估值；12-03 特斯拉股东大会是近期的时间点。三浪读数都“尚未启动”，周五 INVZ +16%、OUST +9.6% 属于低位反弹。"
-   },
-   "watch": [
-    {
-     "t": "TSLA",
-     "why": "合并传闻：Bloomberg 称最快 12 月宣布、WSJ 称接近全股票合并，均未宣布；12-03 股东大会。现价 400.00（周五 +5.2%），2027 前瞻区间 116.89 / 327.41 / 812.41，处于中值到上沿之间，高于中值约 22%。"
-    },
-    {
-     "t": "NVDA",
-     "why": "渠道合规线延伸到美国本土合作伙伴（C4ADS / CBS）和中国境内的 GB200 / GB300 机柜（Bloomberg），国会听证据报道在 12 月初。现价 150.49，2027 区间 102.14 / 184.31 / 271.06，处于下沿到中值之间，到中值约 +22%。"
-    },
-    {
-     "t": "MRVL",
-     "why": "12-01 发财报，周五 +7.3%。现价 140.54，2027 区间 109.70 / 172.13 / 249.59，处于下沿到中值之间；看数据中心定制芯片和光电互连的指引。"
-    },
-    {
-     "t": "CRDO",
-     "why": "12-01 发财报，周五 +8.2%。现价 115.57，2027 区间 94.99 / 141.54 / 214.27，处于下沿到中值之间；看有源电缆（AEC）客户集中度和下季指引。"
-    },
-    {
-     "t": "CRM",
-     "why": "12-02 发财报，MarketWatch 把它看作软件股应对 AI 冲击的检验；IGV 近一月 −12.9%。现价 198.21，2027 区间 135.20 / 195.28 / 286.92，略高于中值。"
-    },
-    {
-     "t": "SNOW",
-     "why": "12-02 发财报。现价 276.29，2027 区间 141.08 / 226.15 / 390.11，处于中值到上沿之间，高于中值约 22%，对指引的要求更高。"
-    },
-    {
-     "t": "NTAP",
-     "why": "12-01 发财报，周五 +4.7%。现价 172.67，2027 区间 151.35 / 211.48 / 313.07，处于下沿到中值之间，看 AI 存储订单。"
-    },
-    {
-     "t": "PANW",
-     "why": "后量子安全的主要受益者之一（Quantum-Safe Security、PAN-OS 12.1 支持 PQC）。现价 366.76，低于 2027 区间下沿 440.71（区间 440.71 / 595.98 / 798.29），是本站“低于下沿”的公司之一。"
-    },
-    {
-     "t": "ENVX",
-     "why": "周五 +13.5%，没有查到对应的新消息；三季度收入 1,100 万美元，四季度指引 900 万~1,000 万美元（环比下降），2027 指引 6,500 万~8,500 万美元，公司已搁置手机电池推进。"
-    }
-   ],
-   "sources": [
-    [
-     "Electrek 转述 Bloomberg：SpaceX 最快 12 月宣布收购特斯拉",
-     "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/"
-    ],
-    [
-     "TechRepublic：SpaceX and Tesla Move Closer to a Merger",
-     "https://www.techrepublic.com/article/news-spacex-tesla-merger-talks-december-2026/"
-    ],
-    [
-     "Inc.：Huang, Lutnick reportedly to testify before Congress",
-     "https://inc.com/melissa-angell/jensen-huang-testify-congress-nvidia-probe-china/91435429"
-    ],
-    [
-     "Finviz：Enovix shelves smartphone push, bets on drones",
-     "https://finviz.com/news/422435/enovix-misses-the-whisper-and-shelves-its-smartphone-push-betting-the-story-on-a-doubling-of-drone-revenue-in-2027"
-    ],
-    [
-     "Quantum Computing Report：D-Wave Q3 2026 results",
-     "https://quantumcomputingreport.com/d-wave-reports-q3-2026-results-revenue-up-21-yoy-rpo-surges-1221-to-38-3m-and-finalizes-100m-chips-act-agreement/"
-    ],
-    [
-     "Palo Alto Networks：Introducing Quantum-Safe Security",
-     "https://www.paloaltonetworks.com/blog/2026/01/introducing-quantum-safe-security/"
-    ],
-    [
-     "SpaceX installs $250m worth of Tesla Megapack batteries at Starbase data center site (DCD)",
-     "https://www.datacenterdynamics.com/en/news/spacex-installs-250m-worth-of-tesla-megapack-batteries-at-starbase-data-center-site-in-texas-report/"
-    ],
-    [
-     "Governments Invest $71.8B in Space Defense (SpaceNews)",
-     "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/"
-    ],
-    [
-     "Bank of England Urges Firms to Move Faster on Quantum Security (The Quantum Insider)",
-     "https://thequantuminsider.com/2026/11/27/bank-of-england-urges-firms-to-move-faster-on-quantum-security/"
-    ],
-    [
-     "Ethereum Plans Shift to Hash-Based Signatures (The Quantum Insider)",
-     "https://thequantuminsider.com/2026/11/27/ethereum-shift-hash-based-signatures-post-quantum-security/"
-    ],
-    [
-     "Stoke Space's Nova Pathfinder booster arrives at SLC-14 (NASASpaceflight)",
-     "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/"
-    ],
-    [
-     "TipRanks 转述 WSJ：SpaceX 与特斯拉接近合并",
-     "https://www.tipranks.com/news/spacex-and-tesla-tsla-near-year-end-merger-deal-what-it-means-for-shareholders"
-    ],
-    [
-     "SiliconAngle：Report sheds light on China ties of some US-based Nvidia partners",
-     "https://siliconangle.com/2026/11/26/report-sheds-light-on-china-ties-of-some-us-based-nvidia-partners/"
-    ],
-    [
-     "SiliconAngle：Report links Alice Huang to Chinese firms with smuggled Nvidia chips",
-     "https://siliconangle.com/2026/11/27/report-links-alice-huang-to-chinese-firms-with-smuggled-nvidia-chips/"
-    ],
-    [
-     "DCD：Lian plans $500m IPO in London",
-     "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/"
-    ]
-   ]
   }
  ],
- "updated": "2026-12-12T14:27",
+ "updated": "2026-12-13T06:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-11",
