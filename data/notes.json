@@ -3,6 +3,11 @@
   "NVDA": [
    {
     "date": "2026-12-13",
+    "text": "预期面偏负（出口管制执行，慢变量）：参议院可能要求鲁比奥、贝森特就芯片转运作证（据 Seeking Alpha 标题，未查证），审查从公司转向行政部门执行；无新财务影响。",
+    "url": "https://www.ibtimes.co.uk/kennedy-lutnick-bessent-nvidia-chip-export-inquiry-1835309"
+   },
+   {
+    "date": "2026-12-13",
     "text": "预期面偏负（出口管制执行，未证实）：据 FourWeekMBA / Tom's Hardware，百度开源仓库中引用的“B30Z”芯片对应 sm_103（B300 / GB300），一份已清空的报告称用约 6,144 颗训练文心模型；来源与芯片身份未证实，英伟达未表态。",
     "url": "https://fourweekmba.com/ai-baidus-paddle-repos-cite-b30z-34-times-13-with-sm-10-3/"
    },
@@ -20,11 +25,6 @@
     "date": "2026-12-11",
     "text": "产业面 / 基本面（商业模式）改变、预期面偏负：对部分区域云停止卖 GPU，改为自持所有权的整机系统（Vera Rubin 起），配合实地检查与软件定位；大型云不受影响。收入可能从一次性销售变为租赁式确认，折旧进入英伟达报表（Digitimes 判断）。议员会后仍不满，调查扩大到商务部出口管制执行（WSJ，经 TechCrunch）。",
     "url": "https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995"
-   },
-   {
-    "date": "2026-12-11",
-    "text": "预期面偏负（治理 / 监管）：据 Tom's Hardware 标题，又一次闭门听证后有议员称黄仁勋不应继续任 CEO（细节未查证）；12-01 闭门问询后两党议员批评其在走私问题上“故意视而不见”。不涉及需求与财报。",
-    "url": "https://axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling"
    }
   ],
   "ANET": [
@@ -2115,9 +2115,9 @@
  "daily": [
   {
    "date": "2026-12-13",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）周日休市，资金面与情绪面沿用 12-11 收盘读数（钱贵 / 紧缩，偏悲观）。【06:28 更新，含 Summizer 新增的 1 篇】据 Tom's Hardware 标题与 FourWeekMBA，百度 PaddlePaddle 开源仓库中一份已被清空的 bug 报告提到在 768 个“B30Z”节点（约 6,144 颗 GPU）上训练文心模型，13 个帖子同时引用 sm_103（英伟达 B300 / GB300 的算力代号）；芯片来源和真实身份均未证实，属单一来源报道。这是 NVDA 预期面（出口管制执行）的又一条偏负线索，正好落在 12-17 Lutnick 参院作证之前，可能强化国会收紧执行的声音（判断），但没有新法规或新财务数据。航天方面，NASASpaceflight 称 Starship Flight 16 最早 12-20 发射、Booster 24 已运抵肯尼迪航天中心，第二发射场 LC-39A 预计 2027 年 2 月中旬后激活，属产业面小幅偏正。五个面的整体结论不变。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）周日休市，资金面与情绪面沿用 12-11 收盘读数（钱贵 / 紧缩，偏悲观）。【06:28 更新，含 Summizer 新增的 1 篇】据 Tom's Hardware 标题与 FourWeekMBA，百度 PaddlePaddle 开源仓库中一份已被清空的 bug 报告提到在 768 个“B30Z”节点（约 6,144 颗 GPU）上训练文心模型，13 个帖子同时引用 sm_103（英伟达 B300 / GB300 的算力代号）；芯片来源和真实身份均未证实，属单一来源报道。这是 NVDA 预期面（出口管制执行）的又一条偏负线索，正好落在 12-17 Lutnick 参院作证之前，可能强化国会收紧执行的声音（判断），但没有新法规或新财务数据。航天方面，NASASpaceflight 称 Starship Flight 16 最早 12-20 发射、Booster 24 已运抵肯尼迪航天中心，第二发射场 LC-39A 预计 2027 年 2 月中旬后激活，属产业面小幅偏正。五个面的整体结论不变。【12:28 更新，含 Summizer 新增的 1 篇】据 Seeking Alpha 标题，参议院可能要求国务卿鲁比奥、财长贝森特就英伟达芯片转运事件作证（细节未查证）；IBTimes 此前报道参议员 Kennedy 称贝森特、Lutnick 都应宣誓作证。这是 12-17 Lutnick 作证这条线的延伸，问题从“公司是否知情”继续转向“行政部门执行出口管制是否失职”，NVDA 预期面（中国 / 出口管制）仍是偏负的慢变量，没有新法规或新财务数据。Summizer 新增的一篇是 TechCrunch 转述的 Anthropic 自家用户调查（约 49 万人，安全诉求 32%、可及性 27%，公司自有数据、未经独立验证），与五个板块的财务和资金面无直接关系。五个面整体结论不变。",
    "sectors": {
-    "ai": "【06:28】预期面偏负（政策线索，未证实）：据 FourWeekMBA，百度员工在开源仓库引用“B30Z”芯片（sm_103 对应 B300 / GB300）共 34 次，一份已清空的报告称用约 6,144 颗训练文心模型；英伟达、百度未表态。若被证实，出口管制执行的审查会从行政部门扩到芯片流向，NVDA 的“交付和收入确认方式逆风”多一项（判断）。",
+    "ai": "【06:28】预期面偏负（政策线索，未证实）：据 FourWeekMBA，百度员工在开源仓库引用“B30Z”芯片（sm_103 对应 B300 / GB300）共 34 次，一份已清空的报告称用约 6,144 颗训练文心模型；英伟达、百度未表态。若被证实，出口管制执行的审查会从行政部门扩到芯片流向，NVDA 的“交付和收入确认方式逆风”多一项（判断）。【12:28】预期面（政策）延续偏负：据 Seeking Alpha 标题，参议院可能要求鲁比奥、贝森特就英伟达芯片转运作证（细节未查证），国会审查对象扩大到行政部门的出口管制执行，验证点仍是 12-17 Lutnick 作证。",
     "quantum": "无重要新信息",
     "robotics": "无重要新信息",
     "aerospace": "【06:28】产业面小幅偏正：Starship Flight 16 的 Ship 43、Booster 23 均已完成静态点火（Pad 2 喷水系统故障修复耗时 5 天），最早 12-20 发射，年内可用窗口 12-20~23、12-28~30；Booster 24 已运抵 KSC，LC-39A 激活与首发约 2027 年 2 月中旬或更晚。发射节奏的瓶颈正从生产转向发射场与地面设施，第二发射场能分散单点故障（Summizer 文章观点）。SpaceX 未上市，对公开市场是情绪与边际订单传导。",
@@ -2126,7 +2126,7 @@
    "watch": [
     {
      "t": "NVDA",
-     "why": "据单一来源报道百度可能用约 6,144 颗 B300 级 GPU 训练模型（未证实）；12-11 收 127.53，处 2027 前瞻区间下沿~中值（86.31 / 156.19 / 229.04），低于中值约 18%。看 12-17 Lutnick 参院作证是否提及。"
+     "why": "据单一来源报道百度可能用约 6,144 颗 B300 级 GPU 训练模型（未证实）；12-11 收 127.53，处 2027 前瞻区间下沿~中值（86.31 / 156.19 / 229.04），低于中值约 18%。看 12-17 Lutnick 参院作证是否提及。 12-13 午间：参议院可能要求鲁比奥、贝森特也就芯片转运作证（据标题，未查证）。"
     },
     {
      "t": "BIDU",
@@ -2141,6 +2141,14 @@
     [
      "NASASpaceflight：Starship Flight 16 completes pre-flight testing as Booster 24 arrives at KSC",
      "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/"
+    ],
+    [
+     "'Not to Stab Each Other': Senator Wants Howard Lutnick and Scott Bessent Under Oath Over NVIDIA Chips",
+     "https://www.ibtimes.co.uk/kennedy-lutnick-bessent-nvidia-chip-export-inquiry-1835309"
+    ],
+    [
+     "Claude users' biggest request is AI safety",
+     "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
     ]
    ]
   },
@@ -4600,7 +4608,7 @@
    ]
   }
  ],
- "updated": "2026-12-13T10:28",
+ "updated": "2026-12-13T12:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-11",
