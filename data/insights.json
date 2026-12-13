@@ -9751,5 +9751,141 @@
     ]
    }
   ]
+ },
+ "aerospace/rocket/tps": {
+  "updated": "2026-12-13",
+  "note": "热防护分两条路线：烧蚀材料（边烧边带走热量，用于导弹、固体火箭喷管和一次性再入）与可重复使用的隔热瓦 / 高温复材（Starship、可复用飞船）。上市公司主要做前者和高温复合材料，可复用隔热瓦多在 SpaceX 等未上市公司内部自产。高超音速武器是当前最大的需求来源。",
+  "companies": {
+   "KRMN": {
+    "products": "高超音速与战略导弹热防护系统（TPS）材料、固体火箭发动机喷管组件、隔热罩、整流罩",
+    "what": "导弹和火箭飞得极快时，外壳和喷管会被烧到上千度。Karman 做的是包在外面、能一边烧蚀一边挡热的材料和部件，让里面的电子设备和燃料不被烤坏。",
+    "diff": "公司自称是美国领先的固体火箭发动机喷管组件和热防护制造商，同时用烧蚀与非烧蚀高温材料（含 MG 树脂基材料），与整流罩、载荷投放机构打包供货",
+    "ties": "高超音速、弹道、巡航导弹与拦截系统项目（公司资料，未列具体客户）",
+    "src": [
+     [
+      "Karman：Missiles & Hypersonics",
+      "https://karman-sd.com/markets-we-serve/missiles-hypersonics"
+     ],
+     [
+      "Karman：2025 Company Overview",
+      "https://karman-sd.com/wp-content/uploads/2025/12/2025-Company-Overview-Karman-Space-Defense-12.3.25.pdf"
+     ]
+    ]
+   },
+   "PKE": {
+    "products": "火箭发动机与喷管用特种烧蚀材料；ArianeGroup Raycarb C2B NG 前驱体的北美独家分销",
+    "what": "Park 生产做烧蚀复合材料用的预浸料和原料，下游厂商用它们做火箭喷管和隔热罩。它是材料供应商，不做整件部件。",
+    "diff": "规模小、专注于航空航天复材；通过 ArianeGroup 授权拿到烧蚀用碳纤维前驱体的北美独家分销，补上国内供应缺口",
+    "ties": "ArianeGroup（分销协议）；战术导弹和运载火箭喷管制造商",
+    "src": [
+     [
+      "CompositesWorld：Park Aerospace becomes exclusive North American distributor for ArianeGroup",
+      "https://www.compositesworld.com:443/news/park-aerospace-becomes-exclusive-north-american-distributor-for-arianegroup"
+     ]
+    ],
+    "unverified": true
+   },
+   "HXL": {
+    "products": "碳纤维、预浸料、蜂窝芯材（含面向下一代运载火箭的 HexWeb Vented Flex-Core 铝蜂窝）",
+    "what": "Hexcel 做又轻又硬的碳纤维和蜂窝夹层材料，主要用来做飞机和火箭的结构件。它不是专门的防热材料商，在热防护里更多是结构和隔热夹层的一环。",
+    "diff": "体量最大的航空复材商之一，CEO 称 2026 年重点提升国防和航天收入；本站未查到它的烧蚀类产品",
+    "ties": "商用飞机主机厂为主，正在向国防和航天扩张",
+    "src": [
+     [
+      "Aviation Week：Hexcel To Focus On Defense, Space Growth",
+      "https://aviationweek.com/defense/supply-chain/hexcel-focus-defense-space-growth-ceo-gentile-says"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "PKE",
+    "b": "ArianeGroup",
+    "type": "技术授权",
+    "desc": "Park 成为 ArianeGroup Raycarb C2B NG 烧蚀材料前驱体的北美独家分销商",
+    "src": [
+     "CompositesWorld",
+     "https://www.compositesworld.com:443/news/park-aerospace-becomes-exclusive-north-american-distributor-for-arianegroup"
+    ]
+   },
+   {
+    "a": "KTOS",
+    "b": "JHTO",
+    "type": "客户",
+    "desc": "Kratos 2026 年 2 月获国防部联合高超音速转化办公室合同，支持高超音速飞行器热防护系统测试评估（与 KRMN 在高超音速热防护上存在竞争）",
+    "src": [
+     "SatNews：Kratos awarded contract to accelerate hypersonic material development",
+     "https://satnews.com/2026/02/18/kratos-awarded-contract-to-accelerate-hypersonic-material-development/"
+    ]
+   }
+  ]
+ },
+ "aerospace/sat/ep": {
+  "updated": "2026-12-13",
+  "note": "卫星推进分化学推进（推力大、适合快速变轨）和电推进（霍尔推力器等，省燃料、适合长期轨道维持）。大星座和国防卫星（SDA）放量后，推力器成了产能瓶颈：据 Payload，Busek 等传统供应商产能已接近上限。上市公司里 L3Harris（原 Aerojet）是最大的综合供应商，Redwire 通过与 Phase Four 合作切入批量电推进。",
+  "companies": {
+   "LHX": {
+    "products": "Aerojet Rocketdyne 化学推进与电推进；12 kW AEPS 霍尔推力器（NASA 月球门户）",
+    "what": "推力器是卫星上的“小发动机”，用来调整轨道、保持位置和寿命结束时离轨。电推进用电把气体加速喷出，耗燃料极少；化学推进推力大，适合快速机动。",
+    "diff": "产品线最全（化学 + 电推进，并在研究核热 / 核电推进）；公司称年产能超过 1,400 台推力器，3D 打印降本约 30%（公司说法）",
+    "ties": "NASA（2025 年交付 3 台 AEPS 用于月球门户 PPE）；美国国防卫星",
+    "src": [
+     [
+      "L3Harris：Delivers most powerful thrusters for NASA's Lunar Gateway",
+      "https://www.l3harris.com/newsroom/press-release/2025/12/l3harris-delivers-most-powerful-thrusters-nasas-lunar-gateway"
+     ],
+     [
+      "L3Harris：Propulsion solutions securing the high ground in space",
+      "https://www.l3harris.com/newsroom/editorial/2025/12/l3harris-propulsion-solutions-securing-high-ground-space"
+     ]
+    ]
+   },
+   "RDW": {
+    "products": "与 Phase Four 合作的可量产电推进（Valkyrie 霍尔推力器，基于 NASA 设计）",
+    "what": "Redwire 主要做卫星零部件和平台，通过合作把小卫星用的电推进做成可以大批量生产的标准件，卖给国防小卫星星座。",
+    "diff": "不是推力器原创厂商，靠合作伙伴技术 + 自身制造能力切入；瞄准国防部小卫星供应链",
+    "ties": "Phase Four（战略合作）；美国国防部小卫星项目",
+    "src": [
+     [
+      "BusinessWire：Redwire Developing Advanced Thruster Technology",
+      "https://www.businesswire.com/news/home/20240709336988/en/Redwire-Developing-Advanced-Thruster-Technology-to-Offer-Reliable-High-Volume-Production-to-Support-DoD-Small-Satellite-Supply-Chain"
+     ]
+    ],
+    "unverified": true
+   }
+  },
+  "relations": [
+   {
+    "a": "RDW",
+    "b": "Phase Four",
+    "type": "合作",
+    "desc": "Redwire 与 Phase Four 签战略合作，批量生产基于 NASA 设计的 Valkyrie 霍尔推力器",
+    "src": [
+     "BusinessWire",
+     "https://www.businesswire.com/news/home/20240709336988/en/Redwire-Developing-Advanced-Thruster-Technology-to-Offer-Reliable-High-Volume-Production-to-Support-DoD-Small-Satellite-Supply-Chain"
+    ]
+   },
+   {
+    "a": "LHX",
+    "b": "NASA",
+    "type": "供应",
+    "desc": "L3Harris（Aerojet）向 NASA 交付 3 台 12 kW AEPS 推力器，用于月球门户动力与推进模块",
+    "src": [
+     "L3Harris",
+     "https://www.l3harris.com/newsroom/press-release/2025/12/l3harris-delivers-most-powerful-thrusters-nasas-lunar-gateway"
+    ]
+   },
+   {
+    "a": "Busek",
+    "b": "Maxar",
+    "type": "供应",
+    "desc": "Busek 向 Maxar 交付 4 台 BHT-6000 霍尔推力器，用于月球门户 PPE；与 LHX 的 AEPS 同在一个模块上",
+    "src": [
+     "Military & Aerospace Electronics",
+     "https://www.militaryaerospace.com/power/news/55316972/busek-delivers-thrusters-for-nasa-lunar-gateway-power-and-propulsion"
+    ]
+   }
+  ]
  }
 }

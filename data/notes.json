@@ -3,6 +3,11 @@
   "NVDA": [
    {
     "date": "2026-12-13",
+    "text": "预期面（政策）偏负：USTR Greer 12-13 称不会为避免中国报复而放松芯片出口管制；据 WSJ 国会推进芯片位置追踪立法（未通过），英伟达已表示支持行业通用防走私要求。",
+    "url": "https://thehill.com/business/6277758-greer-dismisses-china-retaliation/"
+   },
+   {
+    "date": "2026-12-13",
     "text": "预期面偏负（出口管制执行，慢变量）：参议院可能要求鲁比奥、贝森特就芯片转运作证（据 Seeking Alpha 标题，未查证），审查从公司转向行政部门执行；无新财务影响。",
     "url": "https://www.ibtimes.co.uk/kennedy-lutnick-bessent-nvidia-chip-export-inquiry-1835309"
    },
@@ -20,11 +25,6 @@
     "date": "2026-12-11",
     "text": "预期面偏负（政策）：国会审视从英伟达扩展到行政部门的出口管制执行，NDAA 芯片出口条款谈判中，Lutnick 预计 12-17 参院作证；尚无新法规生效。",
     "url": "https://www.scmp.com/tech/tech-war/article/3373940/us-lawmakers-push-tougher-china-export-controls-defence-bill-amid-nvidia-scrutiny"
-   },
-   {
-    "date": "2026-12-11",
-    "text": "产业面 / 基本面（商业模式）改变、预期面偏负：对部分区域云停止卖 GPU，改为自持所有权的整机系统（Vera Rubin 起），配合实地检查与软件定位；大型云不受影响。收入可能从一次性销售变为租赁式确认，折旧进入英伟达报表（Digitimes 判断）。议员会后仍不满，调查扩大到商务部出口管制执行（WSJ，经 TechCrunch）。",
-    "url": "https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995"
    }
   ],
   "ANET": [
@@ -63,6 +63,11 @@
   ],
   "MU": [
    {
+    "date": "2026-12-13",
+    "text": "预期面：12-17 财报前，公司指引收入 615 亿美元、毛利率约 86.25%；卖方一致预期口径不一（约 565 亿~618 亿美元），Bernstein 下调评级、认为常规 DRAM 落后于 HBM——分歧在常规 DRAM 的价格持续性。",
+    "url": "https://www.heygotrade.com/en/news/micron-earnings-preview-revenue-guidance/"
+   },
+   {
     "date": "2026-12-12",
     "text": "预期面：公司指引 Q1 毛利率约 86.25%（Q4 约 87%），S&P Global 提示 2027 年后新增供给可能压价；财报检验价格周期是否见顶。",
     "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/micron-a-look-at-memory-ahead-of-q1-2027-earning"
@@ -81,11 +86,6 @@
     "date": "2026-12-09",
     "text": "资金面 / 预期面偏正：盘中 +11.0% 至 738.20，据 Seeking Alpha 标题与 Barchart，系回购限制在 12 月解除、公司可大规模回购，并伴随资金回流存储 / AI 芯片；基本面（存储价格见顶之争）仍待 12-17 财报。",
     "url": "https://www.barchart.com/story/news/3367407/why-micron-mu-stock-is-up-today"
-   },
-   {
-    "date": "2026-12-07",
-    "text": "预期面卖方分歧加大（已查证）：Bernstein 下调至“与大市同步”、目标价 1,300→760，看 NAND 2027 年中、DRAM 2027 年底见顶；高盛买入、目标 1,100。收 678.12（−6.7%），12-17 财报验证。",
-    "url": "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html"
    }
   ],
   "INTC": [
@@ -160,6 +160,11 @@
    }
   ],
   "QCOM": [
+   {
+    "date": "2026-12-13",
+    "text": "基本面偏负：高管 Duggal 12-10 称内存供应约束未改善、高价可能压低 2027 年部分手机需求，汽车需求有韧性；Counterpoint 预计 2026 年手机 SoC 出货 −20%。",
+    "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/qualcomm-stock-duggal-warns-memory-costs-may-curb-demand/70666080"
+   },
    {
     "date": "2026-11-08",
     "text": "营收不及预期、指引疲弱，内存涨价反噬智能手机需求——半导体按“离 AI 数据中心多近”分化。",
@@ -1367,6 +1372,11 @@
   ],
   "ORCL": [
    {
+    "date": "2026-12-13",
+    "text": "预期面待验证：12-14 财报前，期权隐含约 ±15%（2011 年来最大）；公司指引云收入 +65~71%。资金面约束（举债、未起租租赁承诺 2,880 亿美元）仍是主要分歧，财报中 RPO 与融资表述决定方向。",
+    "url": "https://chipdispatch.com/articles/oracle-braces-for-biggest-earnings-swing"
+   },
+   {
     "date": "2026-12-12",
     "text": "预期面待验证：12-14 盘后财报，公司指引云收入 +65~71%；Morningstar 把外部融资上限 200 亿美元计划是否不变列为首要看点，OpenAI 收入失速报道使 RPO 兑现节奏成为焦点（判断）。",
     "url": "https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries"
@@ -1385,11 +1395,6 @@
     "date": "2026-12-11",
     "text": "预期面：12-14 盘后发 Q2 FY2027 财报，公司指引总收入 +30~34%、云收入 +65~71%；焦点是云收入与现金消耗。",
     "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
-   },
-   {
-    "date": "2026-12-09",
-    "text": "预期面分歧：财报前摩根士丹利下调目标价但态度“建设性”（细节未查证），Truist 以估值过低给出买入；方向待二季度财报验证。",
-    "url": "https://finance.yahoo.com/news/morgan-stanley-rbc-capital-lower-115536485.html"
    }
   ],
   "ADI": [
@@ -1965,6 +1970,10 @@
   ],
   "HEI": [
    {
+    "date": "2026-12-13",
+    "text": "基本面待验证：12-15 盘后财报，一致预期 EPS 1.64、收入约 14.3 亿美元；现价处 2027 前瞻中值~上沿、信号“回调风险”，估值已反映较多预期。"
+   },
+   {
     "date": "2026-12-12",
     "text": "预期面：公司确认 12-15 盘后发 Q4 FY2026，12-16 电话会；现处回调风险区，价格已在 2027 前瞻中值之上。",
     "url": "https://www.accessnewswire.com/viewarticle.aspx?id=1548135"
@@ -1977,12 +1986,21 @@
   ],
   "ACN": [
    {
+    "date": "2026-12-13",
+    "text": "预期面：12-17 财报前一致预期 EPS 3.94、收入约 194 亿美元；新签单和生成式 AI 订单是“AI 替代咨询外包”的直接验证。"
+   },
+   {
     "date": "2026-12-12",
     "text": "预期面：12-17 发 Q1 FY2027，公司已不再单列 AI 订单，上季新签 +4%；系统集成与应用开发占收入近半，被 AI 编程替代是市场担忧（Susquehanna）。",
     "url": "https://news.ifyouspent.com/en/news/accenture-earnings-what-to-watch-december-2026"
    }
   ],
   "JBL": [
+   {
+    "date": "2026-12-13",
+    "text": "预期面：12-16 财报前，据 Earnings Whispers 一致预期 EPS 4.00、耳语数 4.20 在指引上沿，焦点是全年 EPS 17.55 目标与 AI 产能爬坡成本（snapshot 一致预期 4.05）。",
+    "url": "https://finviz.com/news/431493/jabils-ai-boom-meets-a-skeptical-market-as-whisper-sits-at-top-of-guidance"
+   },
    {
     "date": "2026-12-12",
     "text": "产业面 / 预期面：公司指引 FY27 AI 相关收入约 221 亿美元（+54%）、核心营业利润率 6.1%；12 月中旬 Q1 财报检验 AI 机柜订单是否受 neocloud 融资收缩影响。",
@@ -1995,10 +2013,21 @@
     "text": "资金面偏负（被动）：Nasdaq 官方确认 12-21 调出纳指 100；基本面无新信息。",
     "url": "https://finance.yahoo.com/markets/world-indices/articles/nasdaq-announces-annual-reconstitution-nasdaq-010000347.html"
    }
+  ],
+  "AAPL": [
+   {
+    "date": "2026-12-13",
+    "text": "产业面小幅偏正（据报道）：Gurman 称 2027 年将推智能眼镜、带摄像头 AirPods 并加建服务器提升 Apple Intelligence；基本面短期受内存成本压毛利（本季指引约 45~46%，来源间有分歧）。",
+    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+   }
   ]
  },
  "sectors": {
   "ai": [
+   {
+    "date": "2026-12-13",
+    "text": "政策面继续收紧：USTR 称不放松对华芯片管制，国会推进芯片位置追踪立法（据 WSJ，未通过），G20 期间美中 AI 对话据报停滞。对 NVDA 等是预期面慢变量；需求面本周看 ORCL（12-14）、MU（12-17）财报。"
+   },
    {
     "date": "2026-12-12",
     "text": "纳指 100 年度调整官方确认：Anthropic 调入、CoreWeave 调出（12-21 生效），被动资金在 AI 链内部从 neocloud 流向模型公司；下周 ORCL、MU 财报分别检验融资端与价格端。"
@@ -2014,10 +2043,6 @@
    {
     "date": "2026-12-11",
     "text": "产业面：Q3 全球托管收入 200 亿美元、TTM 同比 +18%（Synergy），超大规模厂商约占 42%；需求向付得起溢价、签得了长约的客户集中，压力在 neocloud 融资端而非需求端。 新增：NVDA 对部分区域云改为自持整机、出租式供货（Vera Rubin 起），出口管制从罚款风险变成商业模式改变，neocloud 的资产所有权与融资方式面临重估。"
-   },
-   {
-    "date": "2026-12-10",
-    "text": "12-10 普跌（纳指 −3.03%）的主线是 AI 融资链：Nscale 停工、NVDA 10-Q 的 neocloud 风险披露、ERCOT 取消 18 个项目（约 11.2GW）三件事叠加，抛售从 GPU / neocloud 扩散到设备、电力和建设；AVGO 逆势 +2.0%，CIEN、TSMC 的收入数据仍在加速。判断：产业面的瓶颈已从芯片供给转到融资与电力。"
    }
   ],
   "quantum": [
@@ -2115,25 +2140,101 @@
  "daily": [
   {
    "date": "2026-12-13",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）周日休市，资金面与情绪面沿用 12-11 收盘读数（钱贵 / 紧缩，偏悲观）。【06:28 更新，含 Summizer 新增的 1 篇】据 Tom's Hardware 标题与 FourWeekMBA，百度 PaddlePaddle 开源仓库中一份已被清空的 bug 报告提到在 768 个“B30Z”节点（约 6,144 颗 GPU）上训练文心模型，13 个帖子同时引用 sm_103（英伟达 B300 / GB300 的算力代号）；芯片来源和真实身份均未证实，属单一来源报道。这是 NVDA 预期面（出口管制执行）的又一条偏负线索，正好落在 12-17 Lutnick 参院作证之前，可能强化国会收紧执行的声音（判断），但没有新法规或新财务数据。航天方面，NASASpaceflight 称 Starship Flight 16 最早 12-20 发射、Booster 24 已运抵肯尼迪航天中心，第二发射场 LC-39A 预计 2027 年 2 月中旬后激活，属产业面小幅偏正。五个面的整体结论不变。【12:28 更新，含 Summizer 新增的 1 篇】据 Seeking Alpha 标题，参议院可能要求国务卿鲁比奥、财长贝森特就英伟达芯片转运事件作证（细节未查证）；IBTimes 此前报道参议员 Kennedy 称贝森特、Lutnick 都应宣誓作证。这是 12-17 Lutnick 作证这条线的延伸，问题从“公司是否知情”继续转向“行政部门执行出口管制是否失职”，NVDA 预期面（中国 / 出口管制）仍是偏负的慢变量，没有新法规或新财务数据。Summizer 新增的一篇是 TechCrunch 转述的 Anthropic 自家用户调查（约 49 万人，安全诉求 32%、可及性 27%，公司自有数据、未经独立验证），与五个板块的财务和资金面无直接关系。五个面整体结论不变。",
+   "market": "【14:20 完整研判，含今天 Summizer 新增的 3 篇（2 篇已在早间增量写入）】周日休市，行情沿用 12-11 收盘：资金面得分 17（钱贵 / 紧缩：10 年期美债 4.88%、一年 +72bp，美元指数约 105.5）；情绪面热度 34（偏悲观：CNN 恐贪 24.5 极度恐惧、VIX 23.2 处一年 86% 分位，Put/Call 0.87）。浪位不变：AI 一、二浪“财报已改善，价格未反映”，量子二浪同样，航空航天三浪“价格先行，财报待验证”，机器人与自动驾驶未启动。周末的新信息集中在 NVDA 等芯片股的预期面（政策）：美国贸易代表 Greer 12-13 称不会为避免中国报复而放松芯片出口管制（The Hill）；据 WSJ（经 Seeking Alpha），国会在推进要求先进 AI 芯片具备位置追踪的《芯片安全法》，希望并入年度国防法案，尚未通过；习近平 12-13~16 出席迈阿密 G20，12-15 与特朗普晚宴，据报白宫不预期有公告。资金面上，明尼阿波利斯联储主席 Kashkari 12-13 称没有看到 AI 是“完全的泡沫”，但预计短期会有错配投资（Reuters）——这是一位官员的看法，不改变 12-09 加息后“钱贵”的读数。整体结论不变：压力来自紧缩的资金面和 AI 基建融资端，需求端暂无新的负面数据。本周是验证周：ORCL（12-14 盘后，期权隐含约 ±15%）、HEI 与 NDSN（12-15）、JBL（12-16，据日历）、MU（12-17，公司指引收入 615 亿美元 ±15 亿）、ACN（12-17）、Lutnick 参院作证（12-17）。宏观博主（美投，11-28）认为 12-09 议息若不转向就难免恐慌；联储随后确实加息且偏鹰，恐贪指数跌入极度恐惧，与本站资金面、情绪面读数一致；不一致在于本周压力的直接来源是 AI 基建融资端，而不是他强调的利率本身（判断）。本段之前的两次增量更新见下。\n\n【早间增量】周日休市，资金面与情绪面沿用 12-11 收盘读数（钱贵 / 紧缩，偏悲观）。【06:28 更新，含 Summizer 新增的 1 篇】据 Tom's Hardware 标题与 FourWeekMBA，百度 PaddlePaddle 开源仓库中一份已被清空的 bug 报告提到在 768 个“B30Z”节点（约 6,144 颗 GPU）上训练文心模型，13 个帖子同时引用 sm_103（英伟达 B300 / GB300 的算力代号）；芯片来源和真实身份均未证实，属单一来源报道。这是 NVDA 预期面（出口管制执行）的又一条偏负线索，正好落在 12-17 Lutnick 参院作证之前，可能强化国会收紧执行的声音（判断），但没有新法规或新财务数据。航天方面，NASASpaceflight 称 Starship Flight 16 最早 12-20 发射、Booster 24 已运抵肯尼迪航天中心，第二发射场 LC-39A 预计 2027 年 2 月中旬后激活，属产业面小幅偏正。五个面的整体结论不变。【12:28 更新，含 Summizer 新增的 1 篇】据 Seeking Alpha 标题，参议院可能要求国务卿鲁比奥、财长贝森特就英伟达芯片转运事件作证（细节未查证）；IBTimes 此前报道参议员 Kennedy 称贝森特、Lutnick 都应宣誓作证。这是 12-17 Lutnick 作证这条线的延伸，问题从“公司是否知情”继续转向“行政部门执行出口管制是否失职”，NVDA 预期面（中国 / 出口管制）仍是偏负的慢变量，没有新法规或新财务数据。Summizer 新增的一篇是 TechCrunch 转述的 Anthropic 自家用户调查（约 49 万人，安全诉求 32%、可及性 27%，公司自有数据、未经独立验证），与五个板块的财务和资金面无直接关系。五个面整体结论不变。",
    "sectors": {
-    "ai": "【06:28】预期面偏负（政策线索，未证实）：据 FourWeekMBA，百度员工在开源仓库引用“B30Z”芯片（sm_103 对应 B300 / GB300）共 34 次，一份已清空的报告称用约 6,144 颗训练文心模型；英伟达、百度未表态。若被证实，出口管制执行的审查会从行政部门扩到芯片流向，NVDA 的“交付和收入确认方式逆风”多一项（判断）。【12:28】预期面（政策）延续偏负：据 Seeking Alpha 标题，参议院可能要求鲁比奥、贝森特就英伟达芯片转运作证（细节未查证），国会审查对象扩大到行政部门的出口管制执行，验证点仍是 12-17 Lutnick 作证。",
-    "quantum": "无重要新信息",
-    "robotics": "无重要新信息",
-    "aerospace": "【06:28】产业面小幅偏正：Starship Flight 16 的 Ship 43、Booster 23 均已完成静态点火（Pad 2 喷水系统故障修复耗时 5 天），最早 12-20 发射，年内可用窗口 12-20~23、12-28~30；Booster 24 已运抵 KSC，LC-39A 激活与首发约 2027 年 2 月中旬或更晚。发射节奏的瓶颈正从生产转向发射场与地面设施，第二发射场能分散单点故障（Summizer 文章观点）。SpaceX 未上市，对公开市场是情绪与边际订单传导。",
-    "autonomous": "无重要新信息"
+    "ai": "【14:20】预期面（政策）继续偏负：Greer 表态不放松出口管制；国会推进芯片位置追踪立法（据 WSJ，未通过），英伟达已从反对转为支持行业通用的防走私要求（MIT Technology Review 11 月报道）；据 Bloomberg，G20 前美方对中国的芯片报复威胁不为所动。需求面待本周验证：ORCL 指引云收入 +65~71%、分析师预期 OCI 约 90.8 亿美元（+122%），市场同时盯 2,880 亿美元尚未起租的租赁承诺与融资；MU 指引毛利率约 86.25%。产业面小幅偏正：据 Gurman（经 TechCrunch），苹果 2027 年要加建服务器提升 Apple Intelligence，并推带摄像头的 AirPods 与智能眼镜（据报道），端侧 AI 入口在扩展。\n【06:28】预期面偏负（政策线索，未证实）：据 FourWeekMBA，百度员工在开源仓库引用“B30Z”芯片（sm_103 对应 B300 / GB300）共 34 次，一份已清空的报告称用约 6,144 颗训练文心模型；英伟达、百度未表态。若被证实，出口管制执行的审查会从行政部门扩到芯片流向，NVDA 的“交付和收入确认方式逆风”多一项（判断）。【12:28】预期面（政策）延续偏负：据 Seeking Alpha 标题，参议院可能要求鲁比奥、贝森特就英伟达芯片转运作证（细节未查证），国会审查对象扩大到行政部门的出口管制执行，验证点仍是 12-17 Lutnick 作证。",
+    "quantum": "无重要新信息（ARQQ 12-17 发财报）。",
+    "robotics": "无重要新信息。苹果据报道的“机器人化 HomeView”只有一句话，看不出形态，暂不计入板块信号。",
+    "aerospace": "【14:20】无新的财务数据。HEI 12-15 盘后发财报（一致预期 EPS 1.64、收入约 14.3 亿美元），现价处 2027 前瞻中值~上沿、信号“回调风险”，是三浪“价格先行，财报待验证”的一个检验点。\n【06:28】产业面小幅偏正：Starship Flight 16 的 Ship 43、Booster 23 均已完成静态点火（Pad 2 喷水系统故障修复耗时 5 天），最早 12-20 发射，年内可用窗口 12-20~23、12-28~30；Booster 24 已运抵 KSC，LC-39A 激活与首发约 2027 年 2 月中旬或更晚。发射节奏的瓶颈正从生产转向发射场与地面设施，第二发射场能分散单点故障（Summizer 文章观点）。SpaceX 未上市，对公开市场是情绪与边际订单传导。",
+    "autonomous": "无重要新信息。"
    },
    "watch": [
     {
-     "t": "NVDA",
-     "why": "据单一来源报道百度可能用约 6,144 颗 B300 级 GPU 训练模型（未证实）；12-11 收 127.53，处 2027 前瞻区间下沿~中值（86.31 / 156.19 / 229.04），低于中值约 18%。看 12-17 Lutnick 参院作证是否提及。 12-13 午间：参议院可能要求鲁比奥、贝森特也就芯片转运作证（据标题，未查证）。"
+     "t": "ORCL",
+     "why": "12-14 盘后发 FY27 Q2：公司指引收入 +30~34%、云收入 +65~71%、EPS 1.85~1.93，一致预期约 1.89 / 213 亿美元；期权隐含约 ±15%，为 2011 年来最大。看 RPO、资本开支、融资与 2,880 亿美元未起租的租赁承诺。12-11 收 97.18，2027 前瞻区间 72.77 / 119.02 / 178.97（下沿~中值，低于中值约 18%）。"
     },
     {
-     "t": "BIDU",
-     "why": "同一报道的另一方，若证实将面临美方出口管制追责风险（判断）；12-11 收 65.84（+6.9%），处 2027 前瞻区间下沿~中值（33.15 / 80.64 / 176.93）。"
+     "t": "MU",
+     "why": "12-17 发 FY27 Q1：公司指引收入 615 亿美元 ±15 亿、EPS 38.15、毛利率约 86.25%（CFO 称为全年低点）；一致预期各家口径不一（约 565 亿~618 亿美元）。12-11 收 756.75，2027 前瞻区间 438.70 / 926.83 / 1985.51（下沿~中值，低于中值约 18%）。"
+    },
+    {
+     "t": "NVDA",
+     "why": "周末政策面偏负：Greer 称不放松管制、国会推进芯片位置追踪立法（据 WSJ）、12-15 特朗普—习近平晚宴、12-17 Lutnick 作证。12-11 收 127.53，2027 前瞻区间 86.31 / 156.19 / 229.04（下沿~中值，低于中值约 18%）。"
+    },
+    {
+     "t": "JBL",
+     "why": "12-16 发 FY27 Q1（据日历），一致预期 EPS 约 4.05、收入约 110 亿美元，据 Earnings Whispers“耳语数”4.20 在指引上沿；看全年 EPS 17.55 目标是否维持、AI 机柜与液冷产能爬坡。12-11 收 233.01，2027 前瞻区间 198.60 / 285.38 / 395.47（下沿~中值，低于中值约 18%）。"
+    },
+    {
+     "t": "HEI",
+     "why": "12-15 盘后发财报，一致预期 EPS 1.64、收入约 14.3 亿美元；信号“回调风险”，一个月 +4%，12-11 收 363.94，2027 前瞻区间 214.87 / 297.90 / 410.77（中值~上沿，高于中值约 22%）。"
+    },
+    {
+     "t": "ACN",
+     "why": "12-17 发 FY27 Q1，一致预期 EPS 3.94、收入约 194 亿美元；是“AI 是否替代咨询外包”的直接读数（看新签单、生成式 AI 订单）。12-11 收 238.93，2027 前瞻区间 203.11 / 277.18 / 377.26（下沿~中值，低于中值约 14%）。"
+    },
+    {
+     "t": "AAPL",
+     "why": "据 Gurman（经 TechCrunch），2027 年将是苹果产品最密集的一年：多款 iPhone、智能眼镜（据报道 WWDC 2027 发布）、带摄像头 AirPods、加建服务器；但本季毛利率指引受内存成本挤压。12-11 收 338.65，2027 前瞻区间 174.87 / 295.60 / 442.35（中值~上沿，高于中值约 15%）。"
+    },
+    {
+     "t": "QCOM",
+     "why": "高管 Duggal 12-10 称内存供应约束没有改善、高价可能压低 2027 年部分需求（据 ad-hoc-news）；Counterpoint 预计 2026 年手机 SoC 出货 −20%。12-11 收 155.65，2027 前瞻区间 118.92 / 190.63 / 284.70（下沿~中值，低于中值约 18%）。"
     }
    ],
    "sources": [
+    [
+     "The Hill：Jamieson Greer dismisses fears of China retaliation over AI chip curbs",
+     "https://thehill.com/business/6277758-greer-dismisses-china-retaliation/"
+    ],
+    [
+     "Seeking Alpha：Congress advances AI chip-tracking legislation to combat smuggling into China",
+     "https://seekingalpha.com/news/4681945-congress-advances-ai-chip-tracking-legislation-to-combat-smuggling-into-china"
+    ],
+    [
+     "MIT Technology Review：Nvidia privately confirmed it could track chips to fight smuggling",
+     "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/"
+    ],
+    [
+     "piQ：Xi to attend G20 summit in Miami December 13 to 16, Beijing says",
+     "https://piqmarkets.com/story/xi-to-attend-g20-summit-in-miami-december-13-to-16-beijing-says"
+    ],
+    [
+     "Bloomberg：Xi Arrives for G20 as US Shrugs Off China's Chip Threats",
+     "https://www.bloomberg.com/news/newsletters/2026-12-13/xi-arrives-for-g20-as-us-shrugs-off-china-s-chip-threats"
+    ],
+    [
+     "Reuters（经 Yahoo）：Fed's Kashkari says he is not seeing signs AI industry is a bubble",
+     "https://finance.yahoo.com/technology/ai/articles/feds-kashkari-says-not-seeing-164620346.html"
+    ],
+    [
+     "Alphastreet：Oracle (ORCL) Q2 2027 Preview: EPS Est. $1.89, Reports on December 14",
+     "https://news.alphastreet.com/oracle-orcl-q2-2027-preview-eps-est-1-89-reports-on-december-14/"
+    ],
+    [
+     "Chip Dispatch：Oracle Earnings Preview: 15% Stock Swing Expected",
+     "https://chipdispatch.com/articles/oracle-braces-for-biggest-earnings-swing"
+    ],
+    [
+     "Gotrade：Micron Earnings Due Dec. 17, Revenue Guided at $61.5 Billion",
+     "https://www.heygotrade.com/en/news/micron-earnings-preview-revenue-guidance/"
+    ],
+    [
+     "Finviz / Earnings Whispers：Jabil's AI boom meets a skeptical market as whisper sits at top of guidance",
+     "https://finviz.com/news/431493/jabils-ai-boom-meets-a-skeptical-market-as-whisper-sits-at-top-of-guidance"
+    ],
+    [
+     "TechCrunch：Next year, Apple could launch smart glasses and so many iPhones",
+     "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+    ],
+    [
+     "MacRumors：Apple's Smart Glasses Strategy Hinges on Siri and iPhone Apps",
+     "https://macrumors.com/2026/11/15/apple-smart-glasses-hinge-on-siri"
+    ],
+    [
+     "ad-hoc-news：Qualcomm stock: Duggal warns memory costs may curb demand",
+     "https://www.ad-hoc-news.de/boerse/news/corporate-news/qualcomm-stock-duggal-warns-memory-costs-may-curb-demand/70666080"
+    ],
     [
      "FourWeekMBA：Baidu's Paddle Repos Cite 'B30Z' 34 Times, 13 With SM 10.3",
      "https://fourweekmba.com/ai-baidus-paddle-repos-cite-b30z-34-times-13-with-sm-10-3/"
@@ -4608,15 +4709,23 @@
    ]
   }
  ],
- "updated": "2026-12-13T12:28",
+ "updated": "2026-12-13T14:27",
  "trend": {
   "NVDA": {
-   "date": "2026-12-11",
+   "date": "2026-12-13",
    "dir": "分化",
-   "text": "顺风：数据中心需求没有新的负面数据，大型云（约占数据中心收入一半以上）不受出口管制新做法影响，AVGO / MU 等同链公司今天反弹。逆风从“下游融资”进一步变成“商业模式改变”：对部分区域云改为自持整机、按期出租（Vera Rubin 起），配合实地检查与位置核验；国会审视扩展到行政部门。12-11 收 127.53（+1.6%），一个月 −26.5%。判断：需求端顺风、交付和收入确认方式逆风，短期由政策与 neocloud 融资链主导。",
+   "text": "顺风：数据中心需求没有新的负面数据，大型云（约占数据中心收入一半以上）不受出口管制新做法影响，AVGO / MU 等同链公司今天反弹。逆风从“下游融资”进一步变成“商业模式改变”：对部分区域云改为自持整机、按期出租（Vera Rubin 起），配合实地检查与位置核验；国会审视扩展到行政部门。12-11 收 127.53（+1.6%），一个月 −26.5%。判断：需求端顺风、交付和收入确认方式逆风，短期由政策与 neocloud 融资链主导。 12-13：USTR Greer 称不会为避免报复而放松对华管制；国会推进芯片位置追踪立法（据 WSJ），英伟达已转为支持行业通用防走私要求；12-15 特朗普—习近平 G20 晚宴，白宫称不预期公告。判断：政策面是持续的慢逆风，而不是一次性事件。",
    "miss": "前瞻区间按分析师 EPS 外推，没有反映：区域云业务改为出租后收入确认递延、资产留在自身资产负债表上带来的折旧与资金占用；neocloud 客户融资失败导致订单推迟；调查结论可能带来的罚款与出口限制（判断）。",
    "watch": "2027-02-24 财报：数据中心收入里大型云与 neocloud 的占比、是否披露出租式供货的规模与会计处理；Lutnick 12-17 参院作证；Nscale / CoreWeave 融资与项目复工。",
    "src": [
+    [
+     "The Hill：Jamieson Greer dismisses fears of China retaliation over AI chip curbs",
+     "https://thehill.com/business/6277758-greer-dismisses-china-retaliation/"
+    ],
+    [
+     "Seeking Alpha：Congress advances AI chip-tracking legislation to combat smuggling into China",
+     "https://seekingalpha.com/news/4681945-congress-advances-ai-chip-tracking-legislation-to-combat-smuggling-into-china"
+    ],
     [
      "DCD：Nvidia to stop selling GPUs to some regional cloud providers",
      "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/"
@@ -4675,12 +4784,20 @@
    ]
   },
   "MU": {
-   "date": "2026-12-11",
+   "date": "2026-12-13",
    "dir": "分化",
-   "text": "存储仍在价格驱动的上行周期：公司称 FY2027 产能大部分已被锁定，HBM 份额目标向 DRAM 整体份额看齐。卖方分歧集中在拐点时间（BNP 认为供需最早 2027 年中平衡）。12-11 随芯片股 +6.6% 收 756.75，一个月 −6.7%。12-17 财报的核心问题是毛利率是“中途站还是高点”（Motley Fool），S&P Global 前瞻同样聚焦价格与资本开支。",
+   "text": "存储仍在价格驱动的上行周期：公司称 FY2027 产能大部分已被锁定，HBM 份额目标向 DRAM 整体份额看齐。卖方分歧集中在拐点时间（BNP 认为供需最早 2027 年中平衡）。12-11 随芯片股 +6.6% 收 756.75，一个月 −6.7%。12-17 财报的核心问题是毛利率是“中途站还是高点”（Motley Fool），S&P Global 前瞻同样聚焦价格与资本开支。 12-13：公司对 12-17 季度指引收入 615 亿美元 ±15 亿、毛利率约 86.25%，CFO 称本季是全年毛利率低点；Bernstein 下调至“与大盘持平”，认为常规 DRAM 到 2027 年落后于 HBM（据 Investing.com）。",
    "miss": "前瞻 EPS 按当前价格外推，没有反映：价格上行刺激的扩产（上半财年资本开支约 250 亿美元，据前瞻文章）、下游 neocloud 融资收缩导致的需求放缓，以及 DRAM 价格操纵诉讼（判断）。",
    "watch": "12-17 财报：毛利率与下季指引、HBM4 / HBM4E 量产时间、资本开支是否再上调、对 2027 供需的表述。",
    "src": [
+    [
+     "Gotrade：Micron Earnings Due Dec. 17, Revenue Guided at $61.5 Billion",
+     "https://www.heygotrade.com/en/news/micron-earnings-preview-revenue-guidance/"
+    ],
+    [
+     "Investing.com：Micron earnings analysis: questions answered and next catalysts",
+     "https://au.investing.com/news/stock-market-news/micron-earnings-analysis-questions-answered-and-next-catalysts-93CH-4669164"
+    ],
     [
      "Motley Fool：Micron Reports Dec. 17: The Memory-Cycle Number to Watch",
      "https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch"
@@ -4688,10 +4805,6 @@
     [
      "S&P Global：Micron — a look at memory ahead of Q1 2027 earnings",
      "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/micron-a-look-at-memory-ahead-of-q1-2027-earning"
-    ],
-    [
-     "Seeking Alpha：Micron Technology climbs 7% as semiconductor stocks move higher",
-     "https://seekingalpha.com/symbol/MU/news?source=feed_symbol_MU"
     ]
    ]
   },
@@ -4797,12 +4910,20 @@
    ]
   },
   "ORCL": {
-   "date": "2026-12-08",
+   "date": "2026-12-13",
    "dir": "逆风",
-   "text": "顺风：OpenAI 等大合同带来的剩余履约义务规模巨大，Citi 称其结果“稳定”、维持指引（据 Seeking Alpha 标题）。逆风：为建设数据中心大幅举债（据报道长期债务约 1,180 亿美元，另有约 390 亿美元资本 / 租赁义务），2065 年到期债券跌到 67 美分、收益率约 9%，穆迪评级距垃圾级两档、展望负面；公司称到 2030 财年新增资本市场融资上限 200 亿美元。判断：由“分化”调为“逆风”，资金面约束已经从预期变成价格。",
+   "text": "顺风：OpenAI 等大合同带来的剩余履约义务规模巨大，Citi 称其结果“稳定”、维持指引（据 Seeking Alpha 标题）。逆风：为建设数据中心大幅举债（据报道长期债务约 1,180 亿美元，另有约 390 亿美元资本 / 租赁义务），2065 年到期债券跌到 67 美分、收益率约 9%，穆迪评级距垃圾级两档、展望负面；公司称到 2030 财年新增资本市场融资上限 200 亿美元。判断：由“分化”调为“逆风”，资金面约束已经从预期变成价格。 12-13：财报前公司指引云收入 +65~71%、分析师预期 OCI 约 90.8 亿美元（+122%），期权隐含 ±15%；最新文件显示 2,880 亿美元尚未起租、期限 15~19 年的租赁承诺（据 Alphastreet 等前瞻）。判断维持“逆风”：需求端数字可能很好，但资金面的问题要看自由现金流和融资安排。",
    "miss": "前瞻区间按 EPS 一致预期推算，没有反映：客户（OpenAI）付款能力与合同集中度、融资成本上升对自由现金流的侵蚀、评级下调到垃圾级的连锁影响（判断）。",
-   "watch": "债券价格 / CDS、资本开支与自由现金流、RPO 中 OpenAI 占比、信用评级变化。",
+   "watch": "12-14 财报：RPO 与 OpenAI 占比、FY27 收入≥900 亿美元 / EPS 8.10 指引是否维持、资本开支与自由现金流、融资需求与稀释；债券价格 / CDS、评级。",
    "src": [
+    [
+     "Alphastreet：Oracle (ORCL) Q2 2027 Preview: EPS Est. $1.89, Reports on December 14",
+     "https://news.alphastreet.com/oracle-orcl-q2-2027-preview-eps-est-1-89-reports-on-december-14/"
+    ],
+    [
+     "Chip Dispatch：Oracle Earnings Preview: 15% Stock Swing Expected",
+     "https://chipdispatch.com/articles/oracle-braces-for-biggest-earnings-swing"
+    ],
     [
      "AI Bubble Debate Turns to Bonds as Oracle Notes Hit 67 Cents（Gotrade）",
      "https://www.heygotrade.com/en/news/ai-bubble-bond-market-oracle-nvidia-notes/"
@@ -5074,12 +5195,16 @@
    ]
   },
   "INTC": {
-   "date": "2026-11-08",
+   "date": "2026-12-13",
    "dir": "分化",
-   "text": "数据中心业务 +78%，验证了“Agent 带动 CPU 需求”；但客户端业务在下滑、指引疲弱，财报日股价跌超 30%；代工业务（18A）仍在烧钱。",
+   "text": "数据中心业务 +78%，验证了“Agent 带动 CPU 需求”；但客户端业务在下滑、指引疲弱，财报日股价跌超 30%；代工业务（18A）仍在烧钱。 12-13 重审：11-18 CEO 陈立武宣布首个 18A（18A-P 节点）外部客户，未披露名称和金额，称良率约 70%；同日微软成为 EMIB 先进封装首个公开客户（据 TIKR / Benzinga）。代工业务 2025 年亏损 103 亿美元、外部收入仅 3.07 亿美元。现价 54.65 处 2027 前瞻下沿~中值（中值 56.47），一个月 −13%。判断：代工二元风险有所缓和，但仍未有可量化的外部收入。",
    "miss": "前瞻区间没有区分数据中心和 PC 两块完全不同的业务，也反映不了代工业务成败这个二元结果。",
-   "watch": "数据中心收入、18A 外部客户、代工亏损。",
+   "watch": "2027-01-28 财报：18A 外部客户收入与名单、代工亏损、数据中心收入、客户端业务在内存涨价下的表现。",
    "src": [
+    [
+     "TIKR：Intel Signs Its First Outside Customer on 18A",
+     "https://www.tikr.com/blog/intel-first-outside-customer-18a-tsmc-parity-lip-bu-tan"
+    ],
     [
      "SiliconANGLE：英特尔财报后大跌",
      "https://siliconangle.com/2026/10/29/shares-of-intel-plummet-more-than-20-following-weak-guidance-blamed-on-pc-market-slowdown/"
@@ -5087,12 +5212,20 @@
    ]
   },
   "QCOM": {
-   "date": "2026-11-08",
+   "date": "2026-12-13",
    "dir": "逆风",
-   "text": "内存涨价推高手机成本、压制需求，高通营收不及预期、指引疲弱；苹果自研基带在逐步替代它。",
+   "text": "内存涨价推高手机成本、压制需求，高通营收不及预期、指引疲弱；苹果自研基带在逐步替代它。 12-13 重审：高管 Duggal 12-10 称内存供应约束未改善、高价可能压低 2027 年部分需求，汽车需求有韧性；Counterpoint 预计 2026 年手机 SoC 出货 −20%、高通份额由 25% 降到 22%，公司已提价转嫁成本。数据中心（AI200 / Cirrascale 测试）仍处早期、未单独披露收入。现价 155.65 处 2027 前瞻下沿~中值（中值 190.63）。判断维持“逆风”。",
    "miss": "手机行业被内存成本反噬是周期性的，但失去苹果是结构性的，一致预期的下修可能还没走完。",
    "watch": "苹果订单占比、手机出货量、汽车和物联网收入占比。",
    "src": [
+    [
+     "Counterpoint：Qualcomm shares slide as memory chip shortage hits smartphone market",
+     "https://counterpointresearch.com/en/insights/qualcomm-shares-slide-as-memory-shortage-hits-smartphone-market"
+    ],
+    [
+     "ad-hoc-news：Qualcomm stock: Duggal warns memory costs may curb demand",
+     "https://www.ad-hoc-news.de/boerse/news/corporate-news/qualcomm-stock-duggal-warns-memory-costs-may-curb-demand/70666080"
+    ],
     [
      "SiliconANGLE：高通营收不及预期",
      "https://siliconangle.com/2026/11/04/qualcomms-stock-falls-on-revenue-miss-and-weak-guidance-arm-and-globalfoundries-do-little-better/"
@@ -7201,6 +7334,61 @@
     [
      "NewSpace Economy：Firefly Aerospace's Alpha, Antares 330 and Eclipse launch programs",
      "https://newspaceeconomy.ca/2026/11/14/firefly-aerospace-s-alpha-antares-330-and-eclipse-launch-programs/"
+    ]
+   ]
+  },
+  "AAPL": {
+   "date": "2026-12-13",
+   "dir": "分化",
+   "text": "顺风：据 Gurman（经 TechCrunch / MacRumors），2027 年是苹果产品最密集的一年——多款 iPhone、首款智能眼镜（据报道 WWDC 2027 发布、首代无显示屏）、带摄像头的 AirPods，并加建服务器支持 Apple Intelligence，端侧 AI 入口从手机扩到随身设备。逆风：内存涨价挤压毛利，公司本季毛利率指引约 45~46%（另有来源称 47~48% 含一次性关税退款，口径有分歧），过去 30 天 FY27 EPS 下修多于上修（23 次对 8 次，据 Yahoo Finance）。现价 338.65 处 2027 前瞻中值~上沿（中值 295.6）。",
+   "miss": "前瞻区间按一致预期 EPS 推算，没有反映：内存周期对硬件毛利的持续挤压（价格与采购承诺）、Siri 重建依赖 Google Gemini 的成本与议价、智能眼镜作为新品类的成败与隐私监管（判断）。",
+   "watch": "2027-01-28 财报：毛利率与内存成本表述、服务收入增速、iPhone 量价；WWDC 2027 是否发布眼镜、Siri 能力。",
+   "src": [
+    [
+     "TechCrunch：Next year, Apple could launch smart glasses and so many iPhones",
+     "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+    ],
+    [
+     "MacRumors：Apple's Smart Glasses Strategy Hinges on Siri and iPhone Apps",
+     "https://macrumors.com/2026/11/15/apple-smart-glasses-hinge-on-siri"
+    ],
+    [
+     "Yahoo Finance：Apple earnings beat expectations, but rising chip costs worry investors",
+     "https://finance.yahoo.com/markets/stocks/articles/apple-earnings-beat-expectations-rising-061643776.html"
+    ]
+   ]
+  },
+  "TXN": {
+   "date": "2026-12-13",
+   "dir": "顺风",
+   "text": "模拟芯片周期在复苏：Q3 2026 收入 60.6 亿美元、同比 +27.7%，工业 +40% 以上，数据中心收入约翻倍、占约 13% 并单列为终端市场；UBS 会议上公司称工业、汽车、数据中心需求都在上升、未见客户囤货，嵌入式约滞后模拟一年。逆风：公司自己提示若周期暂停或 AI 需求降温，增速会变；一个月 −11%。现价 275.85 处 2027 前瞻下沿~中值（中值 337.85）。",
+   "miss": "前瞻区间没有反映：自建 12 英寸产能折旧高峰对毛利率的压制与周期下行时的经营杠杆反向；数据中心电源需求与 AI 资本开支的联动（判断）。",
+   "watch": "2027-01-26 财报：工业与数据中心收入增速、毛利率、下季指引、库存天数。",
+   "src": [
+    [
+     "Investing.com：Texas Instruments at UBS tech conference: demand, pricing and capacity",
+     "https://www.investing.com/news/transcripts/texas-instruments-at-ubs-tech-conference-demand-pricing-and-capacity-93CH-5059353"
+    ],
+    [
+     "StockStory：TXN Q3 deep dive: industrial and data center growth drive outlook upgrade",
+     "https://stockstory.org/us/stocks/nasdaq/txn/news/earnings-call/txn-q3-deep-dive-industrial-and-data-center-growth-drive-outlook-upgrade"
+    ]
+   ]
+  },
+  "TXT": {
+   "date": "2026-12-13",
+   "dir": "分化",
+   "text": "顺风：公务机（Textron Aviation）Q3 收入 +14%、交付 51 架、售后 +10%，公司上调 2026 年 EPS 至 6.55~6.65 美元；国会批准陆军 MV-75 拨款请求，消除了此前的下行风险。逆风：Bell 收入 −9%，MV-75 低速初始生产合同若推迟到明年可能计提，临时拨款下 2027 年资金节奏不确定。现价 81.06 处 2027 前瞻下沿~中值（中值 99.28）。",
+   "miss": "前瞻区间没有反映：MV-75 从研发转生产阶段的固定价格风险与计提、公务机需求对利率和财富效应的周期敏感（判断）。",
+   "watch": "2027-01-27 财报：公务机交付与订单储备、MV-75 LRIP 授予时间与计提、2027 年指引。",
+   "src": [
+    [
+     "Yahoo Finance：TXT Q3 deep dive: aviation growth, defense contract milestones",
+     "https://finance.yahoo.com/markets/stocks/articles/txt-q3-deep-dive-aviation-002700932.html"
+    ],
+    [
+     "NewsFellow：Textron Q3 2026: 51 Jets Delivered, Bell Revenue Down 9%, Outlook Raised",
+     "https://newsfellow.com/textron-q3-2026-aviation-jets-51-guidance-raised/"
     ]
    ]
   }
