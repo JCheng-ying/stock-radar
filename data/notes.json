@@ -961,6 +961,11 @@
   ],
   "ASML": [
    {
+    "date": "2026-12-14",
+    "text": "预期面偏负：美国 MATCH 法案拟禁止对华 DUV 浸没式及服务，荷兰拒绝美方让步、首相将于 12-14~15 G20 与特朗普直接谈；Bernstein 估最坏情形约 16% 收入受影响，下一检验点是是否并入国防授权法（二手来源汇总）。",
+    "url": "https://www.yahoo.com/news/trump-push-hard-asml-export-182755186.html"
+   },
+   {
     "date": "2026-12-03",
     "text": "产业面远期偏正：TeraFab 据报寻求本十年末前约 100 台 EUV（约 400 亿美元），但 ASML 未计入内部预测、首台交付已滑至 2027 年初——是订单期权而非当期收入（DCD 转述 The Information，未独立查证）。",
     "url": "https://www.datacenterdynamics.com/en/news/elon-musk-wants-100-asml-euv-lithography-machines-at-texas-terafab-by-end-of-decade-report/"
@@ -1856,6 +1861,11 @@
   ],
   "CIEN": [
    {
+    "date": "2026-12-14",
+    "text": "产业面偏正、供给受限：积压订单 109 亿美元（上财年末两倍多），CFO 称供需 2028 年前难平衡、增长取决于供给解锁；积压中相当部分来自数据中心之间互联（scale-across），已签两份长期供应协议。",
+    "url": "https://www.datacenterdynamics.com/en/news/ai-demand-drives-ciena-revenue-growth-but-109bn-backlog-sees-supply-chain-pressures-mount/"
+   },
+   {
     "date": "2026-12-10",
     "text": "基本面偏正、预期面偏负：FQ4 收入 18.0 亿美元（+33%）、FY26 64.7 亿（+36%），FY27 指引 86 亿 ±2 亿，新回购 50 亿美元；但 1.28 亿美元存货减值使调整后 EPS 1.89 美元低于预期 2.08，叠加普跌收 −11.6%。",
     "url": "https://www.sec.gov/Archives/edgar/data/0000936395/000162828026078279/ex9912026q4earningspressre.htm"
@@ -2032,6 +2042,13 @@
     "text": "基本面（管理层）中性：任命前 SkyWater CFO Steve Manko 为 CFO；预期面受 BIS 量子上游出口管制 12-15 生效及 CFIUS 关键技术认定影响偏负。",
     "url": "https://thequantuminsider.com/"
    }
+  ],
+  "VST": [
+   {
+    "date": "2026-12-14",
+    "text": "产业面 / 基本面偏正：德州 PUCT 12-11 批准 AWS 在 Comanche Peak 约 1,200MW 数据中心净计量安排（ERCOT 紧急时 30 分钟内须削减），对应 20 年 PPA、2027Q4 起供电、2032 年满载，合同落地的监管障碍解除。",
+    "url": "https://energynewsbeat.co/ai/texas-puc-approves-amazons-1200-mw-data-center-deal-at-the-comanche-peak-nuclear-plant/"
+   }
   ]
  },
  "sectors": {
@@ -2060,7 +2077,7 @@
   "quantum": [
    {
     "date": "2026-12-14",
-    "text": "BIS 量子上游与背面供电出口管制 12-15 刊登生效、意见征询至 2027-02-13，相关物项进入 CFIUS 关键技术范围，外资入股美国量子公司审查变严，预期面偏负；欧洲国家队（Quobly、Alice & Bob 进入 PROQCIMA 二期）与运营商 PQC 部署（BT/Ciena）推进。"
+    "text": "BIS 量子上游与背面供电出口管制 12-15 刊登生效、意见征询至 2027-02-13，相关物项进入 CFIUS 关键技术范围，外资入股美国量子公司审查变严，预期面偏负；欧洲国家队（Quobly、Alice & Bob 进入 PROQCIMA 二期）与运营商 PQC 部署（BT/Ciena）推进。 资金面中期风险：arXiv 研究（未经同行评审）测算七家上市量子公司合计现金约 78 亿美元、年耗约 24 亿美元，跑道约 3.3 年，2030~2033 年可能出现技术先于收入的资金缺口；增发 / 并购 / 政府资金将是常态。"
    },
    {
     "date": "2026-12-11",
@@ -2152,12 +2169,12 @@
  "daily": [
   {
    "date": "2026-12-14",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 11 篇】周一盘前，行情仍是 12-11 收盘读数：资金面钱贵 / 紧缩，情绪面偏悲观（恐贪 24.5 极度恐惧）。周末到今早的新增主要是对已知主线的补充，没有新的财务数据：①美国 BIS 12-11 的量子 / 背面供电出口管制临时最终规则定于 12-15 刊登联邦公报并生效，公众意见征询到 2027-02-13（KPMG、AI Weekly），Quantum Insider 补充这些物项将在 CFIUS 审查中被认定为“关键技术”，外资投资美国量子公司的审查门槛随之提高——量子预期面维持偏负，属 12-11 已写入事项的落地；②AI 基建融资端两条细节：据 DCD 引 KBRA，Blackstone 旗下 BXDC 以 14.2 亿美元买下 AWS 密西西比 JAN 园区 4 栋（199.2MW）并以其中 7.2 亿美元 CMBS（SOFR+约 1.75%，两年期浮动）融资，租约 12 年给 AWS；Nscale 否认出售 West Virginia Monarch 园区，称已投入超 25 亿美元、目标 2027Q1 完成项目融资，但招股书显示若延期交付 Anthropic 可按批次无责终止。两条都说明压力在融资成本与交付风险，需求端没有转弱（判断）。③Anthropic（ANT，11 月上市）静默期结束，多家大行今早发起覆盖（据 CNBC、Reuters 标题，具体评级与目标价细节未查证）；属 AI 板块情绪面的边际偏正，但不改变五面结论。今晚 ORCL 财报（期权隐含约 ±15%）仍是本周第一验证点。整体结论不变。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 11 篇】周一盘前，行情仍是 12-11 收盘读数：资金面钱贵 / 紧缩，情绪面偏悲观（恐贪 24.5 极度恐惧）。周末到今早的新增主要是对已知主线的补充，没有新的财务数据：①美国 BIS 12-11 的量子 / 背面供电出口管制临时最终规则定于 12-15 刊登联邦公报并生效，公众意见征询到 2027-02-13（KPMG、AI Weekly），Quantum Insider 补充这些物项将在 CFIUS 审查中被认定为“关键技术”，外资投资美国量子公司的审查门槛随之提高——量子预期面维持偏负，属 12-11 已写入事项的落地；②AI 基建融资端两条细节：据 DCD 引 KBRA，Blackstone 旗下 BXDC 以 14.2 亿美元买下 AWS 密西西比 JAN 园区 4 栋（199.2MW）并以其中 7.2 亿美元 CMBS（SOFR+约 1.75%，两年期浮动）融资，租约 12 年给 AWS；Nscale 否认出售 West Virginia Monarch 园区，称已投入超 25 亿美元、目标 2027Q1 完成项目融资，但招股书显示若延期交付 Anthropic 可按批次无责终止。两条都说明压力在融资成本与交付风险，需求端没有转弱（判断）。③Anthropic（ANT，11 月上市）静默期结束，多家大行今早发起覆盖（据 CNBC、Reuters 标题，具体评级与目标价细节未查证）；属 AI 板块情绪面的边际偏正，但不改变五面结论。今晚 ORCL 财报（期权隐含约 ±15%）仍是本周第一验证点。整体结论不变。【07:28 更新，含 Summizer 新增的 4 篇】盘前新增三条产业面信息，方向互有正负：①Ciena 补充披露积压订单 109 亿美元（上财年末两倍多），CFO 称供需 2028 年前难平衡、收入增长取决于能解锁多少供给，积压中相当部分来自数据中心之间互联（scale-across）——AI 产业面需求偏正、瓶颈在供给（DCD），CIEN 盘前快照 +6.7%；②德州 PUCT 12-11 批准 AWS 在 Vistra Comanche Peak 旁约 1,200MW 数据中心的净计量安排（电网紧急时 30 分钟内须全部削减），对应 Vistra 20 年 PPA，2027Q4 起供电、2032 年满载——电力约束有落地解法，产业面偏正；③ASML 与美国 MATCH 法案之争（拟禁止对华 DUV 浸没式及服务）将在 12-14~15 迈阿密 G20 上由荷兰首相直接与特朗普谈，Bernstein 估最坏情形约 16% 收入受影响（二手来源汇总，细节以后续报道为准），半导体设备预期面偏负。资金面、情绪面读数未变，今晚 ORCL 财报仍是第一验证点，整体结论不变。",
    "sectors": {
-    "ai": "【06:28】融资端细节两条（BXDC/AWS 的 CMBS 售后回租；Nscale 否认出售 Monarch、目标 2027Q1 完成融资，Anthropic 对延期批次有无责终止权），印证“卡在资本成本与交付，不在需求”；Anthropic 静默期结束、大行发起覆盖（细节未查证），情绪面边际偏正。据 Seeking Alpha 标题，Wedbush 认为 MU 受合约价支撑可能超预期（12-17 财报，细节未查证）。今晚 ORCL 财报为首个验证点。",
-    "quantum": "【06:28】BIS 量子上游出口管制（大型氦制冷、低温芯片设计软件、超稳谐振腔、背面供电技术）12-15 刊登生效，意见征询至 2027-02-13；相关物项将进入 CFIUS“关键技术”范围，外资入股美国量子公司审查变严，预期面偏负（12-11 已记，本次为生效落地）。欧洲侧 Quobly（硅自旋，STMicro 产线制造）入选法国 PROQCIMA 第二阶段，与 Alice & Bob 同场（公司新闻稿）；BT 与 Ciena 在 510 公里干线部署 ML-KEM 量子安全链路（公司自述），PQC 迁移开始变成运营商常规产品。XNDU 任命前 SkyWater CFO Steve Manko 为 CFO。",
+    "ai": "【06:28】融资端细节两条（BXDC/AWS 的 CMBS 售后回租；Nscale 否认出售 Monarch、目标 2027Q1 完成融资，Anthropic 对延期批次有无责终止权），印证“卡在资本成本与交付，不在需求”；Anthropic 静默期结束、大行发起覆盖（细节未查证），情绪面边际偏正。据 Seeking Alpha 标题，Wedbush 认为 MU 受合约价支撑可能超预期（12-17 财报，细节未查证）。今晚 ORCL 财报为首个验证点。 【07:28】Ciena 积压 109 亿美元、供给约束到 2028 年，数据中心间光互联成为新卡点（产业面偏正、供给侧受限）；AWS–Vistra Comanche Peak 1.2GW 核电直供获德州 PUCT 批准（附紧急削减条件），电力约束的“表后供电”模式获监管放行；马来西亚收紧数据中心电网接入（提高接入费、无锁定客户可收回电力配额，针对“幽灵需求”），东南亚投机性产能扩张受抑；ASML 出口管制争议上 G20 议程，MATCH 法案若并入国防授权法将影响设备链预期面。",
+    "quantum": "【06:28】BIS 量子上游出口管制（大型氦制冷、低温芯片设计软件、超稳谐振腔、背面供电技术）12-15 刊登生效，意见征询至 2027-02-13；相关物项将进入 CFIUS“关键技术”范围，外资入股美国量子公司审查变严，预期面偏负（12-11 已记，本次为生效落地）。欧洲侧 Quobly（硅自旋，STMicro 产线制造）入选法国 PROQCIMA 第二阶段，与 Alice & Bob 同场（公司新闻稿）；BT 与 Ciena 在 510 公里干线部署 ML-KEM 量子安全链路（公司自述），PQC 迁移开始变成运营商常规产品。XNDU 任命前 SkyWater CFO Steve Manko 为 CFO。 【07:28】一篇 arXiv 研究（中原大学，未经同行评审）统计 IonQ、Quantinuum、Infleqtion、D-Wave、Rigetti、IQM、Xanadu 七家合计现金约 78 亿美元、年耗约 24 亿美元，跑道约 3.3 年，估计 2030~2033 年可能出现“技术已成、收入未到”的资金缺口——基本面 / 资金面的中期风险提示，不是新财务数据。Alice & Bob 自发预印本称猫比特+LDPC 码可将 FeMoco 计算所需物理比特降至约 6,800（较表面码少 15~39 倍，公司自估、未独立验证）。",
     "robotics": "无重要新信息。",
-    "aerospace": "【06:28】HEI 电子技术集团收购 Parker Medical（据 Seeking Alpha 标题，金额未披露 / 未查证），属常规补强并购；HEI 12-15 盘后财报仍是三浪“价格先行，财报待验证”的检验点。据 Bloomberg 标题，俄罗斯卫星事件促使欧洲加强太空安全（细节未查证）。",
+    "aerospace": "【06:28】HEI 电子技术集团收购 Parker Medical（据 Seeking Alpha 标题，金额未披露 / 未查证），属常规补强并购；HEI 12-15 盘后财报仍是三浪“价格先行，财报待验证”的检验点。据 Bloomberg 标题，俄罗斯卫星事件促使欧洲加强太空安全（细节未查证）。 【07:28】板块浪位提示在“二浪启动初期”与“财报已改善、价格未反映”之间来回切换（上涨广度条件时有时无），属于边界摆动，不改变判断。据 SpaceNews 标题，太空军将重新审视导弹预警卫星采购（细节未查证）。",
     "autonomous": "无重要新信息。"
    },
    "watch": [
@@ -2176,6 +2193,18 @@
     {
      "t": "XNDU",
      "why": "任命前 SkyWater CFO 为 CFO；BIS 量子出口管制 12-15 生效。现价 2.45 处 2027 前瞻中值~上沿（2.14 / 3.39）。"
+    },
+    {
+     "t": "VST",
+     "why": "德州 PUCT 12-11 批准 AWS 在 Comanche Peak 旁约 1,200MW 数据中心净计量安排，对应 20 年 PPA、2027Q4 起供电；现价 128.82 美元，位于 2027 前瞻区间 95.06/157.77/245.66 的下沿~中值之间。"
+    },
+    {
+     "t": "CIEN",
+     "why": "积压订单 109 亿美元、管理层称供给约束到 2028 年；盘前快照 259.20 美元（+6.7%），位于 2027 前瞻区间 218.62/317.45/457.98 的下沿~中值之间。"
+    },
+    {
+     "t": "ASML",
+     "why": "MATCH 法案对华 DUV 与服务限制之争上 G20 议程，Bernstein 估最坏情形约 16% 收入受影响（二手来源）；现价 1,321.51 美元，位于 2027 前瞻区间 795.66/1,618.51/2,354.14 的下沿~中值之间。"
     }
    ],
    "sources": [
@@ -2202,6 +2231,34 @@
     [
      "BT and Ciena Deploy Quantum-Safe Connection（The Quantum Insider）",
      "https://thequantuminsider.com/2026/12/14/bt-quantum-safe-encryption-510km-uk-fibre-route/"
+    ],
+    [
+     "AI demand drives Ciena revenue growth, but $10.9bn backlog sees supply chain pressures mount（DCD）",
+     "https://www.datacenterdynamics.com/en/news/ai-demand-drives-ciena-revenue-growth-but-109bn-backlog-sees-supply-chain-pressures-mount/"
+    ],
+    [
+     "Texas PUC approves Amazon's 1,200 MW data center deal at Comanche Peak（Energy News Beat）",
+     "https://energynewsbeat.co/ai/texas-puc-approves-amazons-1200-mw-data-center-deal-at-the-comanche-peak-nuclear-plant/"
+    ],
+    [
+     "Vistra 10-Q（AWS 1,200MW 20 年 PPA）",
+     "https://www.sec.gov/Archives/edgar/data/0001692819/000169281926000025/vistra-20260930.htm"
+    ],
+    [
+     "Trump to Push Hard on ASML Export Controls, Dutch Premier Says（Yahoo/Bloomberg）",
+     "https://www.yahoo.com/news/trump-push-hard-asml-export-182755186.html"
+    ],
+    [
+     "Malaysia introduces new data center regulations（DCD）",
+     "https://www.datacenterdynamics.com/en/news/malaysia-introduces-new-data-center-regulations-including-higher-grid-connection-charges/"
+    ],
+    [
+     "Quantum computing companies could face funding gap（The Quantum Insider）",
+     "https://thequantuminsider.com/2026/12/14/of-runways-and-roadmaps-quantum-computing-companies-could-face-funding-gap-between-technical-advances-and-commercial-payoffs-study-finds/"
+    ],
+    [
+     "Cat Qubits Could Reduce Hardware Needs by Up to 39 Times（The Quantum Insider）",
+     "https://thequantuminsider.com/2026/12/14/cat-qubits-could-reduce-hardware-needs-for-quantum-chemistry-calculations-by-up-/"
     ]
    ]
   },
@@ -4593,7 +4650,7 @@
    ]
   }
  ],
- "updated": "2026-12-14T06:28",
+ "updated": "2026-12-14T07:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-13",
