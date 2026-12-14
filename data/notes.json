@@ -63,6 +63,11 @@
   ],
   "MU": [
    {
+    "date": "2026-12-14",
+    "text": "基本面延续偏正：内存紧缺外溢到下游，Wikimedia 称硬件成本较 2025 年 12 月涨三倍；SK Hynix 称 DRAM / HBM 到 2029 年基本售罄（DCD 转述）。",
+    "url": "https://www.datacenterdynamics.com/en/news/w/"
+   },
+   {
     "date": "2026-12-13",
     "text": "预期面：12-17 财报前，公司指引收入 615 亿美元、毛利率约 86.25%；卖方一致预期口径不一（约 565 亿~618 亿美元），Bernstein 下调评级、认为常规 DRAM 落后于 HBM——分歧在常规 DRAM 的价格持续性。",
     "url": "https://www.heygotrade.com/en/news/micron-earnings-preview-revenue-guidance/"
@@ -81,11 +86,6 @@
     "date": "2026-12-09",
     "text": "资金面偏正：+11.1% 收 739.08，据报道回购限制在 12 月解除、资金回流存储；基本面待 12-17 财报验证。",
     "url": "https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories"
-   },
-   {
-    "date": "2026-12-09",
-    "text": "资金面 / 预期面偏正：盘中 +11.0% 至 738.20，据 Seeking Alpha 标题与 Barchart，系回购限制在 12 月解除、公司可大规模回购，并伴随资金回流存储 / AI 芯片；基本面（存储价格见顶之争）仍待 12-17 财报。",
-    "url": "https://www.barchart.com/story/news/3367407/why-micron-mu-stock-is-up-today"
    }
   ],
   "INTC": [
@@ -526,6 +526,11 @@
    }
   ],
   "APLD": [
+   {
+    "date": "2026-12-14",
+    "text": "产业面 / 基本面偏正：与 Soluna 完成 Dorothy 3 合资交割（APLD 51%），ChronoScale 十年三净租约初始基础租金约 10.53 亿美元，再添一份长约收入。",
+    "url": "https://www.datacenterdynamics.com/en/news/soluna-and-applied-digital-close-jv-for-project-dorothy-3-data-center-in-texas/"
+   },
    {
     "date": "2026-11-24",
     "text": "产业面 / 基本面向上：与未具名投资级超大规模云厂商签 150MW、18 年 54 亿美元租约（含续约 33 年 127 亿），2028 上半年交付；合同基础租期收入超 410 亿美元，但新增 SOFR+300bp 过桥贷款显示建设期资本成本仍高。",
@@ -2169,10 +2174,10 @@
  "daily": [
   {
    "date": "2026-12-14",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 11 篇】周一盘前，行情仍是 12-11 收盘读数：资金面钱贵 / 紧缩，情绪面偏悲观（恐贪 24.5 极度恐惧）。周末到今早的新增主要是对已知主线的补充，没有新的财务数据：①美国 BIS 12-11 的量子 / 背面供电出口管制临时最终规则定于 12-15 刊登联邦公报并生效，公众意见征询到 2027-02-13（KPMG、AI Weekly），Quantum Insider 补充这些物项将在 CFIUS 审查中被认定为“关键技术”，外资投资美国量子公司的审查门槛随之提高——量子预期面维持偏负，属 12-11 已写入事项的落地；②AI 基建融资端两条细节：据 DCD 引 KBRA，Blackstone 旗下 BXDC 以 14.2 亿美元买下 AWS 密西西比 JAN 园区 4 栋（199.2MW）并以其中 7.2 亿美元 CMBS（SOFR+约 1.75%，两年期浮动）融资，租约 12 年给 AWS；Nscale 否认出售 West Virginia Monarch 园区，称已投入超 25 亿美元、目标 2027Q1 完成项目融资，但招股书显示若延期交付 Anthropic 可按批次无责终止。两条都说明压力在融资成本与交付风险，需求端没有转弱（判断）。③Anthropic（ANT，11 月上市）静默期结束，多家大行今早发起覆盖（据 CNBC、Reuters 标题，具体评级与目标价细节未查证）；属 AI 板块情绪面的边际偏正，但不改变五面结论。今晚 ORCL 财报（期权隐含约 ±15%）仍是本周第一验证点。整体结论不变。【07:28 更新，含 Summizer 新增的 4 篇】盘前新增三条产业面信息，方向互有正负：①Ciena 补充披露积压订单 109 亿美元（上财年末两倍多），CFO 称供需 2028 年前难平衡、收入增长取决于能解锁多少供给，积压中相当部分来自数据中心之间互联（scale-across）——AI 产业面需求偏正、瓶颈在供给（DCD），CIEN 盘前快照 +6.7%；②德州 PUCT 12-11 批准 AWS 在 Vistra Comanche Peak 旁约 1,200MW 数据中心的净计量安排（电网紧急时 30 分钟内须全部削减），对应 Vistra 20 年 PPA，2027Q4 起供电、2032 年满载——电力约束有落地解法，产业面偏正；③ASML 与美国 MATCH 法案之争（拟禁止对华 DUV 浸没式及服务）将在 12-14~15 迈阿密 G20 上由荷兰首相直接与特朗普谈，Bernstein 估最坏情形约 16% 收入受影响（二手来源汇总，细节以后续报道为准），半导体设备预期面偏负。资金面、情绪面读数未变，今晚 ORCL 财报仍是第一验证点，整体结论不变。【08:27 更新，含 Summizer 新增的 5 篇】新增内容以量子纠错技术路线的公司自发新闻稿为主，没有新的财务数据：C12（碳纳米管自旋比特，电荷噪声最低测得 0.026 µeV²/Hz，接近其设定的 LDPC 阈值目标 0.025）、Qedma（Banana Codes，平面近邻连接下逻辑比特密度较 Surface-17 提升约 3~4 倍，纯数值模拟）、Quantum Art（离子阱多比特门，任意 Clifford 操作压到 4 个门以内）——三家均为未上市公司、均未经独立验证，属量子产业面“纠错开销下降”方向的边际偏正，不改变板块预期面偏负的判断。AI 侧据标题：TSMC 规划到 2029 年以 3D 堆叠 SRAM 大幅提升 AI 片上存储带宽、Perplexity CEO 称收入快速增长且最新融资含 Nvidia 投资（细节均未查证），属产业面延续。AWS–Vistra 核电直供已在 07:28 写入。资金面、情绪面读数未变，今晚 ORCL 财报仍是第一验证点，整体结论不变。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 11 篇】周一盘前，行情仍是 12-11 收盘读数：资金面钱贵 / 紧缩，情绪面偏悲观（恐贪 24.5 极度恐惧）。周末到今早的新增主要是对已知主线的补充，没有新的财务数据：①美国 BIS 12-11 的量子 / 背面供电出口管制临时最终规则定于 12-15 刊登联邦公报并生效，公众意见征询到 2027-02-13（KPMG、AI Weekly），Quantum Insider 补充这些物项将在 CFIUS 审查中被认定为“关键技术”，外资投资美国量子公司的审查门槛随之提高——量子预期面维持偏负，属 12-11 已写入事项的落地；②AI 基建融资端两条细节：据 DCD 引 KBRA，Blackstone 旗下 BXDC 以 14.2 亿美元买下 AWS 密西西比 JAN 园区 4 栋（199.2MW）并以其中 7.2 亿美元 CMBS（SOFR+约 1.75%，两年期浮动）融资，租约 12 年给 AWS；Nscale 否认出售 West Virginia Monarch 园区，称已投入超 25 亿美元、目标 2027Q1 完成项目融资，但招股书显示若延期交付 Anthropic 可按批次无责终止。两条都说明压力在融资成本与交付风险，需求端没有转弱（判断）。③Anthropic（ANT，11 月上市）静默期结束，多家大行今早发起覆盖（据 CNBC、Reuters 标题，具体评级与目标价细节未查证）；属 AI 板块情绪面的边际偏正，但不改变五面结论。今晚 ORCL 财报（期权隐含约 ±15%）仍是本周第一验证点。整体结论不变。【07:28 更新，含 Summizer 新增的 4 篇】盘前新增三条产业面信息，方向互有正负：①Ciena 补充披露积压订单 109 亿美元（上财年末两倍多），CFO 称供需 2028 年前难平衡、收入增长取决于能解锁多少供给，积压中相当部分来自数据中心之间互联（scale-across）——AI 产业面需求偏正、瓶颈在供给（DCD），CIEN 盘前快照 +6.7%；②德州 PUCT 12-11 批准 AWS 在 Vistra Comanche Peak 旁约 1,200MW 数据中心的净计量安排（电网紧急时 30 分钟内须全部削减），对应 Vistra 20 年 PPA，2027Q4 起供电、2032 年满载——电力约束有落地解法，产业面偏正；③ASML 与美国 MATCH 法案之争（拟禁止对华 DUV 浸没式及服务）将在 12-14~15 迈阿密 G20 上由荷兰首相直接与特朗普谈，Bernstein 估最坏情形约 16% 收入受影响（二手来源汇总，细节以后续报道为准），半导体设备预期面偏负。资金面、情绪面读数未变，今晚 ORCL 财报仍是第一验证点，整体结论不变。【08:27 更新，含 Summizer 新增的 5 篇】新增内容以量子纠错技术路线的公司自发新闻稿为主，没有新的财务数据：C12（碳纳米管自旋比特，电荷噪声最低测得 0.026 µeV²/Hz，接近其设定的 LDPC 阈值目标 0.025）、Qedma（Banana Codes，平面近邻连接下逻辑比特密度较 Surface-17 提升约 3~4 倍，纯数值模拟）、Quantum Art（离子阱多比特门，任意 Clifford 操作压到 4 个门以内）——三家均为未上市公司、均未经独立验证，属量子产业面“纠错开销下降”方向的边际偏正，不改变板块预期面偏负的判断。AI 侧据标题：TSMC 规划到 2029 年以 3D 堆叠 SRAM 大幅提升 AI 片上存储带宽、Perplexity CEO 称收入快速增长且最新融资含 Nvidia 投资（细节均未查证），属产业面延续。AWS–Vistra 核电直供已在 07:28 写入。资金面、情绪面读数未变，今晚 ORCL 财报仍是第一验证点，整体结论不变。【09:28 更新，含 Summizer 新增的 6 篇】新增以 AI 基建产业面为主：①据 Seeking Alpha 标题，Wells Fargo 认为 Amazon、Google、Meta、SpaceX 的资本开支 2027 年加速、2028 年放缓（本条细节未查证）；与 UBS（2027 约 +25%、2028 约 +6%）、Morgan Stanley（2027 约 1.6 万亿美元、2028 明显放缓）的公开预测方向一致——产业面 2027 年偏正，但预期面开始计入 2028 年增速见顶，属于已知分歧的延续。②Applied Digital（APLD）与 Soluna 完成 Dorothy 3 合资交割（APLD 持 51%），旗下 ChronoScale 签十年三净租约，初始基础租金合同总额约 10.53 亿美元（DCD）；OpenAI 与 Stack 考虑在英国 Watford 建数据中心，但所需电网升级排在 2031 年 1 月（DCD 引《每日电讯报》）——再次说明约束在电力而不在需求。③内存短缺向下游外溢：Wikimedia 称硬件成本较 2025 年 12 月涨了三倍（DCD），对 MU 等存储厂商属基本面延续偏正。量子侧 XNDU 盘中约 +8.8%（快照），消息面是此前已写入的 CFO 任命。资金面、情绪面读数未变，今晚 ORCL 财报仍是第一验证点，整体结论不变。",
    "sectors": {
-    "ai": "【06:28】融资端细节两条（BXDC/AWS 的 CMBS 售后回租；Nscale 否认出售 Monarch、目标 2027Q1 完成融资，Anthropic 对延期批次有无责终止权），印证“卡在资本成本与交付，不在需求”；Anthropic 静默期结束、大行发起覆盖（细节未查证），情绪面边际偏正。据 Seeking Alpha 标题，Wedbush 认为 MU 受合约价支撑可能超预期（12-17 财报，细节未查证）。今晚 ORCL 财报为首个验证点。 【07:28】Ciena 积压 109 亿美元、供给约束到 2028 年，数据中心间光互联成为新卡点（产业面偏正、供给侧受限）；AWS–Vistra Comanche Peak 1.2GW 核电直供获德州 PUCT 批准（附紧急削减条件），电力约束的“表后供电”模式获监管放行；马来西亚收紧数据中心电网接入（提高接入费、无锁定客户可收回电力配额，针对“幽灵需求”），东南亚投机性产能扩张受抑；ASML 出口管制争议上 G20 议程，MATCH 法案若并入国防授权法将影响设备链预期面。 【08:27】据 Tom's Hardware 标题，TSMC 以 3D 堆叠 SRAM 规划 2029 年 AI 存储带宽大幅跃升（细节未查证）；据 Seeking Alpha 标题，Perplexity 收入快速增长、最新融资含 Nvidia 投资（细节未查证）。产业面延续，无结论变化。",
-    "quantum": "【06:28】BIS 量子上游出口管制（大型氦制冷、低温芯片设计软件、超稳谐振腔、背面供电技术）12-15 刊登生效，意见征询至 2027-02-13；相关物项将进入 CFIUS“关键技术”范围，外资入股美国量子公司审查变严，预期面偏负（12-11 已记，本次为生效落地）。欧洲侧 Quobly（硅自旋，STMicro 产线制造）入选法国 PROQCIMA 第二阶段，与 Alice & Bob 同场（公司新闻稿）；BT 与 Ciena 在 510 公里干线部署 ML-KEM 量子安全链路（公司自述），PQC 迁移开始变成运营商常规产品。XNDU 任命前 SkyWater CFO Steve Manko 为 CFO。 【07:28】一篇 arXiv 研究（中原大学，未经同行评审）统计 IonQ、Quantinuum、Infleqtion、D-Wave、Rigetti、IQM、Xanadu 七家合计现金约 78 亿美元、年耗约 24 亿美元，跑道约 3.3 年，估计 2030~2033 年可能出现“技术已成、收入未到”的资金缺口——基本面 / 资金面的中期风险提示，不是新财务数据。Alice & Bob 自发预印本称猫比特+LDPC 码可将 FeMoco 计算所需物理比特降至约 6,800（较表面码少 15~39 倍，公司自估、未独立验证）。 【08:27】三条纠错 / 编译路线新闻稿（C12 碳纳米管噪声指标、Qedma Banana Codes 高编码率平面码、Quantum Art 多比特门 Clifford 编译），共同指向“比较平台要看纠错开销而非比特数”，均为公司口径、未独立验证、未上市，对上市量子公司无直接影响。",
+    "ai": "【06:28】融资端细节两条（BXDC/AWS 的 CMBS 售后回租；Nscale 否认出售 Monarch、目标 2027Q1 完成融资，Anthropic 对延期批次有无责终止权），印证“卡在资本成本与交付，不在需求”；Anthropic 静默期结束、大行发起覆盖（细节未查证），情绪面边际偏正。据 Seeking Alpha 标题，Wedbush 认为 MU 受合约价支撑可能超预期（12-17 财报，细节未查证）。今晚 ORCL 财报为首个验证点。 【07:28】Ciena 积压 109 亿美元、供给约束到 2028 年，数据中心间光互联成为新卡点（产业面偏正、供给侧受限）；AWS–Vistra Comanche Peak 1.2GW 核电直供获德州 PUCT 批准（附紧急削减条件），电力约束的“表后供电”模式获监管放行；马来西亚收紧数据中心电网接入（提高接入费、无锁定客户可收回电力配额，针对“幽灵需求”），东南亚投机性产能扩张受抑；ASML 出口管制争议上 G20 议程，MATCH 法案若并入国防授权法将影响设备链预期面。 【08:27】据 Tom's Hardware 标题，TSMC 以 3D 堆叠 SRAM 规划 2029 年 AI 存储带宽大幅跃升（细节未查证）；据 Seeking Alpha 标题，Perplexity 收入快速增长、最新融资含 Nvidia 投资（细节未查证）。产业面延续，无结论变化。 【09:28】据标题 Wells Fargo 看 2027 年超大规模厂商资本开支加速、2028 年放缓（细节未查证，与 UBS / MS 公开预测方向一致）；APLD–Soluna Dorothy 3 合资交割，ChronoScale 十年租约初始基础租金约 10.53 亿美元；OpenAI–Stack 英国项目卡在 2031 年的电网排期；Wikimedia 硬件成本三倍，内存紧缺外溢到非 AI 用户。产业面延续偏正，2028 年增速放缓是预期面的主要分歧。",
+    "quantum": "【06:28】BIS 量子上游出口管制（大型氦制冷、低温芯片设计软件、超稳谐振腔、背面供电技术）12-15 刊登生效，意见征询至 2027-02-13；相关物项将进入 CFIUS“关键技术”范围，外资入股美国量子公司审查变严，预期面偏负（12-11 已记，本次为生效落地）。欧洲侧 Quobly（硅自旋，STMicro 产线制造）入选法国 PROQCIMA 第二阶段，与 Alice & Bob 同场（公司新闻稿）；BT 与 Ciena 在 510 公里干线部署 ML-KEM 量子安全链路（公司自述），PQC 迁移开始变成运营商常规产品。XNDU 任命前 SkyWater CFO Steve Manko 为 CFO。 【07:28】一篇 arXiv 研究（中原大学，未经同行评审）统计 IonQ、Quantinuum、Infleqtion、D-Wave、Rigetti、IQM、Xanadu 七家合计现金约 78 亿美元、年耗约 24 亿美元，跑道约 3.3 年，估计 2030~2033 年可能出现“技术已成、收入未到”的资金缺口——基本面 / 资金面的中期风险提示，不是新财务数据。Alice & Bob 自发预印本称猫比特+LDPC 码可将 FeMoco 计算所需物理比特降至约 6,800（较表面码少 15~39 倍，公司自估、未独立验证）。 【08:27】三条纠错 / 编译路线新闻稿（C12 碳纳米管噪声指标、Qedma Banana Codes 高编码率平面码、Quantum Art 多比特门 Clifford 编译），共同指向“比较平台要看纠错开销而非比特数”，均为公司口径、未独立验证、未上市，对上市量子公司无直接影响。 【09:28】以色列超导量子公司 QuamCore 完成 3,400 万美元 A-1 轮（Aleph 领投，估值低于 5 亿美元，The Quantum Insider），路线是把控制电子学放进制冷机；未上市，对上市量子公司属一级市场热度的边际信号。XNDU 盘中约 +8.8%，对应已写入的 CFO 任命消息。",
     "robotics": "无重要新信息。",
     "aerospace": "【06:28】HEI 电子技术集团收购 Parker Medical（据 Seeking Alpha 标题，金额未披露 / 未查证），属常规补强并购；HEI 12-15 盘后财报仍是三浪“价格先行，财报待验证”的检验点。据 Bloomberg 标题，俄罗斯卫星事件促使欧洲加强太空安全（细节未查证）。 【07:28】板块浪位提示在“二浪启动初期”与“财报已改善、价格未反映”之间来回切换（上涨广度条件时有时无），属于边界摆动，不改变判断。据 SpaceNews 标题，太空军将重新审视导弹预警卫星采购（细节未查证）。",
     "autonomous": "无重要新信息。"
@@ -2192,7 +2197,7 @@
     },
     {
      "t": "XNDU",
-     "why": "任命前 SkyWater CFO 为 CFO；BIS 量子出口管制 12-15 生效。现价 2.45 处 2027 前瞻中值~上沿（2.14 / 3.39）。"
+     "why": "任命前 SkyWater CFO 为 CFO；BIS 量子出口管制 12-15 生效。现价 2.45 处 2027 前瞻中值~上沿（2.14 / 3.39）。 12-14 盘中约 +8.8% 至 2.66，处 2027 前瞻中值~上沿（2.30 / 3.73）。"
     },
     {
      "t": "VST",
@@ -2205,6 +2210,10 @@
     {
      "t": "ASML",
      "why": "MATCH 法案对华 DUV 与服务限制之争上 G20 议程，Bernstein 估最坏情形约 16% 收入受影响（二手来源）；现价 1,321.51 美元，位于 2027 前瞻区间 795.66/1,618.51/2,354.14 的下沿~中值之间。"
+    },
+    {
+     "t": "APLD",
+     "why": "与 Soluna 完成 Dorothy 3 合资交割（持 51%），ChronoScale 十年三净租约初始基础租金约 10.53 亿美元。现价 10.40 处 2027 前瞻下沿~中值（2.90 / 15.23 / 31.78），区间很宽。"
     }
    ],
    "sources": [
@@ -2271,6 +2280,30 @@
     [
      "Quantum Art Develops Compiler to Reduce Clifford Operations",
      "https://thequantuminsider.com/2026/12/14/quantum-art-compiler-reduce-clifford-operations/"
+    ],
+    [
+     "Soluna and Applied Digital close JV for Project Dorothy 3 (DCD)",
+     "https://www.datacenterdynamics.com/en/news/soluna-and-applied-digital-close-jv-for-project-dorothy-3-data-center-in-texas/"
+    ],
+    [
+     "Stack Infrastructure and OpenAI consider data center in Watford, UK (DCD)",
+     "https://www.datacenterdynamics.com/en/news/stack-infrastructure-and-openai-consider-data-center-in-watford-uk/"
+    ],
+    [
+     "Wikimedia's hardware costs have tripled since December 2025 (DCD)",
+     "https://www.datacenterdynamics.com/en/news/w/"
+    ],
+    [
+     "QuamCore Secures $34 Million in Series A-1 Funding",
+     "https://thequantuminsider.com/2026/12/14/quamcore-raises-34-million-superconducting-quantum-computer/"
+    ],
+    [
+     "$1.6 Trillion in Hyperscaler Capex in 2027, per Morgan Stanley",
+     "https://www.tikr.com/blog/1-6-trillion-in-hyperscaler-capex-in-2027-up-from-about-1-trillion-per-morgan-stanleys-mike-gapen"
+    ],
+    [
+     "Among AI crowd, some investors position for slower hyperscaler spending growth",
+     "https://tribune.com.pk/story/2618784/among-ai-crowd-some-investors-position-for-slower-hyperscaler-spending-growth"
     ]
    ]
   },
@@ -4662,7 +4695,7 @@
    ]
   }
  ],
- "updated": "2026-12-14T08:27",
+ "updated": "2026-12-14T09:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-13",
