@@ -9887,5 +9887,201 @@
     ]
    }
   ]
+ },
+ "aerospace/sat/laser": {
+  "updated": "2026-12-14",
+  "note": "星间激光终端是大星座和国防“传输层”的瓶颈零件：SDA 要求各家终端按统一标准互通，所以供应商不止一家（Tesat-Spacecom US、Skyloom、CACI、Mynaric 等），竞争点在量产良率和交付节奏。上市公司里 Rocket Lab 通过收购 Mynaric 把终端做成自家卫星平台的内部零件，CACI 走独立供应商路线。",
+  "companies": {
+   "RKLB": {
+    "products": "Mynaric CONDOR Mk3 光通信终端（2026 年 4 月完成收购，约 1.553 亿美元）",
+    "what": "激光终端是装在卫星上的“光纤调制解调器”，用激光在卫星之间传数据，带宽远高于无线电、也更难被干扰或截获。国防星座用它把探测到的导弹数据在太空里接力传回地面。",
+    "diff": "垂直整合：终端装进自家为 SDA 造的卫星（Tranche 2 传输层 18 颗 5.15 亿美元、Tranche 3 跟踪层 18 颗 8.05 亿美元），同时对外卖给其他卫星厂；Mynaric 2024 年曾因良率与元件短缺延误交付，2025 年起产量回升（据报道）",
+    "ties": "美国太空发展局（SDA）；Northrop Grumman、York Space Systems（Mynaric 外部客户）",
+    "src": [
+     [
+      "Rocket Lab Completes Mynaric Acquisition（Rocket Lab 投资者关系）",
+      "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-mynaric-acquisition-adding-laser-optical"
+     ],
+     [
+      "Rocket Lab Closes Mynaric Acquisition at Higher Price（Via Satellite）",
+      "https://www.satellitetoday.com/technology/2026/04/14/rocket-lab-closes-mynaric-acquisition-at-higher-price-than-originally-agreed/"
+     ],
+     [
+      "GovConWire：Rocket Lab Mynaric acquisition, PWSA laser comms",
+      "https://www.govconwire.com/articles/rocket-lab-mynaric-acquisition-pwsa-laser-comms"
+     ]
+    ]
+   },
+   "CACI": {
+    "products": "CrossBeam 光通信终端；太空系统司令部 Enterprise Space Terminal（EST）第三阶段",
+    "what": "同样是卫星之间的激光通信终端。CACI 本身是国防 IT / 情报服务商，太空光通信是它硬件业务的一部分，卖给给 SDA 造卫星的总承包商。",
+    "diff": "独立供应商，不造卫星；产品单称已参与 SDA Tranche 0/1/2 星间链路项目，2023 年率先完成与 SDA 参考调制解调器的互通测试（公司说法）；2026 年 3 月以 26 亿美元收购 ARKA Group 补强太空传感。未查到 2026 年新的 SDA 订单",
+    "ties": "Lockheed Martin（Tranche 1 传输层）；美国太空系统司令部（EST）",
+    "src": [
+     [
+      "CACI CrossBeam 产品单",
+      "https://www.caci.com/sites/default/files/2026-04/0226_0173_FS629_CrossBeam.pdf"
+     ],
+     [
+      "CACI Completes Optical Terminal Interoperability Testing for SDA（BusinessWire）",
+      "https://www.businesswire.com/news/home/20230918526475/en/CACI-Successfully-Completes-Optical-Communications-Terminal-Interoperability-Testing-for-Space-Development-Agency%E2%80%99s-Transport-Layer"
+     ],
+     [
+      "ExecutiveBiz：CACI SSC EST optical communications terminal",
+      "https://executivebiz.com/articles/caci-ssc-est-optical-communications-terminal"
+     ]
+    ]
+   },
+   "VSAT": {
+    "products": "未查到当日可核对的星间激光终端产品资料",
+    "what": "Viasat 主营卫星通信运营与终端，此处按业务描述归入，激光星间终端的具体产品与订单未查证。",
+    "diff": "—",
+    "ties": "—",
+    "src": [],
+    "unverified": true
+   },
+   "COHR": {
+    "products": "未查到当日可核对的星间激光终端产品资料",
+    "what": "Coherent 做激光器、光学器件和光模块，可能是激光终端的上游元件供应商；具体到星间终端的产品与客户未查证。",
+    "diff": "—",
+    "ties": "—",
+    "src": [],
+    "unverified": true
+   }
+  },
+  "relations": [
+   {
+    "a": "RKLB",
+    "b": "Mynaric",
+    "type": "收购",
+    "desc": "Rocket Lab 2026 年 4 月完成收购 Mynaric，价格较 2025 年 3 月宣布时高约 530 万美元",
+    "src": [
+     "Via Satellite",
+     "https://www.satellitetoday.com/technology/2026/04/14/rocket-lab-closes-mynaric-acquisition-at-higher-price-than-originally-agreed/"
+    ]
+   },
+   {
+    "a": "Mynaric",
+    "b": "NOC",
+    "type": "供应",
+    "desc": "Mynaric 向 Northrop Grumman 等 SDA 卫星厂商供应光通信终端",
+    "src": [
+     "GovConWire",
+     "https://www.govconwire.com/articles/rocket-lab-mynaric-acquisition-pwsa-laser-comms"
+    ]
+   },
+   {
+    "a": "RKLB",
+    "b": "CACI",
+    "type": "竞争",
+    "desc": "Mynaric（Rocket Lab）与 CACI、Tesat-Spacecom US、Skyloom 同为 SDA 合格终端供应商",
+    "src": [
+     "GovConWire",
+     "https://www.govconwire.com/articles/rocket-lab-mynaric-acquisition-pwsa-laser-comms"
+    ]
+   },
+   {
+    "a": "CACI",
+    "b": "LMT",
+    "type": "供应",
+    "desc": "CACI 终端用于 Lockheed Martin 牵头的 SDA Tranche 1 传输层卫星互通测试",
+    "src": [
+     "BusinessWire",
+     "https://www.businesswire.com/news/home/20230918526475/en/CACI-Successfully-Completes-Optical-Communications-Terminal-Interoperability-Testing-for-Space-Development-Agency%E2%80%99s-Transport-Layer"
+    ]
+   }
+  ]
+ },
+ "aerospace/sat/solar": {
+  "updated": "2026-12-14",
+  "note": "太空级太阳能电池长期是小而集中的市场（约 15 亿美元 / 年，据 SpaceCom 专栏），美国主要是 Boeing 旗下 Spectrolab 和 Rocket Lab 旗下 SolAero 两家，欧洲有 Azur Space；III-V 族高效电池产能有限，大星座放量后供给偏紧。路线分歧在高效 III-V 电池（贵、效率 30% 以上）与低成本硅电池（大星座开始采用）之间；太阳翼结构上则有 Redwire 的卷展式 ROSA。",
+  "companies": {
+   "RKLB": {
+    "products": "SolAero 太空太阳能电池与太阳翼；2026 年 9 月量产发布的无锗 IMM Apex 电池（初始效率 31.5%、质量比常规电池轻约 40%，公司说法）",
+    "what": "卫星靠太阳翼发电，太阳翼上铺的是专门耐辐射的高效电池片。电池越高效、越轻，同样功率下卫星越小、发射越便宜。",
+    "diff": "美国第二大太空电池厂，阿尔伯克基产线年产能超 1MW、累计生产超 4MW、为 1,100 多颗在轨卫星供电（公司说法）；新电池去掉锗衬底以降成本和重量；太阳能收入不单独披露，计入太空系统业务",
+    "ties": "SpaceX 等多项任务使用其产品（公司说法）；自家 SDA 卫星",
+    "src": [
+     [
+      "Rocket Lab：Solar Solutions",
+      "https://rocketlabcorp.com/space-systems/solar/"
+     ],
+     [
+      "Rocket Lab Releases Germanium-Free IMM Apex Space Solar Cell（Starpath）",
+      "https://starpath.global/news/rocket-lab-releases-germanium-free-imm-apex-space-solar-cell-with-31-5-efficiency/"
+     ]
+    ]
+   },
+   "RDW": {
+    "products": "ROSA / iROSA 卷展式柔性太阳翼",
+    "what": "ROSA 是像卷尺一样卷起来发射、入轨后自己展开的太阳翼，体积小、重量轻，适合需要大功率的空间站和深空任务。",
+    "diff": "做太阳翼结构而不做电池片（电池用 Spectrolab）；已为国际空间站交付 8 翼（作为 Boeing 分包），并用于 NASA 月球门户 PPE 等；未查到 2026 年新合同",
+    "ties": "Boeing（ISS 主承包商）；NASA；Astrobotic",
+    "src": [
+     [
+      "Redwire Delivers Fourth Pair of ROSA Wings for ISS（BusinessWire）",
+      "https://www.businesswire.com/news/home/20250113011152/en/Redwire-Successfully-Delivers-Fourth-Pair-of-Roll-Out-Solar-Array-Wings-for-ISS-Power"
+     ]
+    ],
+    "unverified": true
+   },
+   "BA": {
+    "products": "Spectrolab XTJ Prime 等多结太空电池（iROSA 使用的效率 30.7%）",
+    "what": "Boeing 旗下 Spectrolab 是美国最大的太空电池片厂，给卫星和空间站提供发电用的电池片。",
+    "diff": "美国规模最大的太空 III-V 电池供应商，SpaceX 据报曾向其和 Azur Space 采购；对 Boeing 整体收入占比很小",
+    "ties": "Redwire（iROSA 电池）；SpaceX（据报道）",
+    "src": [
+     [
+      "Redwire iROSA uses Spectrolab XTJ Prime cells（BusinessWire）",
+      "https://www.businesswire.com/news/home/20220630005259/en/Redwire-Successfully-Delivers-Second-Pair-of-iROSA-Solar-Arrays-to-Augment-International-Space-Station-Power-Supply"
+     ],
+     [
+      "PV Tech：how space is pulling silicon PV off the ground",
+      "https://www.pv-tech.org/from-megawatts-to-gigawatts-how-space-is-pulling-silicon-pv-off-the-ground/"
+     ]
+    ],
+    "unverified": true
+   },
+   "FSLR": {
+    "products": "未查到太空用产品",
+    "what": "First Solar 做地面光伏组件（碲化镉薄膜），此处按关键词归入，未查到太空电池业务。",
+    "diff": "—",
+    "ties": "—",
+    "src": [],
+    "unverified": true
+   }
+  },
+  "relations": [
+   {
+    "a": "BA",
+    "b": "RDW",
+    "type": "供应",
+    "desc": "Spectrolab 为 Redwire 的 iROSA 太阳翼提供 XTJ Prime 电池片",
+    "src": [
+     "BusinessWire",
+     "https://www.businesswire.com/news/home/20220630005259/en/Redwire-Successfully-Delivers-Second-Pair-of-iROSA-Solar-Arrays-to-Augment-International-Space-Station-Power-Supply"
+    ]
+   },
+   {
+    "a": "RKLB",
+    "b": "BA",
+    "type": "竞争",
+    "desc": "SolAero 与 Spectrolab 是美国两大太空电池供应商",
+    "src": [
+     "SpaceCom：The Solar Cell Short-Tail for a Big Space Boom",
+     "https://www.spacecomexpo.com/the-spacecom-column/-solar-cell-short-tail-big-space-boom"
+    ]
+   },
+   {
+    "a": "SpaceX",
+    "b": "BA",
+    "type": "客户",
+    "desc": "SpaceX 据报从 Spectrolab、Azur Space 等采购太空级电池，尚未自产",
+    "src": [
+     "PV Tech",
+     "https://www.pv-tech.org/from-megawatts-to-gigawatts-how-space-is-pulling-silicon-pv-off-the-ground/"
+    ]
+   }
+  ]
  }
 }
