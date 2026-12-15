@@ -389,6 +389,11 @@
   "TSLA": [
    {
     "date": "2026-12-15",
+    "text": "预期面 / 法律风险偏负：据 Electrek 标题，特斯拉称一起致 12 岁儿童死亡的事故中 Autopilot/FSD 处于开启状态（细节未查证）；与欧盟放行同日，股价盘中仍约 +3.6%。",
+    "url": "https://electrek.co/"
+   },
+   {
+    "date": "2026-12-15",
     "text": "产业面偏正：据 Reuters，欧盟成员国投票支持辅助驾驶（监督版 FSD）全欧推广，待欧委会公布后启动，盘前约 +2.4%；同日加拿大 HW3 集体诉讼为小幅法律逆风。",
     "url": "https://www.rte.ie/news/business/2026/1215/1602984-teslas-assisted-driving-system-wins-eu-wide-approval/"
    },
@@ -406,11 +411,6 @@
     "date": "2026-12-08",
     "text": "预期面偏负（观点）：据 MarketWatch 标题，有分析师认为 SpaceX 合并告吹后股价还可能再跌 26%（细节未查证）；不涉及基本面新事实。",
     "url": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982"
-   },
-   {
-    "date": "2026-12-07",
-    "text": "预期面：合并终止当日收 −10.4%（368.12）；产业面同日 Robotaxi 迈阿密服务区扩大一倍以上（据报道），定价回到 Cybercab / Robotaxi 数据。",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRkxNZlQwaHRLV2dyYmJ4TGJlUGQ0bDNLZHo1Sl9ka1FHY183SWtZVzNZRHMwVHJqN3paUUZRbDNfaG8zV0NvS0t3bURLZEVOTGljQnRTMTVqNnpEUi01NkVuNGtkNTdESS1xbGlqUG5VelJnbC0ydHhfZ2hWZHBGRFdmYVpPaWV5ZFd2S0JxcGdVXzRKdFJDR0ZVMVlxaVBXZmxJVXphVQ?oc=5"
    }
   ],
   "MSFT": [
@@ -1387,6 +1387,11 @@
   ],
   "ORCL": [
    {
+    "date": "2026-12-15",
+    "text": "情绪面偏正：财报后开盘高开，盘中约 +9.3% 至 107.75 美元，带动 AI 交易回暖（据 Reuters 标题）；资金面（负自由现金流、高负债）判断不变。",
+    "url": "https://www.reuters.com/"
+   },
+   {
     "date": "2026-12-14",
     "text": "资金面结构更清楚但方向不变：资金到位依赖约 400 亿美元客户预付、约 450 亿美元客户自带硬件、250 亿美元供应商融资（157 亿美元授信供应商待 10-Q 披露），风险从 ORCL 转向客户与供应商，而非消除。",
     "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
@@ -1405,11 +1410,6 @@
     "date": "2026-12-14",
     "text": "基本面 / 预期面偏正：FY27 Q2 收入 221 亿美元（+38%）、OCI 100 亿美元（+146%）、RPO 6,380 亿美元、新签 420 亿美元 OCI 合同，全年收入>900 亿美元 / EPS>8.10 美元与 900~950 亿美元资本开支维持；资金面（自由现金流、融资）分歧未消除。",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
-   },
-   {
-    "date": "2026-12-13",
-    "text": "预期面待验证：12-14 财报前，期权隐含约 ±15%（2011 年来最大）；公司指引云收入 +65~71%。资金面约束（举债、未起租租赁承诺 2,880 亿美元）仍是主要分歧，财报中 RPO 与融资表述决定方向。",
-    "url": "https://chipdispatch.com/articles/oracle-braces-for-biggest-earnings-swing"
    }
   ],
   "ADI": [
@@ -2189,13 +2189,13 @@
  "daily": [
   {
    "date": "2026-12-15",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 18 篇】隔夜最重要的两件事方向相反。其一，据 Reuters 独家（援引知情人士），英伟达已通知中国客户暂停多款本来符合美国出口规则的 AI 芯片发货（报道列出 L20、RTX Pro 5000、RTX Pro 6000D 等，并取消 12 月计划的 RTX Pro 5500 小批量出货），原因与持续时间未说明、公司未置评；中国及香港客户上季（截至 10-25）收入约 110.5 亿美元。这是预期面 / 基本面偏负：在治理调查与 12-17 Lutnick 参院作证之前主动收缩合规业务，意味着近期收入存在被下修的可能（判断）。其二，据 Reuters，欧盟成员国在 12-15 委员会投票中支持特斯拉辅助驾驶（原 FSD）全欧推广，由荷兰监管方发放全欧批准，特斯拉称需待欧委会公布后启动，TSLA 盘前约 +2.4%；同日 Electrek 报道其在加拿大面临 HW3 自动驾驶承诺的集体诉讼。自动驾驶板块产业面偏正。另外，期指在 ORCL 财报后走高（据 Reuters / Bloomberg 标题），Cloudflare 签下 7 年逾 86 亿美元的 AI 客户 CPU 算力合同（产业面：Agent 需要 CPU 的叙事第一次有大额合同落地），CoreWeave 以 Meta 合同收入为偿付来源的 43~45 亿美元 GPU 担保贷款在推进（资金面：融资仍可得，但继续集中于单一客户）。五个面读数：资金面、情绪面仍按昨日收盘（钱贵 / 偏悲观），盘前情绪边际回暖；浪位方面系统提示量子一浪升至“财报已改善，价格未反映”、航空航天二浪回到“尚未启动”。整体结论不变：AI 基建的风险在融资与政策，不在需求。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 18 篇】隔夜最重要的两件事方向相反。其一，据 Reuters 独家（援引知情人士），英伟达已通知中国客户暂停多款本来符合美国出口规则的 AI 芯片发货（报道列出 L20、RTX Pro 5000、RTX Pro 6000D 等，并取消 12 月计划的 RTX Pro 5500 小批量出货），原因与持续时间未说明、公司未置评；中国及香港客户上季（截至 10-25）收入约 110.5 亿美元。这是预期面 / 基本面偏负：在治理调查与 12-17 Lutnick 参院作证之前主动收缩合规业务，意味着近期收入存在被下修的可能（判断）。其二，据 Reuters，欧盟成员国在 12-15 委员会投票中支持特斯拉辅助驾驶（原 FSD）全欧推广，由荷兰监管方发放全欧批准，特斯拉称需待欧委会公布后启动，TSLA 盘前约 +2.4%；同日 Electrek 报道其在加拿大面临 HW3 自动驾驶承诺的集体诉讼。自动驾驶板块产业面偏正。另外，期指在 ORCL 财报后走高（据 Reuters / Bloomberg 标题），Cloudflare 签下 7 年逾 86 亿美元的 AI 客户 CPU 算力合同（产业面：Agent 需要 CPU 的叙事第一次有大额合同落地），CoreWeave 以 Meta 合同收入为偿付来源的 43~45 亿美元 GPU 担保贷款在推进（资金面：融资仍可得，但继续集中于单一客户）。五个面读数：资金面、情绪面仍按昨日收盘（钱贵 / 偏悲观），盘前情绪边际回暖；浪位方面系统提示量子一浪升至“财报已改善，价格未反映”、航空航天二浪回到“尚未启动”。整体结论不变：AI 基建的风险在融资与政策，不在需求。【07:28 更新，含 Summizer 新增的 4 篇】开盘后情绪面兑现：华尔街高开、ORCL 盘中约 +9.3%（107.75 美元，仍处 2027 前瞻下沿 80.69~中值 131.97 之间），NET +5.1%、TSLA +3.6%，NVDA −1.0% 继续受对华停运拖累——资金在 AI 链内部从“芯片供应”转向“有大合同的算力 / 云平台”。新增负面：据 Electrek 标题，特斯拉称一起致 12 岁儿童死亡的事故中 Autopilot/FSD 处于开启状态（细节未查证），与欧盟放行同日出现，自动驾驶板块的监管 / 诉讼风险重新被提起。Summizer 新增 4 篇为 CoreWeave 贷款（已覆盖）、阿曼 150MW AI 数据中心（Brookfield Radiant 计划用 Vera Rubin，2028H1 首期）、TARSBOT 赞助文章与 RedStone 后量子签名新闻稿，均为产业面小幅佐证。整体结论不变。",
    "sectors": {
-    "ai": "【06:28】预期面偏负（NVDA）：据 Reuters，英伟达暂停多款合规芯片对华发货，原因未披露；中国区上季约 110.5 亿美元收入的近期可见度下降。产业面偏正：Cloudflare 与未具名美国 AI 公司签 7 年逾 86 亿美元合同（其中 79 亿美元为 CPU 算力，45% 计划在 2027 财年 Q2 末交付），以现金覆盖资本开支（据 DCD）；CoreWeave 推进 43~45 亿美元、以 Meta 合同收入偿付的延迟提款 GPU 贷款（报道称 SOFR+325bp），资金面可得但客户集中度上升。",
+    "ai": "【06:28】预期面偏负（NVDA）：据 Reuters，英伟达暂停多款合规芯片对华发货，原因未披露；中国区上季约 110.5 亿美元收入的近期可见度下降。产业面偏正：Cloudflare 与未具名美国 AI 公司签 7 年逾 86 亿美元合同（其中 79 亿美元为 CPU 算力，45% 计划在 2027 财年 Q2 末交付），以现金覆盖资本开支（据 DCD）；CoreWeave 推进 43~45 亿美元、以 Meta 合同收入偿付的延迟提款 GPU 贷款（报道称 SOFR+325bp），资金面可得但客户集中度上升。【07:28】ORCL 盘中约 +9.3%、NET +5.1%，市场以价格确认财报与大合同（情绪面偏正）；阿曼 Omantel 与 Brookfield Radiant 合建 150MW、逾 15 亿美元 AI 数据中心，计划部署 Vera Rubin（据 DCD，2028H1 首期 50MW），中东“能源换算力”需求继续扩散。",
     "quantum": "【06:28】产业面 / 资金面偏正（均为公司或政府口径）：新墨西哥州与微软合作建量子应用中心，微软提供软件底座，2027-05 前选定硬件供应商、目标 2028 年前交付可扩展到 100+ 逻辑比特的系统——政府整机采购继续是板块最清晰的现金来源（据 The Quantum Insider）；Quantinuum（QNT）向光学供应商 Monarch Quantum 投资 4,000 万美元可转债，锁定激光 / 光学子系统瓶颈；Terra Quantum 拟经 SPAC 以约 35 亿美元估值上市（2027 年初，公司自述）；IQM 牵头 1,400 万美元英国联盟项目。系统提示量子一浪升至“财报已改善，价格未反映”。",
     "robotics": "【06:28】无重要新信息（Huma 转向实体 AI、Grip Robotics 300 万美元融资，均为一级市场小额事件）。",
     "aerospace": "【06:28】无重要新信息；系统提示航空航天二浪回到“尚未启动”。HEI 12-15 盘后财报仍是三浪的检验点。",
-    "autonomous": "【06:28】产业面偏正：据 Reuters，欧盟成员国投票支持特斯拉辅助驾驶（监督版 FSD）全欧推广，此前约十余国已单独放行；特斯拉称须待欧委会正式公布后才启动，部分来源称这是委员会程序步骤而非最终批准。同日据 Electrek，特斯拉在加拿大面临 HW3 自动驾驶承诺的全国性集体诉讼（预期面 / 法律风险小幅偏负）。"
+    "autonomous": "【06:28】产业面偏正：据 Reuters，欧盟成员国投票支持特斯拉辅助驾驶（监督版 FSD）全欧推广，此前约十余国已单独放行；特斯拉称须待欧委会正式公布后才启动，部分来源称这是委员会程序步骤而非最终批准。同日据 Electrek，特斯拉在加拿大面临 HW3 自动驾驶承诺的全国性集体诉讼（预期面 / 法律风险小幅偏负）。【07:28】据 Electrek 标题，特斯拉称一起致 12 岁儿童死亡的事故中 Autopilot/FSD 处于开启状态（细节未查证）；TSLA 盘中仍约 +3.6%（375.77 美元），市场暂以欧盟放行为主，但诉讼 / 监管风险（预期面）偏负。"
    },
    "watch": [
     {
@@ -2204,7 +2204,7 @@
     },
     {
      "t": "TSLA",
-     "why": "欧盟委员会投票支持辅助驾驶全欧推广（据 Reuters），盘前约 +2.4%；12-14 收 362.57 美元，处 2027 前瞻中值 296.78~上沿 735.98 之间、高于中值约 22%。另有加拿大 HW3 集体诉讼。"
+     "why": "欧盟委员会投票支持辅助驾驶全欧推广（据 Reuters），盘前约 +2.4%；12-14 收 362.57 美元，处 2027 前瞻中值 296.78~上沿 735.98 之间、高于中值约 22%。另有加拿大 HW3 集体诉讼。 07:28 盘中 375.77 美元（+3.6%），高于 2027 前瞻中值 307.58 约 22%；另有 Electrek 报道致命事故中 Autopilot/FSD 开启（未查证）。"
     },
     {
      "t": "NET",
@@ -2216,7 +2216,7 @@
     },
     {
      "t": "ORCL",
-     "why": "财报后期指走高、Abilene Stargate 园区提前完工（据 DCD 标题）；现价 98.6 处 2027 前瞻下沿 73.83~中值 120.76 之间。"
+     "why": "财报后期指走高、Abilene Stargate 园区提前完工（据 DCD 标题）；现价 98.6 处 2027 前瞻下沿 73.83~中值 120.76 之间。 07:28 盘中约 +9.3% 至 107.75 美元，仍处 2027 前瞻下沿 80.69~中值 131.97 之间、低于中值约 18%。"
     }
    ],
    "sources": [
@@ -2247,6 +2247,14 @@
     [
      "The Quantum Insider：Terra Quantum moves closer to $3.5 billion public listing",
      "https://thequantuminsider.com/2026/12/15/terra-quantum-moves-closer-to-3-5-billion-public-listing-expands-into-semiconductors-and-drug-discovery/"
+    ],
+    [
+     "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old（Electrek 标题）",
+     "https://electrek.co/"
+    ],
+    [
+     "Omantel partners with Brookfield's Radiant for 150MW data center in Salalah",
+     "https://www.datacenterdynamics.com/en/news/omantel-partners-with-brookfields-radiant-for-150mw-data-center-in-salalah/"
     ]
    ]
   },
@@ -4614,7 +4622,7 @@
    ]
   }
  ],
- "updated": "2026-12-15T06:28",
+ "updated": "2026-12-15T07:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-15",

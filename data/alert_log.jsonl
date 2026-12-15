@@ -2570,3 +2570,20 @@
 {"ts": "2026-12-15T04:03:20+00:00", "title": "🚀 IQMX 单日 +20.2%", "body": "IQM Quantum Computers Oyj 收于 11.25。信号：谨慎。", "priority": "low", "sent": true}
 {"ts": "2026-12-15T14:17:26+00:00", "title": "🌊 量子计算 一浪：财报已改善，价格未反映", "body": "此前：尚未启动。已满足：收入增速、RPO（长期大单）", "priority": "high", "sent": true}
 {"ts": "2026-12-15T14:17:26+00:00", "title": "🌊 航空航天 二浪：尚未启动", "body": "此前：财报已改善，价格未反映。已满足：RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-15T14:28:44+00:00", "title": "📝 研判更新 06:28", "body": "据 Reuters 英伟达暂停多款合规芯片对华发货；欧盟成员国投票支持特斯拉辅助驾驶全欧推广；Cloudflare 签 86 亿美元 AI CPU 算力合同。涉及：NVDA TSLA NET CRWV", "priority": "normal", "sent": true}
+{"ts": "2026-12-15T14:39:21+00:00", "title": "🌊 量子计算 一浪：尚未启动", "body": "此前：财报已改善，价格未反映。已满足：收入增速", "priority": "high", "sent": true}
+{"ts": "2026-12-15T14:39:22+00:00", "title": "🌊 航空航天 二浪：财报已改善，价格未反映", "body": "此前：尚未启动。已满足：收入增速、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-15T14:39:22+00:00", "title": "🚀 ARQQ 单日 +10.3%", "body": "Arqit Quantum Inc. 收于 16.89。信号：中性。", "priority": "low", "sent": true}
+{"ts": "2026-12-15T14:39:22+00:00", "title": "🚀 CBRS 单日 +8.5%", "body": "Cerebras Systems Inc. 收于 110.73。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-15T14:39:23+00:00", "title": "💥 GETY 单日 -66.7%", "body": "Getty Images Holdings, Inc. 收于 0.0。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-15T14:39:23+00:00", "title": "🚀 KDK 单日 +11.7%", "body": "Kodiak AI, Inc. 收于 1.51。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-15T14:39:23+00:00", "title": "🚀 LAES 单日 +11.1%", "body": "SEALSQ Corp 收于 4.41。信号：回调风险。", "priority": "low", "sent": true}
+{"ts": "2026-12-15T14:39:24+00:00", "title": "🚀 ORCL 单日 +10.6%", "body": "Oracle Corporation 收于 109.07。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-15T14:39:24+00:00", "title": "🚀 XNDU 单日 +8.5%", "body": "Xanadu Quantum Technologies Lim 收于 2.84。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-15T15:13:54+00:00", "title": "🔴 IQMX 进入「回调风险」", "body": "IQM Quantum Computers Oyj：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 75；处于52周区间的 72% 位置；偏离200日线 +15%", "priority": "normal", "sent": true}
+{"ts": "2026-12-15T15:13:54+00:00", "title": "🔴 SAIL 进入「回调风险」", "body": "SailPoint, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 54；处于52周区间的 81% 位置；偏离200日线 +42%", "priority": "normal", "sent": true}
+{"ts": "2026-12-15T15:13:54+00:00", "title": "💥 INDI 单日 -8.4%", "body": "indie Semiconductor, Inc. 收于 1.34。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-15T15:13:55+00:00", "title": "💥 INVZ 单日 -11.7%", "body": "Innoviz Technologies Ltd. 收于 2.23。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-15T15:13:55+00:00", "title": "💥 MVIS 单日 -8.2%", "body": "Microvision, Inc. 收于 1.01。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-15T15:13:56+00:00", "title": "💥 USAR 单日 -10.0%", "body": "USA Rare Earth, Inc. 收于 4.87。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-15T15:14:22+00:00", "title": "🔴 TFX 进入「回调风险」", "body": "Teleflex Incorporated：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 57；处于52周区间的 94% 位置；偏离200日线 +24%", "priority": "normal", "sent": true}
