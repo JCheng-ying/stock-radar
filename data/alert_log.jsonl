@@ -2587,3 +2587,19 @@
 {"ts": "2026-12-15T15:13:55+00:00", "title": "💥 MVIS 单日 -8.2%", "body": "Microvision, Inc. 收于 1.01。信号：弱势。", "priority": "low", "sent": true}
 {"ts": "2026-12-15T15:13:56+00:00", "title": "💥 USAR 单日 -10.0%", "body": "USA Rare Earth, Inc. 收于 4.87。信号：弱势。", "priority": "low", "sent": true}
 {"ts": "2026-12-15T15:14:22+00:00", "title": "🔴 TFX 进入「回调风险」", "body": "Teleflex Incorporated：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 57；处于52周区间的 94% 位置；偏离200日线 +24%", "priority": "normal", "sent": true}
+{"ts": "2026-12-15T15:28:13+00:00", "title": "📝 研判更新 07:28", "body": "ORCL 财报后盘中约 +9%，AI 链资金转向有大合同的云平台；NVDA 受对华停运继续走弱；Electrek 报道特斯拉致命事故中 FSD 开启（未查证）。涉及：ORCL TSLA NET NVDA", "priority": "normal", "sent": true}
+{"ts": "2026-12-15T15:42:42+00:00", "title": "🚀 HSAI 单日 +8.4%", "body": "Hesai Group 收于 14.78。信号：中性。", "priority": "low", "sent": true}
+{"ts": "2026-12-15T15:42:42+00:00", "title": "🚀 SIDU 单日 +8.7%", "body": "Sidus Space, Inc. 收于 0.99。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-15T16:08:53+00:00", "title": "📅 RR 今天发财报", "body": "Richtech Robotics Inc. 2026-12-15。当前信号：观察，情绪热度 0。", "priority": "normal", "sent": true}
+{"ts": "2026-12-15T16:08:54+00:00", "title": "🚀 EOSE 单日 +8.6%", "body": "Eos Energy Enterprises, Inc. 收于 1.27。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-15T16:08:54+00:00", "title": "🚀 KVHI 单日 +9.3%", "body": "KVH Industries, Inc. 收于 8.35。信号：中性。", "priority": "low", "sent": true}
+{"ts": "2026-12-15T16:08:54+00:00", "title": "🚀 QNT 单日 +10.7%", "body": "Quantinuum Inc. 收于 56.24。信号：谨慎。", "priority": "low", "sent": true}
+{"ts": "2026-12-15T16:08:55+00:00", "title": "🚀 VSAT 单日 +8.1%", "body": "ViaSat, Inc. 收于 67.58。信号：中性。", "priority": "low", "sent": true}
+{"ts": "2026-12-15T16:08:55+00:00", "title": "🚀 ZPTA 单日 +15.3%", "body": "Zapata Quantum Inc 收于 0.56。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-15T16:10:29+00:00", "title": "🔴 CSCO 进入「回调风险」", "body": "Cisco Systems, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 68；处于52周区间的 83% 位置；偏离200日线 +15%", "priority": "normal", "sent": true}
+{"ts": "2026-12-15T16:10:29+00:00", "title": "🔴 THC 进入「回调风险」", "body": "Tenet Healthcare Corporation：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 56；处于52周区间的 94% 位置；偏离200日线 +24%", "priority": "normal", "sent": true}
+{"ts": "2026-12-15T16:10:29+00:00", "title": "🔴 TSAT 进入「回调风险」", "body": "Telesat Corporation：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 65；处于52周区间的 80% 位置；偏离200日线 +20%", "priority": "normal", "sent": true}
+{"ts": "2026-12-15T16:10:30+00:00", "title": "🚀 FLNC 单日 +8.8%", "body": "Fluence Energy, Inc. 收于 5.49。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-15T16:10:30+00:00", "title": "🚀 IQMX 单日 +8.2%", "body": "IQM Quantum Computers Oyj 收于 12.17。信号：回调风险。", "priority": "low", "sent": true}
+{"ts": "2026-12-15T16:10:30+00:00", "title": "🚀 VOYG 单日 +8.3%", "body": "Voyager Technologies, Inc. 收于 20.59。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-15T16:10:30+00:00", "title": "🚀 WOLF 单日 +8.6%", "body": "Wolfspeed, Inc. 收于 19.59。信号：观察。", "priority": "low", "sent": true}
