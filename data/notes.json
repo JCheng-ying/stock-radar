@@ -1936,6 +1936,11 @@
   ],
   "DLR": [
    {
+    "date": "2026-12-15",
+    "text": "资金面偏正：APG 代 ABP 投入 6 亿美元，永续私募策略初始股权承诺达 14 亿美元（10 个已稳定数据中心、超 350MW），成熟资产出售给长期资本、回笼资金投向新开发，减轻资产负债表约束。",
+    "url": "https://www.datacenterdynamics.com/en/news/digital-realty-closes-out-14bn-for-north-america-strategy-with-600m-apg-investment/"
+   },
+   {
     "date": "2026-12-11",
     "text": "产业面（整合）：与 Goodman 合计取得澳洲 NextDC 19.9% 权益，NextDC 董事会反对并寻求其他控制权方案；DLR 暂无要约意图。电网延误让已拿到地 / 电的运营商成为并购标的。",
     "url": "https://www.datacenterdynamics.com/en/news/nextdc-board-unimpressed-with-digital-realty-and-goodman-attempts-at-stealth-takeover/"
@@ -1968,6 +1973,11 @@
    }
   ],
   "RIVN": [
+   {
+    "date": "2026-12-15",
+    "text": "产业面小幅偏正（公司口径）：发布 RAP1 驱动的 STAR 仿真推理卡，车端与机房同芯片做 1:1 仿真回放；RAP1 已量产，更大范围交付在 2027 年，对近期基本面无影响。",
+    "url": "https://www.datacenterdynamics.com/en/news/automotive-tech-company-rivian-unveils-inference-card-powered-by-its-custom-rap1-chip/"
+   },
    {
     "date": "2026-12-11",
     "text": "产业面偏正：D2 Robotaxi 揭幕后 Uber 释放 2.5 亿美元投资，2028 年起首批 1 万辆；无定价、无监管批准。",
@@ -2189,13 +2199,13 @@
  "daily": [
   {
    "date": "2026-12-15",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 18 篇】隔夜最重要的两件事方向相反。其一，据 Reuters 独家（援引知情人士），英伟达已通知中国客户暂停多款本来符合美国出口规则的 AI 芯片发货（报道列出 L20、RTX Pro 5000、RTX Pro 6000D 等，并取消 12 月计划的 RTX Pro 5500 小批量出货），原因与持续时间未说明、公司未置评；中国及香港客户上季（截至 10-25）收入约 110.5 亿美元。这是预期面 / 基本面偏负：在治理调查与 12-17 Lutnick 参院作证之前主动收缩合规业务，意味着近期收入存在被下修的可能（判断）。其二，据 Reuters，欧盟成员国在 12-15 委员会投票中支持特斯拉辅助驾驶（原 FSD）全欧推广，由荷兰监管方发放全欧批准，特斯拉称需待欧委会公布后启动，TSLA 盘前约 +2.4%；同日 Electrek 报道其在加拿大面临 HW3 自动驾驶承诺的集体诉讼。自动驾驶板块产业面偏正。另外，期指在 ORCL 财报后走高（据 Reuters / Bloomberg 标题），Cloudflare 签下 7 年逾 86 亿美元的 AI 客户 CPU 算力合同（产业面：Agent 需要 CPU 的叙事第一次有大额合同落地），CoreWeave 以 Meta 合同收入为偿付来源的 43~45 亿美元 GPU 担保贷款在推进（资金面：融资仍可得，但继续集中于单一客户）。五个面读数：资金面、情绪面仍按昨日收盘（钱贵 / 偏悲观），盘前情绪边际回暖；浪位方面系统提示量子一浪升至“财报已改善，价格未反映”、航空航天二浪回到“尚未启动”。整体结论不变：AI 基建的风险在融资与政策，不在需求。【07:28 更新，含 Summizer 新增的 4 篇】开盘后情绪面兑现：华尔街高开、ORCL 盘中约 +9.3%（107.75 美元，仍处 2027 前瞻下沿 80.69~中值 131.97 之间），NET +5.1%、TSLA +3.6%，NVDA −1.0% 继续受对华停运拖累——资金在 AI 链内部从“芯片供应”转向“有大合同的算力 / 云平台”。新增负面：据 Electrek 标题，特斯拉称一起致 12 岁儿童死亡的事故中 Autopilot/FSD 处于开启状态（细节未查证），与欧盟放行同日出现，自动驾驶板块的监管 / 诉讼风险重新被提起。Summizer 新增 4 篇为 CoreWeave 贷款（已覆盖）、阿曼 150MW AI 数据中心（Brookfield Radiant 计划用 Vera Rubin，2028H1 首期）、TARSBOT 赞助文章与 RedStone 后量子签名新闻稿，均为产业面小幅佐证。整体结论不变。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 18 篇】隔夜最重要的两件事方向相反。其一，据 Reuters 独家（援引知情人士），英伟达已通知中国客户暂停多款本来符合美国出口规则的 AI 芯片发货（报道列出 L20、RTX Pro 5000、RTX Pro 6000D 等，并取消 12 月计划的 RTX Pro 5500 小批量出货），原因与持续时间未说明、公司未置评；中国及香港客户上季（截至 10-25）收入约 110.5 亿美元。这是预期面 / 基本面偏负：在治理调查与 12-17 Lutnick 参院作证之前主动收缩合规业务，意味着近期收入存在被下修的可能（判断）。其二，据 Reuters，欧盟成员国在 12-15 委员会投票中支持特斯拉辅助驾驶（原 FSD）全欧推广，由荷兰监管方发放全欧批准，特斯拉称需待欧委会公布后启动，TSLA 盘前约 +2.4%；同日 Electrek 报道其在加拿大面临 HW3 自动驾驶承诺的集体诉讼。自动驾驶板块产业面偏正。另外，期指在 ORCL 财报后走高（据 Reuters / Bloomberg 标题），Cloudflare 签下 7 年逾 86 亿美元的 AI 客户 CPU 算力合同（产业面：Agent 需要 CPU 的叙事第一次有大额合同落地），CoreWeave 以 Meta 合同收入为偿付来源的 43~45 亿美元 GPU 担保贷款在推进（资金面：融资仍可得，但继续集中于单一客户）。五个面读数：资金面、情绪面仍按昨日收盘（钱贵 / 偏悲观），盘前情绪边际回暖；浪位方面系统提示量子一浪升至“财报已改善，价格未反映”、航空航天二浪回到“尚未启动”。整体结论不变：AI 基建的风险在融资与政策，不在需求。【07:28 更新，含 Summizer 新增的 4 篇】开盘后情绪面兑现：华尔街高开、ORCL 盘中约 +9.3%（107.75 美元，仍处 2027 前瞻下沿 80.69~中值 131.97 之间），NET +5.1%、TSLA +3.6%，NVDA −1.0% 继续受对华停运拖累——资金在 AI 链内部从“芯片供应”转向“有大合同的算力 / 云平台”。新增负面：据 Electrek 标题，特斯拉称一起致 12 岁儿童死亡的事故中 Autopilot/FSD 处于开启状态（细节未查证），与欧盟放行同日出现，自动驾驶板块的监管 / 诉讼风险重新被提起。Summizer 新增 4 篇为 CoreWeave 贷款（已覆盖）、阿曼 150MW AI 数据中心（Brookfield Radiant 计划用 Vera Rubin，2028H1 首期）、TARSBOT 赞助文章与 RedStone 后量子签名新闻稿，均为产业面小幅佐证。整体结论不变。【09:27 更新，含 Summizer 新增的 3 篇】盘中 ORCL 涨幅扩大至约 +10.1%（108.55 美元，仍在 2027 前瞻下沿 82.35 与中值 132.95 之间），据 Reuters 标题，市场把上涨归因于云增长与融资安排缓解了“AI 回报”担忧——情绪面继续偏正，资金面结论（负自由现金流、依赖客户预付与供应商融资）不变；NVDA −1.5%，AI 链内部从芯片向云平台换位的格局延续。Summizer 新增 3 篇均为产业面 / 资金面小幅佐证：荷兰 APG 代 ABP 向 Digital Realty 永续私募策略投入 6 亿美元（该策略初始股权承诺合计 14 亿美元，底层为 10 个已稳定、超 350MW 的北美数据中心），说明长期资本愿意接手已满租资产、为运营商回笼开发资金；韩国 KT 拟把约 3,500 个电话交换局改造成 AI 边缘推理节点（明年试点）；Rivian 发布基于自研 RAP1 芯片的 STAR 仿真推理卡（公司口径）。整体结论不变。",
    "sectors": {
-    "ai": "【06:28】预期面偏负（NVDA）：据 Reuters，英伟达暂停多款合规芯片对华发货，原因未披露；中国区上季约 110.5 亿美元收入的近期可见度下降。产业面偏正：Cloudflare 与未具名美国 AI 公司签 7 年逾 86 亿美元合同（其中 79 亿美元为 CPU 算力，45% 计划在 2027 财年 Q2 末交付），以现金覆盖资本开支（据 DCD）；CoreWeave 推进 43~45 亿美元、以 Meta 合同收入偿付的延迟提款 GPU 贷款（报道称 SOFR+325bp），资金面可得但客户集中度上升。【07:28】ORCL 盘中约 +9.3%、NET +5.1%，市场以价格确认财报与大合同（情绪面偏正）；阿曼 Omantel 与 Brookfield Radiant 合建 150MW、逾 15 亿美元 AI 数据中心，计划部署 Vera Rubin（据 DCD，2028H1 首期 50MW），中东“能源换算力”需求继续扩散。",
+    "ai": "【06:28】预期面偏负（NVDA）：据 Reuters，英伟达暂停多款合规芯片对华发货，原因未披露；中国区上季约 110.5 亿美元收入的近期可见度下降。产业面偏正：Cloudflare 与未具名美国 AI 公司签 7 年逾 86 亿美元合同（其中 79 亿美元为 CPU 算力，45% 计划在 2027 财年 Q2 末交付），以现金覆盖资本开支（据 DCD）；CoreWeave 推进 43~45 亿美元、以 Meta 合同收入偿付的延迟提款 GPU 贷款（报道称 SOFR+325bp），资金面可得但客户集中度上升。【07:28】ORCL 盘中约 +9.3%、NET +5.1%，市场以价格确认财报与大合同（情绪面偏正）；阿曼 Omantel 与 Brookfield Radiant 合建 150MW、逾 15 亿美元 AI 数据中心，计划部署 Vera Rubin（据 DCD，2028H1 首期 50MW），中东“能源换算力”需求继续扩散。【09:27】资金面偏正（小幅）：APG 向 Digital Realty 永续私募策略投入 6 亿美元，策略初始股权承诺 14 亿美元、底层 10 个已稳定数据中心超 350MW（据 DCD）——“开发自做、成熟资产卖给长期资本”的循环在转，缓解运营商资本约束；产业面：韩国 KT 计划改造约 3,500 个电话交换局为 AI 边缘节点，与此前英伟达洽谈 Brightspeed 局端机房同一逻辑，推理向边缘下沉。ORCL 盘中扩大至约 +10.1%。",
     "quantum": "【06:28】产业面 / 资金面偏正（均为公司或政府口径）：新墨西哥州与微软合作建量子应用中心，微软提供软件底座，2027-05 前选定硬件供应商、目标 2028 年前交付可扩展到 100+ 逻辑比特的系统——政府整机采购继续是板块最清晰的现金来源（据 The Quantum Insider）；Quantinuum（QNT）向光学供应商 Monarch Quantum 投资 4,000 万美元可转债，锁定激光 / 光学子系统瓶颈；Terra Quantum 拟经 SPAC 以约 35 亿美元估值上市（2027 年初，公司自述）；IQM 牵头 1,400 万美元英国联盟项目。系统提示量子一浪升至“财报已改善，价格未反映”。",
     "robotics": "【06:28】无重要新信息（Huma 转向实体 AI、Grip Robotics 300 万美元融资，均为一级市场小额事件）。",
     "aerospace": "【06:28】无重要新信息；系统提示航空航天二浪回到“尚未启动”。HEI 12-15 盘后财报仍是三浪的检验点。",
-    "autonomous": "【06:28】产业面偏正：据 Reuters，欧盟成员国投票支持特斯拉辅助驾驶（监督版 FSD）全欧推广，此前约十余国已单独放行；特斯拉称须待欧委会正式公布后才启动，部分来源称这是委员会程序步骤而非最终批准。同日据 Electrek，特斯拉在加拿大面临 HW3 自动驾驶承诺的全国性集体诉讼（预期面 / 法律风险小幅偏负）。【07:28】据 Electrek 标题，特斯拉称一起致 12 岁儿童死亡的事故中 Autopilot/FSD 处于开启状态（细节未查证）；TSLA 盘中仍约 +3.6%（375.77 美元），市场暂以欧盟放行为主，但诉讼 / 监管风险（预期面）偏负。"
+    "autonomous": "【06:28】产业面偏正：据 Reuters，欧盟成员国投票支持特斯拉辅助驾驶（监督版 FSD）全欧推广，此前约十余国已单独放行；特斯拉称须待欧委会正式公布后才启动，部分来源称这是委员会程序步骤而非最终批准。同日据 Electrek，特斯拉在加拿大面临 HW3 自动驾驶承诺的全国性集体诉讼（预期面 / 法律风险小幅偏负）。【07:28】据 Electrek 标题，特斯拉称一起致 12 岁儿童死亡的事故中 Autopilot/FSD 处于开启状态（细节未查证）；TSLA 盘中仍约 +3.6%（375.77 美元），市场暂以欧盟放行为主，但诉讼 / 监管风险（预期面）偏负。【09:27】Rivian 发布 RAP1 驱动的 STAR 推理卡，把车端芯片放进机房做 1:1 仿真回放；公司称双 RAP1 提供 1,600 稀疏 INT8 TOPS、每瓦性能约为英伟达方案的 2.5 倍（公司口径，无第三方测试），属产业面数据闭环能力的补充，对近期基本面无影响。"
    },
    "watch": [
     {
@@ -2216,7 +2226,11 @@
     },
     {
      "t": "ORCL",
-     "why": "财报后期指走高、Abilene Stargate 园区提前完工（据 DCD 标题）；现价 98.6 处 2027 前瞻下沿 73.83~中值 120.76 之间。 07:28 盘中约 +9.3% 至 107.75 美元，仍处 2027 前瞻下沿 80.69~中值 131.97 之间、低于中值约 18%。"
+     "why": "财报后期指走高、Abilene Stargate 园区提前完工（据 DCD 标题）；现价 98.6 处 2027 前瞻下沿 73.83~中值 120.76 之间。 07:28 盘中约 +9.3% 至 107.75 美元，仍处 2027 前瞻下沿 80.69~中值 131.97 之间、低于中值约 18%。 09:27 盘中约 +10.1% 至 108.55 美元，位于 2027 前瞻下沿 82.35~中值 132.95 之间。"
+    },
+    {
+     "t": "DLR",
+     "why": "APG 6 亿美元投入其永续私募策略（初始股权承诺 14 亿美元、10 个已稳定数据中心超 350MW）；现价 165.09 美元（+2.6%），已高于 2027 前瞻中值 135.13、低于上沿 228.83。"
     }
    ],
    "sources": [
@@ -2255,6 +2269,18 @@
     [
      "Omantel partners with Brookfield's Radiant for 150MW data center in Salalah",
      "https://www.datacenterdynamics.com/en/news/omantel-partners-with-brookfields-radiant-for-150mw-data-center-in-salalah/"
+    ],
+    [
+     "Digital Realty closes out $1.4bn for North America strategy with $600m APG investment",
+     "https://www.datacenterdynamics.com/en/news/digital-realty-closes-out-14bn-for-north-america-strategy-with-600m-apg-investment/"
+    ],
+    [
+     "Korea's KT looks to convert 3,500 telephone exchanges into AI Edge sites",
+     "https://www.datacenterdynamics.com/en/news/koreas-kt-looks-to-convert-3500-telephone-exchanges-into-ai-edge-sites/"
+    ],
+    [
+     "Rivian unveils inference card powered by its custom RAP1 chip",
+     "https://www.datacenterdynamics.com/en/news/automotive-tech-company-rivian-unveils-inference-card-powered-by-its-custom-rap1-chip/"
     ]
    ]
   },
@@ -4622,7 +4648,7 @@
    ]
   }
  ],
- "updated": "2026-12-15T08:27",
+ "updated": "2026-12-15T09:27",
  "trend": {
   "NVDA": {
    "date": "2026-12-15",
