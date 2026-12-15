@@ -10083,5 +10083,225 @@
     ]
    }
   ]
+ },
+ "ai/agent/edgeinf": {
+  "updated": "2026-12-15",
+  "note": "边缘推理 / CDN 这一环正在分化成两条路线：Cloudflare、Akamai 把 GPU / CPU 推理放进遍布全球的边缘节点，卖“离用户近的算力”；Fastly 目前的 AI 收入主要来自机器人流量管理与安全，而不是推理本身；DigitalOcean 则是面向中小开发者的集中式推理云。12-15 Cloudflare 签下 7 年逾 86 亿美元、以 CPU 算力为主的合同，是这条路线第一次出现超大额单一客户。",
+  "companies": {
+   "NET": {
+    "products": "Workers AI（边缘 GPU 推理）、Workers / Durable Objects（无服务器计算）、AI Gateway；12-15 公布的 7 年逾 86 亿美元 AI 客户合同（79 亿美元为 CPU 算力）",
+    "what": "Cloudflare 在全球几百个城市有机房，原本做网站加速和防攻击。现在它把 AI 模型和 agent 运行在这些机房里，用户请求就近处理，延迟低、按调用付费。",
+    "diff": "网络覆盖最广、开发者平台最成熟；大合同以 CPU 而非 GPU 为主，押注 agent 运行需要大量通用算力；公司不单独披露 AI 收入。Q3 收入 7.825 亿美元（+39%），GAAP 毛利率降至 71.2%。",
+    "ties": "未具名美国 AI 公司（86 亿美元合同）；此前一家快速增长 AI 公司签 1,100 万美元 Workers 资金池合同",
+    "src": [
+     [
+      "DCD：Cloudflare secures $8.6bn customer agreement with AI company",
+      "https://www.datacenterdynamics.com/en/news/cloudflare-secures-86bn-customer-agreement-with-ai-company/"
+     ],
+     [
+      "WebProNews：Cloudflare Q3 2026",
+      "https://www.webpronews.com/cloudflare-q3-2026-782-million-lifts-outlook/"
+     ]
+    ]
+   },
+   "AKAM": {
+    "products": "Akamai Inference Cloud（RTX PRO 6000 Blackwell、Blackwell Ultra 集群，2027 年准备支持 Vera Rubin）；AI Grid 推理调度（4,400+ 边缘节点）；Akamai Inference 与 Agent Sandbox（10-27 发布，测试版）",
+    "what": "Akamai 是老牌 CDN，把英伟达 GPU 放进自己的云和边缘节点，再用调度软件把每个推理请求分配到合适的地点和合适的显卡上，贵的 GPU 只留给真正需要的任务。",
+    "diff": "边缘节点数量最多；走“英伟达 GPU + 调度软件”路线，与 Cloudflare 的 CPU / 无服务器路线不同；公司称 Akamai Cloud 多年合同合计逾 140 亿美元，含一笔 4 年 2 亿美元的数千卡 GPU 集群合同。Q1 云基础设施服务收入约 9,500 万美元（+40%），全年增速指引至少 50%。",
+    "ties": "英伟达（GPU 与 AI Grid 参考架构）",
+    "src": [
+     [
+      "Akamai：launches AI inference service and agent execution environment",
+      "https://www.akamai.com/newsroom/press-release/2026/akamai-launches-ai-inference-service-and-agent-execution-environment"
+     ],
+     [
+      "Akamai：AI Grid across 4,400 edge locations",
+      "https://www.akamai.com/newsroom/press-release/2026/akamai-launches-ai-grid-intelligent-orchestration-for-distributed-inference-across-4400-edge-locations"
+     ],
+     [
+      "Motley Fool：Akamai Q1 2026 transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/05/07/akamai-akam-q1-2026-earnings-transcript/"
+     ]
+    ]
+   },
+   "FSLY": {
+    "products": "边缘计算平台 Compute、Bot Management、AI Firewall 与 AI Runtime Control（2026 年发布）",
+    "what": "Fastly 也是 CDN，目前它从 AI 赚的钱主要是帮网站识别和管理 AI 爬虫、agent 流量，以及给 AI 应用加防火墙，而不是自己跑模型推理。",
+    "diff": "AI 机会集中在安全而非推理（CEO 在 Q3 电话会的说法）；Q3 收入 1.902 亿美元（+20%），安全收入 +32%，前十大客户占 39%；全年指引上调至 7.44~7.48 亿美元。12-15 股价 +8.7%，未查到公司消息。",
+    "ties": "一家头部 AI 公司签七位数合同用于保护和扩展 agent 流量（未具名）",
+    "src": [
+     [
+      "Fastly Q3 2026 press release（SEC 8-K）",
+      "https://www.sec.gov/Archives/edgar/data/0001517413/000151741326000342/ex991-fslypressrelease93026.htm"
+     ],
+     [
+      "StockStory：Fastly Q3 2026 deep dive",
+      "https://stockstory.org/us/stocks/nasdaq/fsly/news/earnings-call/fsly-q3-2026-deep-dive-multi-product-adoption-and-ai-security-fuel-growth-but-go-to-market-transition-raises-questions"
+     ]
+    ]
+   },
+   "DOCN": {
+    "products": "GPU Droplets、推理服务（Gradient AI 平台）",
+    "what": "DigitalOcean 给中小公司和开发者提供简单好用的云服务器，现在加上了 GPU 和托管推理，让小团队不用自己买显卡就能上线 AI 应用。",
+    "diff": "不是边缘网络，而是集中式、面向中小客户的推理云；Q3 收入约 3.21 亿美元（+40%），AI 客户 ARR 3.76 亿美元（+288%），90% 的 AI 客户也用其核心云；2027 年收入增长指引至少 60%，但营业利润率从 19.6% 降至 10.3%（第三方口径）。",
+    "ties": "英伟达、AMD（GPU 供应）",
+    "src": [
+     [
+      "DigitalOcean Q3 2026 results（SEC 8-K）",
+      "https://www.sec.gov/Archives/edgar/data/0001582961/000162828026069125/a2026-q3dopressrelease.htm"
+     ],
+     [
+      "Nasdaq：DigitalOcean Q3 earnings call highlights",
+      "https://nasdaq.com/articles/digitalocean-q3-earnings-call-highlights"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "NET",
+    "b": "AKAM",
+    "type": "竞争",
+    "desc": "都把推理放到边缘：Cloudflare 走无服务器 + CPU 为主，Akamai 走英伟达 GPU + 调度软件。",
+    "src": [
+     "Akamai：AI Grid across 4,400 edge locations",
+     "https://www.akamai.com/newsroom/press-release/2026/akamai-launches-ai-grid-intelligent-orchestration-for-distributed-inference-across-4400-edge-locations"
+    ]
+   },
+   {
+    "a": "NVDA",
+    "b": "AKAM",
+    "type": "供应",
+    "desc": "Akamai Inference Cloud 部署 RTX PRO 6000 Blackwell 与 Blackwell Ultra 集群，2027 年准备支持 Vera Rubin。",
+    "src": [
+     "Akamai：launches AI inference service and agent execution environment",
+     "https://www.akamai.com/newsroom/press-release/2026/akamai-launches-ai-inference-service-and-agent-execution-environment"
+    ]
+   },
+   {
+    "a": "NET",
+    "b": "未具名美国 AI 公司",
+    "type": "客户",
+    "desc": "7 年逾 86 亿美元合同，其中 79 亿美元为 CPU 算力，45% 计划在 2027 财年 Q2 末交付。",
+    "src": [
+     "DCD：Cloudflare secures $8.6bn customer agreement",
+     "https://www.datacenterdynamics.com/en/news/cloudflare-secures-86bn-customer-agreement-with-ai-company/"
+    ]
+   },
+   {
+    "a": "FSLY",
+    "b": "NET",
+    "type": "竞争",
+    "desc": "在 bot 管理与 AI 爬虫流量控制上直接竞争；Fastly 的 AI 收入主要来自安全产品。",
+    "src": [
+     "Fastly Q3 2026 press release",
+     "https://www.sec.gov/Archives/edgar/data/0001517413/000151741326000342/ex991-fslypressrelease93026.htm"
+    ]
+   }
+  ]
+ },
+ "aerospace/sat/thermal": {
+  "updated": "2026-12-15",
+  "note": "卫星结构、热控和展开机构是“做一颗卫星必须有、但单件价值不高”的环节：上市公司里 Redwire 是唯一以太空结构 / 展开机构为主业的，Hexcel、Ducommun、Moog 的太空业务只占其收入的小部分，欧洲 Beyond Gravity（瑞士国有 RUAG 旗下，未上市）是结构与热控的主要供应商。大星座放量后，路线分歧在“定制高可靠件”与“批量化低成本件”之间。",
+  "companies": {
+   "RDW": {
+    "products": "ROSA 卷展式太阳翼、可展开桁架与吊杆、太空相机与传感器、对接机构；国防技术（无人机）业务",
+    "what": "卫星发射时要折得很小，进入轨道后才把太阳翼、天线和桁架展开。Redwire 专门做这些能自己展开的结构，以及卫星上的其他配套部件。",
+    "diff": "上市公司中太空结构纯度最高；Q3 收入 1.09 亿美元（+5.4%，低于预期），但积压 6.197 亿美元（+约 75%，其中太空 3.796 亿美元）、订单出货比 1.73、毛利率创新高 32.3%；全年指引 4.5~5 亿美元维持。",
+    "ties": "Boeing（ISS 太阳翼分包）、NASA",
+    "src": [
+     [
+      "Redwire Q3 2026 results（Finviz）",
+      "https://finviz.com/news/416076/redwire-corporation-reports-third-quarter-2026-financial-results-expands-backlog-achieves-record-gross-margins"
+     ],
+     [
+      "Zacks：RDW Q3 earnings call highlights",
+      "https://zacks.com/stock/news/3025730/rdw-q3-earnings-call-highlights-backlog-growth-and-revenue-delays"
+     ]
+    ]
+   },
+   "HXL": {
+    "products": "碳纤维与预浸料、蜂窝芯材（用于卫星结构板与火箭整流罩）",
+    "what": "Hexcel 生产碳纤维复合材料，卫星的主承力结构和太阳翼基板要轻又要硬，多半用这类材料做。",
+    "diff": "材料供应商而非部件商；收入主要依赖 Airbus / Boeing 民机，CEO 称 2026 年重点拓展国防与太空，太空收入未单独披露。",
+    "ties": "Airbus、Boeing（主要客户）",
+    "src": [
+     [
+      "Aviation Week：Hexcel to focus on defense, space growth",
+      "https://aviationweek.com/defense/supply-chain/hexcel-focus-defense-space-growth-ceo-gentile-says"
+     ]
+    ],
+    "unverified": true
+   },
+   "DCO": {
+    "products": "结构件与电子互连（含卫星与运载火箭相关结构）",
+    "what": "Ducommun 给航空航天主承包商做结构件和电缆线束，太空方面主要是卫星和火箭上的结构与电子配套。",
+    "diff": "军用与太空是最大板块（2025 年约 6.93 亿美元，不同来源总收入口径不一）；管理层称卫星相关业务推动增长，但未披露太空单列数据。",
+    "ties": "国防主承包商与运载火箭厂商（未具名）",
+    "src": [
+     [
+      "Motley Fool：Ducommun Q4 2025 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/02/26/ducommun-dco-q4-2025-earnings-call-transcript"
+     ]
+    ],
+    "unverified": true
+   },
+   "MOG-A": {
+    "products": "太空机构、作动器与推进部件",
+    "what": "Moog 做精密运动控制，卫星上转动太阳翼、指向天线的机构和推进系统阀门都属于这一类。",
+    "diff": "太空占其收入很小，未查到 2026 年太空机构的专门新闻。",
+    "ties": "未查到当日来源",
+    "src": [],
+    "unverified": true
+   },
+   "Beyond Gravity": {
+    "products": "卫星结构、多层隔热 / 热控产品、太阳翼驱动与推进指向机构（APPMAX2-XS，2026-06 发布）",
+    "what": "Beyond Gravity 是欧洲的卫星零部件大厂，从卫星的“骨架”、隔热层到各种转动机构都做，给 500 多颗卫星做过热控产品（公司说法）。",
+    "diff": "未上市（瑞士联邦所有）；面向低轨星座推出低成本电推进指向机构，计划在奥地利 Berndorf 集中批量生产。",
+    "ties": "Airbus（Galileo 卫星结构与隔热）、Swissto12（HummingSat 推进指向机构，2026~27 交付）",
+    "src": [
+     [
+      "SatNews：Beyond Gravity launches propulsion pointing mechanism for LEO constellations",
+      "https://satnews.com/2026/06/03/beyond-gravity-launches-advanced-propulsion-pointing-mechanism-for-leo-constellations/"
+     ],
+     [
+      "Satellite Today：Beyond Gravity to supply thruster pointing mechanisms for Swissto12",
+      "https://www.satellitetoday.com/manufacturing/2025/09/29/beyond-gravity-to-supply-thruster-pointing-mechanisms-for-swissto12-hummingsat-platform/"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "RDW",
+    "b": "BA",
+    "type": "供应",
+    "desc": "Redwire 作为 Boeing 分包商为国际空间站交付 ROSA 太阳翼。",
+    "src": [
+     "Redwire Delivers Fourth Pair of ROSA Wings for ISS（BusinessWire）",
+     "https://www.businesswire.com/news/home/20250113011152/en/Redwire-Successfully-Delivers-Fourth-Pair-of-Roll-Out-Solar-Array-Wings-for-ISS-Power"
+    ]
+   },
+   {
+    "a": "Beyond Gravity",
+    "b": "Swissto12",
+    "type": "供应",
+    "desc": "为 5 颗 HummingSat GEO 卫星提供推进指向机构，2026~27 年交付。",
+    "src": [
+     "Satellite Today：Beyond Gravity to supply thruster pointing mechanisms",
+     "https://www.satellitetoday.com/manufacturing/2025/09/29/beyond-gravity-to-supply-thruster-pointing-mechanisms-for-swissto12-hummingsat-platform/"
+    ]
+   },
+   {
+    "a": "Beyond Gravity",
+    "b": "Airbus",
+    "type": "供应",
+    "desc": "为 Airbus 建造的 Galileo 导航卫星提供结构与隔热。",
+    "src": [
+     "SatNews：Beyond Gravity key products for new European navigation satellites",
+     "https://satnews.com/2024/05/01/beyond-gravity-key-products-for-new-european-navigation-satellites/"
+    ]
+   }
+  ]
  }
 }

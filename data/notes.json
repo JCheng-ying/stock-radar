@@ -3,7 +3,7 @@
   "NVDA": [
    {
     "date": "2026-12-15",
-    "text": "预期面 / 基本面偏负：据 Reuters 独家，暂停多款符合美国出口规则的 AI 芯片（L20、RTX Pro 5000、RTX Pro 6000D 等）对华发货并取消 12 月 RTX Pro 5500 小批量出货，原因与期限未披露；中国及香港上季收入约 110.5 亿美元，近期收入可见度下降。",
+    "text": "预期面偏负：据 Reuters 独家，暂停多款合规 AI 芯片对华发货，股价收 119.22 美元创 52 周新低；另发布开放权重决策模型 Nemotron 3.5 Decision（产业面，生态加固）。",
     "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html"
    },
    {
@@ -64,7 +64,7 @@
   "MU": [
    {
     "date": "2026-12-15",
-    "text": "12-17 盘后财报为预期面检验：TrendForce 提示 NAND 价格走弱，挑战管理层“2027~28 供给偏紧”的说法；收 743.26 美元，2027 前瞻下沿~中值之间。",
+    "text": "预期面待验证：12-17 盘后 FQ1 财报，TrendForce 提示 NAND 价格走弱可能挑战管理层 2027~28 供给偏紧的说法。",
     "url": "https://www.trendforce.com/news/2026/12/11/news-micron-earnings-preview-weakening-nand-prices-challenge-managements-tight-supply-outlook-for-2027-28/"
    },
    {
@@ -247,7 +247,7 @@
   "CRWV": [
    {
     "date": "2026-12-15",
-    "text": "资金面中性：推进 43~45 亿美元延迟提款 GPU 贷款，以 Meta 合同收入偿付、目标投资级评级（报道称 SOFR+325bp）——融资可得，但对单一客户的依赖加深。",
+    "text": "资金面中性偏负：43~45 亿美元以 Meta 合同偿付的 GPU 贷款推进，融资可得但客户集中度上升；股价连跌三日后 +4.3%。",
     "url": "https://dealroom.co/news/177115-coreweave-launches-4-3b-gpu-backed-loan-for-meta-buildout/"
    },
    {
@@ -274,7 +274,7 @@
   "RKLB": [
    {
     "date": "2026-12-15",
-    "text": "产业面偏正：FCC 批准约 80 亿美元收购 Iridium（66 颗在轨卫星、8MHz L 波段 D2D 频谱与地面设施），审查结束，向卫星通信运营延伸的关键监管障碍扫除；估值面不变，现价 57.20 美元高于 2027 前瞻中值约 19%。",
+    "text": "产业面偏正：FCC 12-15 批准约 80 亿美元收购 Iridium（66 颗在轨卫星 + L 波段 D2D 频谱），审查结束。",
     "url": "https://spacenews.com/fcc-approves-rocket-labs-8-billion-acquisition-of-iridium/"
    },
    {
@@ -389,12 +389,7 @@
   "TSLA": [
    {
     "date": "2026-12-15",
-    "text": "预期面 / 法律风险偏负：据 Electrek 标题，特斯拉称一起致 12 岁儿童死亡的事故中 Autopilot/FSD 处于开启状态（细节未查证）；与欧盟放行同日，股价盘中仍约 +3.6%。",
-    "url": "https://electrek.co/"
-   },
-   {
-    "date": "2026-12-15",
-    "text": "产业面偏正：据 Reuters，欧盟成员国投票支持辅助驾驶（监督版 FSD）全欧推广，待欧委会公布后启动，盘前约 +2.4%；同日加拿大 HW3 集体诉讼为小幅法律逆风。",
+    "text": "产业面偏正、监管风险上升：欧盟投票支持辅助驾驶全欧推广；同日出现致命事故报道与加拿大 HW3 集体诉讼。",
     "url": "https://www.rte.ie/news/business/2026/1215/1602984-teslas-assisted-driving-system-wins-eu-wide-approval/"
    },
    {
@@ -1388,8 +1383,8 @@
   "ORCL": [
    {
     "date": "2026-12-15",
-    "text": "情绪面偏正：财报后开盘高开，盘中约 +9.3% 至 107.75 美元，带动 AI 交易回暖（据 Reuters 标题）；资金面（负自由现金流、高负债）判断不变。",
-    "url": "https://www.reuters.com/"
+    "text": "情绪面偏正：财报次日 +9.9% 收 108.32 美元，市场优先定价需求端；资金面（负自由现金流、依赖预付与供应商融资）未变。",
+    "url": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-162-5088342"
    },
    {
     "date": "2026-12-14",
@@ -1788,7 +1783,7 @@
   "NET": [
    {
     "date": "2026-12-15",
-    "text": "产业面 / 基本面偏正：与未具名美国 AI 公司签 7 年逾 86 亿美元合同（79 亿美元 CPU 算力 + 7.5 亿美元云服务承诺），2027 财年 Q2~Q3 交付，资本开支以现金覆盖；Agent 需要 CPU 的叙事首次有大额合同落地。",
+    "text": "产业面 / 基本面偏正：7 年逾 86 亿美元 AI 客户合同（79 亿美元 CPU 算力），以现金覆盖资本开支；股价 +10.3% 后已高于 2027 前瞻中值。",
     "url": "https://www.datacenterdynamics.com/en/news/cloudflare-secures-86bn-customer-agreement-with-ai-company/"
    },
    {
@@ -2020,6 +2015,11 @@
   ],
   "HEI": [
    {
+    "date": "2026-12-15",
+    "text": "基本面偏正：FQ4 收入 +21%、营业利润 +35%、营业利润率 25.8%（上年 23.1%），电子技术集团 +35%、航材集团 +14%，半年股息 +8%。",
+    "url": "https://heico.com/2026/12/15/heico-corporation-reports-record-net-income-up-33-on-record-operating-income-up-35-and-record-net-sales-up-21-for-the-fourth-quarter-of-fiscal-2026/"
+   },
+   {
     "date": "2026-12-14",
     "text": "产业面小幅偏正：电子技术集团收购 Parker Medical（据 Seeking Alpha 标题，金额未查证），常规补强；12-15 财报为验证点。",
     "url": "https://seekingalpha.com/"
@@ -2094,13 +2094,27 @@
     "text": "产业面 / 基本面偏正：德州 PUCT 12-11 批准 AWS 在 Comanche Peak 约 1,200MW 数据中心净计量安排（ERCOT 紧急时 30 分钟内须削减），对应 20 年 PPA、2027Q4 起供电、2032 年满载，合同落地的监管障碍解除。",
     "url": "https://energynewsbeat.co/ai/texas-puc-approves-amazons-1200-mw-data-center-deal-at-the-comanche-peak-nuclear-plant/"
    }
+  ],
+  "USAR": [
+   {
+    "date": "2026-12-15",
+    "text": "资金面偏负：3 亿美元、每股 5.42 美元增发后连续两日大跌至 4.69 美元创新低，市场担忧稀释；另有报道称五角大楼可能对中国关键矿物禁令给予豁免（政策面偏负）。",
+    "url": "https://www.fool.com/investing/2026/12/15/why-usa-rare-earth-stock-continues-to-plummet/"
+   }
+  ],
+  "NDSN": [
+   {
+    "date": "2026-12-15",
+    "text": "基本面偏正：FY26 收入 31 亿美元（+10%）、调整 EPS 12.00 美元；FY27 指引收入 32.45~33.65 亿美元、EPS 12.85~13.55 美元，积压 8.15 亿美元同比 +36%。",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000072331/000007233126000085/ndsn-20261213xex991.htm"
+   }
   ]
  },
  "sectors": {
   "ai": [
    {
     "date": "2026-12-15",
-    "text": "英伟达暂停部分合规芯片对华发货（据 Reuters），中国收入从“政策风险”变成“公司主动收缩”；同日 Cloudflare 86 亿美元 CPU 算力合同显示 AI 基建资本开支开始分出 CPU 支线。"
+    "text": "AI 链内部换位：NVDA 因对华停运创 52 周新低（−3.6%），ORCL +9.9%、NET +10.3%（86 亿美元合同）——资金从“芯片供应”转向“有大合同的云 / 算力平台”；浪位一、二浪均为“财报已改善，价格未反映”。"
    },
    {
     "date": "2026-12-14",
@@ -2168,7 +2182,7 @@
   "aerospace": [
    {
     "date": "2026-12-15",
-    "text": "FCC 12-15 批准 Rocket Lab 约 80 亿美元收购 Iridium，板块第一笔“发射商 + 在轨通信星座 + D2D 频谱”的垂直整合完成监管审查；Neutron 首飞推迟到 2027 的发射环节问题不变，HEI 财报仍是三浪检验点。"
+    "text": "FCC 批准 Rocket Lab 收购 Iridium；HEI FQ4 收入 +21%、营业利润率 25.8%，为三浪“价格先行，财报待验证”提供正面验证；系统浪位一、二浪升至“财报已改善，价格未反映”。"
    },
    {
     "date": "2026-12-12",
@@ -2190,7 +2204,7 @@
   "autonomous": [
    {
     "date": "2026-12-15",
-    "text": "欧盟成员国投票支持特斯拉辅助驾驶全欧推广（据 Reuters），欧洲监管路径打通一步，待欧委会正式公布。"
+    "text": "欧盟投票支持特斯拉辅助驾驶全欧推广，同日出现致命事故报道与加拿大集体诉讼，产业面与监管风险同步上升。"
    },
    {
     "date": "2026-12-14",
@@ -2214,53 +2228,89 @@
  "daily": [
   {
    "date": "2026-12-15",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 18 篇】隔夜最重要的两件事方向相反。其一，据 Reuters 独家（援引知情人士），英伟达已通知中国客户暂停多款本来符合美国出口规则的 AI 芯片发货（报道列出 L20、RTX Pro 5000、RTX Pro 6000D 等，并取消 12 月计划的 RTX Pro 5500 小批量出货），原因与持续时间未说明、公司未置评；中国及香港客户上季（截至 10-25）收入约 110.5 亿美元。这是预期面 / 基本面偏负：在治理调查与 12-17 Lutnick 参院作证之前主动收缩合规业务，意味着近期收入存在被下修的可能（判断）。其二，据 Reuters，欧盟成员国在 12-15 委员会投票中支持特斯拉辅助驾驶（原 FSD）全欧推广，由荷兰监管方发放全欧批准，特斯拉称需待欧委会公布后启动，TSLA 盘前约 +2.4%；同日 Electrek 报道其在加拿大面临 HW3 自动驾驶承诺的集体诉讼。自动驾驶板块产业面偏正。另外，期指在 ORCL 财报后走高（据 Reuters / Bloomberg 标题），Cloudflare 签下 7 年逾 86 亿美元的 AI 客户 CPU 算力合同（产业面：Agent 需要 CPU 的叙事第一次有大额合同落地），CoreWeave 以 Meta 合同收入为偿付来源的 43~45 亿美元 GPU 担保贷款在推进（资金面：融资仍可得，但继续集中于单一客户）。五个面读数：资金面、情绪面仍按昨日收盘（钱贵 / 偏悲观），盘前情绪边际回暖；浪位方面系统提示量子一浪升至“财报已改善，价格未反映”、航空航天二浪回到“尚未启动”。整体结论不变：AI 基建的风险在融资与政策，不在需求。【07:28 更新，含 Summizer 新增的 4 篇】开盘后情绪面兑现：华尔街高开、ORCL 盘中约 +9.3%（107.75 美元，仍处 2027 前瞻下沿 80.69~中值 131.97 之间），NET +5.1%、TSLA +3.6%，NVDA −1.0% 继续受对华停运拖累——资金在 AI 链内部从“芯片供应”转向“有大合同的算力 / 云平台”。新增负面：据 Electrek 标题，特斯拉称一起致 12 岁儿童死亡的事故中 Autopilot/FSD 处于开启状态（细节未查证），与欧盟放行同日出现，自动驾驶板块的监管 / 诉讼风险重新被提起。Summizer 新增 4 篇为 CoreWeave 贷款（已覆盖）、阿曼 150MW AI 数据中心（Brookfield Radiant 计划用 Vera Rubin，2028H1 首期）、TARSBOT 赞助文章与 RedStone 后量子签名新闻稿，均为产业面小幅佐证。整体结论不变。【09:27 更新，含 Summizer 新增的 3 篇】盘中 ORCL 涨幅扩大至约 +10.1%（108.55 美元，仍在 2027 前瞻下沿 82.35 与中值 132.95 之间），据 Reuters 标题，市场把上涨归因于云增长与融资安排缓解了“AI 回报”担忧——情绪面继续偏正，资金面结论（负自由现金流、依赖客户预付与供应商融资）不变；NVDA −1.5%，AI 链内部从芯片向云平台换位的格局延续。Summizer 新增 3 篇均为产业面 / 资金面小幅佐证：荷兰 APG 代 ABP 向 Digital Realty 永续私募策略投入 6 亿美元（该策略初始股权承诺合计 14 亿美元，底层为 10 个已稳定、超 350MW 的北美数据中心），说明长期资本愿意接手已满租资产、为运营商回笼开发资金；韩国 KT 拟把约 3,500 个电话交换局改造成 AI 边缘推理节点（明年试点）；Rivian 发布基于自研 RAP1 芯片的 STAR 仿真推理卡（公司口径）。整体结论不变。【10:27 更新，含 Summizer 新增的 1 篇】据 Reuters 标题，标普 500 午盘转跌，银行与能源股下跌抵消了 AI 板块涨幅（细节未查证）——指数层面的情绪面回吐，但 AI 链内部仍偏强：ORCL 约 +11.1%（109.50 美元，2027 前瞻下沿 83.07~中值 134.11 之间）、ALAB +5.1%、CRDO +4.4%、MU +4.3%，NVDA −1.8%。系统浪位提示 AI 二浪在“启动初期”与“财报已改善，价格未反映”之间反复（相对强度条件时有时无），说明价格确认尚不稳定。Summizer 新增 1 篇为 SiliconANGLE 在 GSA 颁奖活动的 19 家半导体高管访谈合集（均为公司自述）：瓶颈共识指向 GPU 之外的内存带宽、互联与电力，属产业面佐证。资金面（钱贵）、情绪面（偏悲观）读数不变，整体结论不变。【11:27 更新，含 Summizer 新增的 4 篇】午后 AI 链内部强势延续：ORCL 约 +10.8%（109.21 美元，仍在 2027 前瞻下沿 82.85 与中值 133.75 之间），CRWV 在连跌三个交易日后反弹约 +5.5%（41.72 美元，2027 前瞻下沿 17.31~中值 75.72 之间，据 Seeking Alpha 标题），NVDA 跌幅扩大至约 −2.4%（120.66 美元），“芯片供应 → 算力 / 云平台”的换位仍在继续，属情绪面偏正、资金面读数不变。Summizer 新增 4 篇：Brightspeed（Apollo 支持、此前被讨论为英伟达局端推理节点的潜在场地）申请第 11 章破产，获 25 亿美元新融资处理约 120 亿美元债务（据 DCD）——说明“老电信机房改 AI 边缘节点”的资产方自身资产负债表脆弱，边缘推理叙事落地仍需时间；另 3 篇为量子板块的一级市场 / 政策小事件。整体结论不变。【12:28 更新，含 Summizer 新增的 3 篇】航空航天板块出现产业面实质进展：据 SpaceNews 与 Light Reading，FCC 于 12-15 批准 Rocket Lab 约 80 亿美元收购 Iridium，覆盖其 66 颗在轨通信卫星、8MHz L 波段直连手机（D2D）频谱与地面设施，FCC 称审查就此结束（SpaceX 此前要求审查 Iridium 对其他运营商的做法，其处理方式未查证）；RKLB 57.20 美元（+0.5%，高于 2027 前瞻中值 47.97、低于上沿 68.52），IRDM 47.25 美元（+2.6%）。另据 Bloomberg Law 标题，Cruise 与 GM 投资者就机器人出租车相关索赔达成 7,000 万美元和解（细节未查证），属自动驾驶板块的历史法律尾巴，不改变产业面。Summizer 其余两篇：TechCrunch 引 Anthropic 内部报告称 agent 集群规模收益递减（软件任务翻倍团队仅快 1.3~1.6 倍），以及 QumulusAI 称算力约束已转向“已通电空间”（公司合作报告，未独立验证）——均为 AI 产业面佐证，与“瓶颈在电力与融资”的判断一致。整体结论不变。【13:28 更新，含 Summizer 新增的 3 篇】收盘：据 Reuters 标题，美股整体收跌，能源股拖累指数，ORCL 逆势大涨（细节未查证）。快照收盘 ORCL 108.35 美元（+9.9%，2027 前瞻下沿 82.19~中值 132.70 之间）、NET +10.3%、CRWV +4.3%，NVDA −3.6%（119.18 美元）、TSLA +1.0%。全天“芯片供应 → 有大合同的云 / 算力平台”的换位走完；指数层面情绪面回吐、AI 链内部情绪面偏正，资金面（钱贵）读数不变。下一个检验点是美光 12-17 盘后财报（公司公告），预期面分歧在 NAND 价格是否走弱（TrendForce 预览）与管理层“2027~28 供给偏紧”的说法之间；MU 收 743.26 美元（+0.5%，2027 前瞻下沿 430.6~中值 910.3 之间）。Summizer 新增 3 篇（coding agent 配置文件蠕虫、All Purpose 1.8 亿美元 agent 集群融资、家用人形机器人能力尚未兑现）均为产业面小幅佐证。整体结论不变。",
+   "market": "【14:30 完整研判，汇总今天 06:28~13:28 的 8 次增量（含 Summizer 新增 37 篇）及收盘后新闻】12-15 收盘读数：资金面得分 16（钱贵 / 紧缩，较前一日 15 微升：10 年期美债 4.84%、一年 +64bp，3 个月美债 4.27% 仍处一年最高，美元指数 105.81），情绪面热度 29（较前一日 32 再降：VIX 25.4 处一年 92% 分位、CNN 恐贪 22 极度恐惧、Put/Call 0.89）。指数层面明显回落：据 Investing.com 收盘稿，道指 −1.62%、标普 500 −1.3%、纳指 −0.87%，NVDA 收 119.22 美元（−3.6%）创 52 周新低（据 Reuters 独家，其暂停多款合规 AI 芯片对华发货，原因未披露）；AI 链内部则走出“芯片供应 → 有大合同的云 / 算力平台”的换位：ORCL +9.9%（108.32 美元）、NET +10.3%（7 年逾 86 亿美元 AI 客户合同）、CRWV +4.3%。浪位：AI 一、二浪均为“财报已改善，价格未反映”（二浪盘中曾触及“启动初期”但收盘未确认），航空航天一、二浪升至“财报已改善，价格未反映”、三浪仍“价格先行，财报待验证”，量子一浪回到“尚未启动”（盘前曾上调）、二浪维持“财报已改善”，机器人与自动驾驶未启动。盘后 HEI 财报（FQ4 收入 14.59 亿美元 +21%、营业利润 +35%、营业利润率 25.8%）给航空航天三浪的“财报待验证”提供了一个正面数据点，NDSN 给出 FY27 收入 32.45~33.65 亿美元、积压 8.15 亿美元 +36%。宏观博主（美投，11-28）认为议息不转向就难免恐慌，与本站资金面（钱贵）、情绪面（极度恐惧）读数一致；不一致在于本站看到的 AI 链压力来自政策（对华停运）与融资端，而大合同显示需求端仍在扩张。整体结论不变：AI 基建的风险在融资与政策，不在需求；下一个验证点是 12-17 MU 财报与 Lutnick 参院作证。",
    "sectors": {
-    "ai": "【06:28】预期面偏负（NVDA）：据 Reuters，英伟达暂停多款合规芯片对华发货，原因未披露；中国区上季约 110.5 亿美元收入的近期可见度下降。产业面偏正：Cloudflare 与未具名美国 AI 公司签 7 年逾 86 亿美元合同（其中 79 亿美元为 CPU 算力，45% 计划在 2027 财年 Q2 末交付），以现金覆盖资本开支（据 DCD）；CoreWeave 推进 43~45 亿美元、以 Meta 合同收入偿付的延迟提款 GPU 贷款（报道称 SOFR+325bp），资金面可得但客户集中度上升。【07:28】ORCL 盘中约 +9.3%、NET +5.1%，市场以价格确认财报与大合同（情绪面偏正）；阿曼 Omantel 与 Brookfield Radiant 合建 150MW、逾 15 亿美元 AI 数据中心，计划部署 Vera Rubin（据 DCD，2028H1 首期 50MW），中东“能源换算力”需求继续扩散。【09:27】资金面偏正（小幅）：APG 向 Digital Realty 永续私募策略投入 6 亿美元，策略初始股权承诺 14 亿美元、底层 10 个已稳定数据中心超 350MW（据 DCD）——“开发自做、成熟资产卖给长期资本”的循环在转，缓解运营商资本约束；产业面：韩国 KT 计划改造约 3,500 个电话交换局为 AI 边缘节点，与此前英伟达洽谈 Brightspeed 局端机房同一逻辑，推理向边缘下沉。ORCL 盘中扩大至约 +10.1%。【10:27】产业面（公司自述，未经独立验证）：GSA 活动上多家高管把瓶颈指向内存与互联——Eliyan 称 HBM 市场已达约 800 亿美元（其 2020 年预测为 100 亿）；Credo 称年化营收已超 20 亿美元（三年前不到 2 亿）；Positron 用 LPDDR5X 绕开 HBM，其 Atlas 系统已在 Oracle 上线。价格同步：ALAB +5.1%、CRDO +4.4%、MU +4.3%，互联 / 内存层继续跑赢 GPU 本身（NVDA −1.8%）。【11:27】资金面小幅偏负（边缘推理叙事）：Brightspeed 申请第 11 章破产，获 25 亿美元 DIP 等新融资、处理约 120 亿美元债务，新资金主要用于完成光纤建设（据 DCD）；此前英伟达洽谈利用其局端机房做推理节点，这类站点最终归属与改造条件因此更不确定。价格：ORCL 约 +10.8%、CRWV 约 +5.5%（连跌三日后反弹）、NVDA 约 −2.4%。【12:28】产业面佐证（均未独立验证）：Anthropic 内部报告称 10 月其主要 agent 平台同时运行约 43,000 个 agent（员工约 5,300 人），但团队扩展因子显示软件任务翻倍 agent 仅快 1.3~1.6 倍——agent 数量增长对算力需求是正向，但单位产出效率递减（据 TechCrunch）；QumulusAI 主张“已通电空间”是当前约束，与电力瓶颈判断一致。【13:28】收盘 ORCL +9.9%、NET +10.3%、NVDA −3.6%。预期面关注 12-17 美光财报：TrendForce 预览提示 NAND 价格走弱可能挑战管理层“2027~28 供给偏紧”的说法，S&P Global 则提示 2027 年后新增供给可能压低价格与利润率——这是内存层（本周强势）的第一次硬数据检验。另：安全公司 Air 披露以 Agents.md / Claude.md 等 agent 配置文件传播的“AI-Hulud”蠕虫（目前波及 50 个账号下 385 个仓库，据 TechCrunch），agent 安全成为新需求点；All Purpose 获 1.8 亿美元融资做 agent 集群编排（据 SiliconANGLE / WSJ）。",
-    "quantum": "【06:28】产业面 / 资金面偏正（均为公司或政府口径）：新墨西哥州与微软合作建量子应用中心，微软提供软件底座，2027-05 前选定硬件供应商、目标 2028 年前交付可扩展到 100+ 逻辑比特的系统——政府整机采购继续是板块最清晰的现金来源（据 The Quantum Insider）；Quantinuum（QNT）向光学供应商 Monarch Quantum 投资 4,000 万美元可转债，锁定激光 / 光学子系统瓶颈；Terra Quantum 拟经 SPAC 以约 35 亿美元估值上市（2027 年初，公司自述）；IQM 牵头 1,400 万美元英国联盟项目。系统提示量子一浪升至“财报已改善，价格未反映”。【11:27】无重要新信息（均为公司自述或政策讨论）：Atom Computing 在多伦多设光子学研发据点，等于承认中性原子路线规模化后的瓶颈在光学系统，与 Quantinuum 投资 Monarch Quantum 同一逻辑（产业面佐证）；Zapata（OTC: ZPTA）发布 Q-Day Clock 估算破解现有加密的时间，属后量子密码迁移叙事；北卡把量子列为优先技术但尚无专项资金。IONQ 盘中约 +4.9%（29.78 美元，2027 前瞻中值 24.75~上沿 35.15 之间）。【12:28】资金面（小市值后量子密码公司）偏负：BTQ 完成 3,000 万美元注册直接发行（15,748,031 股，每股含 1 份权证合计 1.905 美元，权证行权价 2.286 美元、五年期，带加速条款），全部行权后股本再增同等数量——属延长现金跑道的高稀释融资（公司新闻稿）。",
-    "robotics": "【06:28】无重要新信息（Huma 转向实体 AI、Grip Robotics 300 万美元融资，均为一级市场小额事件）。【13:28】据 TechCrunch，家用人形机器人仍处“硬件先行、能力未兑现”阶段：1X Neo 收订金后至 5 月未交付，Figure 家庭任务实验成功率偏低；初创 Tuesday Labs 以“角色感”设计吸引早期用户。产业面判断不变（家用场景晚于工业场景）。",
-    "aerospace": "【06:28】无重要新信息；系统提示航空航天二浪回到“尚未启动”。HEI 12-15 盘后财报仍是三浪的检验点。【12:28】产业面偏正：FCC 批准 Rocket Lab 约 80 亿美元收购 Iridium（66 颗在轨卫星 + L 波段 D2D 频谱），RKLB 从“发射 + 卫星平台”延伸到卫星通信运营的关键监管障碍已扫除，原定 2027 年年中交割的时间表有望维持或提前（判断）；但 Neutron 首飞推迟、现价已高于 2027 前瞻中值约 19% 的估值面问题不变，三浪仍待财报确认。",
-    "autonomous": "【06:28】产业面偏正：据 Reuters，欧盟成员国投票支持特斯拉辅助驾驶（监督版 FSD）全欧推广，此前约十余国已单独放行；特斯拉称须待欧委会正式公布后才启动，部分来源称这是委员会程序步骤而非最终批准。同日据 Electrek，特斯拉在加拿大面临 HW3 自动驾驶承诺的全国性集体诉讼（预期面 / 法律风险小幅偏负）。【07:28】据 Electrek 标题，特斯拉称一起致 12 岁儿童死亡的事故中 Autopilot/FSD 处于开启状态（细节未查证）；TSLA 盘中仍约 +3.6%（375.77 美元），市场暂以欧盟放行为主，但诉讼 / 监管风险（预期面）偏负。【09:27】Rivian 发布 RAP1 驱动的 STAR 推理卡，把车端芯片放进机房做 1:1 仿真回放；公司称双 RAP1 提供 1,600 稀疏 INT8 TOPS、每瓦性能约为英伟达方案的 2.5 倍（公司口径，无第三方测试），属产业面数据闭环能力的补充，对近期基本面无影响。【12:28】据 Bloomberg Law 标题，Cruise 与 GM 投资者就机器人出租车相关索赔达成 7,000 万美元和解（细节未查证）——Cruise 已停止 Robotaxi 业务，属历史法律成本，对板块产业面无影响。"
+    "ai": "预期面偏负（NVDA）：据 Reuters 独家，英伟达暂停 L20、RTX Pro 5000/6000D 等合规芯片对华发货，中国及香港上季收入约 110.5 亿美元的近期可见度下降，股价创 52 周新低。产业面偏正：Cloudflare 签 7 年逾 86 亿美元 AI 客户合同（79 亿美元为 CPU 算力，据 DCD），ORCL 财报后 +9.9%，CoreWeave 推进以 Meta 合同偿付的 43~45 亿美元 GPU 贷款（资金面可得但客户集中）；英伟达发布开放权重 8B 决策模型 Nemotron 3.5 Decision（公司自述客户名单，未独立验证），属软件生态加固。12-17 美光财报是内存层第一次硬数据检验（TrendForce 提示 NAND 价格走弱）。",
+    "quantum": "资金面 / 产业面小幅偏正（均为公司或政府口径）：新墨西哥州与微软建量子应用中心、2028 年前交付 100+ 逻辑比特系统；Quantinuum 向光学供应商 Monarch Quantum 投资 4,000 万美元，Atom Computing 在多伦多设光子学据点——中性原子 / 离子阱的瓶颈正转向光学系统。小市值后量子密码公司 BTQ 完成 3,000 万美元高稀释融资。系统浪位：一浪回到“尚未启动”，二浪仍“财报已改善，价格未反映”；QNT +7.1%、RGTI +7.1%。",
+    "robotics": "无重要新信息（一级市场小额融资与家用人形机器人能力尚未兑现的行业评论）。USAR 因 3 亿美元低价增发连续第二天下跌（−13.3%，据 Motley Fool / Benzinga 系稀释担忧，Investing.com 另提五角大楼可能对中国关键矿物禁令给豁免），属磁材环节资金面偏负。",
+    "aerospace": "产业面偏正：FCC 于 12-15 批准 Rocket Lab 约 80 亿美元收购 Iridium（66 颗在轨卫星 + L 波段直连手机频谱，据 SpaceNews），RKLB 收 57.02 美元已高于 2027 前瞻中值；盘后 HEI FQ4 收入 +21%、营业利润率 25.8%（公司公告），为三浪“价格先行，财报待验证”提供正面验证。系统浪位一、二浪升至“财报已改善，价格未反映”。eVTOL 走弱（ACHR −8.1%、JOBY −7.1%，未查到公司层面消息）。",
+    "autonomous": "产业面偏正、监管风险同步上升：据 Reuters，欧盟成员国投票支持特斯拉辅助驾驶全欧推广（荷兰监管方发放批准），TSLA +1.0%；同日 Electrek 报道致 12 岁儿童死亡事故中 Autopilot/FSD 处于开启状态（细节未查证），加拿大 HW3 集体诉讼。Cruise 与 GM 投资者 7,000 万美元和解属历史尾巴。激光雷达小票继续承压（INVZ −20.2%、MVIS −18.0%，未查到当日公司消息；INVZ 本月已完成 1:20 并股、Goldman 目标价 8→4 美元），与 HSAI +8.2% 分化。"
    },
    "watch": [
     {
      "t": "NVDA",
-     "why": "据 Reuters 暂停多款合规芯片对华发货（中国区上季约 110.5 亿美元收入），12-14 收 123.62 美元（−3.1%），跌破复职前收盘；快照暂无 2027 前瞻区间数据。跟踪 12-17 Lutnick 作证和公司是否说明暂停范围。"
-    },
-    {
-     "t": "TSLA",
-     "why": "欧盟委员会投票支持辅助驾驶全欧推广（据 Reuters），盘前约 +2.4%；12-14 收 362.57 美元，处 2027 前瞻中值 296.78~上沿 735.98 之间、高于中值约 22%。另有加拿大 HW3 集体诉讼。 07:28 盘中 375.77 美元（+3.6%），高于 2027 前瞻中值 307.58 约 22%；另有 Electrek 报道致命事故中 Autopilot/FSD 开启（未查证）。"
-    },
-    {
-     "t": "NET",
-     "why": "签 7 年逾 86 亿美元 AI 客户合同（79 亿美元 CPU 算力），年均额约相当于 2026 财年收入指引 29.9 亿美元的四成（粗算）；现价 311.54 处 2027 前瞻中值 255.01~上沿 438.09 之间。"
-    },
-    {
-     "t": "CRWV",
-     "why": "43~45 亿美元以 Meta 合同偿付的 GPU 贷款推进；现价 39.55 处 2027 前瞻下沿 16.67~中值 71.42 之间，12-21 调出纳指 100。 11:27：连跌三日后反弹约 +5.5% 至 41.72 美元，仍在 2027 前瞻下沿 17.31~中值 75.72 之间。"
+     "why": "据 Reuters 暂停多款合规芯片对华发货（中国及香港上季约 110.5 亿美元收入），收 119.22 美元（−3.6%）创 52 周新低，处 2027 前瞻下沿 80.84~中值 146.01 之间；跟踪 12-17 Lutnick 作证与公司是否说明暂停范围。"
     },
     {
      "t": "ORCL",
-     "why": "财报后期指走高、Abilene Stargate 园区提前完工（据 DCD 标题）；现价 98.6 处 2027 前瞻下沿 73.83~中值 120.76 之间。 07:28 盘中约 +9.3% 至 107.75 美元，仍处 2027 前瞻下沿 80.69~中值 131.97 之间、低于中值约 18%。 09:27 盘中约 +10.1% 至 108.55 美元，位于 2027 前瞻下沿 82.35~中值 132.95 之间。 10:27 涨幅扩大至约 +11.1%（109.50 美元），仍在 2027 前瞻下沿 83.07 与中值 134.11 之间。 收盘 108.35 美元（+9.9%）。"
+     "why": "财报后 +9.9% 收 108.32 美元，市场先认需求端（OCI +146%、新签 420 亿美元）；自由现金流 −244 亿美元的资金面问题未变，现价仍在 2027 前瞻下沿 82.17~中值 132.66 之间。"
     },
     {
-     "t": "DLR",
-     "why": "APG 6 亿美元投入其永续私募策略（初始股权承诺 14 亿美元、10 个已稳定数据中心超 350MW）；现价 165.09 美元（+2.6%），已高于 2027 前瞻中值 135.13、低于上沿 228.83。"
+     "t": "NET",
+     "why": "7 年逾 86 亿美元 AI 客户合同（79 亿美元 CPU 算力），年均约为 2026 年收入指引 29.6 亿美元的四成（粗算）；收 343.54 美元（+10.3%），已高于 2027 前瞻中值 281.2、离上沿 473.62 约 38%，估值已部分计入。"
     },
     {
-     "t": "CRDO",
-     "why": "GSA 访谈中公司称年化营收超 20 亿美元、系统级产品占 90%（公司自述）；今日 +4.4% 至 87.35 美元，处于 2027 前瞻下沿 63.82 与中值 106.98 之间。"
-    },
-    {
-     "t": "RKLB",
-     "why": "FCC 12-15 批准约 80 亿美元收购 Iridium（66 颗卫星 + L 波段 D2D 频谱），产业面关键障碍扫除；现价 57.20 美元高于 2027 前瞻中值 47.97、低于上沿 68.52，估值已部分计入。"
+     "t": "HEI",
+     "why": "盘后 FQ4：收入 14.59 亿美元（+21%）、营业利润 3.77 亿美元（+35%）、利润率 25.8%、半年股息 +8%；收盘 357.5 美元（−2.1%），处 2027 前瞻中值 292.63~上沿 403.5 之间，信号“谨慎”，盘后反应待明日快照。"
     },
     {
      "t": "MU",
-     "why": "12-17 盘后发布 FQ1 财报；收 743.26 美元（+0.5%），位于 2027 前瞻下沿 430.6~中值 910.3 之间；看点是毛利率与 NAND 价格是否转弱。"
+     "why": "12-17 盘后 FQ1 财报，看点是毛利率与 NAND 价格是否转弱（TrendForce 预览）；收 743.26 美元（+0.5%），处 2027 前瞻下沿 430.6~中值 910.3 之间。"
+    },
+    {
+     "t": "RKLB",
+     "why": "FCC 12-15 批准约 80 亿美元收购 Iridium，产业面关键监管障碍扫除；收 57.02 美元，高于 2027 前瞻中值 47.82、低于上沿 68.3。"
+    },
+    {
+     "t": "TSLA",
+     "why": "欧盟投票支持辅助驾驶全欧推广，同日出现致命事故报道与加拿大集体诉讼；收 366.18 美元（+1.0%），高于 2027 前瞻中值 299.73 约 22%，区间（106.95~743.31）极宽。"
+    },
+    {
+     "t": "CRWV",
+     "why": "43~45 亿美元以 Meta 合同偿付的 GPU 贷款推进；连跌三日后收 41.24 美元（+4.3%），处 2027 前瞻下沿 17.11~中值 74.85 之间，12-21 调出纳指 100。"
+    },
+    {
+     "t": "USAR",
+     "why": "3 亿美元、每股 5.42 美元的低价增发后连续两日下跌，收 4.69 美元（−13.3%）创新低，处 2027 前瞻下沿 3.21~中值 5.5 之间；增发价已高于现价。"
+    },
+    {
+     "t": "NDSN",
+     "why": "FY26 收入 31 亿美元（+10%）、调整 EPS 12.00 美元；FY27 指引收入 32.45~33.65 亿美元、EPS 12.85~13.55 美元，积压 8.15 亿美元（+36%）；收 319.09 美元，处 2027 前瞻中值 292.84~上沿 388.42 之间。"
     }
    ],
    "sources": [
+    [
+     "Investing.com：U.S. stocks lower at close of trade; Dow Jones down 1.62%",
+     "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-162-5088342"
+    ],
+    [
+     "HEICO：Record Q4 fiscal 2026 results",
+     "https://heico.com/2026/12/15/heico-corporation-reports-record-net-income-up-33-on-record-operating-income-up-35-and-record-net-sales-up-21-for-the-fourth-quarter-of-fiscal-2026/"
+    ],
+    [
+     "Nordson 8-K：FY2026 Q4 results and FY2027 outlook",
+     "https://www.sec.gov/Archives/edgar/data/0000072331/000007233126000085/ndsn-20261213xex991.htm"
+    ],
+    [
+     "Motley Fool：Why USA Rare Earth Stock Continues to Plummet",
+     "https://www.fool.com/investing/2026/12/15/why-usa-rare-earth-stock-continues-to-plummet/"
+    ],
+    [
+     "Investing.com：Why is USA Rare Earth stock sliding today?",
+     "https://www.investing.com/news/stock-market-news/why-is-usa-rare-earth-stock-sliding-today-93CH-5085443"
+    ],
+    [
+     "Seeking Alpha：Wolfspeed extends winning streak with 10% surge",
+     "https://seekingalpha.com/news/4682928-wolfspeed-extends-winning-streak-with-10-surge?feed_item_type=news"
+    ],
+    [
+     "TechCrunch：Nvidia is latest to challenge Jev with its first open weight decision model",
+     "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+    ],
+    [
+     "Investing.com via search：Innoviz Goldman target cut / reverse split（MarketBeat 转载）",
+     "https://www.thecerbatgem.com/2026/12/04/innoviz-technologies-nasdaqinvz-shares-down-21-9-whats-next.html"
+    ],
     [
      "Reuters（经 Yahoo）：Nvidia halts China shipments of AI chips that comply with US export rules",
      "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html"
@@ -2312,10 +2362,6 @@
     [
      "SiliconANGLE：19 insights from the GSA Awards Celebration 2026",
      "https://siliconangle.com/2026/12/15/gsa-awards-celebration-2026-ai-makes-chipmaking-systems-race-gsaawardscelebration/"
-    ],
-    [
-     "Reuters 标题：S&P 500 tumbles as bank, energy losses blunt AI gains; Oracle rises（细节未查证）",
-     ""
     ],
     [
      "Brightspeed files for Chapter 11 bankruptcy, secures $2.5bn loan (DCD)",
@@ -4723,7 +4769,7 @@
    ]
   }
  ],
- "updated": "2026-12-15T13:28",
+ "updated": "2026-12-15T14:26",
  "trend": {
   "NVDA": {
    "date": "2026-12-15",
@@ -5181,23 +5227,15 @@
    "src": []
   },
   "RKLB": {
-   "date": "2026-12-06",
+   "date": "2026-12-15",
    "dir": "分化",
-   "text": "顺风：发射 + 卫星平台 + 部件的垂直整合在放量，三季度收入 2.678 亿美元（+73%），积压 36 亿美元，经营现金流首次转正。逆风：Neutron 首飞已从“2026 年四季度”推迟到 2027 年且不给新日期——检查发现一级贮箱碳复合材料穹顶有空洞需返工，管理层预计 2027 年一季度完成整改后再定目标日期；在此之前拿不到 NSSL 国安大型发射份额。",
-   "miss": "现价 55.93 已高于 2027 前瞻中值约 19%，区间假设 Neutron 按时投运；首飞再推迟或失败会压缩倍数。Planet 等老客户在主动分散发射渠道（Exolaunch / H3），中型发射市场的竞争比区间假设更激烈（判断）。",
-   "watch": "2027 年一季度 Neutron 新首飞日期；四季度收入能否落在 2.7~2.9 亿美元指引内；积压中 Neutron 占比；经营现金流能否持续为正。",
+   "text": "FCC 批准约 80 亿美元收购 Iridium，Rocket Lab 从“发射 + 卫星制造”延伸到拥有 66 颗在轨星和 L 波段直连手机频谱的运营商，产业面顺风；Neutron 中型火箭首飞进度和整合巨额收购是主要执行风险。",
+   "miss": "前瞻估值没有充分体现：1）收购带来的负债 / 股权稀释与整合成本；2）D2D 赛道上 SpaceX / T-Mobile、AST SpaceMobile 的竞争；3）Neutron 延期对发射收入的影响；现价已高于 2027 前瞻中值，部分预期已计入（判断）。",
+   "watch": "收购交割与融资结构、Neutron 首飞时间、太空系统积压、Iridium 订户与服务收入",
    "src": [
     [
-     "Space.com：Rocket Lab pushes 1st launch of Neutron rocket to 2027",
-     "https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-pushes-1st-launch-of-next-gen-neutron-rocket-to-2027"
-    ],
-    [
-     "Light Reading：Another Neutron delay slows Rocket Lab's SpaceX chase",
-     "https://lightreading.com/satellite/rocket-lab-s-first-neutron-rocket-launch-delayed-to-2027"
-    ],
-    [
-     "Defense Daily：9.85 亿美元发射合同修改",
-     "https://www.defensedaily.com/985-million-for-launches-awarded-by-space-force-to-spacex-ula-and-blue-origin/space/"
+     "SpaceNews：FCC approves Rocket Lab’s $8 billion acquisition of Iridium",
+     "https://spacenews.com/fcc-approves-rocket-labs-8-billion-acquisition-of-iridium/"
     ]
    ]
   },
@@ -6779,17 +6817,21 @@
    ]
   },
   "NET": {
+   "date": "2026-12-15",
    "dir": "顺风",
-   "text": "顺风：作为全球大比例 HTTPS 流量的中间层，Cloudflare 是后量子迁移最直接的执行者之一——把全面后量子期限从 2029 提前到 2027，并计划用后量子安全的 Merkle Tree 证书替换 TLS 证书（CNBC、Tom's Hardware 标题）；AI 爬虫与 Agent 流量增长同样抬高边缘安全需求。逆风：12-03 单日 +13.2% 至 373.65，已处 2027 前瞻中值 306~上沿 525 之间，估值先行。",
-   "miss": "前瞻区间按现有一致预期计算，没有反映后量子迁移是否能单独收费——如果作为免费默认能力提供，它强化的是份额而不是单价（判断）。",
-   "watch": "大客户（年付 >10 万美元）数量增速、净留存率、后量子相关产品是否单独计价。",
+   "text": "Q3 收入 7.825 亿美元（+39%）、年化收入超 30 亿美元，12-15 又签下 7 年逾 86 亿美元 AI 客户合同（其中 79 亿美元为 CPU 算力），说明 agent 时代对边缘 CPU / 网络的需求在形成大额合同。逆风是毛利率下滑（GAAP 71.2%，上年 74.0%）和大合同带来的客户集中与交付资本开支。",
+   "miss": "前瞻估值没有体现：1）单一 AI 客户合同的集中风险与该客户的融资能力（客户未具名）；2）从软件毛利率向“算力出租”毛利率迁移的结构性稀释；3）若合同按计划交付，2027~28 收入可能显著高于一致预期（上行，判断）。",
+   "watch": "RPO 与大客户占比、毛利率、资本开支 / 收入、Workers AI 使用量",
    "src": [
     [
-     "CNBC：AI is fueling a cyberattack explosion, the cryptography finding is a 'major earthquake'",
-     "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+     "DCD：Cloudflare secures $8.6bn customer agreement",
+     "https://www.datacenterdynamics.com/en/news/cloudflare-secures-86bn-customer-agreement-with-ai-company/"
+    ],
+    [
+     "WebProNews：Cloudflare Q3 2026",
+     "https://www.webpronews.com/cloudflare-q3-2026-782-million-lifts-outlook/"
     ]
-   ],
-   "date": "2026-12-03"
+   ]
   },
   "FTNT": {
    "date": "2026-12-08",
@@ -7221,19 +7263,15 @@
    ]
   },
   "HEI": {
-   "date": "2026-12-11",
+   "date": "2026-12-15",
    "dir": "顺风",
-   "text": "航空售后零部件（PMA 替代件、维修）和国防电子双轮驱动：航空客流与机队老化带来稳定的替代件需求，国防电子受益于预算。股价近三个月 +19.8%，12-11 收 363.94，进入“回调风险”（处 52 周区间 91% 位置）。12-15 盘后发 Q4 FY2026 财报，Earnings Whispers 一致预期 EPS 约 1.62 美元、收入约 14.2 亿美元；有前瞻文章提示过去两年数次收入不及预期。",
-   "miss": "现价已高于 2027 前瞻中值 297.90，估值已把增长计入；前瞻没有反映的是：航司若因经济放缓削减维修预算对售后件的冲击、OEM（发动机厂）对 PMA 件的限制与诉讼风险、持续并购带来的整合风险（判断）。",
-   "watch": "12-15 财报：飞行支持集团（FSG）有机增速、电子技术集团（ETG）国防订单、下财年指引。",
+   "text": "航空售后（PMA 替代件与维修）随全球机队老化和发动机维修周期延长持续增长，电子技术集团受国防、太空与医疗电子拉动增速更快（FQ4 +35%）；营业利润率升至 25.8%、净负债 / EBITDA 降至约 1.4 倍，收购整合能力是长期顺风。逆风是估值已高（现价处 2027 前瞻中值~上沿）与航空客流周期。",
+   "miss": "前瞻估值按一致预期线性外推，没有体现 1）发动机 MRO 高峰过后售后增速回落的周期性；2）并购节奏（公司增长相当部分来自收购，收购暂停时增速会下台阶）；3）家族管理层交接的长期风险（判断）。",
+   "watch": "航材集团有机增速、电子技术集团订单、营业利润率能否维持 25% 以上、经营现金流（FQ4 同比下降）",
    "src": [
     [
-     "HEICO：Announces Regular Quarterly Conference Call（Q4 FY2026，12-15 盘后）",
-     "https://www.accessnewswire.com/viewarticle.aspx?id=1548135"
-    ],
-    [
-     "Earnings Whispers：HEICO 一致预期",
-     "https://www.earningswhispers.com/stocks/HEI"
+     "HEICO Q4 FY2026 results",
+     "https://heico.com/2026/12/15/heico-corporation-reports-record-net-income-up-33-on-record-operating-income-up-35-and-record-net-sales-up-21-for-the-fourth-quarter-of-fiscal-2026/"
     ]
    ]
   },
@@ -7523,6 +7561,91 @@
     [
      "Airgain Q3 Revenue Rises 9%（Panabee）",
      "https://www.panabee.com/news/airgain-earnings-q3-2026"
+    ]
+   ]
+  },
+  "USAR": {
+   "date": "2026-12-15",
+   "dir": "逆风",
+   "text": "美国本土稀土磁材的政策顺风（国防供应链去中国化）仍在，但公司尚处建设期，依赖股权融资；12-14 以每股 5.42 美元增发 3 亿美元后股价两日大跌、创历史新低，距 52 周高点约 −85%（据 Benzinga）。另有报道称五角大楼可能允许部分承包商豁免 1-1 起的中国关键矿物禁令，政策护城河可能被削弱。",
+   "miss": "前瞻估值依赖远期收入假设，没有体现：1）持续股权融资的稀释；2）政策豁免使需求不如预期刚性；3）量产爬坡与良率风险（判断）。",
+   "watch": "磁材产线投产与首批客户交付、现金消耗与下一轮融资、国防部禁令豁免细则",
+   "src": [
+    [
+     "Motley Fool：Why USA Rare Earth Stock Continues to Plummet",
+     "https://www.fool.com/investing/2026/12/15/why-usa-rare-earth-stock-continues-to-plummet/"
+    ],
+    [
+     "Investing.com：Why is USA Rare Earth stock sliding today?",
+     "https://www.investing.com/news/stock-market-news/why-is-usa-rare-earth-stock-sliding-today-93CH-5085443"
+    ],
+    [
+     "Benzinga：USA Rare Earth Stock Hits Record Low",
+     "https://www.benzinga.com/trading-ideas/movers/26/12/64172298/usa-rare-earth-stock-hits-record-low-as-downtrend-deepens"
+    ]
+   ]
+  },
+  "WOLF": {
+   "date": "2026-12-15",
+   "dir": "分化",
+   "text": "破产重组完成后年化现金利息约降 60%，AI 数据中心电源用碳化硅收入 FY26 翻倍以上、Q4 环比约 +20%；但主力电动车市场放缓，FQ1 FY27 收入指引仅 1.4~1.6 亿美元、非 GAAP 毛利率仍为负。12-15 连续第二天大涨（约 +10~13%），未查到公司层面消息，来源称更多是行业长期预期驱动。",
+   "miss": "前瞻估值没有体现：1）中国碳化硅衬底厂扩产带来的价格战；2）毛利率转正的时间不确定；3）AI 数据中心 800V 电源若放量，可能使收入结构比一致预期更快改善（上行，判断）。",
+   "watch": "毛利率何时转正、AI 数据中心收入占比、莫霍克谷 8 英寸厂利用率",
+   "src": [
+    [
+     "Seeking Alpha：Wolfspeed extends winning streak with 10% surge",
+     "https://seekingalpha.com/news/4682928-wolfspeed-extends-winning-streak-with-10-surge?feed_item_type=news"
+    ],
+    [
+     "Wolfspeed Q4 FY2026 results",
+     "https://seekingalpha.com/pr/20624581"
+    ]
+   ]
+  },
+  "NDSN": {
+   "date": "2026-12-15",
+   "dir": "顺风",
+   "text": "FY26 收入 31 亿美元（+10%）、调整 EPS 12.00 美元（+17%），FY27 指引收入 32.45~33.65 亿美元、EPS 12.85~13.55 美元，积压 8.15 亿美元同比 +36%（不含新收购 Contrinex），先进封装 / 电子点胶与医疗耗材共同拉动。逆风是工业周期与汇率；第三方摘要提到毛利率收窄至 54.7%（公司未确认）。",
+   "miss": "前瞻估值没有体现：1）积压大增中有多少来自 AI 先进封装的阶段性设备采购（周期性，判断）；2）收购整合对利润率的稀释；3）关税对中国区电子设备需求的影响。",
+   "watch": "FY27 Q1 收入 7.35~7.75 亿美元能否兑现、积压与订单、毛利率",
+   "src": [
+    [
+     "Nordson 8-K：FY2026 Q4 results",
+     "https://www.sec.gov/Archives/edgar/data/0000072331/000007233126000085/ndsn-20261213xex991.htm"
+    ]
+   ]
+  },
+  "F": {
+   "date": "2026-12-15",
+   "dir": "逆风",
+   "text": "皮卡与 SUV 燃油车利润仍强，S&P 把评级展望上调至稳定；但电动车部门 2026 年预计亏约 40 亿美元、目标 2029 年盈亏平衡，关税每年约侵蚀 20 亿美元，墨西哥产能相关的 USTR 裁决带来新关税风险。现价处 2027 前瞻下沿~中值，离中值约 +22%。",
+   "miss": "前瞻估值没有体现：1）关税政策的不确定（墨西哥）；2）2027 年中型电动平台与 3 万美元电动车能否扭亏；3）内存芯片涨价带来的成本压力（同业 Stellantis 已提示，判断）。",
+   "watch": "2027 年指引（2 月 Q4 财报）、Model e 亏损、关税成本、皮卡毛利",
+   "src": [
+    [
+     "Yahoo：Ford CEO says $30,000 EV will be fully competitive with BYD",
+     "https://finance.yahoo.com/markets/stocks/articles/ford-ceo-says-30-000-110532726.html"
+    ],
+    [
+     "TradingView：Ford stable outlook; $4B EV losses",
+     "https://www.tradingview.com/news/tradingview:99177501a1029:0-key-facts-ford-stable-outlook-4b-ev-losses-emissions-rollback-review/"
+    ]
+   ]
+  },
+  "STLA": {
+   "date": "2026-12-15",
+   "dir": "逆风",
+   "text": "管理层重申 2027 年工业自由现金流转正（靠定价纪律、成本节省与 Jeep / Dodge 新车），但股价跌至 2021 年合并以来最低、年内约 −70%；Moody's 展望转负，UBS 预计 2027 年仍烧约 20 亿欧元现金并下调至卖出，欧洲业务季度亏损。",
+   "miss": "前瞻估值没有体现：1）2027 年现金流目标落空的概率（UBS 与公司分歧）；2）内存芯片涨价与大宗商品价格重置延续到 2027 年；3）评级下调带来的融资成本上升（判断）。",
+   "watch": "2027 年工业自由现金流指引（1-28 财报）、欧洲利润、北美库存与定价",
+   "src": [
+    [
+     "CNBC：Stellantis shares hit lowest level since 2021 merger",
+     "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html"
+    ],
+    [
+     "ClubAlfa：Stellantis aims to generate cash in 2027 as UBS forecasts cash burn",
+     "https://www.clubalfa.it/en/stellantis-aims-to-generate-cash-in-2027-as-ubs-forecasts-another-year-of-cash-burn-48891"
     ]
    ]
   }
