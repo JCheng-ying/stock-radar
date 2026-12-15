@@ -2614,3 +2614,8 @@
 {"ts": "2026-12-15T17:37:29+00:00", "title": "🔴 THC 进入「回调风险」", "body": "Tenet Healthcare Corporation：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 56；处于52周区间的 94% 位置；偏离200日线 +23%", "priority": "normal", "sent": true}
 {"ts": "2026-12-15T18:07:28+00:00", "title": "🌊 AI 二浪：财报已改善，价格未反映", "body": "此前：启动初期。已满足：收入增速、RPO（长期大单）", "priority": "high", "sent": true}
 {"ts": "2026-12-15T18:07:29+00:00", "title": "🔴 TSAT 进入「回调风险」", "body": "Telesat Corporation：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 64；处于52周区间的 79% 位置；偏离200日线 +19%", "priority": "normal", "sent": true}
+{"ts": "2026-12-15T19:38:39+00:00", "title": "🔴 TFX 进入「回调风险」", "body": "Teleflex Incorporated：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 56；处于52周区间的 93% 位置；偏离200日线 +24%", "priority": "normal", "sent": true}
+{"ts": "2026-12-15T19:38:40+00:00", "title": "🔴 ZS 进入「回调风险」", "body": "Zscaler, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 55；处于52周区间的 77% 位置；偏离200日线 +49%", "priority": "normal", "sent": true}
+{"ts": "2026-12-15T19:38:40+00:00", "title": "💥 LIDR 单日 -8.3%", "body": "AEye, Inc. 收于 0.59。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-15T19:38:40+00:00", "title": "🚀 LMND 单日 +8.0%", "body": "Lemonade, Inc. 收于 37.64。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-15T19:38:41+00:00", "title": "💥 SERV 单日 -8.6%", "body": "Serve Robotics Inc. 收于 1.9。信号：观察。", "priority": "low", "sent": true}
