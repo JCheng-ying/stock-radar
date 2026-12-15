@@ -2568,3 +2568,5 @@
 {"ts": "2026-12-15T04:03:19+00:00", "title": "💥 BTQ 单日 -28.6%", "body": "BTQ Technologies Corp. 收于 1.36。信号：弱势。", "priority": "low", "sent": true}
 {"ts": "2026-12-15T04:03:19+00:00", "title": "💥 GETY 单日 -66.7%", "body": "Getty Images Holdings, Inc. 收于 0.0。信号：弱势。", "priority": "low", "sent": true}
 {"ts": "2026-12-15T04:03:20+00:00", "title": "🚀 IQMX 单日 +20.2%", "body": "IQM Quantum Computers Oyj 收于 11.25。信号：谨慎。", "priority": "low", "sent": true}
+{"ts": "2026-12-15T14:17:26+00:00", "title": "🌊 量子计算 一浪：财报已改善，价格未反映", "body": "此前：尚未启动。已满足：收入增速、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-15T14:17:26+00:00", "title": "🌊 航空航天 二浪：尚未启动", "body": "此前：财报已改善，价格未反映。已满足：RPO（长期大单）", "priority": "high", "sent": true}
