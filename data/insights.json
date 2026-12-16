@@ -10303,5 +10303,224 @@
     ]
    }
   ]
+ },
+ "ai/assistant/cpu": {
+  "also": [
+   "ai/rack/cpu"
+  ],
+  "updated": "2026-12-16",
+  "note": "Agent 和推理负载让 CPU 重新成为瓶颈：Intel CFO 称数据中心 CPU 与 GPU 配比已从 1:8 变为 1:4、在 Agent 部署中趋向 1:1，Xeon 供不应求。路线分歧在 x86（AMD 抢份额、Intel 受产能限制）与 Arm（英伟达 Vera、云厂商自研、Qualcomm 尝试重返）之间。份额数据按收入 / 出货量、全市场 / 仅 x86 口径差别很大。",
+  "companies": {
+   "AMD": {
+    "products": "EPYC 服务器 CPU（Turin，下一代 Venice 最多 256 核）",
+    "what": "数据中心服务器里的“总管”芯片：负责调度任务、搬运数据、跑传统软件，GPU 干重活时也要靠它分配工作。",
+    "diff": "份额持续上升：Mercury Research 数据显示 2026Q1 EPYC 占服务器 CPU 收入约 46.2%、出货量 27.4%（单价高于 Intel）；口径不同的来源给出 27%~46% 不等。",
+    "ties": "超大规模云厂商、OEM（Dell、HPE 等）",
+    "src": [
+     [
+      "TechPowerUp：AMD EPYC reach record server revenue share of 46.2%",
+      "https://www.techpowerup.com/349029/amd-epyc-cpus-reach-record-server-revenue-share-of-46-2"
+     ]
+    ]
+   },
+   "INTC": {
+    "products": "Xeon 6 系列（Granite Rapids / Sierra Forest）",
+    "what": "Intel 的服务器 CPU，和 AMD EPYC 是同一类产品，仍是存量服务器里最常见的 CPU。",
+    "diff": "份额仍最大但在下降；瓶颈在自家 Intel 7 产能，公司称优先供应数据中心 CPU、并上调价格，据报道交期大幅拉长（具体交期数字来自非官方来源）。",
+    "ties": "OEM 与云厂商；部分 AI 服务器作为主控 CPU",
+    "src": [
+     [
+      "Tom's Hardware：Intel prioritizes data center CPUs amid supply shortages",
+      "https://www.tomshardware.com/pc-components/cpus/intel-hamstrung-by-supply-shortages-across-its-business-including-production-capacity-says-it-will-prioritize-data-center-cpus-over-consumer-chips-warns-of-price-hikes"
+     ],
+     [
+      "Tom's Hardware：CPU requirements for AI workloads are multiplying",
+      "https://www.tomshardware.com/pc-components/cpus/shifting-need-for-cpus-in-ai-workloads-drives-intensifying-shortages-price-hikes"
+     ]
+    ]
+   },
+   "ARM": {
+    "products": "Neoverse 服务器 CPU 架构授权与计算子系统（CSS）",
+    "what": "Arm 不卖成品芯片，而是把 CPU 的“设计图纸”授权给英伟达、亚马逊、谷歌、微软等，由它们自己做服务器 CPU，按授权费和版税收钱。",
+    "diff": "按出货量算 Arm 架构约占 2026Q1 服务器 CPU 的 17.7%；TrendForce 预测服务器 CPU 出货 2026 年 +31%、2027 年 +43%，Arm 份额继续提升（预测）。",
+    "ties": "NVDA（Grace / Vera）、AWS（Graviton）、Google（Axion）、Microsoft（Cobalt）",
+    "src": [
+     [
+      "shattered.io：Server CPU shipments 31% rise in 2026（引 TrendForce）",
+      "https://shattered.io/server-cpu-shipments-31-percent-2026-trendforce-agentic-ai/"
+     ],
+     [
+      "SemiAnalysis：CPUs are back — the datacenter CPU landscape in 2026",
+      "https://newsletter.semianalysis.com/p/cpus-are-back-the-datacenter-cpu"
+     ]
+    ]
+   },
+   "NVDA": {
+    "products": "Grace / Vera Arm 架构 CPU（与 GPU 组成超级芯片）",
+    "what": "英伟达自己设计的 Arm CPU，直接和自家 GPU 封在一块板上，专门给 AI 机柜当“总管”。",
+    "diff": "只随英伟达整机机柜出货，不单独和 x86 拼通用服务器市场。",
+    "ties": "随 GB / VR 系列机柜卖给云厂商",
+    "src": [
+     [
+      "SemiAnalysis：CPUs are back — the datacenter CPU landscape in 2026",
+      "https://newsletter.semianalysis.com/p/cpus-are-back-the-datacenter-cpu"
+     ]
+    ],
+    "unverified": true
+   },
+   "QCOM": {
+    "products": "据报道的 Arm 数据中心 CPU（未正式确认）；AI200 推理加速器",
+    "what": "高通想把手机芯片的低功耗 CPU 能力带进数据中心，目前公开确认的是 AI 推理加速卡，服务器 CPU 仍停留在传闻阶段。",
+    "diff": "与沙特 HUMAIN 签过 AI 与 CPU 合作备忘录（2025-05）；数据中心 CPU 未见正式发布或具名客户。",
+    "ties": "HUMAIN（备忘录）",
+    "src": [
+     [
+      "Duck-IT：Qualcomm datacenter CPU rumor",
+      "https://www.duckittech.com/news/qualcomms-rumored-datacenter-cpu-arrives-at-the-perfect-moment-as-agentic-ai-pushes-cpu-demand-back-into-focus"
+     ]
+    ],
+    "unverified": true
+   }
+  },
+  "relations": [
+   {
+    "a": "AMD",
+    "b": "INTC",
+    "type": "竞争",
+    "desc": "x86 服务器 CPU 正面竞争，AMD 按收入计份额已接近一半。",
+    "src": [
+     "TechPowerUp：AMD EPYC record server revenue share",
+     "https://www.techpowerup.com/349029/amd-epyc-cpus-reach-record-server-revenue-share-of-46-2"
+    ]
+   },
+   {
+    "a": "ARM",
+    "b": "NVDA",
+    "type": "技术授权",
+    "desc": "英伟达 Grace / Vera CPU 基于 Arm 架构。",
+    "src": [
+     "SemiAnalysis：CPUs are back",
+     "https://newsletter.semianalysis.com/p/cpus-are-back-the-datacenter-cpu"
+    ]
+   },
+   {
+    "a": "ARM",
+    "b": "INTC",
+    "type": "替代",
+    "desc": "云厂商自研 Arm CPU 正在替代部分 x86 采购。",
+    "src": [
+     "shattered.io：Server CPU shipments（引 TrendForce）",
+     "https://shattered.io/server-cpu-shipments-31-percent-2026-trendforce-agentic-ai/"
+    ]
+   },
+   {
+    "a": "QCOM",
+    "b": "HUMAIN",
+    "type": "合作",
+    "desc": "2025-05 签备忘录，合作开发 AI 与 CPU 方案（仍为备忘录）。",
+    "src": [
+     "Duck-IT：Qualcomm datacenter CPU rumor",
+     "https://www.duckittech.com/news/qualcomms-rumored-datacenter-cpu-arrives-at-the-perfect-moment-as-agentic-ai-pushes-cpu-demand-back-into-focus"
+    ]
+   }
+  ]
+ },
+ "ai/assistant/framework": {
+  "updated": "2026-12-16",
+  "note": "软件栈决定芯片能不能被用起来。CUDA 仍是默认选项；PyTorch 成为“中立层”，AMD ROCm 和 Google TPU 都通过 PyTorch 接入来降低迁移成本——2026-10 Google 与 Meta 开源 TorchTPU，是 TPU 打破 CUDA 锁定的关键一步。分歧在：硬件厂商靠自有栈锁定，还是靠 PyTorch 原生后端争取开发者。",
+  "companies": {
+   "NVDA": {
+    "products": "CUDA 工具包（13.x）、cuDNN、TensorRT、NIM 推理微服务",
+    "what": "CUDA 是让程序员能直接指挥英伟达 GPU 干活的编程平台，绝大多数 AI 模型和工具最先、最完整地支持它，是英伟达最深的护城河。",
+    "diff": "生态最完整，多数评测建议“没有特殊理由就用 CUDA”；版本号在不同来源里有出入（13.2~13.4）。",
+    "ties": "几乎所有 AI 框架与云厂商",
+    "src": [
+     [
+      "Thunder Compute：ROCm vs CUDA（2026-07）",
+      "https://www.thundercompute.com/blog/rocm-vs-cuda-gpu-computing"
+     ]
+    ]
+   },
+   "AMD": {
+    "products": "ROCm 开源软件栈、HIP",
+    "what": "AMD 对标 CUDA 的软件平台，让 PyTorch 等框架能在 AMD GPU 上运行。",
+    "diff": "PyTorch 在 ROCm 上有官方构建、多数代码改动很少；JAX 支持较弱。第三方测得训练性能约为 CUDA 的 70%~90%，口径不一、属个例数据。",
+    "ties": "PyTorch 基金会、OpenAI（Triton 同时编译到 CUDA 与 ROCm）",
+    "src": [
+     [
+      "Thunder Compute：ROCm vs CUDA（2026-07）",
+      "https://www.thundercompute.com/blog/rocm-vs-cuda-gpu-computing"
+     ],
+     [
+      "ClusterBid：CUDA vs ROCm ecosystem 2026",
+      "https://clusterbid.com/blog/nvidia-cuda-vs-amd-rocm-ecosystem-2026"
+     ]
+    ]
+   },
+   "META": {
+    "products": "PyTorch（已捐给 Linux 基金会下的 PyTorch 基金会）",
+    "what": "PyTorch 是最流行的 AI 模型开发框架，研究员用它写模型，底层可以换不同的芯片。Meta 是最大贡献者。",
+    "diff": "作为中立层被所有芯片厂商接入；Meta 与 Google 共同开发 TorchTPU，并表示计划把更大的 LLM 工作负载放到 TPU 上。",
+    "ties": "GOOGL（TorchTPU）、NVDA、AMD",
+    "src": [
+     [
+      "PyTorch 官方博客：Introducing TorchTPU",
+      "https://pytorch.org/blog/introducing-torchtpu/"
+     ],
+     [
+      "InfoQ：Google and Meta open-source TorchTPU",
+      "https://www.infoq.com/news/2026/10/google-meta-torchtpu/"
+     ]
+    ]
+   },
+   "GOOGL": {
+    "products": "JAX / XLA、TensorFlow、TorchTPU（2026-10 开源）",
+    "what": "谷歌自家的 AI 框架和编译器，主要用来把模型跑在 TPU 上；TorchTPU 让 PyTorch 代码不怎么改就能跑在 TPU 上。",
+    "diff": "以前用 TPU 基本要用 JAX；TorchTPU 走 eager 优先路线，Apache 2.0 开源，vLLM 后端称已可用于生产（公司说法），RL 支持仍在预览。",
+    "ties": "META（共同开发）、Hugging Face（Transformers v5 支持 TPU）",
+    "src": [
+     [
+      "Google Cloud：TorchTPU is now open source",
+      "https://cloud.google.com/blog/topics/ai-infrastructure/torchtpu-is-now-open-source-run-native-pytorch-on-tpus"
+     ],
+     [
+      "InfoQ：TorchTPU native PyTorch support",
+      "https://www.infoq.com/news/2026/11/torchtpu-native-pythorch-tpu/"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "GOOGL",
+    "b": "META",
+    "type": "合作",
+    "desc": "共同开发并开源 TorchTPU，Meta 计划把更大的 LLM 工作负载迁到 TPU。",
+    "src": [
+     "InfoQ：Google and Meta open-source TorchTPU",
+     "https://www.infoq.com/news/2026/10/google-meta-torchtpu/"
+    ]
+   },
+   {
+    "a": "AMD",
+    "b": "NVDA",
+    "type": "竞争",
+    "desc": "ROCm 对标 CUDA，借 PyTorch 降低迁移成本，但成熟度仍落后。",
+    "src": [
+     "Thunder Compute：ROCm vs CUDA",
+     "https://www.thundercompute.com/blog/rocm-vs-cuda-gpu-computing"
+    ]
+   },
+   {
+    "a": "GOOGL",
+    "b": "NVDA",
+    "type": "替代",
+    "desc": "TorchTPU 让 PyTorch 工作负载可以直接从 GPU 迁到 TPU，削弱 CUDA 锁定。",
+    "src": [
+     "Google Cloud：TorchTPU is now open source",
+     "https://cloud.google.com/blog/topics/ai-infrastructure/torchtpu-is-now-open-source-run-native-pytorch-on-tpus"
+    ]
+   }
+  ]
  }
 }
