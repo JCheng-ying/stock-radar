@@ -367,6 +367,11 @@
   "GOOGL": [
    {
     "date": "2026-12-16",
+    "text": "预期面（监管）偏负：据 TechCrunch 经路透社，10 亿美元与 FTC 就 Gemini 面向 13 岁以下用户违反 COPPA 和解（COPPA 史上最大），需提供可关闭 AI 的 K-12 搜索版本；财务影响有限，但确立“AI 功能可拆卸”的监管先例。",
+    "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+   },
+   {
+    "date": "2026-12-16",
     "text": "产业面偏正（TPU 生态）：据 Reuters 经 DCD，Google 以采购 TPU 为条件洽谈入股 neocloud Nscale，用资本换加速器份额。",
     "url": "https://www.datacenterdynamics.com/en/news/nscale-in-talks-with-google-for-possible-equity-investment-report/"
    },
@@ -384,11 +389,6 @@
     "date": "2026-12-06",
     "text": "监管面：Reuters 称 Google 11 月起已应 NSA 要求暂停 AI 密码学研究，NSA 草案考虑安全许可与“先看重大发现”；对搜索 / 云收入没有直接影响，属模型研发边界的约束（判断）。",
     "url": "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735"
-   },
-   {
-    "date": "2026-12-03",
-    "text": "产业面偏正：Meta 据报经 neocloud 租赁 TPU，TPU 从自用芯片走向外部可租用算力（DCD 转述 Bloomberg，未独立查证）。",
-    "url": "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/"
    }
   ],
   "TSLA": [
@@ -2253,10 +2253,10 @@
  "daily": [
   {
    "date": "2026-12-16",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 15 篇】资金面、情绪面沿用 12-15 收盘读数（资金面得分 16、钱贵 / 紧缩；情绪面热度 29、极度恐惧），今早尚无新收盘数据。隔夜最重要的两条都落在 AI 基建的“融资与政策”一侧：一是据 DCD，TeraWulf 为肯塔基 480MW 园区发行 52.5 亿美元 2031 年到期高级有担保票据，公司承担的利率上限 8.6%、超出部分由 Anthropic 补贴，而票据预期收益率接近 11%——需求方开始替房东承担利率风险，印证了“风险在融资，不在需求”；二是据 CNBC / Axios 标题，四个州起诉 OpenAI、Anthropic、Meta、SpaceX、Alphabet 等前沿实验室、要求叫停前沿模型开发（具体州名与诉求细节未查证；此前 11 月已有非营利组织提起类似诉讼、8 个州分别起诉 OpenAI），属预期面的监管尾部风险。另据 Seeking Alpha 标题，ORCL 因美国 AI 芯片新规取消合同需退款 133 亿美元（未查到其它来源；Reuters 12-14 报道其积压订单因该规则剔除部分合同而降至 6,380 亿美元），与 NVDA 对华停运同属政策面逆风。产业面亮点在航天：RKLB 拿下 Viasat 5.91 亿美元、160 个卫星平台合同。五面结论不变：AI 链需求端仍在扩张，压力集中在融资成本与政策；今天的验证点仍是 12-17 MU 财报与 Lutnick 参院作证。 【07:28 更新，含 Summizer 新增的 4 篇】盘中两条消息推动 AI 芯片反弹：一是据 CNBC / Reuters / MarketWatch 标题，苹果与美光签下 85 亿美元美国本土产内存协议（条款细节未查证），MU 盘中 +7.1%；二是据 Seeking Alpha 标题，新华社称中美同意在半导体领域合作、特朗普考虑扩大对华芯片出口，AMD +6.5%、NVDA +2.1%（官方文本与具体范围未查证）。这改变的是预期面（政策逆风或边际缓和）和情绪面（从“极度恐惧”的低位反弹），但资金面仍偏紧：据 Reuters 独家标题，OpenAI 追加信贷遭银行抵触，与早间 TeraWulf 高息票据一起指向“AI 融资变贵”。另据 Reuters 标题，纽约州总检察长调查 NVDA 董事会对黄仁勋私事的知情情况（单一信源，此前加州已发传票），属治理 / 监管尾部风险。整体结论不变：需求端扩张、融资与政策是变量，明天 MU 财报仍是关键验证点。 【08:28 更新，含 Summizer 新增的 2 篇】盘中两处情绪面分化：一是据 Seeking Alpha 标题 RKLB 跌约 10%（与 FCC 批准 Iridium 收购同日，原因未查证；本站 11:15 ET 快照仍为 -0.1%，来源有分歧，以收盘为准），航天三浪读数回到“尚未启动”；二是 LAES 承接 1.5 亿美元增发，快照 -28% 至 2.88 美元，已落到 2027 前瞻区间下沿（2.70）附近，属资金面稀释的兑现。产业面两条中长期信号：Anthropic 拉 Arm 共同推进开源“模型硬件标准”MHS（物理 AI 版 MCP，Infineon、NXP、AWS、Oracle 参与，仍为研究预览，热度数据为公司口径）；美国能源部拨 1,910 万美元资助 AI 并网审查工具，说明电力瓶颈已延伸到“排队审批”环节。整体结论不变，验证点仍是 12-17 MU 财报。 【09:28 更新，含 Summizer 新增的 6 篇】本小时以产业面为主：TSMC 正式宣布在德州 Brazos County 投资 226 亿美元建芯片制造园区（据 DCD，11-23 提交的 2nm 申请落地，获德州企业基金约 3,149 万美元），美国先进制程第二集群成形；STM 收购 Almae 的磷化铟激光技术以支撑与 AWS 的数十亿美元光互联激光供应协议（AWS 获最多 1,360 万股认股权证，行权价 40.80 美元、按采购付款归属），STM 快照 +7.7%；Renesas 以 850 亿日元买下 Sharp 龟山二厂、明确为 AI 数据中心扩功率半导体产能。资金面信号继续指向“需求方 / 芯片方替算力融资”：据 Reuters 经 DCD，Google 与 Nscale 讨论以采购 TPU 为条件的股权投资；另据 Seeking Alpha 标题，高盛、Apollo 考虑为 Anthropic 安排 170 亿美元芯片债（未查到其它来源；此前已确认 Apollo / Blackstone 约 350 亿美元 TPU 租赁融资，二者是否同一笔不明）。情绪面：RKLB 快照 -9.6% 至 51.53 美元，与早间标题的约 10% 跌幅一致，Barron's 标题将其与 SpaceX 的优势对比（具体原因未查证）。整体结论不变：产业面持续扩张、资金面仍是变量，验证点仍为 12-17 MU 财报。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 15 篇】资金面、情绪面沿用 12-15 收盘读数（资金面得分 16、钱贵 / 紧缩；情绪面热度 29、极度恐惧），今早尚无新收盘数据。隔夜最重要的两条都落在 AI 基建的“融资与政策”一侧：一是据 DCD，TeraWulf 为肯塔基 480MW 园区发行 52.5 亿美元 2031 年到期高级有担保票据，公司承担的利率上限 8.6%、超出部分由 Anthropic 补贴，而票据预期收益率接近 11%——需求方开始替房东承担利率风险，印证了“风险在融资，不在需求”；二是据 CNBC / Axios 标题，四个州起诉 OpenAI、Anthropic、Meta、SpaceX、Alphabet 等前沿实验室、要求叫停前沿模型开发（具体州名与诉求细节未查证；此前 11 月已有非营利组织提起类似诉讼、8 个州分别起诉 OpenAI），属预期面的监管尾部风险。另据 Seeking Alpha 标题，ORCL 因美国 AI 芯片新规取消合同需退款 133 亿美元（未查到其它来源；Reuters 12-14 报道其积压订单因该规则剔除部分合同而降至 6,380 亿美元），与 NVDA 对华停运同属政策面逆风。产业面亮点在航天：RKLB 拿下 Viasat 5.91 亿美元、160 个卫星平台合同。五面结论不变：AI 链需求端仍在扩张，压力集中在融资成本与政策；今天的验证点仍是 12-17 MU 财报与 Lutnick 参院作证。 【07:28 更新，含 Summizer 新增的 4 篇】盘中两条消息推动 AI 芯片反弹：一是据 CNBC / Reuters / MarketWatch 标题，苹果与美光签下 85 亿美元美国本土产内存协议（条款细节未查证），MU 盘中 +7.1%；二是据 Seeking Alpha 标题，新华社称中美同意在半导体领域合作、特朗普考虑扩大对华芯片出口，AMD +6.5%、NVDA +2.1%（官方文本与具体范围未查证）。这改变的是预期面（政策逆风或边际缓和）和情绪面（从“极度恐惧”的低位反弹），但资金面仍偏紧：据 Reuters 独家标题，OpenAI 追加信贷遭银行抵触，与早间 TeraWulf 高息票据一起指向“AI 融资变贵”。另据 Reuters 标题，纽约州总检察长调查 NVDA 董事会对黄仁勋私事的知情情况（单一信源，此前加州已发传票），属治理 / 监管尾部风险。整体结论不变：需求端扩张、融资与政策是变量，明天 MU 财报仍是关键验证点。 【08:28 更新，含 Summizer 新增的 2 篇】盘中两处情绪面分化：一是据 Seeking Alpha 标题 RKLB 跌约 10%（与 FCC 批准 Iridium 收购同日，原因未查证；本站 11:15 ET 快照仍为 -0.1%，来源有分歧，以收盘为准），航天三浪读数回到“尚未启动”；二是 LAES 承接 1.5 亿美元增发，快照 -28% 至 2.88 美元，已落到 2027 前瞻区间下沿（2.70）附近，属资金面稀释的兑现。产业面两条中长期信号：Anthropic 拉 Arm 共同推进开源“模型硬件标准”MHS（物理 AI 版 MCP，Infineon、NXP、AWS、Oracle 参与，仍为研究预览，热度数据为公司口径）；美国能源部拨 1,910 万美元资助 AI 并网审查工具，说明电力瓶颈已延伸到“排队审批”环节。整体结论不变，验证点仍是 12-17 MU 财报。 【09:28 更新，含 Summizer 新增的 6 篇】本小时以产业面为主：TSMC 正式宣布在德州 Brazos County 投资 226 亿美元建芯片制造园区（据 DCD，11-23 提交的 2nm 申请落地，获德州企业基金约 3,149 万美元），美国先进制程第二集群成形；STM 收购 Almae 的磷化铟激光技术以支撑与 AWS 的数十亿美元光互联激光供应协议（AWS 获最多 1,360 万股认股权证，行权价 40.80 美元、按采购付款归属），STM 快照 +7.7%；Renesas 以 850 亿日元买下 Sharp 龟山二厂、明确为 AI 数据中心扩功率半导体产能。资金面信号继续指向“需求方 / 芯片方替算力融资”：据 Reuters 经 DCD，Google 与 Nscale 讨论以采购 TPU 为条件的股权投资；另据 Seeking Alpha 标题，高盛、Apollo 考虑为 Anthropic 安排 170 亿美元芯片债（未查到其它来源；此前已确认 Apollo / Blackstone 约 350 亿美元 TPU 租赁融资，二者是否同一笔不明）。情绪面：RKLB 快照 -9.6% 至 51.53 美元，与早间标题的约 10% 跌幅一致，Barron's 标题将其与 SpaceX 的优势对比（具体原因未查证）。整体结论不变：产业面持续扩张、资金面仍是变量，验证点仍为 12-17 MU 财报。 【10:28 更新，含 Summizer 新增的 5 篇】本小时以预期面的监管消息为主：据 TechCrunch 转述路透社，Google 同意支付 10 亿美元与 FTC 就向 13 岁以下用户推出 Gemini 违反 COPPA 的指控和解，并将允许 K-12 学校和家长关闭搜索中的 AI 功能（本站未在其它来源查到，以 TechCrunch 为准）——这是“AI 默认开启”首次在未成年人场景付出真金白银的代价，对 GOOGL 财务影响有限、但给 AI 应用层定了监管先例。产业面：Anthropic 以超过 30 亿澳元（约 19 亿美元，据路透社经 DCD）15 年租下悉尼 Macquarie Technology 55MW 存量数据中心，新建项目审批受阻时“已获许可的容量”成为稀缺资产。另据 CNBC 标题，OpenAI 高管讨论最早 2 月公开递交 IPO 文件（细节未查证；OpenAI 6 月已秘密递交），若成行将为 AI 链提供新的估值锚。情绪面：NVDA、MU、AMD 快照分别 +0.9%、+5.7%、+5.8%，延续反弹。整体结论不变，验证点仍为 12-17 MU 财报与 Lutnick 参院作证。",
    "sectors": {
-    "ai": "【06:28】资金面偏负（融资成本）/ 预期面偏负（监管）：Anthropic 为 TeraWulf 52.5 亿美元票据补贴 8.6% 以上的利息（预期收益率近 11%，据 DCD），显示 AI 数据中心债务定价明显变贵；据 CNBC / Axios 标题，四州起诉前沿 AI 实验室要求停止前沿开发（细节未查证）；据 Seeking Alpha 标题 ORCL 因芯片规则取消合同退款 133 亿美元（单一来源）。产业面正面：据 Reuters 标题 STM 与亚马逊达成数十亿美元的数据中心激光 / 光子芯片协议（延续 2026-02 的多年合作，具体条款未查证）。 【07:28】预期面转正（政策 / 订单）：苹果–美光 85 亿美元美国产内存协议（据 CNBC，细节未查证），对 MU 是大客户长约式的需求锁定，财报前抬高预期；中美半导体合作 / 扩大对华出口仅见标题，若落地将缓和 NVDA、AMD 的对华停运逆风。资金面偏负：OpenAI 追加信贷遭银行抵触（据 Reuters 标题）。治理面：纽约州 AG 调查 NVDA 董事会（单一信源）。 【08:28】产业面：美国能源部向 GridCARE、Tapestry 等四方拨 1,910 万美元加速并网审查（据 DCD），金额小但确认数据中心负载接入排队是政策层面承认的瓶颈。 【09:28】产业面偏正：TSMC 德州 226 亿美元园区（DCD）；STM 补齐 InP 激光并锁定 AWS 数十亿美元光互联供应（认股权证与采购挂钩），印证“高速互联 / 激光光源”是 AI 基建的新瓶颈层；Renesas 为 AI 数据中心功率器件扩产；DOE ARPA-E 拨最多 3,000 万美元研发固体碳燃料电池（表后供电路线，金额小）。资金面：Google 以 TPU 采购为条件洽谈入股 Nscale（据 Reuters 经 DCD），芯片方入股 neocloud 换生态份额；高盛 / Apollo 170 亿美元 Anthropic 芯片债仅见标题。",
-    "quantum": "【06:28】产业面小幅偏正（多为公司口径）：QBTS 首台门模型系统获首单——康涅狄格公私合作机构 QuantumCT 1,500 万美元采购，并称 17 比特双轨超导系统已投入运行（公司新闻稿，无独立基准）；美国空军征集全新量子比特设计（基础研究，金额小）。资金面偏负：LAES 以每股 3 美元增发 5,000 万股募资 1.5 亿美元，同时 D 类权证行权价 9.25→5.60 美元，潜在新增股份逾 1 亿股，高稀释。 【07:28】后量子迁移方向的 AmericanFortress 融资 1,035 万美元（估值 1.5 亿美元，据 SiliconANGLE），规模小；三浪读数今早在“价格先行”与“尚未启动”之间反复，说明处于临界线上，未改变判断。 【08:28】LAES 增发后快照 -28% 至 2.88 美元，资金面稀释兑现；Anthropic 称早期 MHS 用户在用 Agent 自动化量子计算机的激光稳定（公司口径），属量子运维的边缘应用。",
+    "ai": "【06:28】资金面偏负（融资成本）/ 预期面偏负（监管）：Anthropic 为 TeraWulf 52.5 亿美元票据补贴 8.6% 以上的利息（预期收益率近 11%，据 DCD），显示 AI 数据中心债务定价明显变贵；据 CNBC / Axios 标题，四州起诉前沿 AI 实验室要求停止前沿开发（细节未查证）；据 Seeking Alpha 标题 ORCL 因芯片规则取消合同退款 133 亿美元（单一来源）。产业面正面：据 Reuters 标题 STM 与亚马逊达成数十亿美元的数据中心激光 / 光子芯片协议（延续 2026-02 的多年合作，具体条款未查证）。 【07:28】预期面转正（政策 / 订单）：苹果–美光 85 亿美元美国产内存协议（据 CNBC，细节未查证），对 MU 是大客户长约式的需求锁定，财报前抬高预期；中美半导体合作 / 扩大对华出口仅见标题，若落地将缓和 NVDA、AMD 的对华停运逆风。资金面偏负：OpenAI 追加信贷遭银行抵触（据 Reuters 标题）。治理面：纽约州 AG 调查 NVDA 董事会（单一信源）。 【08:28】产业面：美国能源部向 GridCARE、Tapestry 等四方拨 1,910 万美元加速并网审查（据 DCD），金额小但确认数据中心负载接入排队是政策层面承认的瓶颈。 【09:28】产业面偏正：TSMC 德州 226 亿美元园区（DCD）；STM 补齐 InP 激光并锁定 AWS 数十亿美元光互联供应（认股权证与采购挂钩），印证“高速互联 / 激光光源”是 AI 基建的新瓶颈层；Renesas 为 AI 数据中心功率器件扩产；DOE ARPA-E 拨最多 3,000 万美元研发固体碳燃料电池（表后供电路线，金额小）。资金面：Google 以 TPU 采购为条件洽谈入股 Nscale（据 Reuters 经 DCD），芯片方入股 neocloud 换生态份额；高盛 / Apollo 170 亿美元 Anthropic 芯片债仅见标题。 【10:28】预期面（监管）偏负：Google 10 亿美元 FTC / COPPA 和解（据 TechCrunch 经路透社），学校可关 AI Overviews / AI Mode，AI 功能被要求“可拆卸”。产业面：Anthropic 悉尼 55MW 存量数据中心 15 年租约（逾 30 亿澳元，据 DCD），存量许可容量溢价上升；Perimeter Compute 获 4,100 万美元种子轮，利用城市写字楼富余配电容量做推理节点（公司说法，未披露规模）。Cognition 两个月内第二笔安全收购（Zellic），AI 编程与应用安全加速合流（交易条款未披露）。",
+    "quantum": "【06:28】产业面小幅偏正（多为公司口径）：QBTS 首台门模型系统获首单——康涅狄格公私合作机构 QuantumCT 1,500 万美元采购，并称 17 比特双轨超导系统已投入运行（公司新闻稿，无独立基准）；美国空军征集全新量子比特设计（基础研究，金额小）。资金面偏负：LAES 以每股 3 美元增发 5,000 万股募资 1.5 亿美元，同时 D 类权证行权价 9.25→5.60 美元，潜在新增股份逾 1 亿股，高稀释。 【07:28】后量子迁移方向的 AmericanFortress 融资 1,035 万美元（估值 1.5 亿美元，据 SiliconANGLE），规模小；三浪读数今早在“价格先行”与“尚未启动”之间反复，说明处于临界线上，未改变判断。 【08:28】LAES 增发后快照 -28% 至 2.88 美元，资金面稀释兑现；Anthropic 称早期 MHS 用户在用 Agent 自动化量子计算机的激光稳定（公司口径），属量子运维的边缘应用。 【10:28】Mesa Quantum 获美国国防研究 210 万美元 SBIR 资助开发量子传感专用 VCSEL（公司新闻稿，金额小），印证量子传感规模化的瓶颈在光电元件层，无上市公司直接影响。",
     "robotics": "无重要新信息（Metacognition 发布机器人多任务基准，属行业研究）。 【07:28】港大与 Kinetix 的 SMASH 系统让 Unitree G1 只靠机载相机（Jetson Orin 算力）打乒乓球，感知成本由数万美元降到 2,500 美元以下（据 IEEE Spectrum），属产业面的技术进展，对上市公司无直接影响。 【08:28】产业面偏正（标准层）：Anthropic 与 Arm 共推开源 Model Hardware Standard，目标让 Agent 跨厂商发现和控制机器人、摄像头、传感器，Arm 负责组网与低功耗嵌入式延伸，NXP 探索用于汽车设备、Oracle 研究用于数据中心机器人（据 SiliconANGLE，研究预览阶段）；若成为事实标准，将降低物理 AI 的集成成本。",
     "aerospace": "【06:28】产业面 / 基本面偏正：RKLB 获 Viasat 5.91 亿美元合同，为 Viasat 与 Space42 合资的“太空铁塔”公司 Equatys 建造 160 个卫星平台，另有约 10 亿美元潜在追加（据 DCD）；叠加 12-15 FCC 批准 Iridium 收购，RKLB 在手机直连卫星（D2D）链上同时占据频谱与制造层。三浪“价格先行，财报待验证”获得订单层面支撑。 【07:28】Seagate Space 与 LEAP 签海上移动发射 MoU（新闻稿，非合同），延续“瓶颈从火箭转向发射场 / 靶场”的产业判断，无上市公司直接影响。 【08:28】情绪面偏负：据 Seeking Alpha 标题 RKLB 在 Viasat 合同与 FCC 批准后反跌约 10%（原因与幅度未查证，快照尚未反映），呈现“利好兑现”式回落，三浪推送由“价格先行”退回“尚未启动”；产业面判断（D2D 频谱 + 制造）不变。 【09:28】快照确认 RKLB -9.6% 至 51.53 美元，仍处 2027 前瞻区间中值（43.38）与上沿（61.52）之间；产业面（FCC 批准后接手 66 颗 Iridium 卫星与 8MHz L 波段 D2D 频谱）不变，属情绪面“利好兑现”。",
     "autonomous": "无重要新信息。"
@@ -2305,6 +2305,10 @@
     {
      "t": "STM",
      "why": "收购 Almae InP 激光技术，支撑 AWS 数十亿美元光互联激光协议（AWS 认股权证最多 1,360 万股、行权价 40.80 美元）；现价 43.03 美元（+7.7%），处 2027 前瞻区间下沿 30.58~中值 52.70 之间。"
+    },
+    {
+     "t": "GOOGL",
+     "why": "FTC 10 亿美元 COPPA 和解（据 TechCrunch 经路透社），学校 / 家长可关闭搜索 AI；快照 263.63 美元，处 2027 前瞻区间中值（217.03）与上沿（346.47）之间，监管成本相对体量有限。"
     }
    ],
    "sources": [
@@ -2391,6 +2395,22 @@
     [
      "Apollo and Blackstone close $35bn chip financing for Anthropic",
      "https://thepaypers.com/fintech/news/apollo-and-blackstone-close-usd-35-billion-chip-financing-deal-for-anthropic"
+    ],
+    [
+     "Google will let schools switch off AI in Search after $1B FTC settlement",
+     "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+    ],
+    [
+     "Anthropic signs 15-year lease for Macquarie data center in Sydney",
+     "https://www.datacenterdynamics.com/en/news/anthropic-signs-15-year-lease-for-macaquire-data-center-in-sydney-australia/"
+    ],
+    [
+     "Cognition acquires Zellic",
+     "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+    ],
+    [
+     "Perimeter Compute raises $41m seed",
+     "https://www.datacenterdynamics.com/en/news/edge-ai-provider-perimeter-compute-raises-41m-in-initial-seed-funding/"
     ]
    ]
   },
@@ -4694,7 +4714,7 @@
    ]
   }
  ],
- "updated": "2026-12-16T09:28",
+ "updated": "2026-12-16T10:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-15",
