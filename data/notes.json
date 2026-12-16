@@ -279,6 +279,11 @@
   "RKLB": [
    {
     "date": "2026-12-16",
+    "text": "情绪面偏负：据 Seeking Alpha 标题在 FCC 批准 Iridium 收购、Viasat 合同后盘中跌约 10%（原因未查证），利好兑现式回落，产业面判断不变。",
+    "url": "https://seekingalpha.com/symbol/RKLB/news?source=feed_symbol_RKLB"
+   },
+   {
+    "date": "2026-12-16",
     "text": "产业面 / 基本面偏正：获 Viasat 5.91 亿美元合同为 Equatys 建 160 个卫星平台（潜在追加约 10 亿美元），D2D 链从频谱（Iridium）延伸到批量制造。",
     "url": "https://www.datacenterdynamics.com/en/news/rocket-lab-secures-591m-viasat-contract-to-build-satellites-for-equatys/"
    },
@@ -296,11 +301,6 @@
     "date": "2026-12-10",
     "text": "产业面小幅偏正：NASA 选 Rocket Lab 为 GDC 空间天气星座首批供应商，制造并用 Electron 发射首颗全电推 Photon 卫星，最早 2027 年底。",
     "url": "https://nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation"
-   },
-   {
-    "date": "2026-12-06",
-    "text": "预期面偏负延续：Neutron 首飞推迟到 2027 年且未给新日期（贮箱复合材料穹顶缺陷），管理层预计 2027 年一季度完成整改后再定日期；现价已高于 2027 前瞻中值约 19%。",
-    "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-pushes-1st-launch-of-next-gen-neutron-rocket-to-2027"
    }
   ],
   "ASTS": [
@@ -1117,6 +1117,11 @@
   "LAES": [
    {
     "date": "2026-12-16",
+    "text": "资金面兑现：1.5 亿美元增发后股价 -28% 至 2.88 美元，贴近 2027 前瞻区间下沿。",
+    "url": "https://thequantuminsider.com/2026/12/16/sealsq-announces-150-million-registered-direct-offering/"
+   },
+   {
+    "date": "2026-12-16",
     "text": "资金面偏负：每股 3 美元增发 5,000 万股募资 1.5 亿美元，D 类权证行权价 9.25→5.60 美元，潜在新增股份逾 1 亿股，高稀释。",
     "url": "https://thequantuminsider.com/2026/12/16/sealsq-announces-150-million-registered-direct-offering/"
    },
@@ -1134,11 +1139,6 @@
     "date": "2026-12-02",
     "text": "情绪面升温 / 产业面偏正：NSA 要求国家安全系统加速后量子密码迁移，PQC 芯片需求从远期变为政策驱动，当日股价 +35.6%。",
     "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html"
-   },
-   {
-    "date": "2026-11-30",
-    "text": "预期面偏负：Anthropic 对 NIST 格密码标准的新量子攻击经审查组评估不具现实性（>2^1000 次量子操作），11-30 暴涨的“标准被攻破”叙事被否定；后量子迁移的产业面需求不变，情绪面回吐风险上升。",
-    "url": "https://thequantuminsider.com/2026/11/30/anthropic-finds-theoretical-quantum-attack-on-math-behind-u-s-security-standards/"
    }
   ],
   "MRVL": [
@@ -1518,6 +1518,11 @@
    }
   ],
   "ARM": [
+   {
+    "date": "2026-12-16",
+    "text": "产业面偏正：与 Anthropic 共同开发开源物理 AI 设备标准 MHS，把 Arm 从芯片 IP 延伸到 Agent 控制设备的协议层（研究预览，商业影响尚远）。",
+    "url": "https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/"
+   },
    {
     "date": "2026-12-01",
     "text": "产业面向上：AWS 称 Graviton（Arm 架构）部署量超过其他所有 CPU 之和、EC2 前 1000 大客户 98% 以上在用，Meta 用数百亿 Graviton 核支撑 agent 工作流（AWS 自述）——agent 带来的 CPU 增量流向 Arm 生态，利好数据中心版税预期（判断）。",
@@ -2243,18 +2248,18 @@
  "daily": [
   {
    "date": "2026-12-16",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 15 篇】资金面、情绪面沿用 12-15 收盘读数（资金面得分 16、钱贵 / 紧缩；情绪面热度 29、极度恐惧），今早尚无新收盘数据。隔夜最重要的两条都落在 AI 基建的“融资与政策”一侧：一是据 DCD，TeraWulf 为肯塔基 480MW 园区发行 52.5 亿美元 2031 年到期高级有担保票据，公司承担的利率上限 8.6%、超出部分由 Anthropic 补贴，而票据预期收益率接近 11%——需求方开始替房东承担利率风险，印证了“风险在融资，不在需求”；二是据 CNBC / Axios 标题，四个州起诉 OpenAI、Anthropic、Meta、SpaceX、Alphabet 等前沿实验室、要求叫停前沿模型开发（具体州名与诉求细节未查证；此前 11 月已有非营利组织提起类似诉讼、8 个州分别起诉 OpenAI），属预期面的监管尾部风险。另据 Seeking Alpha 标题，ORCL 因美国 AI 芯片新规取消合同需退款 133 亿美元（未查到其它来源；Reuters 12-14 报道其积压订单因该规则剔除部分合同而降至 6,380 亿美元），与 NVDA 对华停运同属政策面逆风。产业面亮点在航天：RKLB 拿下 Viasat 5.91 亿美元、160 个卫星平台合同。五面结论不变：AI 链需求端仍在扩张，压力集中在融资成本与政策；今天的验证点仍是 12-17 MU 财报与 Lutnick 参院作证。 【07:28 更新，含 Summizer 新增的 4 篇】盘中两条消息推动 AI 芯片反弹：一是据 CNBC / Reuters / MarketWatch 标题，苹果与美光签下 85 亿美元美国本土产内存协议（条款细节未查证），MU 盘中 +7.1%；二是据 Seeking Alpha 标题，新华社称中美同意在半导体领域合作、特朗普考虑扩大对华芯片出口，AMD +6.5%、NVDA +2.1%（官方文本与具体范围未查证）。这改变的是预期面（政策逆风或边际缓和）和情绪面（从“极度恐惧”的低位反弹），但资金面仍偏紧：据 Reuters 独家标题，OpenAI 追加信贷遭银行抵触，与早间 TeraWulf 高息票据一起指向“AI 融资变贵”。另据 Reuters 标题，纽约州总检察长调查 NVDA 董事会对黄仁勋私事的知情情况（单一信源，此前加州已发传票），属治理 / 监管尾部风险。整体结论不变：需求端扩张、融资与政策是变量，明天 MU 财报仍是关键验证点。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 15 篇】资金面、情绪面沿用 12-15 收盘读数（资金面得分 16、钱贵 / 紧缩；情绪面热度 29、极度恐惧），今早尚无新收盘数据。隔夜最重要的两条都落在 AI 基建的“融资与政策”一侧：一是据 DCD，TeraWulf 为肯塔基 480MW 园区发行 52.5 亿美元 2031 年到期高级有担保票据，公司承担的利率上限 8.6%、超出部分由 Anthropic 补贴，而票据预期收益率接近 11%——需求方开始替房东承担利率风险，印证了“风险在融资，不在需求”；二是据 CNBC / Axios 标题，四个州起诉 OpenAI、Anthropic、Meta、SpaceX、Alphabet 等前沿实验室、要求叫停前沿模型开发（具体州名与诉求细节未查证；此前 11 月已有非营利组织提起类似诉讼、8 个州分别起诉 OpenAI），属预期面的监管尾部风险。另据 Seeking Alpha 标题，ORCL 因美国 AI 芯片新规取消合同需退款 133 亿美元（未查到其它来源；Reuters 12-14 报道其积压订单因该规则剔除部分合同而降至 6,380 亿美元），与 NVDA 对华停运同属政策面逆风。产业面亮点在航天：RKLB 拿下 Viasat 5.91 亿美元、160 个卫星平台合同。五面结论不变：AI 链需求端仍在扩张，压力集中在融资成本与政策；今天的验证点仍是 12-17 MU 财报与 Lutnick 参院作证。 【07:28 更新，含 Summizer 新增的 4 篇】盘中两条消息推动 AI 芯片反弹：一是据 CNBC / Reuters / MarketWatch 标题，苹果与美光签下 85 亿美元美国本土产内存协议（条款细节未查证），MU 盘中 +7.1%；二是据 Seeking Alpha 标题，新华社称中美同意在半导体领域合作、特朗普考虑扩大对华芯片出口，AMD +6.5%、NVDA +2.1%（官方文本与具体范围未查证）。这改变的是预期面（政策逆风或边际缓和）和情绪面（从“极度恐惧”的低位反弹），但资金面仍偏紧：据 Reuters 独家标题，OpenAI 追加信贷遭银行抵触，与早间 TeraWulf 高息票据一起指向“AI 融资变贵”。另据 Reuters 标题，纽约州总检察长调查 NVDA 董事会对黄仁勋私事的知情情况（单一信源，此前加州已发传票），属治理 / 监管尾部风险。整体结论不变：需求端扩张、融资与政策是变量，明天 MU 财报仍是关键验证点。 【08:28 更新，含 Summizer 新增的 2 篇】盘中两处情绪面分化：一是据 Seeking Alpha 标题 RKLB 跌约 10%（与 FCC 批准 Iridium 收购同日，原因未查证；本站 11:15 ET 快照仍为 -0.1%，来源有分歧，以收盘为准），航天三浪读数回到“尚未启动”；二是 LAES 承接 1.5 亿美元增发，快照 -28% 至 2.88 美元，已落到 2027 前瞻区间下沿（2.70）附近，属资金面稀释的兑现。产业面两条中长期信号：Anthropic 拉 Arm 共同推进开源“模型硬件标准”MHS（物理 AI 版 MCP，Infineon、NXP、AWS、Oracle 参与，仍为研究预览，热度数据为公司口径）；美国能源部拨 1,910 万美元资助 AI 并网审查工具，说明电力瓶颈已延伸到“排队审批”环节。整体结论不变，验证点仍是 12-17 MU 财报。",
    "sectors": {
-    "ai": "【06:28】资金面偏负（融资成本）/ 预期面偏负（监管）：Anthropic 为 TeraWulf 52.5 亿美元票据补贴 8.6% 以上的利息（预期收益率近 11%，据 DCD），显示 AI 数据中心债务定价明显变贵；据 CNBC / Axios 标题，四州起诉前沿 AI 实验室要求停止前沿开发（细节未查证）；据 Seeking Alpha 标题 ORCL 因芯片规则取消合同退款 133 亿美元（单一来源）。产业面正面：据 Reuters 标题 STM 与亚马逊达成数十亿美元的数据中心激光 / 光子芯片协议（延续 2026-02 的多年合作，具体条款未查证）。 【07:28】预期面转正（政策 / 订单）：苹果–美光 85 亿美元美国产内存协议（据 CNBC，细节未查证），对 MU 是大客户长约式的需求锁定，财报前抬高预期；中美半导体合作 / 扩大对华出口仅见标题，若落地将缓和 NVDA、AMD 的对华停运逆风。资金面偏负：OpenAI 追加信贷遭银行抵触（据 Reuters 标题）。治理面：纽约州 AG 调查 NVDA 董事会（单一信源）。",
-    "quantum": "【06:28】产业面小幅偏正（多为公司口径）：QBTS 首台门模型系统获首单——康涅狄格公私合作机构 QuantumCT 1,500 万美元采购，并称 17 比特双轨超导系统已投入运行（公司新闻稿，无独立基准）；美国空军征集全新量子比特设计（基础研究，金额小）。资金面偏负：LAES 以每股 3 美元增发 5,000 万股募资 1.5 亿美元，同时 D 类权证行权价 9.25→5.60 美元，潜在新增股份逾 1 亿股，高稀释。 【07:28】后量子迁移方向的 AmericanFortress 融资 1,035 万美元（估值 1.5 亿美元，据 SiliconANGLE），规模小；三浪读数今早在“价格先行”与“尚未启动”之间反复，说明处于临界线上，未改变判断。",
-    "robotics": "无重要新信息（Metacognition 发布机器人多任务基准，属行业研究）。 【07:28】港大与 Kinetix 的 SMASH 系统让 Unitree G1 只靠机载相机（Jetson Orin 算力）打乒乓球，感知成本由数万美元降到 2,500 美元以下（据 IEEE Spectrum），属产业面的技术进展，对上市公司无直接影响。",
-    "aerospace": "【06:28】产业面 / 基本面偏正：RKLB 获 Viasat 5.91 亿美元合同，为 Viasat 与 Space42 合资的“太空铁塔”公司 Equatys 建造 160 个卫星平台，另有约 10 亿美元潜在追加（据 DCD）；叠加 12-15 FCC 批准 Iridium 收购，RKLB 在手机直连卫星（D2D）链上同时占据频谱与制造层。三浪“价格先行，财报待验证”获得订单层面支撑。 【07:28】Seagate Space 与 LEAP 签海上移动发射 MoU（新闻稿，非合同），延续“瓶颈从火箭转向发射场 / 靶场”的产业判断，无上市公司直接影响。",
+    "ai": "【06:28】资金面偏负（融资成本）/ 预期面偏负（监管）：Anthropic 为 TeraWulf 52.5 亿美元票据补贴 8.6% 以上的利息（预期收益率近 11%，据 DCD），显示 AI 数据中心债务定价明显变贵；据 CNBC / Axios 标题，四州起诉前沿 AI 实验室要求停止前沿开发（细节未查证）；据 Seeking Alpha 标题 ORCL 因芯片规则取消合同退款 133 亿美元（单一来源）。产业面正面：据 Reuters 标题 STM 与亚马逊达成数十亿美元的数据中心激光 / 光子芯片协议（延续 2026-02 的多年合作，具体条款未查证）。 【07:28】预期面转正（政策 / 订单）：苹果–美光 85 亿美元美国产内存协议（据 CNBC，细节未查证），对 MU 是大客户长约式的需求锁定，财报前抬高预期；中美半导体合作 / 扩大对华出口仅见标题，若落地将缓和 NVDA、AMD 的对华停运逆风。资金面偏负：OpenAI 追加信贷遭银行抵触（据 Reuters 标题）。治理面：纽约州 AG 调查 NVDA 董事会（单一信源）。 【08:28】产业面：美国能源部向 GridCARE、Tapestry 等四方拨 1,910 万美元加速并网审查（据 DCD），金额小但确认数据中心负载接入排队是政策层面承认的瓶颈。",
+    "quantum": "【06:28】产业面小幅偏正（多为公司口径）：QBTS 首台门模型系统获首单——康涅狄格公私合作机构 QuantumCT 1,500 万美元采购，并称 17 比特双轨超导系统已投入运行（公司新闻稿，无独立基准）；美国空军征集全新量子比特设计（基础研究，金额小）。资金面偏负：LAES 以每股 3 美元增发 5,000 万股募资 1.5 亿美元，同时 D 类权证行权价 9.25→5.60 美元，潜在新增股份逾 1 亿股，高稀释。 【07:28】后量子迁移方向的 AmericanFortress 融资 1,035 万美元（估值 1.5 亿美元，据 SiliconANGLE），规模小；三浪读数今早在“价格先行”与“尚未启动”之间反复，说明处于临界线上，未改变判断。 【08:28】LAES 增发后快照 -28% 至 2.88 美元，资金面稀释兑现；Anthropic 称早期 MHS 用户在用 Agent 自动化量子计算机的激光稳定（公司口径），属量子运维的边缘应用。",
+    "robotics": "无重要新信息（Metacognition 发布机器人多任务基准，属行业研究）。 【07:28】港大与 Kinetix 的 SMASH 系统让 Unitree G1 只靠机载相机（Jetson Orin 算力）打乒乓球，感知成本由数万美元降到 2,500 美元以下（据 IEEE Spectrum），属产业面的技术进展，对上市公司无直接影响。 【08:28】产业面偏正（标准层）：Anthropic 与 Arm 共推开源 Model Hardware Standard，目标让 Agent 跨厂商发现和控制机器人、摄像头、传感器，Arm 负责组网与低功耗嵌入式延伸，NXP 探索用于汽车设备、Oracle 研究用于数据中心机器人（据 SiliconANGLE，研究预览阶段）；若成为事实标准，将降低物理 AI 的集成成本。",
+    "aerospace": "【06:28】产业面 / 基本面偏正：RKLB 获 Viasat 5.91 亿美元合同，为 Viasat 与 Space42 合资的“太空铁塔”公司 Equatys 建造 160 个卫星平台，另有约 10 亿美元潜在追加（据 DCD）；叠加 12-15 FCC 批准 Iridium 收购，RKLB 在手机直连卫星（D2D）链上同时占据频谱与制造层。三浪“价格先行，财报待验证”获得订单层面支撑。 【07:28】Seagate Space 与 LEAP 签海上移动发射 MoU（新闻稿，非合同），延续“瓶颈从火箭转向发射场 / 靶场”的产业判断，无上市公司直接影响。 【08:28】情绪面偏负：据 Seeking Alpha 标题 RKLB 在 Viasat 合同与 FCC 批准后反跌约 10%（原因与幅度未查证，快照尚未反映），呈现“利好兑现”式回落，三浪推送由“价格先行”退回“尚未启动”；产业面判断（D2D 频谱 + 制造）不变。",
     "autonomous": "无重要新信息。"
    },
    "watch": [
     {
      "t": "RKLB",
-     "why": "获 Viasat 5.91 亿美元、160 个卫星平台合同（潜在追加约 10 亿美元），并已获 FCC 批准收购 Iridium；12-15 收 57.02 美元，处 2027 前瞻区间中值（47.82）~上沿（68.30）之间。"
+     "why": "获 Viasat 5.91 亿美元、160 个卫星平台合同（潜在追加约 10 亿美元），并已获 FCC 批准收购 Iridium；12-15 收 57.02 美元，处 2027 前瞻区间中值（47.82）~上沿（68.30）之间。 08:28：据 Seeking Alpha 标题盘中跌约 10%（快照 51.17 美元、-0.1% 尚未反映），处 2027 前瞻区间（31.4/43.1/61.1）中值~上沿。"
     },
     {
      "t": "WULF",
@@ -2270,7 +2275,7 @@
     },
     {
      "t": "LAES",
-     "why": "每股 3 美元增发 1.5 亿美元并下调权证行权价至 5.60 美元，潜在稀释逾 1 亿股；12-15 收 4.01 美元，处 2027 前瞻区间下沿（3.40）~中值（4.12）之间，增发价低于现价 25%。"
+     "why": "每股 3 美元增发 1.5 亿美元并下调权证行权价至 5.60 美元，潜在稀释逾 1 亿股；12-15 收 4.01 美元，处 2027 前瞻区间下沿（3.40）~中值（4.12）之间，增发价低于现价 25%。 08:28：增发后 -28% 至 2.88 美元，贴近 2027 前瞻区间下沿 2.70（中值 3.10）。"
     },
     {
      "t": "MU",
@@ -2283,6 +2288,10 @@
     {
      "t": "AMD",
      "why": "07:28：据 Seeking Alpha 标题，特朗普考虑扩大对华芯片出口，AMD +6.5% 至 442.59 美元，位于 2027 前瞻区间 334.40 / 542.06 / 945.13 的下沿~中值之间；政策细节未查证。"
+    },
+    {
+     "t": "ARM",
+     "why": "与 Anthropic 共推开源物理 AI 设备标准 MHS，负责组网与低功耗嵌入式延伸；今日 +6.7% 至 166.94 美元，处 2027 前瞻区间（98.5/152.4/253.1）中值~上沿。"
     }
    ],
    "sources": [
@@ -2333,6 +2342,18 @@
     [
      "Ping-Pong Robot Is a Breakthrough for Humanoids（IEEE Spectrum）",
      "https://spectrum.ieee.org/ping-pong-humanoid-robot"
+    ],
+    [
+     "Anthropic brings Arm onboard to advance the Model Hardware Standard (SiliconANGLE)",
+     "https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/"
+    ],
+    [
+     "US DOE awards $19.1m for AI-powered grid interconnection (DCD)",
+     "https://www.datacenterdynamics.com/en/news/us-doe-awards-191m-in-funding-to-advance-ai-powered-grid-interconnection-technologies/"
+    ],
+    [
+     "Rocket Lab drops 10% alongside FCC approval of Iridium acquisition (Seeking Alpha 标题)",
+     "https://seekingalpha.com/symbol/RKLB/news?source=feed_symbol_RKLB"
     ]
    ]
   },
@@ -4636,7 +4657,7 @@
    ]
   }
  ],
- "updated": "2026-12-16T07:28",
+ "updated": "2026-12-16T08:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-15",
