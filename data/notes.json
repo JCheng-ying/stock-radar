@@ -3,6 +3,11 @@
   "NVDA": [
    {
     "date": "2026-12-17",
+    "text": "预期面（政策）偏负：Lutnick 称商务部拟下月出规则，要求芯片内置定位、受管制芯片进入中国即“变砖”，并点名 Nvidia 提供该技术（现有 Fleet Intelligence 仅做定位审计）。",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+   },
+   {
+    "date": "2026-12-17",
     "text": "预期面（商业模式）：据 Bloomberg 标题，Nvidia 在 GPU 租赁计划下向云服务商提出新的收入分成条款（7 月已有先例），收入来源从硬件延伸到算力租赁分成，同时加大对 AI 需求周期的暴露；比例未查证。",
     "url": "https://www.tomshardware.com/tech-industry/nvidia-to-take-a-cut-of-ai-cloud-revenue-on-top-of-hardware-sales"
    },
@@ -19,11 +24,6 @@
    {
     "date": "2026-12-16",
     "text": "预期面正负交织：中美半导体合作标题缓和对华逆风（+2.1%），但据 Reuters 标题纽约州 AG 调查董事会对黄仁勋私事的知情情况（单一信源，加州此前已发传票），治理风险未消。",
-    "url": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA"
-   },
-   {
-    "date": "2026-12-15",
-    "text": "预期面多空交织：特朗普称黄仁勋领先对手 10 年、警告不要把他推向中国（据 Seeking Alpha 标题，细节未查证），政策端最坏情形概率略降；同时出现新的私人行为报道，治理不确定性仍在。",
     "url": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA"
    }
   ],
@@ -64,6 +64,11 @@
   "MU": [
    {
     "date": "2026-12-17",
+    "text": "基本面偏正、预期面已透支：FQ1 收入 636.1 亿美元、non-GAAP EPS 39.93 均超预期；FQ2 指引收入 680 亿 ±15 亿、EPS 43.50、毛利率约 87%，仅略高于一致预期（<1%），常规时段 +7.2% 后盘后回落约 2.5%~4%。",
+    "url": "https://stocktwits.com/news-articles/markets/equity/micron-stock-jumps-after-hours-q2-guidance-past-wall-street-forecasts-on-ai-demand/cLeOvebREAb"
+   },
+   {
+    "date": "2026-12-17",
     "text": "产业面 / 基本面（远期）偏正：宣布 250 亿美元在纽约 Marcy 建首个美国 HBM 先进封装基地，2031 年全面投产、2028 年前先在 Wolfspeed 厂房做试点线，纽约州给 12 亿美元税收抵免；资本开支继续上行，财报前预期面仍偏谨慎。",
     "url": "https://www.globenewswire.com/news-release/2026/12/17/3423625/14450/en/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-u-s-advanced-packaging-site-for-high-bandwidth-memory.html"
    },
@@ -81,11 +86,6 @@
     "date": "2026-12-15",
     "text": "预期面待验证：12-17 盘后 FQ1 财报，TrendForce 提示 NAND 价格走弱可能挑战管理层 2027~28 供给偏紧的说法。",
     "url": "https://www.trendforce.com/news/2026/12/11/news-micron-earnings-preview-weakening-nand-prices-challenge-managements-tight-supply-outlook-for-2027-28/"
-   },
-   {
-    "date": "2026-12-14",
-    "text": "预期面偏负（下调幅度大但评级未变）：Wedbush 1,400→1,200（理由是二级市场价格走弱、2027 年初常规内存价格可能走平）、RBC 与 Stifel 1,500→1,000、德银 1,550→1,000、Cantor 2,000→1,500；三星据韩媒把 HBM4E 量产提前到 2027 年 3 月（未经三星确认）。",
-    "url": "https://www.gurufocus.com/news/9254903/wedbush-cuts-micron-price-target-but-expects-earnings-beat"
    }
   ],
   "INTC": [
@@ -2304,18 +2304,18 @@
  "daily": [
   {
    "date": "2026-12-17",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 19 篇】情绪面偏负：VIX 早间升到 22.2（近一年 83% 分位，触发“恐慌升温”推送），资金面仍为前一日的“钱贵（紧缩）”，没有新数据改变它。基本面方面，ACN 盘前公布 FQ1：据 Seeking Alpha 标题，收入与 EPS 均高于预期、并称受企业 AI 支出带动，但 Q2 收入指引低于一致预期（具体数字未查证；此前公司给的 FQ1 指引为 189.5~196 亿美元、本币增长 2%~6%）；ACN 快照 220.9 美元，处 2027 前瞻区间下沿（188.76）~中值（265.92）之间，属于“AI 支出在 IT 服务端兑现，但增速有限”。预期面：MU 今天盘后发财报，据 Seeking Alpha 标题期权隐含约 ±6.8% 波动、Wells Fargo 调降（标题称降级、本站查到的其它报道只显示其调降目标价，评级变动未查证），12 月以来 Bernstein、Stifel、Wedbush 已先后下调目标价，财报前预期已明显降温。产业面偏正：Samsung 把得州投资从 370 亿美元提高到 1,330 亿美元、Taylor 再加三座 2nm 及以下晶圆厂（目前唯一公开客户仍是 TSLA，据 DCD）；WULF 交付 168MW 的 CB-4 并全部产生租金（支撑 Anthropic，Google 提供信用支持，据 DCD）；AMZN CEO 称 AWS 可成万亿美元业务，但需先承担约 2,200 亿美元投入（据 MarketWatch 标题）。政策面：中国官媒称特朗普愿意扩大芯片出口，美方未确认（据 Tom's Hardware）；参院银行委员会主席 Tim Scott 将就先进 Nvidia 芯片流入问题询问 Lutnick（据 CNBC），今天的作证仍是关键验证点。整体结论不变：需求端继续扩张，资金面紧、情绪偏恐慌；今天的验证点是 MU 财报和 Lutnick 作证。【07:28 更新，含 Summizer 新增的 5 篇】情绪面短线转暖：芯片股开盘普涨，NVDA 快照 133.82 美元、+8.6%（从 2025 年 5 月以来低点反弹，处 2027 前瞻下沿 90.74~中值 163.9 之间），据 Yahoo Finance，催化是 Anthropic 据报正洽购约 170 亿美元 Nvidia 芯片（报道口径，未见公司确认）以及 Lutnick 作证。预期面（政策）：Lutnick 在参院银行委员会称 BIS 2024 年底即对 Megaspeed 立案、Nvidia 于 2025 年 6 月断供，并称 Alice Huang 等人“很快”会被起诉（据 TechCrunch，商务部并不主管起诉）；焦点正从 Nvidia 治理转向出口管制执法本身，对 NVDA 属边际缓和。产业面偏正：MU 宣布 250 亿美元在纽约 Marcy 建首个美国 HBM 先进封装基地（2031 年全面投产，2028 年前在 Wolfspeed 厂房先做试点线），META 的 5GW Hyperion 园区再获批 7 座燃气电厂（约 5.2GW、约 150 亿美元，由 Meta 全额承担）。约束侧：Loudoun County 否决 Stack 144MW 园区所需的 300MW 变电站。资金面仍紧、单日反弹不改变整体结论；MU 盘后财报仍是今天最大验证点。【08:28 更新，含 Summizer 新增的 3 篇】增量有限，五面结论不变。情绪面：NVDA 快照 134.66 美元、+9.2%，据 MarketWatch 标题为 Jensen Huang 回归当日以来最大涨幅，仍处 2027 前瞻下沿（91.31）~中值（164.92）之间；Seeking Alpha 一篇观点文章称其“交易已坏、投资未坏”并下调评级，属评论。产业面小幅偏正：ABB 宣布 2 亿美元扩大欧洲配电设备产能，部分投向新的 Infinitus 直流产品线（据 DCD），AI 电力瓶颈向配电设备与直流架构传导；MOG-A 获 JPL 订单为 SkyFall 火星任务提供 8 台巡航级推进器（公司新闻稿，金额未披露）。MU 盘后财报仍是今天最大验证点。【09:28 更新，含 Summizer 新增的 3 篇】基本面（IT 服务）小幅偏负：据 Seeking Alpha 标题，ACN 维持 FY2027 本币收入增长 3%~6%，但把 EPS 指引更新为 14.11~14.53 美元，低于 9 月给出的 14.39~14.81 美元（据 RTTNews/Benzinga 对上次指引的报道），即收入口径不变、利润口径下修约 2%；ACN 快照 215.18 美元（-2.6%），处 2027 前瞻下沿（186.0）~中值（262.02）之间。产业面偏正：ETN 商业化发布 2MW/15kV 的 NeoCore 中压固态变压器，支持 800VDC 机柜（公司口径，据 DCD），与早间 ABB 直流配电扩产同向，数据中心配电向“电力电子 + 直流”迁移继续推进。政策面：Lutnick 作证遭两党批评、称预计相关人士将被起诉（据 Reuters/MarketWatch 标题），与 07:28 已写内容一致；Musk 否认 SpaceX 与 AVGO 合作自研芯片已在 06:28 写入。整体结论不变，MU 盘后财报仍是今天最大验证点。【10:28 更新，含 Summizer 新增的 4 篇】预期面（政策 / 治理）对 NVDA 由“缓和”转为“延长”：据 TechCrunch，参院银行委员会 Tim Scott 与 Warren 联名要求 Nvidia 董事长 Harvey Jones 及董事会国家安全委员会三名成员明年 1 月公开作证（拒绝则发传票），并传召总法律顾问 Tim Teter 与商务部副部长 Kessler——问责对象从 CEO 扩到董事会和合规体系，明年 Warren 将任委员会主席（本站未从其它来源查到该邀请，单一信源）。NVDA 快照 137.06 美元、+11.2%，处 2027 前瞻下沿（92.93）~中值（167.86）之间，单日反弹没有消化这条治理逆风。产业面（需求方）偏正：据 DCD 转述《华盛顿邮报》匿名官员说法，五角大楼寻求额外约 500 亿美元算力预算（NSA / 国防部拒绝置评）；本站查到的此前公开口径是 FY2027 预算中“AI Arsenal”约 295 亿美元、“主权 AI 基础设施”约 460 亿美元且依赖停滞的和解法案，两者口径是否重叠未查证。另据标题：KeyBanc 将 AKAM 降至 Sector Weight（云基础设施业务不确定），MSFT Copilot 9 月季增长明显放缓（报道，细节未查证）。整体结论不变，MU 盘后财报仍是今天最大验证点。【11:28 更新，含 Summizer 新增的 1 篇】增量偏结构性，五面结论不变。预期面（商业模式）：据 Bloomberg / Seeking Alpha 标题，Nvidia 在新的 GPU 租赁计划下向云服务商提出新的收入分成条款（具体比例未查证）；本站查到 Nvidia 7 月已推出“收入分成 + 信用支持”模式（首批合作方 Sharon AI、Firmus），此次是把该模式扩大到更多云厂商。它让 NVDA 在硬件收入之外分享云租赁收入、帮小型云厂商解决融资，但也让 NVDA 对 AI 需求降温的暴露从“一次”变为“两次”。NVDA 快照 137.83 美元、+11.8%，处 2027 前瞻下沿（93.45）~中值（168.81）之间。产业面：Mistral 发布开源权重 Nano（单块 H100 可跑）与 Flash 5（422B，2 块 B200 可跑），与 Nvidia 合作从零预训练（性能对比多为公司自述），企业本地部署推理的门槛继续下降。航空航天浪位提示今天在“尚未启动 / 财报已改善、价格未反映”之间来回切换，属阈值附近的数据波动，不视为浪位变化。MU 盘后财报仍是今天最大验证点。【12:28 更新】增量以浪位和评论为主，五面结论不变。情绪 / 价格面：量子计算二浪信号由“财报已改善，价格未反映”升为“启动初期”（上涨广度、收入增速、RPO 三项同时满足），但量子一浪昨天在“价格先行”与“尚未启动”之间来回切换，二浪需看收盘是否站稳再确认。预期面（META 商业模式）：据 Seeking Alpha 标题，Meta 2027 年战略包括推进企业 AI 服务；本站查到的公开背景是 Meta 9 月 28 日已上线 Meta Enterprise Platform（Muse agent / API / Code，前 MongoDB CEO CJ Desai 负责），尚未披露企业收入，标题本身没有新增数字。META 快照 704.2 美元（+3.9%），处 2027 前瞻下沿（521.75）~中值（819.25）之间。另据标题，Morgan Stanley 把 MSFT 列为明年最值得持有的软件股之一（评论，MSFT +4.5%）；RKLB 一篇评论称受 IRDM 拖累，属观点文章。MU 盘后财报仍是今天最大验证点。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 19 篇】情绪面偏负：VIX 早间升到 22.2（近一年 83% 分位，触发“恐慌升温”推送），资金面仍为前一日的“钱贵（紧缩）”，没有新数据改变它。基本面方面，ACN 盘前公布 FQ1：据 Seeking Alpha 标题，收入与 EPS 均高于预期、并称受企业 AI 支出带动，但 Q2 收入指引低于一致预期（具体数字未查证；此前公司给的 FQ1 指引为 189.5~196 亿美元、本币增长 2%~6%）；ACN 快照 220.9 美元，处 2027 前瞻区间下沿（188.76）~中值（265.92）之间，属于“AI 支出在 IT 服务端兑现，但增速有限”。预期面：MU 今天盘后发财报，据 Seeking Alpha 标题期权隐含约 ±6.8% 波动、Wells Fargo 调降（标题称降级、本站查到的其它报道只显示其调降目标价，评级变动未查证），12 月以来 Bernstein、Stifel、Wedbush 已先后下调目标价，财报前预期已明显降温。产业面偏正：Samsung 把得州投资从 370 亿美元提高到 1,330 亿美元、Taylor 再加三座 2nm 及以下晶圆厂（目前唯一公开客户仍是 TSLA，据 DCD）；WULF 交付 168MW 的 CB-4 并全部产生租金（支撑 Anthropic，Google 提供信用支持，据 DCD）；AMZN CEO 称 AWS 可成万亿美元业务，但需先承担约 2,200 亿美元投入（据 MarketWatch 标题）。政策面：中国官媒称特朗普愿意扩大芯片出口，美方未确认（据 Tom's Hardware）；参院银行委员会主席 Tim Scott 将就先进 Nvidia 芯片流入问题询问 Lutnick（据 CNBC），今天的作证仍是关键验证点。整体结论不变：需求端继续扩张，资金面紧、情绪偏恐慌；今天的验证点是 MU 财报和 Lutnick 作证。【07:28 更新，含 Summizer 新增的 5 篇】情绪面短线转暖：芯片股开盘普涨，NVDA 快照 133.82 美元、+8.6%（从 2025 年 5 月以来低点反弹，处 2027 前瞻下沿 90.74~中值 163.9 之间），据 Yahoo Finance，催化是 Anthropic 据报正洽购约 170 亿美元 Nvidia 芯片（报道口径，未见公司确认）以及 Lutnick 作证。预期面（政策）：Lutnick 在参院银行委员会称 BIS 2024 年底即对 Megaspeed 立案、Nvidia 于 2025 年 6 月断供，并称 Alice Huang 等人“很快”会被起诉（据 TechCrunch，商务部并不主管起诉）；焦点正从 Nvidia 治理转向出口管制执法本身，对 NVDA 属边际缓和。产业面偏正：MU 宣布 250 亿美元在纽约 Marcy 建首个美国 HBM 先进封装基地（2031 年全面投产，2028 年前在 Wolfspeed 厂房先做试点线），META 的 5GW Hyperion 园区再获批 7 座燃气电厂（约 5.2GW、约 150 亿美元，由 Meta 全额承担）。约束侧：Loudoun County 否决 Stack 144MW 园区所需的 300MW 变电站。资金面仍紧、单日反弹不改变整体结论；MU 盘后财报仍是今天最大验证点。【08:28 更新，含 Summizer 新增的 3 篇】增量有限，五面结论不变。情绪面：NVDA 快照 134.66 美元、+9.2%，据 MarketWatch 标题为 Jensen Huang 回归当日以来最大涨幅，仍处 2027 前瞻下沿（91.31）~中值（164.92）之间；Seeking Alpha 一篇观点文章称其“交易已坏、投资未坏”并下调评级，属评论。产业面小幅偏正：ABB 宣布 2 亿美元扩大欧洲配电设备产能，部分投向新的 Infinitus 直流产品线（据 DCD），AI 电力瓶颈向配电设备与直流架构传导；MOG-A 获 JPL 订单为 SkyFall 火星任务提供 8 台巡航级推进器（公司新闻稿，金额未披露）。MU 盘后财报仍是今天最大验证点。【09:28 更新，含 Summizer 新增的 3 篇】基本面（IT 服务）小幅偏负：据 Seeking Alpha 标题，ACN 维持 FY2027 本币收入增长 3%~6%，但把 EPS 指引更新为 14.11~14.53 美元，低于 9 月给出的 14.39~14.81 美元（据 RTTNews/Benzinga 对上次指引的报道），即收入口径不变、利润口径下修约 2%；ACN 快照 215.18 美元（-2.6%），处 2027 前瞻下沿（186.0）~中值（262.02）之间。产业面偏正：ETN 商业化发布 2MW/15kV 的 NeoCore 中压固态变压器，支持 800VDC 机柜（公司口径，据 DCD），与早间 ABB 直流配电扩产同向，数据中心配电向“电力电子 + 直流”迁移继续推进。政策面：Lutnick 作证遭两党批评、称预计相关人士将被起诉（据 Reuters/MarketWatch 标题），与 07:28 已写内容一致；Musk 否认 SpaceX 与 AVGO 合作自研芯片已在 06:28 写入。整体结论不变，MU 盘后财报仍是今天最大验证点。【10:28 更新，含 Summizer 新增的 4 篇】预期面（政策 / 治理）对 NVDA 由“缓和”转为“延长”：据 TechCrunch，参院银行委员会 Tim Scott 与 Warren 联名要求 Nvidia 董事长 Harvey Jones 及董事会国家安全委员会三名成员明年 1 月公开作证（拒绝则发传票），并传召总法律顾问 Tim Teter 与商务部副部长 Kessler——问责对象从 CEO 扩到董事会和合规体系，明年 Warren 将任委员会主席（本站未从其它来源查到该邀请，单一信源）。NVDA 快照 137.06 美元、+11.2%，处 2027 前瞻下沿（92.93）~中值（167.86）之间，单日反弹没有消化这条治理逆风。产业面（需求方）偏正：据 DCD 转述《华盛顿邮报》匿名官员说法，五角大楼寻求额外约 500 亿美元算力预算（NSA / 国防部拒绝置评）；本站查到的此前公开口径是 FY2027 预算中“AI Arsenal”约 295 亿美元、“主权 AI 基础设施”约 460 亿美元且依赖停滞的和解法案，两者口径是否重叠未查证。另据标题：KeyBanc 将 AKAM 降至 Sector Weight（云基础设施业务不确定），MSFT Copilot 9 月季增长明显放缓（报道，细节未查证）。整体结论不变，MU 盘后财报仍是今天最大验证点。【11:28 更新，含 Summizer 新增的 1 篇】增量偏结构性，五面结论不变。预期面（商业模式）：据 Bloomberg / Seeking Alpha 标题，Nvidia 在新的 GPU 租赁计划下向云服务商提出新的收入分成条款（具体比例未查证）；本站查到 Nvidia 7 月已推出“收入分成 + 信用支持”模式（首批合作方 Sharon AI、Firmus），此次是把该模式扩大到更多云厂商。它让 NVDA 在硬件收入之外分享云租赁收入、帮小型云厂商解决融资，但也让 NVDA 对 AI 需求降温的暴露从“一次”变为“两次”。NVDA 快照 137.83 美元、+11.8%，处 2027 前瞻下沿（93.45）~中值（168.81）之间。产业面：Mistral 发布开源权重 Nano（单块 H100 可跑）与 Flash 5（422B，2 块 B200 可跑），与 Nvidia 合作从零预训练（性能对比多为公司自述），企业本地部署推理的门槛继续下降。航空航天浪位提示今天在“尚未启动 / 财报已改善、价格未反映”之间来回切换，属阈值附近的数据波动，不视为浪位变化。MU 盘后财报仍是今天最大验证点。【12:28 更新】增量以浪位和评论为主，五面结论不变。情绪 / 价格面：量子计算二浪信号由“财报已改善，价格未反映”升为“启动初期”（上涨广度、收入增速、RPO 三项同时满足），但量子一浪昨天在“价格先行”与“尚未启动”之间来回切换，二浪需看收盘是否站稳再确认。预期面（META 商业模式）：据 Seeking Alpha 标题，Meta 2027 年战略包括推进企业 AI 服务；本站查到的公开背景是 Meta 9 月 28 日已上线 Meta Enterprise Platform（Muse agent / API / Code，前 MongoDB CEO CJ Desai 负责），尚未披露企业收入，标题本身没有新增数字。META 快照 704.2 美元（+3.9%），处 2027 前瞻下沿（521.75）~中值（819.25）之间。另据标题，Morgan Stanley 把 MSFT 列为明年最值得持有的软件股之一（评论，MSFT +4.5%）；RKLB 一篇评论称受 IRDM 拖累，属观点文章。MU 盘后财报仍是今天最大验证点。【13:28 更新，含 Summizer 新增的 6 篇】基本面 / 预期面验证：MU FQ1 收入 636.1 亿美元（指引 615 亿 ±15 亿、一致预期约 621.6 亿），non-GAAP EPS 39.93 美元，比预期高 1.49 美元；FQ2 指引收入 680 亿 ±15 亿（LSEG 一致预期 676.4 亿）、EPS 43.50 美元（预期 42.22）、毛利率约 87%（预期 86.65%），说明 CFO 所说“本季是全年毛利率低点”成立，存储上行周期没有见顶（据 Reuters / Stocktwits / TipRanks）。但指引只比一致预期高不到 1%，常规时段 +7.2% 收 859.81 美元后盘后回落约 2.5%~4%（各家数字不同），Bloomberg 标题称“展望令投资者失望”，Seeking Alpha 图表显示 DRAM / NAND 同比增速放缓。这是典型的“基本面兑现、预期面已透支”：结论偏正，但不改变资金面偏紧的整体判断。政策面：Lutnick 称商务部拟于下月出规则，要求芯片内置类似 GPS 的定位、受管制芯片进入中国即“变砖”，并点名 Nvidia（据 TechCrunch）；另据 Tom's Hardware 标题，他称走私芯片经 Dell、Supermicro 流入中国。对 NVDA / AMD / INTC 属预期面偏负（海外客户对“可被远程停用”的顾虑）。",
    "sectors": {
-    "ai": "【06:28】产业面偏正：Samsung 得州投资增至 1,330 亿美元（新增 3 座先进制程厂，但客户仍是最大问题）；WULF 168MW 按期按预算交付并全部计租；AirTrunk 在墨尔本为 1GW 园区锁定 400MW 可再生 + 250MW 储能（据 DCD）。约束侧：MSFT 相关数据中心在新泽西（Nebius / DataOne 园区燃气发电机噪声集体诉讼）和法国 Mulhouse（环境许可诉讼）被起诉（据 DCD），瓶颈从电力延伸到社区与许可。基本面：ACN FQ1 超预期但 Q2 指引偏弱（据标题，细节未查证）；MU 盘后财报，期权隐含约 ±6.8%。Musk 否认“SpaceX 与 AVGO 合作自研 AI 芯片”的报道（据 Seeking Alpha 标题），昨日路透独家的这条信息存在分歧。【07:28】产业面：MU 250 亿美元 Marcy HBM 封装基地（纽约州 12 亿美元税收抵免 + 2 亿基建，与 Clay DRAM 厂联动），美国本土 HBM 链条补上封装环节；META Hyperion 新获批 7 座燃气电厂（5.2GW，Meta 全额出资、Entergy 称 20 年为其他用户省 20 亿美元，公司口径），“自建电源 + 成本自担”成为监管放行模板；Tract 与 X-energy 探索两座 960MW SMR（X-energy 估值从 IPO 时 119 亿美元降至约 41 亿，据 DCD）。约束：Loudoun 否决 Stack 变电站，Stack 已起诉。资金面：Anthropic 据报洽购约 170 亿美元 Nvidia 芯片（据 Yahoo Finance，未确认），NVDA 开盘 +8%。【08:28】产业面：ABB 2 亿美元扩产欧洲交流配电设备并为 Infinitus 直流组合建产能（据 DCD），数据中心配电向直流迁移的需求被当作长期需求；ABBNY 快照 79.14 美元，处 2027 前瞻中值（64.78）~上沿（87.04）之间。据 Barron's 标题，Anthropic 正协助 WULF 为 AI 扩张融资（与昨日利息补贴报道一致，细节未查证）。【09:28】产业面：ETN 推出 NeoCore 2MW 中压固态变压器（UL 2877 认证、支持最高 1500VDC，北卡 Youngsville 工厂生产，35kV 平台在研；Infineon 为其亚太 SST 2.0 平台供应 SiC 器件，据 DCD），竞争者包括 ABB、VRT；ETN 快照 330.69 美元（+4.9%），处 2027 前瞻下沿（278.22）~中值（405.01）之间。资金面：Mistral 获 2.29 亿欧元国家支持的债务融资（据 DCD），CNBC 称 OpenAI 招聘信息显示其 IPO 或面向散户（标题，细节未查证）。基本面：ACN FY27 EPS 指引下修至 14.11~14.53 美元（据 Seeking Alpha 标题），企业 AI 支出向 IT 服务利润的传导仍偏弱。【10:28】需求方：五角大楼据报寻求额外约 500 亿美元算力预算，用于 token 调用、涉密云（MSFT / AWS）和涉密数据中心，瓶颈被描述为施工产能与“买不到的硬件”（据 DCD 转述 WaPo，未获官方确认）；政府成为对价格不敏感的新增买家，属产业面偏正。竞争格局：Infinity 发布 Ignition 编译器，自称数小时内把模型移植到 9 种芯片（含 B300、MI300X、Trainium2、TPU v6e，公司自报数据），属削弱 CUDA 护城河的又一尝试，影响待验证。治理：Nvidia 董事会被要求 1 月公开作证（据 TechCrunch）。预期面：AKAM 被 KeyBanc 降级（AKAM 快照 112.01 美元，处 2027 前瞻下沿 77.06~中值 115.73 之间，接近中值）；MSFT Copilot 增长据报放缓（MSFT 快照 441.06 美元，处下沿 382.37~中值 540.19 之间）。【11:28】资金面 / 商业模式：Nvidia 据报向云服务商提出 GPU 租赁计划下的新收入分成条款（据 Bloomberg 标题，比例未查证；7 月已有“收入分成 + 信用支持”先例），NVDA 从卖硬件延伸到分享算力租赁收入，对 neocloud 融资是支撑、对 NVDA 是加杠杆式的需求暴露。开源模型：Mistral Nano / Flash 5 发布（据 TechCrunch，Flash 5 可在 2 块 B200 上运行，性能对比多为公司自述），开源权重竞争从“分数”转向“参数效率 + 数据可追溯”，利好企业本地推理集群需求。另据 Seeking Alpha 标题，Google 与 Intel、Nvidia、Apple 合作提升端侧 AI 效率（细节未查证；已知 Google LiteRT 的 OpenVINO 后端可调用 Intel NPU）。【12:28】据 Seeking Alpha 标题，Meta 2027 战略含企业 AI 服务（延续 9 月上线的 Meta Enterprise Platform，企业收入未披露），是为约 6000 亿美元 AI 投入寻找第二条变现路径的预期面信号；Morgan Stanley 将 MSFT 列为 2027 首选软件股之一（评论）。",
+    "ai": "【06:28】产业面偏正：Samsung 得州投资增至 1,330 亿美元（新增 3 座先进制程厂，但客户仍是最大问题）；WULF 168MW 按期按预算交付并全部计租；AirTrunk 在墨尔本为 1GW 园区锁定 400MW 可再生 + 250MW 储能（据 DCD）。约束侧：MSFT 相关数据中心在新泽西（Nebius / DataOne 园区燃气发电机噪声集体诉讼）和法国 Mulhouse（环境许可诉讼）被起诉（据 DCD），瓶颈从电力延伸到社区与许可。基本面：ACN FQ1 超预期但 Q2 指引偏弱（据标题，细节未查证）；MU 盘后财报，期权隐含约 ±6.8%。Musk 否认“SpaceX 与 AVGO 合作自研 AI 芯片”的报道（据 Seeking Alpha 标题），昨日路透独家的这条信息存在分歧。【07:28】产业面：MU 250 亿美元 Marcy HBM 封装基地（纽约州 12 亿美元税收抵免 + 2 亿基建，与 Clay DRAM 厂联动），美国本土 HBM 链条补上封装环节；META Hyperion 新获批 7 座燃气电厂（5.2GW，Meta 全额出资、Entergy 称 20 年为其他用户省 20 亿美元，公司口径），“自建电源 + 成本自担”成为监管放行模板；Tract 与 X-energy 探索两座 960MW SMR（X-energy 估值从 IPO 时 119 亿美元降至约 41 亿，据 DCD）。约束：Loudoun 否决 Stack 变电站，Stack 已起诉。资金面：Anthropic 据报洽购约 170 亿美元 Nvidia 芯片（据 Yahoo Finance，未确认），NVDA 开盘 +8%。【08:28】产业面：ABB 2 亿美元扩产欧洲交流配电设备并为 Infinitus 直流组合建产能（据 DCD），数据中心配电向直流迁移的需求被当作长期需求；ABBNY 快照 79.14 美元，处 2027 前瞻中值（64.78）~上沿（87.04）之间。据 Barron's 标题，Anthropic 正协助 WULF 为 AI 扩张融资（与昨日利息补贴报道一致，细节未查证）。【09:28】产业面：ETN 推出 NeoCore 2MW 中压固态变压器（UL 2877 认证、支持最高 1500VDC，北卡 Youngsville 工厂生产，35kV 平台在研；Infineon 为其亚太 SST 2.0 平台供应 SiC 器件，据 DCD），竞争者包括 ABB、VRT；ETN 快照 330.69 美元（+4.9%），处 2027 前瞻下沿（278.22）~中值（405.01）之间。资金面：Mistral 获 2.29 亿欧元国家支持的债务融资（据 DCD），CNBC 称 OpenAI 招聘信息显示其 IPO 或面向散户（标题，细节未查证）。基本面：ACN FY27 EPS 指引下修至 14.11~14.53 美元（据 Seeking Alpha 标题），企业 AI 支出向 IT 服务利润的传导仍偏弱。【10:28】需求方：五角大楼据报寻求额外约 500 亿美元算力预算，用于 token 调用、涉密云（MSFT / AWS）和涉密数据中心，瓶颈被描述为施工产能与“买不到的硬件”（据 DCD 转述 WaPo，未获官方确认）；政府成为对价格不敏感的新增买家，属产业面偏正。竞争格局：Infinity 发布 Ignition 编译器，自称数小时内把模型移植到 9 种芯片（含 B300、MI300X、Trainium2、TPU v6e，公司自报数据），属削弱 CUDA 护城河的又一尝试，影响待验证。治理：Nvidia 董事会被要求 1 月公开作证（据 TechCrunch）。预期面：AKAM 被 KeyBanc 降级（AKAM 快照 112.01 美元，处 2027 前瞻下沿 77.06~中值 115.73 之间，接近中值）；MSFT Copilot 增长据报放缓（MSFT 快照 441.06 美元，处下沿 382.37~中值 540.19 之间）。【11:28】资金面 / 商业模式：Nvidia 据报向云服务商提出 GPU 租赁计划下的新收入分成条款（据 Bloomberg 标题，比例未查证；7 月已有“收入分成 + 信用支持”先例），NVDA 从卖硬件延伸到分享算力租赁收入，对 neocloud 融资是支撑、对 NVDA 是加杠杆式的需求暴露。开源模型：Mistral Nano / Flash 5 发布（据 TechCrunch，Flash 5 可在 2 块 B200 上运行，性能对比多为公司自述），开源权重竞争从“分数”转向“参数效率 + 数据可追溯”，利好企业本地推理集群需求。另据 Seeking Alpha 标题，Google 与 Intel、Nvidia、Apple 合作提升端侧 AI 效率（细节未查证；已知 Google LiteRT 的 OpenVINO 后端可调用 Intel NPU）。【12:28】据 Seeking Alpha 标题，Meta 2027 战略含企业 AI 服务（延续 9 月上线的 Meta Enterprise Platform，企业收入未披露），是为约 6000 亿美元 AI 投入寻找第二条变现路径的预期面信号；Morgan Stanley 将 MSFT 列为 2027 首选软件股之一（评论）。【13:28】MU 财报确认 HBM / DRAM 周期仍在上行（FQ2 指引毛利率约 87%），但增速放缓，市场反应偏淡；Lutnick 的“芯片变砖”规则若落地，出口管制会从边境执法转为固件执行，是 AI 芯片海外需求的新政策变量。Mercor 承认安全事件后部分客户暂停项目（Google、Anthropic 据报暂停），后训练数据外包层面临安全合规门槛上升。",
     "quantum": "【06:28】无上市公司直接影响：ORCA Computing 完成 3,200 万英镑 B 轮、任命新 CTO（公司新闻稿）；Pasqal 与沙特 HUMAIN 签 MoU，拟把在沙特运行的中性原子处理器接入 HUMAIN Cloud（无金额、无约束性承诺）；Quantum Logic 融资 110 万欧元做低温量子电子。主权 AI 云可能成为量子硬件的新渠道，属产业面小幅偏正。【07:28】Peter Shor 加入 QuSecure 顾问委员会（公司新闻稿）；稿中梳理 NSA 12-02 要求加速 PQC 迁移、2027-01-01 起新 NSS 采购须符合 CNSA 2.0，RSA-2048 所需物理比特公开估算降至约 2.26 万。PQC 合规需求是量子板块周边的确定性订单，属产业面小幅偏正。【12:28】板块二浪信号升为“启动初期”（上涨广度 + 收入增速 + RPO 三项满足）；鉴于一浪信号昨日反复切换，以收盘读数为准。",
-    "robotics": "无重要新信息（Workstream AI 让一线工人示范工作流程以训练机器人，属创业公司动态）。",
-    "aerospace": "【06:28】据 SpaceNews 标题，RKLB 已提前数月完成对 IRDM 的收购（公司此前口径为 2027 年中完成；交割细节未查证）；同时 Seeking Alpha 一篇观点文章维持“强烈卖出”，属评论。若交割确认，RKLB 的 D2D“频谱 + 制造”布局从预期变为并表，基本面口径将改变。RKLB 快照 53.79 美元，处 2027 前瞻中值（45.29）~上沿（64.22）之间。【08:28】MOG-A 被 JPL 选中为 SkyFall 火星任务（三架火星侦察直升机）设计制造 8 台集成肼推进器（公司新闻稿，金额未披露）；单笔规模小，但延续 NASA 把深空任务拆分外包的趋势。MOG-A 快照 326.67 美元，处 2027 前瞻下沿（253.55）~中值（346.36）之间。【10:28】据 Seeking Alpha 标题，Deutsche Bank 称 Blue Origin 发射积压约 300 亿美元、可挑战 SpaceX（未上市公司，细节未查证），发射端竞争加剧的叙事对上市发射商估值是边际变量。【11:28】板块浪位信号今天在“尚未启动”与“财报已改善、价格未反映”（收入增速 + RPO 满足）之间反复切换，收入增速指标处于阈值附近，暂不视为二浪确认。",
+    "robotics": "无重要新信息（Workstream AI 让一线工人示范工作流程以训练机器人，属创业公司动态）。【13:28】Efinix 送样 Ti70 FPGA，面向机器人和边缘视觉（厂商宣传口径）；Autofac 获 450 万美元种子轮自动化流体管路检测（Oklo 为合作方），均属早期动态，不改板块判断。",
+    "aerospace": "【06:28】据 SpaceNews 标题，RKLB 已提前数月完成对 IRDM 的收购（公司此前口径为 2027 年中完成；交割细节未查证）；同时 Seeking Alpha 一篇观点文章维持“强烈卖出”，属评论。若交割确认，RKLB 的 D2D“频谱 + 制造”布局从预期变为并表，基本面口径将改变。RKLB 快照 53.79 美元，处 2027 前瞻中值（45.29）~上沿（64.22）之间。【08:28】MOG-A 被 JPL 选中为 SkyFall 火星任务（三架火星侦察直升机）设计制造 8 台集成肼推进器（公司新闻稿，金额未披露）；单笔规模小，但延续 NASA 把深空任务拆分外包的趋势。MOG-A 快照 326.67 美元，处 2027 前瞻下沿（253.55）~中值（346.36）之间。【10:28】据 Seeking Alpha 标题，Deutsche Bank 称 Blue Origin 发射积压约 300 亿美元、可挑战 SpaceX（未上市公司，细节未查证），发射端竞争加剧的叙事对上市发射商估值是边际变量。【11:28】板块浪位信号今天在“尚未启动”与“财报已改善、价格未反映”（收入增速 + RPO 满足）之间反复切换，收入增速指标处于阈值附近，暂不视为二浪确认。【13:28】Relativity Terran R 首枚一级完成对接、二级完成 420 秒全时长测试、LC-16A 发射台接近完工，2027 首飞路径推进（据 NASASpaceflight，未上市公司），发射端供给增加是 RKLB Neutron 的竞争变量。另据 Reuters / Bloomberg 标题，Musk 与 SpaceX 被诉（Grok 建议相关）、参议员调查 SpaceX 在宽带项目中的“优待”，属未上市公司治理噪声。",
     "autonomous": "无重要新信息。"
    },
    "watch": [
     {
      "t": "MU",
-     "why": "今天盘后财报，期权隐含约 ±6.8%；Wells Fargo 下调（据标题），12 月以来多家下调目标价。快照 801.79 美元（前一日 +7.9%），处 2027 前瞻下沿（464.41）~中值（981.99）之间。；07:28 宣布 250 亿美元纽约 Marcy HBM 封装基地（2031 年全面投产），快照 829.56 美元、+3.5%，处 2027 前瞻下沿 480.49~中值 1016 之间。"
+     "why": "今天盘后财报，期权隐含约 ±6.8%；Wells Fargo 下调（据标题），12 月以来多家下调目标价。快照 801.79 美元（前一日 +7.9%），处 2027 前瞻下沿（464.41）~中值（981.99）之间。；07:28 宣布 250 亿美元纽约 Marcy HBM 封装基地（2031 年全面投产），快照 829.56 美元、+3.5%，处 2027 前瞻下沿 480.49~中值 1016 之间。 13:28：FQ1 收入 636.1 亿、EPS 39.93 均超预期，FQ2 指引 680 亿 / 毛利率约 87% 略高于一致预期，盘后回落约 2.5%~4%；收盘 859.81 美元处 2027 前瞻下沿（498.01）~中值（1053.05）之间。"
     },
     {
      "t": "ACN",
@@ -2470,6 +2470,26 @@
     [
      "Meta：Launching Meta Enterprise Platform（2026-09）",
      "https://about.fb.com/news/2026/09/launching-meta-enterprise-platform/"
+    ],
+    [
+     "Micron forecasts second-quarter revenue above estimates（Reuters 转载）",
+     "https://www.933thedrive.com/2026/12/17/micron-forecasts-second-quarter-revenue-above-estimates-on-steady-memory-chip-demand/"
+    ],
+    [
+     "Micron Stock Jumps After Hours As Q2 Guidance Blows Past Forecasts（Stocktwits）",
+     "https://stocktwits.com/news-articles/markets/equity/micron-stock-jumps-after-hours-q2-guidance-past-wall-street-forecasts-on-ai-demand/cLeOvebREAb"
+    ],
+    [
+     "Why Micron Stock Suddenly Tumbled After Hours（TipRanks）",
+     "https://www.tipranks.com/news/why-micron-stock-suddenly-tumbled-after-hours-and-what-wall-street-sees-next"
+    ],
+    [
+     "Lutnick says he will require tech to 'brick' chips smuggled into China（TechCrunch）",
+     "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+    ],
+    [
+     "Terran R hits major testing and Florida pad milestones（NASASpaceflight）",
+     "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/"
     ]
    ]
   },
@@ -4793,7 +4813,7 @@
    ]
   }
  ],
- "updated": "2026-12-17T12:28",
+ "updated": "2026-12-17T13:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-17",
@@ -4896,9 +4916,9 @@
    ]
   },
   "MU": {
-   "date": "2026-12-14",
+   "date": "2026-12-17",
    "dir": "分化",
-   "text": "存储仍在价格驱动的上行周期：公司称 FY2027 产能大部分已被锁定，HBM 份额目标向 DRAM 整体份额看齐。卖方分歧集中在拐点时间（BNP 认为供需最早 2027 年中平衡）。12-11 随芯片股 +6.6% 收 756.75，一个月 −6.7%。12-17 财报的核心问题是毛利率是“中途站还是高点”（Motley Fool），S&P Global 前瞻同样聚焦价格与资本开支。 12-13：公司对 12-17 季度指引收入 615 亿美元 ±15 亿、毛利率约 86.25%，CFO 称本季是全年毛利率低点；Bernstein 下调至“与大盘持平”，认为常规 DRAM 到 2027 年落后于 HBM（据 Investing.com）。 12-14：财报前多家下调目标价但均维持正面评级（Wedbush 1,200、RBC / Stifel / 德银 1,000、Cantor 1,500、Susquehanna 1,750），最低目标仍高于现价 739.65 美元；Wedbush 的理由是二级市场价格走弱、2027 年初常规内存价格可能走平。三星据韩媒把 HBM4E 量产提前到 2027 年 3 月（对应 Vera Rubin Ultra，未经三星确认），HBM 份额竞争加剧。判断维持“分化”。",
+   "text": "存储仍在价格驱动的上行周期：公司称 FY2027 产能大部分已被锁定，HBM 份额目标向 DRAM 整体份额看齐。卖方分歧集中在拐点时间（BNP 认为供需最早 2027 年中平衡）。12-11 随芯片股 +6.6% 收 756.75，一个月 −6.7%。12-17 财报的核心问题是毛利率是“中途站还是高点”（Motley Fool），S&P Global 前瞻同样聚焦价格与资本开支。 12-13：公司对 12-17 季度指引收入 615 亿美元 ±15 亿、毛利率约 86.25%，CFO 称本季是全年毛利率低点；Bernstein 下调至“与大盘持平”，认为常规 DRAM 到 2027 年落后于 HBM（据 Investing.com）。 12-14：财报前多家下调目标价但均维持正面评级（Wedbush 1,200、RBC / Stifel / 德银 1,000、Cantor 1,500、Susquehanna 1,750），最低目标仍高于现价 739.65 美元；Wedbush 的理由是二级市场价格走弱、2027 年初常规内存价格可能走平。三星据韩媒把 HBM4E 量产提前到 2027 年 3 月（对应 Vera Rubin Ultra，未经三星确认），HBM 份额竞争加剧。判断维持“分化”。 12-17：FQ1 收入 636.1 亿、EPS 39.93 超预期；FQ2 指引 680 亿 / 毛利率约 87%，确认上季是毛利率低点，但超预期幅度不到 1%，盘后回落，判断维持“分化”。",
    "miss": "前瞻 EPS 按当前价格外推，没有反映：价格上行刺激的扩产（上半财年资本开支约 250 亿美元，据前瞻文章）、下游 neocloud 融资收缩导致的需求放缓，以及 DRAM 价格操纵诉讼（判断）。",
    "watch": "12-17 财报：毛利率与下季指引、HBM4 / HBM4E 量产时间、资本开支是否再上调、对 2027 供需的表述。",
    "src": [
@@ -4925,6 +4945,10 @@
     [
      "S&P Global：Micron — a look at memory ahead of Q1 2027 earnings",
      "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/micron-a-look-at-memory-ahead-of-q1-2027-earning"
+    ],
+    [
+     "Micron Stock Jumps After Hours As Q2 Guidance Blows Past Forecasts（Stocktwits）",
+     "https://stocktwits.com/news-articles/markets/equity/micron-stock-jumps-after-hours-q2-guidance-past-wall-street-forecasts-on-ai-demand/cLeOvebREAb"
     ]
    ]
   },
