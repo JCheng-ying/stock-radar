@@ -10522,5 +10522,203 @@
     ]
    }
   ]
+ },
+ "quantum/pqc/sym": {
+  "updated": "2026-12-17",
+  "note": "同属“抗量子安全”，但路线完全不同：ARQQ 用对称密钥协商绕开公钥算法，QNT / QUBT 卖“真随机数”来源，BTQ 把 NIST 后量子签名放进区块链账户层。共同点是收入都还很小，主要靠试点和政府 / 金融客户验证。",
+  "companies": {
+   "ARQQ": {
+    "products": "SKA-Platform（对称密钥协商软件）、Encryption Intelligence（加密资产发现与合规）",
+    "what": "让两台设备在不传输密钥本身的情况下，各自算出同一把对称密钥来加密通信。对称加密（如 AES-256）本身被认为能抵抗量子计算，所以它的卖点是“不依赖会被量子破解的公钥算法”。",
+    "diff": "不走 NIST 后量子公钥算法（PQC）路线，而是对称密钥方案；规模极小：FY2026 初步收入约 97.5 万~100 万美元，下半年因中东大客户合同停止确认收入而下滑，9 月底现金约 5,100 万美元。",
+    "ties": "Sparkle（意大利电信旗下）把 SKA 集成进光层加密；Fabric Networks 购买商业授权；曾通过大型政府 IT 供应商进入美国国防部通信产品。",
+    "src": [
+     [
+      "Arqit 初步 FY2026 业绩（GlobeNewswire）",
+      "https://www.globenewswire.com/news-release/2026/10/08/3377280/0/en/index.html"
+     ],
+     [
+      "Arqit and Sparkle（Nasdaq 新闻稿）",
+      "https://www.nasdaq.com/press-release/arqit-and-sparkle-achieve-quantum-resistant-encryption-speed-light-2025-12-03"
+     ]
+    ]
+   },
+   "QNT": {
+    "products": "Quantum Origin（软件形式的量子随机数生成器）",
+    "what": "加密密钥的安全性取决于随机数是否真的随机。Quantum Origin 用量子计算机预先生成一个“种子”，嵌在软件里，再增强本地电脑原有的随机源，部署后不需要联网回传。",
+    "diff": "2025 年 4 月成为首个通过 NIST SP 800-90B 认证的纯软件 QRNG；不需要专用硬件，竞争对手多为硬件 QRNG。Q3 2026 财报未单独披露该产品收入。",
+    "ties": "HSBC 用其试点代币化黄金的抗量子方案。",
+    "src": [
+     [
+      "Quantinuum：Quantum Origin 获 NIST 认证",
+      "https://www.quantinuum.com/press-releases/quantinuums-quantum-origin-becomes-first-software-quantum-random-number-generator-to-achieve-nist-validation"
+     ],
+     [
+      "Quantinuum：HSBC 用 Quantum Origin 试点",
+      "https://www.quantinuum.com/press-releases/hsbc-pilots-quantum-safe-technology-for-tokenized-gold"
+     ]
+    ]
+   },
+   "QUBT": {
+    "products": "uQRNG（光子量子随机数发生器）；2026 上半年收购的 NuCrypt 量子通信产品",
+    "what": "通过测量单个光子到达的时间来产生随机数，公司称输出不需要后处理即可通过 NIST 等随机性测试。",
+    "diff": "硬件光子路线；Q3 2026 收入 950 万美元，增长主要来自收购的 LSI、NuCrypt、NHanced，QRNG 收入未单独披露；账上现金及投资约 13 亿美元，远多于收入规模。",
+    "ties": "NuCrypt 提供量子通信产品（客户未披露）。",
+    "src": [
+     [
+      "QCi Q3 2026 业绩（Morningstar / PR Newswire）",
+      "https://www.morningstar.com/news/pr-newswire/20261109ph92923/mailto:qci@imsinvestorrelations.com"
+     ],
+     [
+      "QCi uQRNG 产品页",
+      "https://www.quantumcomputinginc.com/qrng"
+     ]
+    ]
+   },
+   "BTQ": {
+    "products": "QSSN（Quantum Secure Systems & Networks，面向稳定币 / 代币化存款的后量子账户层）",
+    "what": "在现有区块链之上加一层“智能账户”，让交易同时用传统签名（ECDSA）和 NIST 后量子签名（ML-DSA）授权，旧系统不用推倒重来就能过渡到抗量子。",
+    "diff": "聚焦数字货币与金融结算，而不是通用通信加密；公司称 Q1 2026 达到商用就绪，但尚未披露 QSSN 收入、定价或合同条款。",
+    "ties": "韩国 iM Bank 韩元稳定币 PoC（Kaia 主网）；与 Kaia DLT 基金会的三年协议按交易费分成（据公司新闻稿）。",
+    "src": [
+     [
+      "BTQ Q3 2026 公司更新（Finviz）",
+      "https://finviz.com/news/423883/btq-technologies-provides-q3-2026-corporate-update-highlighting-commercial-execution-and-key-milestones-across-silicon-blockchain-and-quantum-accelerated-networks"
+     ],
+     [
+      "BTQ QSSN 入选韩元稳定币 PoC（Finviz）",
+      "https://finviz.com/news/351201/btq-technologies-qssn-selected-as-core-security-infrastructure-for-south-koreas-first-bank-led-krw-stablecoin-proof-of-concept"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "ARQQ",
+    "b": "Sparkle",
+    "type": "合作",
+    "desc": "SKA-Platform 集成进 Sparkle 的光层（L1）抗量子加密方案。",
+    "src": [
+     "Arqit and Sparkle（Nasdaq 新闻稿）",
+     "https://www.nasdaq.com/press-release/arqit-and-sparkle-achieve-quantum-resistant-encryption-speed-light-2025-12-03"
+    ]
+   },
+   {
+    "a": "ARQQ",
+    "b": "Fabric Networks",
+    "type": "技术授权",
+    "desc": "Fabric Networks 购买 SKA-Platform 商业授权，部署到其客户网络。",
+    "src": [
+     "Fabric Networks purchases commercial license from Arqit（Nasdaq）",
+     "https://www.nasdaq.com/press-release/fabric-networks-purchases-commercial-license-arqit-deploy-quantum-safe-networks-0"
+    ]
+   },
+   {
+    "a": "QNT",
+    "b": "HSBC",
+    "type": "客户",
+    "desc": "HSBC 用 Quantum Origin 试点代币化黄金的抗量子保护。",
+    "src": [
+     "Quantinuum：HSBC pilots quantum-safe technology for tokenized gold",
+     "https://www.quantinuum.com/press-releases/hsbc-pilots-quantum-safe-technology-for-tokenized-gold"
+    ]
+   },
+   {
+    "a": "BTQ",
+    "b": "iM Bank",
+    "type": "合作",
+    "desc": "QSSN 作为韩元稳定币 PoC 的核心后量子安全设施（Kaia 主网）。",
+    "src": [
+     "BTQ QSSN 入选韩元稳定币 PoC（Finviz）",
+     "https://finviz.com/news/351201/btq-technologies-qssn-selected-as-core-security-infrastructure-for-south-koreas-first-bank-led-krw-stablecoin-proof-of-concept"
+    ]
+   },
+   {
+    "a": "QNT",
+    "b": "QUBT",
+    "type": "竞争",
+    "desc": "同为量子随机数供应商：QNT 走软件 + NIST 认证路线，QUBT 走光子硬件路线。",
+    "src": [
+     "Quantinuum：Quantum Origin 获 NIST 认证",
+     "https://www.quantinuum.com/press-releases/quantinuums-quantum-origin-becomes-first-software-quantum-random-number-generator-to-achieve-nist-validation"
+    ]
+   }
+  ]
+ },
+ "quantum/ion/laser": {
+  "updated": "2026-12-17",
+  "note": "离子阱和中性原子量子计算机要用多种波长、线宽极窄的激光来冷却、操控和读出原子。路线分歧在于：继续用一台台分立的科研级激光器，还是把激光集成到光子芯片上（UCSB 2026 年已用集成布里渊激光做出单 / 双比特门，仍是研究阶段）。对上市激光公司来说，量子目前只是很小的细分市场。",
+  "companies": {
+   "COHR": {
+    "products": "Paladin 锁模皮秒激光器等科研激光",
+    "what": "高稳定性的脉冲激光，可以把光束聚得很细，分别对准一排离子中的每一个来做量子门操作。",
+    "diff": "有公开的离子阱客户案例（Duke 大学，单独寻址镱离子）；量子只占其收入很小一部分，主业是光通信与工业激光。",
+    "ties": "Duke 大学离子阱研究组（客户案例，未注明日期）。",
+    "src": [
+     [
+      "Coherent：Duke 大学用 Paladin 做离子阱量子计算",
+      "https://www.coherent.com/blog/success-stories/duke-university.html"
+     ]
+    ]
+   },
+   "IPGP": {
+    "products": "线偏振单频光纤激光器与放大器（面向量子计算）",
+    "what": "单一频率、功率稳定的光纤激光，用来冷却和囚禁原子；单频与高功率是中性原子 / 离子阱系统需要的。",
+    "diff": "以工业光纤激光为主业，公司称正与量子计算主要厂商直接合作定制激光（未披露客户名）。",
+    "ties": "未披露具体量子客户。",
+    "src": [
+     [
+      "IPG 在 Photonics West 展示新激光方案（含量子用单频激光）",
+      "https://www.ipgphotonics.com/newsroom/news/ipg-showcases-new-laser-solutions-photonics-west"
+     ]
+    ]
+   },
+   "LASR": {
+    "products": "半导体与光纤激光（以国防、工业为主）",
+    "what": "高功率半导体泵浦和光纤激光，主要用于定向能武器与工业加工。",
+    "diff": "本次未查到 nLIGHT 供应离子阱 / 量子计算激光的公开来源，归入此零件属行业映射。",
+    "ties": "未查证。",
+    "src": [],
+    "unverified": true
+   },
+   "LITE": {
+    "products": "光通信激光器、光模块",
+    "what": "数据中心光模块里的激光芯片，是 AI 集群光互联的核心器件。",
+    "diff": "本次未查到 Lumentum 供应离子阱 / 量子计算激光的公开来源，归入此零件属行业映射。",
+    "ties": "未查证。",
+    "src": [],
+    "unverified": true
+   },
+   "NOVT": {
+    "products": "精密光电与激光子系统",
+    "what": "为医疗和科研仪器提供激光、振镜等精密光电组件。",
+    "diff": "本次未查到 Novanta 量子专用激光的公开来源。",
+    "ties": "未查证。",
+    "src": [],
+    "unverified": true
+   }
+  },
+  "relations": [
+   {
+    "a": "COHR",
+    "b": "Duke University",
+    "type": "供应",
+    "desc": "Paladin 锁模激光用于 Duke 离子阱实验中单独寻址镱离子（厂商案例）。",
+    "src": [
+     "Coherent：Duke 大学离子阱案例",
+     "https://www.coherent.com/blog/success-stories/duke-university.html"
+    ]
+   },
+   {
+    "a": "UCSB",
+    "b": "分立激光器（COHR / IPGP 等）",
+    "type": "替代",
+    "desc": "UCSB 用集成光子布里渊激光驱动锶离子单 / 双比特门（双比特纠缠保真度 92.35%），代表集成激光替代分立激光器的研究方向。",
+    "src": [
+     "arXiv 2609.07708：Trapped ion qubit gates driven by an integrated photonic laser",
+     "https://arxiv.org/pdf/2609.07708"
+    ]
+   }
+  ]
  }
 }
