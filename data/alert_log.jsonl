@@ -2834,3 +2834,8 @@
 {"ts": "2026-12-17T19:08:06+00:00", "title": "🚀 CCOI 单日 +10.9%", "body": "Cogent Communications Holdings, 收于 3.72。信号：观察。", "priority": "low", "sent": true}
 {"ts": "2026-12-17T19:08:06+00:00", "title": "🚀 SMCI 单日 +8.1%", "body": "Super Micro Computer, Inc. 收于 24.92。信号：观察。", "priority": "low", "sent": true}
 {"ts": "2026-12-17T19:08:06+00:00", "title": "🚀 VICR 单日 +8.2%", "body": "Vicor Corporation 收于 148.27。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-17T19:38:05+00:00", "title": "🌊 量子计算 二浪：启动初期", "body": "此前：财报已改善，价格未反映。已满足：上涨广度、收入增速、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-17T19:38:05+00:00", "title": "🔴 GSAT 进入「回调风险」", "body": "Globalstar, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 62；处于52周区间的 100% 位置；偏离200日线 +9%", "priority": "normal", "sent": true}
+{"ts": "2026-12-17T19:38:06+00:00", "title": "🔴 TMO 进入「回调风险」", "body": "Thermo Fisher Scientific Inc：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 56；处于52周区间的 95% 位置；偏离200日线 +23%", "priority": "normal", "sent": true}
+{"ts": "2026-12-17T20:10:22+00:00", "title": "🚀 IONQ 单日 +8.8%", "body": "IonQ, Inc. 收于 32.6。信号：中性。", "priority": "low", "sent": true}
+{"ts": "2026-12-17T20:10:22+00:00", "title": "🚀 NTAP 单日 +8.2%", "body": "NetApp, Inc. 收于 192.25。信号：谨慎。", "priority": "low", "sent": true}
