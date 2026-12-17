@@ -2770,3 +2770,5 @@
 {"ts": "2026-12-17T03:01:19+00:00", "title": "🔴 ZS 进入「回调风险」", "body": "Zscaler, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 56；处于52周区间的 78% 位置；偏离200日线 +50%", "priority": "normal", "sent": true}
 {"ts": "2026-12-17T03:01:20+00:00", "title": "🚀 LIDR 单日 +82.6%", "body": "AEye, Inc. 收于 1.07。信号：中性。", "priority": "low", "sent": true}
 {"ts": "2026-12-17T03:01:20+00:00", "title": "💥 MVIS 单日 -11.1%", "body": "Microvision, Inc. 收于 0.8。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-17T12:11:42+00:00", "title": "😱 VIX 22.0：恐慌升温(≥22)", "body": "VIX 22.0，处于近一年 83% 分位——恐慌升温", "priority": "high", "sent": true}
+{"ts": "2026-12-17T14:15:12+00:00", "title": "😱 VIX 22.2：恐慌升温(≥22)", "body": "VIX 22.2，处于近一年 83% 分位——恐慌升温", "priority": "high", "sent": true}
