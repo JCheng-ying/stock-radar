@@ -10720,5 +10720,305 @@
     ]
    }
   ]
+ },
+ "autonomous/adas/car": {
+  "updated": "2026-12-18",
+  "note": "车企把辅助驾驶做成收费软件，路线已明显分化：美国以月订阅为主（Tesla 只剩订阅、GM / Ford / Rivian 订阅 + 买断并存），中国则分成“收费”（蔚来、小鹏 2027 年起）和“免费送”（理想在 L2 阶段不单独收费）两派。订阅能否成为高毛利收入，取决于免费期结束后的续费率（GM 披露为 30%~40%，据 Zacks）。",
+  "companies": {
+   "TSLA": {
+    "products": "FSD（Supervised）",
+    "what": "让车在城市和高速上自己转向、变道、过路口，司机仍需盯着路面随时接管。2026 年 2 月起美国只能按月 / 年订阅，不再一次性买断。",
+    "diff": "订阅价 99 美元 / 月或 999 美元 / 年，马斯克称能力提升后会涨价；纯视觉路线、自研芯片，同一套软件也用于 Robotaxi。官方最近一次披露的付费比例约 12%（2025-10，CFO），2026 年订阅数未公开。",
+    "ties": "自研 AI 芯片；软件与 Cybercab / Robotaxi 共用。",
+    "src": [
+     [
+      "TechCrunch：Tesla will only offer subscriptions for FSD (Supervised) going forward（2026-01-14）",
+      "https://www.techcrunch.com/2026/01/14/tesla-will-only-offer-subscriptions-for-full-self-driving-supervised-going-forward/"
+     ],
+     [
+      "AOL / Carscoops：Tesla's $99 FSD subscription is just the starting price, Musk warns",
+      "https://www.aol.com/lifestyle/tesla-99-fsd-subscription-just-180052363.html"
+     ]
+    ]
+   },
+   "GM": {
+    "products": "Super Cruise（含于 OnStar One 套餐）",
+    "what": "在已测绘的高速和部分道路上可以完全松手驾驶，靠车内摄像头确认司机在看路。",
+    "diff": "披露最充分：2025 年末订阅超 62 万（另有 Zacks 文章称约 12 万，口径分歧）、收入约 2.34 亿美元；三季度确认收入同比约 +60%，2026 年目标约 4 亿美元、年底约 85 万订阅。新车送 3 年，之后续费率 30%~40%（Zacks）。",
+    "ties": "OnStar 车联网生态。",
+    "src": [
+     [
+      "WardsAuto：GM's Super Cruise revenue jumps 60% YoY in Q3",
+      "https://www.wardsauto.com/news/gms-super-cruise-revenue-jumps-60-yoy-in-q3/833544/"
+     ],
+     [
+      "InsideEVs：GM subscription software / Super Cruise（2025 年末 62 万订阅、约 2.34 亿美元收入）",
+      "https://insideevs.com/news/785581/gm-subscription-software-super-cruise/"
+     ],
+     [
+      "Zacks：Can OnStar and Super Cruise drive GM's digital revenue growth（含 Ford 170 万付费软件订阅）",
+      "https://zacks.com/stock/news/3026164/can-onstar-and-super-cruise-drive-gm-s-digital-revenue-growth"
+     ]
+    ]
+   },
+   "F": {
+    "products": "BlueCruise",
+    "what": "高速上的松手驾驶辅助，按月或按年付费，也可在买车时一次性买断。",
+    "diff": "3 个月试用后 49.99 美元 / 月或 495 美元 / 年，买车时可一次性 2,495 美元；不单独披露 BlueCruise 订阅数，只披露全公司付费软件订阅超 170 万（截至 2026-09，同比 +40% 以上，据 Zacks）。",
+    "ties": "与车辆绑定，不可转移。",
+    "src": [
+     [
+      "Subscription Insider：GM and Tesla report growing demand for connected-car subscriptions（含 BlueCruise 价格）",
+      "https://www.subscriptioninsider.com/blog/gm-and-tesla-report-growing-demand-for-connected-car-subscription"
+     ],
+     [
+      "Zacks：Can OnStar and Super Cruise drive GM's digital revenue growth（含 Ford 170 万付费软件订阅）",
+      "https://zacks.com/stock/news/3026164/can-onstar-and-super-cruise-drive-gm-s-digital-revenue-growth"
+     ]
+    ]
+   },
+   "RIVN": {
+    "products": "Autonomy+（Universal Hands-Free 等）",
+    "what": "在美国和加拿大约 350 万英里道路上松手驾驶，并能按指令变道。",
+    "diff": "49.99 美元 / 月或一次性 2,500 美元，约为 FSD 订阅价的一半；新一代车型配激光雷达和自研 AI 芯片；公司保留未来对新客户涨价的权利。",
+    "ties": "自研芯片 + 激光雷达。",
+    "src": [
+     [
+      "Rivian 官方：Autonomy+ Upgrade",
+      "https://rivian.com/support/article/autonomy-plus-upgrade"
+     ],
+     [
+      "Yahoo Finance：Rivian announces $2,500 Autonomy+ upgrade, reveals new AI chip",
+      "https://finance.yahoo.com/news/rivian-announces-2500-autonomy-self-driving-upgrade-reveals-new-ai-chip-to-keep-pace-with-rivals-183051110.html"
+     ]
+    ]
+   },
+   "XPEV": {
+    "products": "Turing 图灵智驾",
+    "what": "城市和高速的点到点辅助驾驶，跑在小鹏自研的图灵 AI 芯片上。",
+    "diff": "2027 年二季度起对全球新车主改为订阅收费，价格未公布，老车主不受影响；2026 年 4 月已在全系把 Nvidia 芯片换成自研芯片（Caixin）。业内认为在价格战下让中国消费者付费并不容易（Gasgoo）。",
+    "ties": "自研芯片替代 Nvidia。",
+    "src": [
+     [
+      "Global Times（2026-12）：XPeng Turing 辅助驾驶 2027 年二季度起对新车主订阅收费",
+      "https://www.globaltimes.cn/page/202612/1375877.shtml"
+     ],
+     [
+      "Caixin：XPeng completes shift from Nvidia to in-house AI chips across lineup（2026-04-03）",
+      "https://www.caixinglobal.com/2026-04-03/xpeng-completes-shift-from-nvidia-to-in-house-ai-chips-across-lineup-102430879.html"
+     ],
+     [
+      "Gasgoo：XPENG seeks to charge for smart driving, but it won't be easy",
+      "https://autonews.gasgoo.com/articles/market-industry/xpeng-seeks-to-charge-for-smart-driving-but-it-wont-be-easy-2126559179812560896"
+     ]
+    ]
+   },
+   "NIO": {
+    "products": "NOP+ 领航辅助、NAD",
+    "what": "高速和城市导航辅助驾驶，订阅后才能用高级功能，基础的自适应巡航和车道保持免费。",
+    "diff": "NOP+ 380 元 / 月、NAD 680 元 / 月，已取消一次性买断；新车（蔚来、乐道）赠 5 年，二手车主按月付费。",
+    "ties": "自研世界模型 NWM。",
+    "src": [
+     [
+      "Electric Vehicles：Automakers split over charging for assisted driving software in China（蔚来 NOP+ 380 元 / 月、理想 L2 阶段不单独收费）",
+      "https://eletric-vehicles.com/general/chinese-carmakers-split-over-charging-for-assisted-driving-software/"
+     ],
+     [
+      "CnEVPost：How do Nio, Xpeng, Li Auto differ in their AI approaches（2026-01-19）",
+      "https://cnevpost.com/2026/01/19/how-do-nio-xpeng-li-auto-differ-in-ai-approaches/"
+     ]
+    ]
+   },
+   "LI": {
+    "products": "理想 AD（VLA 司机大模型）",
+    "what": "高速和城市的辅助驾驶，随车标配。",
+    "diff": "公司表示在技术仍处 L2 阶段时不单独收费，把智驾作为卖车的标配卖点，与蔚来、小鹏路线相反。",
+    "ties": "",
+    "src": [
+     [
+      "Electric Vehicles：Automakers split over charging for assisted driving software in China（蔚来 NOP+ 380 元 / 月、理想 L2 阶段不单独收费）",
+      "https://eletric-vehicles.com/general/chinese-carmakers-split-over-charging-for-assisted-driving-software/"
+     ],
+     [
+      "CnEVPost：How do Nio, Xpeng, Li Auto differ in their AI approaches（2026-01-19）",
+      "https://cnevpost.com/2026/01/19/how-do-nio-xpeng-li-auto-differ-in-ai-approaches/"
+     ]
+    ]
+   },
+   "LCID": {
+    "products": "DreamDrive 2 Pro / 计划中的分级订阅",
+    "what": "带激光雷达的辅助驾驶，Gravity 已通过 OTA 增加松手驾驶功能。",
+    "diff": "现款 DreamDrive 2 Pro 一次性 6,750 美元；计划 2027 年上半年推出 69~199 美元 / 月的分级订阅，高级档对应 L3 / 未来 L4（该计划由前管理层提出，可能调整）；与 Nvidia 合作开发 L4。",
+    "ties": "Nvidia（L4 合作）。",
+    "src": [
+     [
+      "Carscoops：Lucid confirms subscription for its current cars（2026-03）",
+      "https://www.carscoops.com/2026/03/lucid-lunar-robotaxi-concept/"
+     ],
+     [
+      "Cars.com：Lucid, Nvidia developing hands-off, eyes-off, mind-off Level 4",
+      "https://www.cars.com/articles/lucid-nvidia-developing-hands-off-eyes-off-and-mind-off-level-4-autonomous-technology-517905"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "RIVN",
+    "b": "TSLA",
+    "type": "竞争",
+    "desc": "Autonomy+ 以约一半价格（49.99 美元 / 月）对标 FSD 订阅（99 美元 / 月）。",
+    "src": [
+     "Yahoo Finance：Rivian announces $2,500 Autonomy+ upgrade, reveals new AI chip",
+     "https://finance.yahoo.com/news/rivian-announces-2500-autonomy-self-driving-upgrade-reveals-new-ai-chip-to-keep-pace-with-rivals-183051110.html"
+    ]
+   },
+   {
+    "a": "XPEV",
+    "b": "NVDA",
+    "type": "替代",
+    "desc": "小鹏 2026 年 4 月在全系用自研 AI 芯片替换 Nvidia 智驾芯片。",
+    "src": [
+     "Caixin：XPeng completes shift from Nvidia to in-house AI chips across lineup（2026-04-03）",
+     "https://www.caixinglobal.com/2026-04-03/xpeng-completes-shift-from-nvidia-to-in-house-ai-chips-across-lineup-102430879.html"
+    ]
+   },
+   {
+    "a": "LCID",
+    "b": "NVDA",
+    "type": "合作",
+    "desc": "Lucid 与 Nvidia 合作开发“松手、松眼、松脑”的 L4 自动驾驶。",
+    "src": [
+     "Cars.com：Lucid, Nvidia developing hands-off, eyes-off, mind-off Level 4",
+     "https://www.cars.com/articles/lucid-nvidia-developing-hands-off-eyes-off-and-mind-off-level-4-autonomous-technology-517905"
+    ]
+   },
+   {
+    "a": "NIO",
+    "b": "LI",
+    "type": "竞争",
+    "desc": "蔚来按月收费（NOP+ 380 元），理想在 L2 阶段不单独收费，收费模式直接对立。",
+    "src": [
+     "Electric Vehicles：Automakers split over charging for assisted driving software in China（蔚来 NOP+ 380 元 / 月、理想 L2 阶段不单独收费）",
+     "https://eletric-vehicles.com/general/chinese-carmakers-split-over-charging-for-assisted-driving-software/"
+    ]
+   },
+   {
+    "a": "GM",
+    "b": "F",
+    "type": "竞争",
+    "desc": "Super Cruise 与 BlueCruise 都是高速松手驾驶订阅，GM 披露订阅与收入、Ford 只披露总订阅数。",
+    "src": [
+     "Zacks：Can OnStar and Super Cruise drive GM's digital revenue growth（含 Ford 170 万付费软件订阅）",
+     "https://zacks.com/stock/news/3026164/can-onstar-and-super-cruise-drive-gm-s-digital-revenue-growth"
+    ]
+   }
+  ]
+ },
+ "quantum/ion/optics": {
+  "updated": "2026-12-18",
+  "note": "离子阱要把激光精确送到每个离子、再把离子发出的微弱荧光收集起来，靠高数值孔径物镜、反射镜和光纤。路线分歧是：继续用真空腔内外的分立体光学（Duke / UMD 用 NA 0.8 非球面镜把收光效率做到约 40%），还是把光路集成进芯片（IonQ 与 imec、Quantinuum 自研集成光子）。目前公开的关键光学供应商多是未上市的专业厂（Asphericon、Avantier），上市大厂与离子阱的直接供货关系大多查不到公开来源。",
+  "companies": {
+   "GLW": {
+    "products": "熔融石英 / 特种玻璃、光纤",
+    "what": "高纯度玻璃和光纤，是透镜、真空窗口和光纤的原材料。",
+    "diff": "IonQ 已把离子阱芯片换成熔融石英玻璃（IEEE Spectrum），但没有公开说明玻璃来自康宁；本次未查到康宁直接供货离子阱的来源，归入此零件属行业映射。",
+    "ties": "未查证。",
+    "src": [
+     [
+      "IEEE Spectrum：IonQ new quantum computing chip（熔融石英玻璃离子阱）",
+      "https://spectrum.ieee.org/ionq-new-quantum-computing-chip"
+     ]
+    ],
+    "unverified": true
+   },
+   "COHR": {
+    "products": "光学元件与镀膜、科研激光",
+    "what": "透镜、反射镜、镀膜光学件和激光器，用于把光聚焦和导向。",
+    "diff": "有离子阱客户案例（Duke 大学，属激光而非物镜）；本次未查到其物镜 / 光纤直接用于商用离子阱整机的来源。",
+    "ties": "Duke 大学离子阱研究组（激光案例）。",
+    "src": [
+     [
+      "Coherent：Duke 大学用 Paladin 做离子阱量子计算",
+      "https://www.coherent.com/blog/success-stories/duke-university.html"
+     ]
+    ],
+    "unverified": true
+   },
+   "LITE": {
+    "products": "光通信激光与光模块",
+    "what": "数据中心光模块中的激光芯片和光器件。",
+    "diff": "本次未查到 Lumentum 供应离子阱光学或光纤的公开来源，归入此零件属行业映射。",
+    "ties": "未查证。",
+    "src": [],
+    "unverified": true
+   },
+   "TDY": {
+    "products": "光电探测、科研相机与光学（Teledyne 旗下）",
+    "what": "高灵敏度相机和探测器，可用来读出离子发出的荧光。",
+    "diff": "本次检索没有查到 Teledyne 与 Quantinuum / IonQ 等离子阱公司的公开供货关系，归入此零件属行业映射。",
+    "ties": "未查证。",
+    "src": [],
+    "unverified": true
+   },
+   "POET": {
+    "products": "光子集成平台（光插层）",
+    "what": "把激光器和光波导做在同一块芯片上的集成光子平台，主要面向数据中心光模块。",
+    "diff": "集成光子是离子阱“芯片化”的方向之一（Quantinuum、IonQ 都在做），但本次未查到 POET 参与量子项目的公开来源。",
+    "ties": "未查证。",
+    "src": [
+     [
+      "APS DAMOP 2026：Progress on integrated photonics for trapped-ion quantum computers at Quantinuum",
+      "https://meetings-archive.aps.org/damop/2026/h00/150/"
+     ]
+    ],
+    "unverified": true
+   },
+   "Jenoptik": {
+    "products": "定制与标准物镜",
+    "what": "按需求设计制造的光学物镜，覆盖从设计到系统集成。",
+    "diff": "官网物镜应用列出微电子、医疗、国防和科研，没有点名离子阱或量子；德国上市，无美股代码。",
+    "ties": "未查证。",
+    "src": [
+     [
+      "Jenoptik：Customized and standardized objective lenses",
+      "https://jenoptik.com/products/optical-systems/customized-and-standardized-objective-lenses"
+     ]
+    ],
+    "unverified": true
+   }
+  },
+  "relations": [
+   {
+    "a": "IONQ",
+    "b": "imec",
+    "type": "合作",
+    "desc": "IonQ 与 imec 合作开发光子集成电路和芯片级离子阱，替代传统体光学送光。",
+    "src": [
+     "BusinessWire：IonQ to increase performance and scale with photonic integrated circuits in collaboration with imec（2024-11）",
+     "https://businesswire.com/news/home/20241107757599/en/IonQ-to-Increase-Performance-and-Scale-of-Quantum-Computers-with-Photonic-Integrated-Circuits-in-Collaboration-with-imec"
+    ]
+   },
+   {
+    "a": "NKT Photonics",
+    "b": "IONQ",
+    "type": "供应",
+    "desc": "NKT 为 IonQ 开发并交付 3 套原型光学子系统（2025 年）。",
+    "src": [
+     "HPCwire：IonQ and NKT Photonics collaborate on next-gen laser tech for quantum data centers",
+     "https://www.hpcwire.com/off-the-wire/ionq-and-nkt-photonics-collaborate-on-next-gen-laser-tech-for-quantum-data-centers/"
+    ]
+   },
+   {
+    "a": "Asphericon",
+    "b": "Duke / UMD",
+    "type": "供应",
+    "desc": "Duke / UMD 离子阱模块的两片 NA 0.8 非球面镜由 Asphericon 设计和制造。",
+    "src": [
+     "arXiv 2310.07058：Duke / UMD 双物种离子阱模块，NA 0.8 非球面镜由 Asphericon 设计制造",
+     "https://arxiv.org/abs/2310.07058"
+    ]
+   }
+  ]
  }
 }
