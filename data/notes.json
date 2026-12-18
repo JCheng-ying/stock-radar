@@ -3,6 +3,11 @@
   "NVDA": [
    {
     "date": "2026-12-18",
+    "text": "预期面（政策）仍不确定：Lutnick 12-17 就 Nvidia 出口管制在参议院作证，据 Seeking Alpha 标题此前引发的反弹今日降温、股价约 −1.8%（证词细节未查证）。",
+    "url": "https://thenextweb.com/news/lutnick-nvidia-senate-banking-17-december-sworn-interview"
+   },
+   {
+    "date": "2026-12-18",
     "text": "预期面（政策 / 商业模式）偏负、不确定性上升：据 Tom's Hardware，拟以 5 美元 / GPU 小时出租 AI 服务器并保留硬件所有权（云厂商分成 3 美元 / 小时），CNBC 据文件称要求云厂商核查终端客户；参议院传唤董事与总法律顾问作证。细节未经公司确认，若落地，海外收入确认由一次性销售转向租赁分成。",
     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership"
    },
@@ -20,11 +25,6 @@
     "date": "2026-12-17",
     "text": "预期面（商业模式）：据 Bloomberg 标题，Nvidia 在 GPU 租赁计划下向云服务商提出新的收入分成条款（7 月已有先例），收入来源从硬件延伸到算力租赁分成，同时加大对 AI 需求周期的暴露；比例未查证。",
     "url": "https://www.tomshardware.com/tech-industry/nvidia-to-take-a-cut-of-ai-cloud-revenue-on-top-of-hardware-sales"
-   },
-   {
-    "date": "2026-12-17",
-    "text": "预期面（治理）逆风延长：参院银行委员会两党要求董事长 Harvey Jones 及董事会国安委员会成员 1 月公开作证、传召总法律顾问，问责从 CEO 扩展到董事会与合规体系（据 TechCrunch，单一信源）；与当日 +11% 的情绪反弹方向相反。",
-    "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
    }
   ],
   "ANET": [
@@ -64,6 +64,11 @@
   "MU": [
    {
     "date": "2026-12-18",
+    "text": "情绪面 / 预期面转负：开盘后约 −10.4% 至 770.49，路透称消费端疲弱与即将到来的数据中心监管压制展望、MarketWatch 称“大幅上调指引”的阶段可能已过去（据标题），基本面兑现后预期面下修。",
+    "url": ""
+   },
+   {
+    "date": "2026-12-18",
     "text": "预期面偏负：财报超预期但展望平淡，路透称出口限制与中国需求偏弱压制展望、彭博称其拖累美股期货；同时据 Seeking Alpha 标题宣布回购并提交混合证券储架注册（细节未查证），属“基本面兑现、预期面透支”。",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1hBazB1UW96RGNvb251T003bTlOZ1Fkcm05S3NneTVqT1VnNmRTeUdvVVoyU2dUNjA5RnpGZTFMVFZGelBpRW5xdU15ZS1teXh1Qlo2bTlOeGxwUERheDVfNlpYdHhWa0ozSFBhM254NnlPdERScTdwYlF6WGhUTEd3UU9qRE02a3YtV3J2dGttM3JUa0E1Mm5NRk0zQkVQbnlHVVdUMWVkc285UTlwMkR3?oc=5"
    },
@@ -81,11 +86,6 @@
     "date": "2026-12-17",
     "text": "基本面偏正、预期面已透支：FQ1 收入 636.1 亿美元、non-GAAP EPS 39.93 均超预期；FQ2 指引收入 680 亿 ±15 亿、EPS 43.50、毛利率约 87%，仅略高于一致预期（<1%），常规时段 +7.2% 后盘后回落约 2.5%~4%。",
     "url": "https://stocktwits.com/news-articles/markets/equity/micron-stock-jumps-after-hours-q2-guidance-past-wall-street-forecasts-on-ai-demand/cLeOvebREAb"
-   },
-   {
-    "date": "2026-12-17",
-    "text": "产业面 / 基本面（远期）偏正：宣布 250 亿美元在纽约 Marcy 建首个美国 HBM 先进封装基地，2031 年全面投产、2028 年前先在 Wolfspeed 厂房做试点线，纽约州给 12 亿美元税收抵免；资本开支继续上行，财报前预期面仍偏谨慎。",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423625/14450/en/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-u-s-advanced-packaging-site-for-high-bandwidth-memory.html"
    }
   ],
   "INTC": [
@@ -2207,7 +2207,7 @@
   "ai": [
    {
     "date": "2026-12-18",
-    "text": "出口管制从“禁售”走向“租赁 + 穿透核查”：Nvidia 据报以 5 美元 / GPU 小时出租并保留硬件所有权、要求云厂商核查终端客户，参议院传唤其董事；华为因 HBM 不足要求客户自带 HBM。预期面（政策）不确定性上升，需求端（Meta 2.1GW 完成、APLD 交付、Morgan Stanley 投 Colovore）继续扩张。"
+    "text": "出口管制从“禁售”走向“租赁 + 穿透核查”：Nvidia 据报以 5 美元 / GPU 小时出租并保留硬件所有权、要求云厂商核查终端客户，参议院传唤其董事；华为因 HBM 不足要求客户自带 HBM。预期面（政策）不确定性上升，需求端（Meta 2.1GW 完成、APLD 交付、Morgan Stanley 投 Colovore）继续扩张。 产业面：ERCOT 把德州 180.1GW 大负荷并网队列的研究结果推迟到 2027-10-08、最终输电规划 2028 年 3 月，电网规划周期成为 AI 算力上线的主约束；存储龙头 MU 财报后单日约 −10%，预期面回落。"
    },
    {
     "date": "2026-12-17",
@@ -2321,22 +2321,22 @@
  "daily": [
   {
    "date": "2026-12-18",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:29 更新，含 Summizer 新增的 15 篇】隔夜焦点集中在出口管制与 MU 指引两条线。预期面（政策）偏负：据 Tom's Hardware 标题，Nvidia 将改为以每 GPU 小时 5 美元出租 AI 服务器而非出售、硬件所有权保留在 Nvidia、云厂商每小时分成 3 美元并在 8 美元以上分润，用以遏制芯片流入中国；CNBC 据文件称 Nvidia 要求云厂商核查“客户的客户”；参议院要求 Nvidia 董事和总法律顾问以及 BIS 负责人 Kessler 就走私调查作证（细节均未经公司确认，商业模式影响待官方披露）。基本面 / 预期面：MU 隔夜财报“超预期但指引平淡”，彭博称美股期货因 MU 展望走低、AI 热度降温，路透称出口限制与中国需求偏弱压制展望（具体盘前跌幅以开盘后行情为准）。产业面仍在扩张：Meta 否认 Wired 报道的数据中心容量缺口、称已完成 2026 年 2.1GW 目标；Applied Digital 北达科他再交付 25MW；Morgan Stanley 基础设施基金向 Colovore 投资最多 6 亿美元。资金面仍为“钱贵”、情绪面在昨日反弹后回到观望；浪位：AI 二浪“财报已改善、价格未反映”待收盘广度确认。整体结论不变：需求端扩张、资金面偏紧，政策面对 Nvidia 的不确定性上升。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:29 更新，含 Summizer 新增的 15 篇】隔夜焦点集中在出口管制与 MU 指引两条线。预期面（政策）偏负：据 Tom's Hardware 标题，Nvidia 将改为以每 GPU 小时 5 美元出租 AI 服务器而非出售、硬件所有权保留在 Nvidia、云厂商每小时分成 3 美元并在 8 美元以上分润，用以遏制芯片流入中国；CNBC 据文件称 Nvidia 要求云厂商核查“客户的客户”；参议院要求 Nvidia 董事和总法律顾问以及 BIS 负责人 Kessler 就走私调查作证（细节均未经公司确认，商业模式影响待官方披露）。基本面 / 预期面：MU 隔夜财报“超预期但指引平淡”，彭博称美股期货因 MU 展望走低、AI 热度降温，路透称出口限制与中国需求偏弱压制展望（具体盘前跌幅以开盘后行情为准）。产业面仍在扩张：Meta 否认 Wired 报道的数据中心容量缺口、称已完成 2026 年 2.1GW 目标；Applied Digital 北达科他再交付 25MW；Morgan Stanley 基础设施基金向 Colovore 投资最多 6 亿美元。资金面仍为“钱贵”、情绪面在昨日反弹后回到观望；浪位：AI 二浪“财报已改善、价格未反映”待收盘广度确认。整体结论不变：需求端扩张、资金面偏紧，政策面对 Nvidia 的不确定性上升。【07:28 更新，含 Summizer 新增的 2 篇】开盘后 MU 按行情快照跌约 10.4% 至 770.49 美元（2027 前瞻区间 446~944~1916 的下沿与中值之间），路透将原因归于消费端疲弱与即将到来的数据中心监管压制展望、MarketWatch 称其“超预期指引”的时代可能已过去，预期面对存储周期继续下修；NVDA 约 −1.8% 至 135.32，据 Seeking Alpha 标题此前因商务部长 Lutnick 12-17 国会作证引发的反弹降温（证词细节未查证）。产业面出现供电约束的新证据：ERCOT 把德州 Batch Zero 大负荷并网研究结果从 2027 年 4 月推迟到 10 月 8 日、进入队列的 180.1GW 约为德州历史峰值 91GW 的两倍，新增算力上线节奏再度后移；欧洲侧保加利亚 Titan 园区规划升至 1.05GW（据 DCD 转引当地媒体，开发商未回应）。机器人板块推送三浪信号由“尚未启动”切到“价格先行、财报待验证”。整体结论不变：需求仍在扩张但被电力与政策节奏约束，存储的预期面在财报后回落、情绪面转弱。",
    "sectors": {
-    "ai": "【06:29】政策与商业模式：Nvidia 据报改为 5 美元 / GPU 小时出租并保留硬件所有权、要求云厂商穿透核查终端客户，参议院传唤其董事与总法律顾问（据 Tom's Hardware / CNBC，细节未查证）；若属实，海外销售由一次性收入转向租赁分成，短期收入确认节奏和毛利结构都会变化。华为据报因 Nvidia 暂停发货要求客户自带 HBM，其 200 万颗 AI 芯片目标对应的国产 HBM3E 仅够约 80 万颗（据 Tom's Hardware 标题），说明 HBM 是中国算力的瓶颈。基础设施端：Meta 称已完成 2026 年 2.1GW 容量目标（否认 Wired 的缺口报道），Amazon 为密西西比 1GW 园区投 1.54 亿美元改造供水、冷却用水 100% 来自再生废水，Applied Digital Polaris Forge 2 再交付 25MW，Morgan Stanley 向 Colovore 投资最多 6 亿美元——建设与供电节奏仍是约束，资本没有离场。",
+    "ai": "【06:29】政策与商业模式：Nvidia 据报改为 5 美元 / GPU 小时出租并保留硬件所有权、要求云厂商穿透核查终端客户，参议院传唤其董事与总法律顾问（据 Tom's Hardware / CNBC，细节未查证）；若属实，海外销售由一次性收入转向租赁分成，短期收入确认节奏和毛利结构都会变化。华为据报因 Nvidia 暂停发货要求客户自带 HBM，其 200 万颗 AI 芯片目标对应的国产 HBM3E 仅够约 80 万颗（据 Tom's Hardware 标题），说明 HBM 是中国算力的瓶颈。基础设施端：Meta 称已完成 2026 年 2.1GW 容量目标（否认 Wired 的缺口报道），Amazon 为密西西比 1GW 园区投 1.54 亿美元改造供水、冷却用水 100% 来自再生废水，Applied Digital Polaris Forge 2 再交付 25MW，Morgan Stanley 向 Colovore 投资最多 6 亿美元——建设与供电节奏仍是约束，资本没有离场。 【07:28】MU 盘中约 −10%：基本面兑现但预期面下修（消费端疲弱 + 数据中心监管担忧，据路透标题）；ERCOT 将德州大负荷并网研究结果推迟约半年至 2027-10-08，开发商须在 2027-12-07 前做资金承诺、最终输电规划 2028 年 3 月，已通电数据中心资产更稀缺、新项目兑现打折扣（DCD）。保加利亚 Titan 园区规划 1.05GW（一期 120MW、30 亿欧元，据 DCD 转引 Capital，未经开发商确认），算力供给向东南欧外溢。",
     "quantum": "【06:29】Classiq 与越南 Inserimex 合作支持越南国家量子计划、Quobly 发布全 CMOS 硅量子平台细节（据 Summizer 摘要），均为非上市公司的产业面小幅进展；昨日收盘后浪位信号继续在“启动初期 / 财报已改善、价格未反映”之间切换，价格面待确认。",
-    "robotics": "无重要新信息",
+    "robotics": "【07:28】浪位推送：机器人三浪信号从“尚未启动”切到“价格先行、财报待验证”（上涨广度已满足），属价格面先动、基本面尚未确认，待收盘广度与后续财报验证。",
     "aerospace": "无重要新信息（BAE Systems 获 AFRL 180 万美元量子传感测试平台合同，金额小）。",
     "autonomous": "【06:29】TSLA：据 Google 新闻转引标题，Cybercab 事故中警方称 Robotaxi 采取了“规避动作”（细节未查证），此前 Miami 事故警方认定责任在对方皮卡；但 NHTSA 文件显示 Cybercab 上线约两个月已有 8 起报告事故，叠加 12-16 Round Rock 暂停，监管与情绪面对扩区节奏的约束仍在。"
    },
    "watch": [
     {
      "t": "NVDA",
-     "why": "据报改为 5 美元 / GPU 小时出租 AI 服务器、要求云厂商核查终端客户，参议院传唤董事与总法律顾问；现价 137.77 美元（昨日 +11.8%）位于 2027 前瞻区间下沿~中值（93.41 / 168.73 / 247.89），预期面政策不确定性上升。"
+     "why": "据报改为 5 美元 / GPU 小时出租 AI 服务器、要求云厂商核查终端客户，参议院传唤董事与总法律顾问；现价 137.77 美元（昨日 +11.8%）位于 2027 前瞻区间下沿~中值（93.41 / 168.73 / 247.89），预期面政策不确定性上升。 07:28：约 −1.8% 至 135.32（2027 前瞻区间 92~166~243 的下沿与中值之间），Lutnick 作证带来的反弹降温（据标题）。"
     },
     {
      "t": "MU",
-     "why": "财报超预期但指引平淡，彭博、路透称其展望拖累期货、出口限制与中国需求偏弱；昨收 859.81 美元位于 2027 前瞻区间下沿~中值（498.01 / 1053.05 / 2137.61），预期面透支、基本面兑现。"
+     "why": "财报超预期但指引平淡，彭博、路透称其展望拖累期货、出口限制与中国需求偏弱；昨收 859.81 美元位于 2027 前瞻区间下沿~中值（498.01 / 1053.05 / 2137.61），预期面透支、基本面兑现。 07:28：开盘后约 −10.4% 至 770.49，位于 2027 前瞻区间下沿 446 与中值 944 之间，市场在定价“毛利率见顶”。"
     },
     {
      "t": "META",
@@ -2395,6 +2395,18 @@
     [
      "Tesla Cybercab crash: police say robotaxi took evasive action",
      "https://news.google.com/rss/articles/CBMinwFBVV95cUxQanNza2prcGNWUGtvMmVQZm0xVXJrTFAwa2NvcTh3N1doVEtFSGUwQUlPYkhMNF82SUJQb2dNd2ZHMkxKRWdmMXFzZDdMUS1wTFVvbENmeHBOUG9KU3FnMi0tWFg5SHV5Q1ZvLURIUFJZVlU5V2FweTVPdUJqV3NJR2pDU3pjdkJzOUNiSDFsTWRDMmNpeWNwU3Fmc0xKNW8?oc=5"
+    ],
+    [
+     "ERCOT pushes Texas data center grid connection study results back to October 2027（DCD）",
+     "https://www.datacenterdynamics.com/en/news/ercot-pushes-texas-data-center-grid-connection-study-results-back-to-october-2027/"
+    ],
+    [
+     "Power requirements for AI data center in Maritsa, Bulgaria, rise to 1.05GW（DCD）",
+     "https://www.datacenterdynamics.com/en/news/power-requirements-for-ai-data-center-in-maritsa-bulgaria-rise-to-105gw/"
+    ],
+    [
+     "Lutnick will face senators under oath on Nvidia on 17 December（TNW）",
+     "https://thenextweb.com/news/lutnick-nvidia-senate-banking-17-december-sworn-interview"
     ]
    ]
   },
@@ -4824,7 +4836,7 @@
    ]
   }
  ],
- "updated": "2026-12-18T06:29",
+ "updated": "2026-12-18T07:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-17",
