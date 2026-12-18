@@ -2920,3 +2920,18 @@
 {"ts": "2026-12-18T16:10:52+00:00", "title": "💥 RNECY 单日 -9.9%", "body": "Renesas Electronics Corp 收于 8.37。信号：弱势。", "priority": "low", "sent": true}
 {"ts": "2026-12-18T16:15:49+00:00", "title": "🌊 航空航天 二浪：尚未启动", "body": "此前：财报已改善，价格未反映。已满足：RPO（长期大单）", "priority": "high", "sent": true}
 {"ts": "2026-12-18T16:15:49+00:00", "title": "🔴 VZ 进入「回调风险」", "body": "Verizon Communications Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 65；处于52周区间的 92% 位置；偏离200日线 +8%", "priority": "normal", "sent": true}
+{"ts": "2026-12-18T16:38:04+00:00", "title": "🌊 航空航天 二浪：财报已改善，价格未反映", "body": "此前：尚未启动。已满足：收入增速、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-18T16:38:04+00:00", "title": "🚀 BBAI 单日 +8.8%", "body": "BigBear.ai, Inc. 收于 1.74。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-18T16:38:04+00:00", "title": "🚀 DAN 单日 +8.4%", "body": "Dana Incorporated 收于 20.33。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-18T17:08:42+00:00", "title": "🌊 航空航天 二浪：启动初期", "body": "此前：财报已改善，价格未反映。已满足：上涨广度、收入增速、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-18T17:08:42+00:00", "title": "🔴 ATI 进入「回调风险」", "body": "ATI Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 64；处于52周区间的 85% 位置；偏离200日线 +17%", "priority": "normal", "sent": true}
+{"ts": "2026-12-18T17:08:42+00:00", "title": "🔴 U 进入「回调风险」", "body": "Unity Software Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 51；处于52周区间的 88% 位置；偏离200日线 +41%", "priority": "normal", "sent": true}
+{"ts": "2026-12-18T17:08:43+00:00", "title": "🚀 AMPX 单日 +10.0%", "body": "Amprius Technologies, Inc. 收于 8.41。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-18T17:08:43+00:00", "title": "🚀 BTDR 单日 +8.0%", "body": "Bitdeer Technologies Group 收于 3.31。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-18T17:08:43+00:00", "title": "🚀 EOSE 单日 +8.4%", "body": "Eos Energy Enterprises, Inc. 收于 1.4。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-18T17:08:43+00:00", "title": "🚀 IQMX 单日 +8.3%", "body": "IQM Quantum Computers Oyj 收于 14.55。信号：回调风险。", "priority": "low", "sent": true}
+{"ts": "2026-12-18T17:08:44+00:00", "title": "🚀 KOPN 单日 +8.0%", "body": "Kopin Corporation 收于 2.69。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-18T17:08:44+00:00", "title": "🚀 SIDU 单日 +15.7%", "body": "Sidus Space, Inc. 收于 1.11。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-18T17:08:44+00:00", "title": "🚀 SPIR 单日 +9.6%", "body": "Spire Global, Inc. 收于 7.86。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-18T17:14:54+00:00", "title": "🚀 IONQ 单日 +8.3%", "body": "IonQ, Inc. 收于 35.81。信号：中性。", "priority": "low", "sent": true}
+{"ts": "2026-12-18T17:14:54+00:00", "title": "🚀 NNE 单日 +8.5%", "body": "Nano Nuclear Energy Inc. 收于 7.64。信号：观察。", "priority": "low", "sent": true}
