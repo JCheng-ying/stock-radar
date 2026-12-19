@@ -403,6 +403,11 @@
   ],
   "TSLA": [
    {
+    "date": "2026-12-19",
+    "text": "基本面（资本开支）边际↓：据 Tom's Hardware 标题 Terafab 研发晶圆厂造价八个月内上调约 167% 至约 80 亿美元（细节未查证，与 8 月公布的 168 亿美元一期口径不同）。",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex"
+   },
+   {
     "date": "2026-12-18",
     "text": "产业面↑、预期面（安全 / 监管）↓：Cybercab 在德州无人驾驶名单上超过 Waymo、获批奥兰多基地；德州 Robotaxi 事故细节未查证；收 393.33（+4.6%）。",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUzBSb2ZjLVZmNlBBTUpZakxwNlRFeDQyRDN3TnVEazlZcDhaMVdPLTV5Q2ctdkNsaG0tSTBjQ0FCLVpHX190YWgxR3BOZ3BxRWxpN0d6U29TY2l3NlFYb1d5WWNCV0lFaExaUWJWRncyZW9KTDEzbVNtT1I5X2J0V0Fjc1Q2VlRQaHc?oc=5"
@@ -421,11 +426,6 @@
     "date": "2026-12-16",
     "text": "预期面 / 情绪面偏负：据 Electrek 标题，Round Rock Robotaxi 上线约两周后因事故暂停（细节未查证），Robotaxi 扩区节奏的安全约束重新显现。",
     "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/"
-   },
-   {
-    "date": "2026-12-15",
-    "text": "产业面偏正、监管风险上升：欧盟投票支持辅助驾驶全欧推广；同日出现致命事故报道与加拿大 HW3 集体诉讼。",
-    "url": "https://www.rte.ie/news/business/2026/1215/1602984-teslas-assisted-driving-system-wins-eu-wide-approval/"
    }
   ],
   "MSFT": [
@@ -2353,6 +2353,33 @@
  },
  "margin_debt": null,
  "daily": [
+  {
+   "date": "2026-12-19",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【07:28 更新】隔夜新信息不多。据 Tom's Hardware 标题，特斯拉 Terafab 的研发晶圆厂造价在不到八个月内上调约 167% 至约 80 亿美元，厂房约 200 万平方英尺（细节未查证；公开资料里 8 月公布的是与 SpaceX 合计 168 亿美元的一期投资，两者口径不同）。这是 TSLA 基本面（资本开支）的边际负面、产业面（自研芯片垂直整合）的延续，不改变“股价主要在为 Robotaxi / Optimus 定价”的判断。其余新闻为评论文章或旧数据（Rocket Lab 估值评论、OpenAI 产品安全评论、RIA 历史订单数据），未改变五个面的判断，整体结论与 12-18 相同。",
+   "sectors": {
+    "ai": "无重要新信息",
+    "quantum": "无重要新信息",
+    "robotics": "无重要新信息",
+    "aerospace": "无重要新信息",
+    "autonomous": "【07:28】TSLA：据 Tom's Hardware 标题 Terafab 研发晶圆厂造价升至约 80 亿美元（+167%，细节未查证），资本开支压力边际上升；现价 393.33 位于 2027 前瞻区间（114.7 / 322.0 / 797.2）的中值~上沿。"
+   },
+   "watch": [
+    {
+     "t": "TSLA",
+     "why": "Terafab 研发晶圆厂造价据报上调 167% 至约 80 亿美元（细节未查证）；收 393.33（+4.6%），高于 2027 前瞻中值 322.0 约 22%，处中值~上沿。"
+    }
+   ],
+   "sources": [
+    [
+     "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months（Tom's Hardware）",
+     "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex"
+    ],
+    [
+     "Terafab 一期 168 亿美元（Electrek）",
+     "https://electrek.co/2026/08/06/tesla-spacex-terafab-grimes-county-16-8-billion/"
+    ]
+   ]
+  },
   {
    "date": "2026-12-18",
    "market": "【14:30 完整研判，含上次增量后 Summizer 新增的 1 篇（长寿生物医药观点文，不属于五个板块）】资金面仍为“钱贵（紧缩）”、得分 15：10 年期美债 4.98%（一年 +83bp）、3 个月美债 4.29%（一年 +75bp）、美元指数 106.44（一年 +8.2%）、高收益债相对长期国债近 3 个月 −1.3%，与昨天相比没有变化；Bloomberg 报道 AI 公司因资本开支创纪录而缩减回购，Goldman 的 Kaplan 称联储要先处理通胀、AI 才能见效，公司层面的“钱”也在从回购转向建设。情绪面回到中性偏暖：VIX 17.4（近一年 48% 分位，昨天 20.4）、CNN 恐贪 40（一周前 28），综合热度 44；今天是三巫日（季度期权、期货同日到期，据 IBD），全部 744 家公司中约 77% 上涨、中位数 +1.4%，涨幅集中在投机性小盘：量子（RGTI +17.4%、QNT +16.2%、QBTS +11.8%、IONQ +11.1%）、航天（YSS +36.9%、VOYG +19.1%、LUNR +15.5%、BKSY +15.3%）、小型核电（SMR +15.7%、NNE +14.2%、OKLO +8.3%）、矿企转 AI 云（WULF +9.0%、CORZ +8.2%、IREN +7.5%）。同日能找到的催化是 Starship 第 16 次试飞定于 12-20 尝试双回收、Anthropic 下周一进入纳斯达克 100（JPMorgan 估计被动买盘约 120 亿美元）、Microsoft 与 JPMorgan 加快后量子加密迁移；但没有报道把小盘普涨直接归因于某一条，属情绪面而非基本面变化。浪位：AI 一浪“财报已改善、价格未反映”、二浪回到“启动初期”；量子一浪“价格先行、财报待验证”、二浪“启动初期”；航空航天二浪今天在“价格先行”和“启动初期”之间来回切换后停在“启动初期”；机器人与自动驾驶三浪“价格先行、财报待验证”，一、二浪仍未启动。基本面 / 预期面：MU 收 806.37（−6.2%，2027 前瞻区间 468~988~2010 的下沿与中值之间），Tom's Hardware 称毛利率 86.7%、产能已售罄至 2027 年和 2028 年上半年，路透把下跌归因于消费端疲弱和即将到来的数据中心监管——基本面兑现、预期面不再上修。宏观博主（美投，11-28）认为短期关键变量是联储而不是 AI 需求；本站资金面“钱贵”与他一致，不一致在于今天的反弹来自三巫日和投机板块，并不是政策转向。整体结论：需求端扩张、资金面偏紧，今天的普涨偏向情绪与资金流，需要后续收盘广度和财报确认。 【17:28 更新，含 Summizer 新增的 1 篇】收盘后行情快照把三个板块的浪位重新判定：机器人与自动驾驶三浪从“价格先行、财报待验证”回到“尚未启动”（今天的价格信号没能保持到收盘），航空航天二浪从“启动初期”变为“财报已改善、价格未反映”（收入增速、RPO 两项满足）。这是情绪面 / 资金面的价格信号回落，以及航天基本面信号站稳，不是新的消息。NVDA 方面，路透称董事会在黄仁勋复任前咨询过美国国家安全官员；董事会此前已声明“收到美国政府高层意见”，这和上午已写的治理逆风是同一条线，没有新增事实。Summizer 新文章：Google、OpenAI、Meta 同日发布新模型，竞争重心转到中端模型的单位成本、实时多模态和本地开源模型（据 SiliconANGLE，均为厂商自报），属产业面的细化，整体结论不变。 【18:28 更新，含 Summizer 新增的 1 篇】Renesas（RNECY，收 8.36）宣布以 22.5 亿美元现金收购产品生命周期管理（PLM）软件商 Aras，预计 2027 年上半年交割；Aras 去年收入超 1.75 亿美元，约 13 倍收入，属软件估值（据 SiliconANGLE）。这是工业 / 汽车芯片厂向“设计到制造数据”软件工具链延伸的产业面信号，与五个板块的关联在机器人 / 工业自动化的上游，体量小，不改变今天的整体结论。航空航天二浪收盘后又在“尚未启动”和“财报已改善、价格未反映”之间来回一次，最终仍停在“财报已改善、价格未反映”，与 17:28 写的一致。",
@@ -4781,164 +4808,9 @@
      "https://www.stock-world.de/singulus-aktie-musks-solar-werkstatt/"
     ]
    ]
-  },
-  {
-   "date": "2026-12-05",
-   "market": "（周六完整研判，合并 06:28~13:28 各小时增量，之后 Summizer 无新增文章、推送无新记录）资金面得分 16、“钱贵（紧缩）”不变：10 年期 5.02%（一年 +96bp）、3 个月 4.22%、美元指数 104.9，12-08~09 FOMC 市场仍预期加息；情绪热度 46“中性”（昨 45），VIX 21.7（近一年 85% 分位，期限结构 0.96 未倒挂）、CNN 恐贪 40（一周前 30）、三倍杠杆 ETF 成交占比 81% 分位——恐惧读数在回升，但杠杆仍偏高，去杠杆未完成（判断）。浪位与昨收一致：AI 一浪 / 三浪“财报已改善价格未反映”、二浪“价格先行财报待验证”，量子二浪“财报已改善价格未反映”，自动驾驶三浪白天一度跳到“财报已改善”后回到“尚未启动”。周末新增信息集中在三条线：① NVDA 治理与政策——黄仁勋闭门证词记录公开、国会转向年底前出口管制立法（可能随 NDAA），CNBC 称 10-Q 延期叠加证词加重投资者焦虑，预期面偏负延续；② 密码学——OpenAI 与 Anthropic 联合声明称 AI 发现的密码弱点“非直接威胁”，据 Bloomberg 标题两家将在 2027 年 6 月前完成后量子迁移，而 CNBC 称比特币一个月内腰斩至 4.1 万美元以下，矿企 / AI 托管股（IREN、WULF、CORZ 等）的融资抵押品价值同步下降；③ 英国 ProQure 首批 1.4 亿英镑量子采购（IONQ、RGTI 子公司入选），量子产业面小幅偏正。宏观博主（美投，2026-10-17）认为加息是预防性的、2~3 次温和加息已被定价，与本站资金面“钱贵”一致；不一致在于本周冲击 AI 链的是需求侧（OpenAI 收入）、龙头治理和加密资产波动，不在他列出的“通胀失控”尾部风险里。整体结论不变：AI 板块处在“资金面偏紧 + 需求侧疑点 + 龙头披露风险”，下周验证点按时间排是 SNPS / AVAV（12-08）、FOMC 与 AVGO / ADBE（12-09）、NVDA 10-Q（最晚 12-09）、CIEN / PL（12-10）和 12-10 众议院情报委员会作证。",
-   "sectors": {
-    "ai": "预期面：NVDA 10-Q 延期 + 证词记录公开，国会两位委员会主席要求年底前通过出口管制立法（可能随 NDAA），渠道合规成本风险从个股扩展到“东南亚整机 / 分销 / neocloud”环节（判断，尚无法案文本）。产业面：光模块上游激光器继续是瓶颈——Lumentum 称 EML 供给仍比需求低约 30%、磷化铟短缺“会比内存更严重”，Coherent 在扩 6 英寸 InP 线；这意味着 2027 年光模块出货可能被激光器而不是需求限制，利好有产能的激光器厂议价（LITE、COHR），压制只做模块组装者（判断）。OpenAI / Anthropic 收紧最强模型访问属中性偏负的监管预期。",
-    "quantum": "产业面小幅偏正：英国 ProQure 第一阶段 1.4 亿英镑 / 11 家，IonQ 1290 万英镑、Rigetti 英国子公司最高 840 万英镑，分阶段验收付款；后量子迁移提速（八家科技公司 12-02 联合声明、OpenAI / Anthropic 据报 2027 年 6 月前完成迁移）利好的是 PQC 迁移服务与量子安全，不是量子硬件。基本面不变：量子二浪“财报已改善价格未反映”，周五量子股普跌约 10%。",
-    "robotics": "无重要新信息",
-    "aerospace": "产业面：五角大楼证实中国近期测试了在轨动能反卫星武器（Reuters 首报，细节未公开），太空防务需求叙事偏正，但没有直接订单；SpaceX 在 Starbase 数据中心规划约 4.3GW Bloom 燃料电池（空气许可申请，非采购合同，金额未披露）。基本面验证点：AVAV（12-08）、PL（12-10）财报。",
-    "autonomous": "产业面偏正：Motional（现代控股）12-02 在拉斯维加斯 Uber 上开始无安全员运营，拉斯维加斯成为第一个 Uber 上有两家无人驾驶合作方的美国城市；据 Teslarati 标题，加州 CPUC 投票为 Tesla / Zoox / Waymo 机场接客扫清道路（未查到投票原文，细节未查证）。三浪价格面仍“尚未启动”。"
-   },
-   "watch": [
-    {
-     "t": "NVDA",
-     "why": "CNBC 称 10-Q 延期叠加黄仁勋证词加重投资者焦虑，10-Q 最晚 12-09、12-10 再次作证；前收 138.81（12-04 −7.8%），处 2027 前瞻区间下沿 94.22 ~ 中值 170.01 之间。"
-    },
-    {
-     "t": "AVGO",
-     "why": "12-09 盘后财报：公司指引 Q4 收入约 348 亿美元、AI 芯片 217 亿美元（同比 +236%），FY26 每季 AI 收入仅超指引 1%~4%；前收 317.18（−7.8%），处 2027 区间下沿 264.03 ~ 中值 388.46 之间。"
-    },
-    {
-     "t": "ADBE",
-     "why": "12-09 财报，一致预期 EPS 6.33；信号“关注买点”、热度 23；前收 218.60，处 2027 区间下沿 166.09 ~ 中值 267.73 之间。"
-    },
-    {
-     "t": "SNPS",
-     "why": "12-08 盘后财报，一致预期 EPS 约 4.12、收入约 25.6 亿美元，核心检验管理层承诺的 EDA 有机增长两位数；前收 406.45（−4.6%），处 2027 区间下沿 343.07 ~ 中值 497.80 之间。"
-    },
-    {
-     "t": "AVAV",
-     "why": "12-08 盘后 FQ2：一致预期收入约 5.05 亿美元，全年指引 21.25~22.25 亿美元、在手订单创纪录 15 亿美元，但下半年交付集中、预算时点不确定；股价自 9 月财报后跌约 35%，前收 104.06，处 2027 区间下沿 74.33 ~ 中值 127.45 之间，热度 17。"
-    },
-    {
-     "t": "CIEN",
-     "why": "12-10 盘前财报：指引 Q4 收入 17.5 亿 ±0.5 亿美元，市场看点是积压订单能否超过 100 亿美元和 FY27 营业利润率 25%~27% 目标；前收 278.01，处 2027 区间下沿 242.17 ~ 中值 340.49 之间。"
-    },
-    {
-     "t": "PL",
-     "why": "12-10 财报：看大额政府 / 商业合同是否在增加积压订单而不只是消耗；前收 11.31（−7.2%），处 2027 区间下沿 8.92 ~ 中值 12.17 之间，热度 9。"
-    },
-    {
-     "t": "LITE",
-     "why": "激光器短缺线索：公司称 EML 供给仍低于需求约 30%、增量产能已被长约锁定；前收 577.87（−5.7%），处 2027 区间中值 441.98 ~ 上沿 621.35 之间，已高于中值约 31%。"
-    },
-    {
-     "t": "COHR",
-     "why": "同属激光器瓶颈受益方，6 英寸磷化铟线在扩产；周五 −9.5% 收 244.30，信号“关注买点”，处 2027 区间中值 197.04 ~ 上沿 274.60 之间。"
-    },
-    {
-     "t": "IREN",
-     "why": "CNBC 称比特币一个月内腰斩至 4.1 万美元以下（与 AI 发现密码弱点的担忧相关），矿企转型 AI 托管的现金流和抵押能力受压；周五 −11.2% 收 14.48、热度 8，公司仍亏损，前瞻估值区间不适用。"
-    }
-   ],
-   "sources": [
-    [
-     "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony（CNBC）",
-     "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
-    ],
-    [
-     "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears（CNBC）",
-     "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
-    ],
-    [
-     "Tech giants urge shift to post-quantum encryption after US gov't warning（Al Jazeera）",
-     "https://aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"
-    ],
-    [
-     "What to Watch When Broadcom Reports on Dec. 9（Motley Fool）",
-     "https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"
-    ],
-    [
-     "Synopsys must deliver its double-digit EDA promise（Finviz / Earnings Whispers）",
-     "https://finviz.com/news/428731/synopsys-must-deliver-its-double-digit-eda-promise-as-2027-outlook-outruns-the-street"
-    ],
-    [
-     "AeroVironment's record backlog meets a skeptical market（Finviz / Earnings Whispers）",
-     "https://finviz.com/news/428714/aerovironments-record-backlog-meets-a-skeptical-market-as-second-half-ramp-faces-its-test"
-    ],
-    [
-     "Ciena's $10 billion backlog promise faces a skeptical market（Finviz / Earnings Whispers）",
-     "https://finviz.com/news/429297/cienas-10-billion-backlog-promise-faces-a-skeptical-market-after-a-steep-stock-slide"
-    ],
-    [
-     "Planet Labs must prove its record quarter was no fluke（Finviz / Earnings Whispers）",
-     "https://finviz.com/news/429351/planet-labs-must-prove-its-record-quarter-was-no-fluke-as-stock-sinks-39"
-    ],
-    [
-     "Lumentum CEO says the indium phosphide shortage will become worse than memory（Tom's Hardware）",
-     "https://www.tomshardware.com/tech-industry/semiconductors/lumentum-ceo-says-the-indium-phosphide-shortage-will-become-worse-than-memory"
-    ],
-    [
-     "Uber speeds up robotaxi push as Motional goes driverless in Las Vegas（TechCrunch）",
-     "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
-    ],
-    [
-     "Pentagon says China recently tested a space weapon（RealClearDefense）",
-     "https://www.realcleardefense.com/china/articles/pentagon-says-china-recently-tested-a-space-weapon-2026-12-02"
-    ],
-    [
-     "SpaceX to deploy Bloom fuel cells at Starbase data center（DCD）",
-     "https://datacenterdynamics.com/en/news/spacex-to-deploy-bloom-fuel-cells-at-starbase-data-center-in-texas-report"
-    ],
-    [
-     "IonQ Selected for UK’s ProQure National Quantum Computing Program（The Quantum Insider）",
-     "https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program/"
-    ],
-    [
-     "Aegiq Secures £14 Million Contract to Develop Quantum Computer For UK（The Quantum Insider）",
-     "https://thequantuminsider.com/2026/12/05/aegiq-secures-14-million-contract-to-develop-quantum-computer-for-uk/"
-    ],
-    [
-     "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed（CNBC）",
-     "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
-    ],
-    [
-     "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan (DCD)",
-     "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan/"
-    ],
-    [
-     "UK Backs 11 Firms With £140 Million to Build and Test Quantum Computers",
-     "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/"
-    ],
-    [
-     "Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million",
-     "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/"
-    ],
-    [
-     "Diraq Expands Into UK With £14 Million Quantum Computing Contract",
-     "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract/"
-    ],
-    [
-     "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms",
-     "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/"
-    ],
-    [
-     "TechCrunch: Jensen Huang does not recall",
-     "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
-    ],
-    [
-     "Roll Call: Lawmakers want more from Huang after daylong interview",
-     "https://rollcall.com/2026/12/01/lawmakers-want-more-from-huang-after-daylong-interview"
-    ],
-    [
-     "Bloomberg Government: Nvidia Lost Credibility in AI Chip Export Debate: Moolenaar",
-     "https://news.bgov.com/artificial-intelligence/nvidia-lost-credibility-in-ai-chip-export-debate-moolenaar"
-    ],
-    [
-     "OpenAI and Anthropic say newfound cryptography vulnerabilities aren't an immediate threat (TechCrunch)",
-     "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
-    ],
-    [
-     "Joint statement on post-quantum cryptography (OpenAI)",
-     "https://openai.com/index/joint-statement-post-quantum-cryptography/"
-    ]
-   ]
   }
  ],
- "updated": "2026-12-19T06:28",
+ "updated": "2026-12-19T07:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-17",
