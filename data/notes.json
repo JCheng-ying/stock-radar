@@ -2240,6 +2240,10 @@
  "sectors": {
   "ai": [
    {
+    "date": "2026-12-19",
+    "text": "12-19：Anthropic 宣布下一版 Opus 拦截预训练研究、对外研究能力不超过 Opus 5.5，并呼吁 60~90 天立法等待期，被批反竞争（TechCrunch）；继 12-08 加密漏洞研究禁令后又一次按学科关闭能力，前沿模型“对内 / 对外”能力分化成为新的预期面变量。"
+   },
+   {
     "date": "2026-12-18",
     "text": "12-18：MU 财报后 −6.2%，存储预期面在高位走平；AI 公司因资本开支创纪录缩减回购（Bloomberg）；Anthropic 12-21 进入纳斯达克 100，被动买盘约 120 亿美元（JPMorgan 估计）。"
    },
@@ -2254,10 +2258,6 @@
    {
     "date": "2026-12-17",
     "text": "数据中心瓶颈从电力延伸到社区与许可：MSFT 相关园区在新泽西、法国被诉；同时 Samsung 得州投资增至 1,330 亿美元，美国本土先进制程从“台积电一家”走向多家竞争，但 Samsung 仍缺客户。；12-17 盘中：MU 250 亿美元纽约 HBM 封装基地、META Hyperion 再获批 5.2GW 燃气电厂，美国本土 AI 供应链与电力“自建自担”加速；Loudoun 否决 Stack 变电站，许可约束仍在加深。 需求方再添政府：五角大楼据报寻求额外约 500 亿美元算力预算（据 DCD 转述 WaPo，未确认）。"
-   },
-   {
-    "date": "2026-12-16",
-    "text": "AI 机柜组装订单继续加码：JBL 将 FY27 AI 相关收入指引上调到约 276 亿美元（+92%）；同时模型层融资分化——据 Fortune，OpenAI 本轮未募满、投资者转向 Anthropic。"
    }
   ],
   "quantum": [
@@ -2355,9 +2355,9 @@
  "daily": [
   {
    "date": "2026-12-19",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【07:28 更新】隔夜新信息不多。据 Tom's Hardware 标题，特斯拉 Terafab 的研发晶圆厂造价在不到八个月内上调约 167% 至约 80 亿美元，厂房约 200 万平方英尺（细节未查证；公开资料里 8 月公布的是与 SpaceX 合计 168 亿美元的一期投资，两者口径不同）。这是 TSLA 基本面（资本开支）的边际负面、产业面（自研芯片垂直整合）的延续，不改变“股价主要在为 Robotaxi / Optimus 定价”的判断。其余新闻为评论文章或旧数据（Rocket Lab 估值评论、OpenAI 产品安全评论、RIA 历史订单数据），未改变五个面的判断，整体结论与 12-18 相同。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【07:28 更新】隔夜新信息不多。据 Tom's Hardware 标题，特斯拉 Terafab 的研发晶圆厂造价在不到八个月内上调约 167% 至约 80 亿美元，厂房约 200 万平方英尺（细节未查证；公开资料里 8 月公布的是与 SpaceX 合计 168 亿美元的一期投资，两者口径不同）。这是 TSLA 基本面（资本开支）的边际负面、产业面（自研芯片垂直整合）的延续，不改变“股价主要在为 Robotaxi / Optimus 定价”的判断。其余新闻为评论文章或旧数据（Rocket Lab 估值评论、OpenAI 产品安全评论、RIA 历史订单数据），未改变五个面的判断，整体结论与 12-18 相同。【12:28 更新，含 Summizer 新增的 1 篇】据 TechCrunch，Anthropic 联合创始人 Sam McCandlish 宣布下一版 Opus 将拦截预训练相关研究（被拦截时可见地回退到旧模型），目标是对外模型的 AI 研究能力不显著超过 Opus 5.5，并呼吁立法设 60~90 天等待期；Epic CEO Tim Sweeney、David Sacks 等批评其为反竞争（“对内开放、对外关闭”）。这是 AI 板块预期面（政策 / 监管叙事）的又一步收紧，延续 12-18“前沿训练带上政策折扣”的判断；产业面上，外部实验室拿不到“算力乘数”反而更依赖堆芯片和开源权重模型，对基础设施需求不构成压制。五个面整体结论不变，主要影响在 Anthropic 本身（12-21 进入纳斯达克 100）的情绪与舆论，本站股票池无直接受影响公司。",
    "sectors": {
-    "ai": "无重要新信息",
+    "ai": "【12:28】Anthropic 将在下一版 Opus 拦截预训练研究、对外 AI 研究能力封顶在 Opus 5.5 水平（TechCrunch）：预期面（监管 / 竞争格局）收紧，开源权重路线和自建算力的相对吸引力上升；对算力需求是支撑而非压制，板块结论不变。",
     "quantum": "无重要新信息",
     "robotics": "无重要新信息",
     "aerospace": "无重要新信息",
@@ -2377,6 +2377,10 @@
     [
      "Terafab 一期 168 亿美元（Electrek）",
      "https://electrek.co/2026/08/06/tesla-spacex-terafab-grimes-county-16-8-billion/"
+    ],
+    [
+     "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?（TechCrunch）",
+     "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
     ]
    ]
   },
@@ -4810,7 +4814,7 @@
    ]
   }
  ],
- "updated": "2026-12-19T10:28",
+ "updated": "2026-12-19T12:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-17",
