@@ -11020,5 +11020,265 @@
     ]
    }
   ]
+ },
+ "quantum/sc/fpga": {
+  "updated": "2026-12-19",
+  "note": "超导和离子阱量子计算机都靠室温机柜里的 FPGA + 高速数模 / 模数转换器（DAC/ADC）产生控制脉冲、读出量子比特。路线分歧：一是 AMD（赛灵思）RFSoC 这种把 FPGA 和转换器做在一颗芯片上的方案，被 Zurich Instruments、Riverlane、开源 QICK 广泛采用；二是 FPGA + 独立高速转换器（ADI Apollo MxFE），追求更高采样率；三是长期把控制电路搬进低温（cryo-CMOS / 超导控制芯片，如未上市的 SEEQC）。QICK 论文认为未来 5~10 年室温 FPGA 加分立器件仍是主流。上市公司在这里的量子收入占比都极小，属于“顺带受益”。",
+  "companies": {
+   "AMD": {
+    "products": "Zynq UltraScale+ RFSoC、Versal 自适应 SoC、Alveo 加速卡、EPYC CPU",
+    "what": "RFSoC 是把可编程逻辑（FPGA）和多路高速 DAC/ADC 集成在一颗芯片上的器件，能直接产生和采集微波脉冲；量子控制厂商用它来驱动和读出量子比特，并在几微秒内做纠错反馈。",
+    "diff": "唯一把 FPGA 和射频级转换器单片集成并在量子控制领域形成事实标准的大厂；AMD 自己发布了 Zurich Instruments、Quantum Machines、Riverlane 等客户案例（厂商自述）。",
+    "ties": "Zurich Instruments（RFSoC）、Quantum Machines（Versal + EPYC）、Riverlane（纠错解码）、Qblox（12-12 联合演示直连内存反馈，CPU 往返约 2.7 微秒）。",
+    "src": [
+     [
+      "AMD：Zurich Instruments 案例",
+      "https://www.amd.com/content/dam/amd/en/documents/resources/case-studies/zurich-instruments-case-study.pdf"
+     ],
+     [
+      "AMD：Quantum Machines 案例",
+      "https://www.amd.com/content/dam/amd/en/documents/resources/case-studies/quantum-machines-case-study.pdf"
+     ],
+     [
+      "Quantum Computing Report：Qblox 与 AMD 直连内存反馈",
+      "https://quantumcomputingreport.com/qblox-and-amd-demonstrate-direct-to-memory-quantum-feedback-loop-with-vendor-neutral-runtime/"
+     ]
+    ]
+   },
+   "ADI": {
+    "products": "Apollo MxFE（AD9084）混合信号前端",
+    "what": "超高速数模 / 模数转换器，把数字波形变成控制量子比特的微波信号、再把读出信号数字化；配合 FPGA 使用。",
+    "diff": "走“FPGA + 独立转换器”路线，公司技术文章称 4 路 16 位 28 GSPS DAC、4 路 12 位 20 GSPS ADC、多芯片同步 ±10 皮秒、延迟低于 200 纳秒（厂商自述）；采样率高于单片 RFSoC，但需要外接 FPGA。",
+    "ties": "本次未查到具体量子客户的公开来源。",
+    "src": [
+     [
+      "Analog Devices：Apollo MxFE 用于量子控制与读出",
+      "https://www.analog.com/en/resources/technical-articles/enabling-quantum-control-readout-apollo-mxfe.html"
+     ]
+    ]
+   },
+   "TXN": {
+    "products": "数据转换器、时钟与电源芯片",
+    "what": "通用的高速 ADC/DAC、低噪声时钟和电源，可用于测控机柜。",
+    "diff": "本次未查到德州仪器面向量子控制的专门产品或客户来源，归入此零件属行业映射。",
+    "ties": "未查证。",
+    "src": [],
+    "unverified": true
+   },
+   "LSCC": {
+    "products": "低功耗 FPGA",
+    "what": "小型低功耗可编程芯片，常用于控制和接口逻辑。",
+    "diff": "本次未查到 Lattice 用于量子控制系统的公开来源；量子控制主流用的是高端 RFSoC / Versal，Lattice 的产品定位偏低端，归入此零件属行业映射。",
+    "ties": "未查证。",
+    "src": [],
+    "unverified": true
+   },
+   "MCHP": {
+    "products": "FPGA（PolarFire）、时钟与频率器件",
+    "what": "中端 FPGA 和高精度时钟源，后者可为测控系统提供同步基准。",
+    "diff": "本次未查到 Microchip 用于量子控制的公开来源，归入此零件属行业映射。",
+    "ties": "未查证。",
+    "src": [],
+    "unverified": true
+   }
+  },
+  "relations": [
+   {
+    "a": "AMD",
+    "b": "Zurich Instruments",
+    "type": "供应",
+    "desc": "Zurich Instruments 的量子控制平台使用 AMD Zynq UltraScale+ RFSoC。",
+    "src": [
+     "AMD：Zurich Instruments 案例",
+     "https://www.amd.com/content/dam/amd/en/documents/resources/case-studies/zurich-instruments-case-study.pdf"
+    ]
+   },
+   {
+    "a": "AMD",
+    "b": "Quantum Machines",
+    "type": "供应",
+    "desc": "Quantum Machines 的混合控制平台基于 AMD Versal 自适应 SoC 和 EPYC CPU。",
+    "src": [
+     "AMD：Quantum Machines 案例",
+     "https://www.amd.com/content/dam/amd/en/documents/resources/case-studies/quantum-machines-case-study.pdf"
+    ]
+   },
+   {
+    "a": "AMD",
+    "b": "Qblox",
+    "type": "合作",
+    "desc": "12 月联合演示 Qblox Cluster 直连 AMD CPU / GPU / Versal 的内存反馈链路，CPU 往返约 2.7 微秒、GPU 约 4 微秒（厂商自述）。",
+    "src": [
+     "Quantum Computing Report",
+     "https://quantumcomputingreport.com/qblox-and-amd-demonstrate-direct-to-memory-quantum-feedback-loop-with-vendor-neutral-runtime/"
+    ]
+   },
+   {
+    "a": "AMD",
+    "b": "Riverlane",
+    "type": "供应",
+    "desc": "Riverlane 的纠错解码与控制使用 AMD RFSoC 生成脉冲和读出。",
+    "src": [
+     "AMD：Riverlane 案例",
+     "https://www.amd.com/content/dam/amd/en/documents/resources/case-studies/riverlane-case-study.pdf"
+    ]
+   },
+   {
+    "a": "ADI",
+    "b": "AMD",
+    "type": "竞争",
+    "desc": "ADI 的独立高速转换器 + FPGA 方案与 AMD 单片 RFSoC 在量子测控前端形成路线竞争（判断，基于两家技术资料）。",
+    "src": [
+     "Analog Devices：Apollo MxFE 用于量子控制",
+     "https://www.analog.com/en/resources/technical-articles/enabling-quantum-control-readout-apollo-mxfe.html"
+    ]
+   },
+   {
+    "a": "SEEQC",
+    "b": "AMD",
+    "type": "替代",
+    "desc": "低温超导控制芯片等方案长期可能把部分控制搬进稀释制冷机，替代室温 FPGA；QICK 论文认为 5~10 年内室温方案仍是主流。",
+    "src": [
+     "IEEE Spectrum：量子零部件产业",
+     "https://spectrum.ieee.org/quantum-components-industry"
+    ]
+   }
+  ]
+ },
+ "quantum/sc/qpu": {
+  "updated": "2026-12-19",
+  "note": "量子芯片要在专门产线上做约瑟夫森结等超导电路（或硅自旋、光子芯片），制造一致性决定比特质量是否均匀。路线分歧是“自建 / 收购产线”（IBM 在 Albany 300mm 线、IonQ 收购 SkyWater）还是“交给特色代工厂”（格芯 2026 年 5 月成立量子技术业务，服务 PsiQuantum、Xanadu、Quantum Motion 等）。纯量子收入在这些代工厂里占比都很小。",
+  "companies": {
+   "IBM": {
+    "products": "Nighthawk（面向量子优势）、Loon（容错实验芯片）",
+    "what": "IBM 自己设计和制造的超导量子处理器，在纽约 Albany NanoTech 的 300mm 晶圆线上生产。",
+    "diff": "把量子芯片放到 300mm 先进晶圆线，公司称开发速度翻倍、芯片复杂度提升十倍；目标 2029 年交付大规模容错量子计算机（公司口径）。",
+    "ties": "NY CREATES（Albany NanoTech 园区运营方）。",
+    "src": [
+     [
+      "IBM：300mm fab",
+      "https://www.ibm.com/quantum/blog/300mm-fab"
+     ],
+     [
+      "IBM 新闻稿：Nighthawk 与 Loon",
+      "https://newsroom.ibm.com/2025-11-12-ibm-delivers-new-quantum-processors,-software,-and-algorithm-breakthroughs-on-path-to-advantage-and-fault-tolerance"
+     ]
+    ]
+   },
+   "IONQ": {
+    "products": "SkyWater 晶圆厂（含 SC250 超导工艺平台）",
+    "what": "IonQ 2026 年 1 月以约 18 亿美元收购美国代工厂 SkyWater，用来自己造量子芯片，同时继续给其他客户代工。",
+    "diff": "唯一一家把整座代工厂买下来的量子公司；公司称 256 比特芯片设计到样品时间从 9 个月缩到 2 个月、2028 年测试 20 万比特芯片样品（公司预测，未经验证）。SkyWater 也服务 D-Wave、PsiQuantum 等竞争对手，存在客户冲突。",
+    "ties": "SkyWater 现有客户 D-Wave、PsiQuantum；SC250 平台与 Qolab 合作。",
+    "src": [
+     [
+      "HPCwire：IonQ to acquire SkyWater",
+      "https://www.hpcwire.com/off-the-wire/ionq-to-acquire-skywater-in-1-8b-deal-to-expand-us-based-quantum-manufacturing/"
+     ],
+     [
+      "Constellation Research：IonQ acquires SkyWater",
+      "https://www.constellationr.com/insights/news/ionq-acquires-skywater-18-billion-bulks-quantum-chip-foundry"
+     ]
+    ]
+   },
+   "GFS": {
+    "products": "Quantum Technology Solutions 业务、22FDX 等 300mm 平台、硅光工艺",
+    "what": "格芯给量子公司代工芯片：硅自旋量子比特、光子量子芯片和配套控制芯片。",
+    "diff": "2026-05-21 成立量子技术业务，并获美国商务部 3.75 亿美元 CHIPS 研发资助（与里程碑挂钩，五年）；路线中立，同时服务光子、硅自旋等多条路线。",
+    "ties": "PsiQuantum（Malta 工厂专用设备）、Xanadu（10 月多年合作）、Quantum Motion（22FDX 硅量子处理器）；Quantinuum、Google、Microsoft、NVIDIA、Diraq、Equal1 在发布会表态支持。",
+    "src": [
+     [
+      "The Quantum Insider：GlobalFoundries Launches Quantum Technology Solutions",
+      "https://thequantuminsider.com/2026/05/21/globalfoundries-launches-quantum-technology-solutions/"
+     ],
+     [
+      "HPCwire：Xanadu 与格芯合作",
+      "https://www.hpcwire.com/off-the-wire/xanadu-and-globalfoundries-partner-to-scale-photonic-quantum-chip-production/"
+     ],
+     [
+      "DCD：格芯与 Quantum Motion",
+      "https://datacenterdynamics.com/en/news/globalfoundries-and-quantum-motion-partner-on-development-of-quantum-processors"
+     ]
+    ]
+   },
+   "INTC": {
+    "products": "硅自旋量子芯片（Tunnel Falls 系列）",
+    "what": "英特尔用自家晶体管工艺做硅自旋量子比特。",
+    "diff": "本次未查到 2026 年英特尔量子芯片的最新进展来源，保留为路线映射。",
+    "ties": "未查证。",
+    "src": [],
+    "unverified": true
+   },
+   "TSEM": {
+    "products": "特色模拟 / 硅光工艺代工",
+    "what": "Tower 提供硅光和特色模拟工艺，理论上可做光子类量子芯片。",
+    "diff": "本次未查到 Tower 2026 年量子代工的公开来源，归入此零件属行业映射。",
+    "ties": "未查证。",
+    "src": [],
+    "unverified": true
+   }
+  },
+  "relations": [
+   {
+    "a": "IONQ",
+    "b": "SkyWater",
+    "type": "收购",
+    "desc": "IonQ 以约 18 亿美元（每股 35 美元）收购 SkyWater，垂直整合美国量子芯片制造。",
+    "src": [
+     "HPCwire",
+     "https://www.hpcwire.com/off-the-wire/ionq-to-acquire-skywater-in-1-8b-deal-to-expand-us-based-quantum-manufacturing/"
+    ]
+   },
+   {
+    "a": "IONQ",
+    "b": "QBTS",
+    "type": "竞争",
+    "desc": "SkyWater 被 IonQ 收购后仍为 D-Wave 代工，竞争对手的芯片产线归属对手所有，SkyWater CEO 称会继续服务所有客户。",
+    "src": [
+     "Constellation Research",
+     "https://www.constellationr.com/insights/news/ionq-acquires-skywater-18-billion-bulks-quantum-chip-foundry"
+    ]
+   },
+   {
+    "a": "GFS",
+    "b": "PsiQuantum",
+    "type": "供应",
+    "desc": "格芯在 Malta 工厂为 PsiQuantum 安装专用设备、代工光子量子芯片。",
+    "src": [
+     "The Quantum Insider",
+     "https://thequantuminsider.com/2026/05/21/globalfoundries-launches-quantum-technology-solutions/"
+    ]
+   },
+   {
+    "a": "GFS",
+    "b": "Xanadu",
+    "type": "合作",
+    "desc": "2026-10 多年战略合作，面向光子量子芯片量产。",
+    "src": [
+     "HPCwire",
+     "https://www.hpcwire.com/off-the-wire/xanadu-and-globalfoundries-partner-to-scale-photonic-quantum-chip-production/"
+    ]
+   },
+   {
+    "a": "GFS",
+    "b": "Quantum Motion",
+    "type": "供应",
+    "desc": "在 22FDX 300mm 平台上制造硅自旋量子处理器。",
+    "src": [
+     "DCD",
+     "https://datacenterdynamics.com/en/news/globalfoundries-and-quantum-motion-partner-on-development-of-quantum-processors"
+    ]
+   },
+   {
+    "a": "IBM",
+    "b": "NY CREATES",
+    "type": "合作",
+    "desc": "IBM 量子芯片主要在 NY CREATES 的 Albany NanoTech 300mm 线制造。",
+    "src": [
+     "IBM：300mm fab",
+     "https://www.ibm.com/quantum/blog/300mm-fab"
+    ]
+   }
+  ]
  }
 }

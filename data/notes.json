@@ -2,6 +2,11 @@
  "companies": {
   "NVDA": [
    {
+    "date": "2026-12-19",
+    "text": "预期面（政策）：路透标题称特朗普说贝森特与卢特尼克的对华芯片出口分歧已“理顺”，出口执行的不确定性可能下降，但具体规则方向未见细节。",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5"
+   },
+   {
     "date": "2026-12-18",
     "text": "预期面（商业模式）：区域云条款据 DCD 转引 Bloomberg 为海外只租不卖、每 GPU 小时前 5 美元归 Nvidia（未定稿）；收 141.22（+2.5%），在 2027 区间下沿与中值之间。",
     "url": "https://www.datacenterdynamics.com/en/news/nvidia-begins-to-lay-out-terms-for-regional-cloud-providers/"
@@ -20,11 +25,6 @@
     "date": "2026-12-18",
     "text": "预期面（政策 / 商业模式）不确定性略降：区域云条款细节出炉，Vera Rubin 非美出货只租不卖、多年期承诺、每 GPU 小时前 5 美元归 Nvidia（DCD 转引 Bloomberg，条款未定）；收入从一次性销售部分转向持续分成，海外需求是否打折待观察。",
     "url": "https://www.datacenterdynamics.com/en/news/nvidia-begins-to-lay-out-terms-for-regional-cloud-providers/"
-   },
-   {
-    "date": "2026-12-18",
-    "text": "预期面（政策）仍不确定：Lutnick 12-17 就 Nvidia 出口管制在参议院作证，据 Seeking Alpha 标题此前引发的反弹今日降温、股价约 −1.8%（证词细节未查证）。",
-    "url": "https://thenextweb.com/news/lutnick-nvidia-senate-banking-17-december-sworn-interview"
    }
   ],
   "ANET": [
@@ -144,6 +144,11 @@
   ],
   "QNT": [
    {
+    "date": "2026-12-19",
+    "text": "产业面偏正：三篇 Helios 预印本把研究重心转向三维物理模拟和自适应执行；但一周 +33.7% 已高于 2027 前瞻中值，情绪面过热信号（「回调风险」）。",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWGF4NWtJa2tJNDFDa1lTSmlrNDBGLVF0S1lEQWljam1rbFphNTYybE03QTRydk9rcXcxbFBoczRHU3U5TjJfbXUzd0hRQ2I5MmVHbnNOQ3czZDRrcjdVa01TRmdPRG5Cd1lBMW83RnFqWV90NEVrU21vcDJRZU82aEZHLXU1SzhOSi1Rbl9qYkNabEpJRDg3R1Vsdi1BV2FUUXVKbURqQWZUUjF3bGJ6NHB5WmI0Tms0Q3pBZ3lzMFdmWjVoZS1aWXpKYVlhZ0p1cUZ4OENoMUvSAd4BQVVfeXFMTk12eFozdUVXVnFZbUd4NnlGZUdaRmZGaTdJOTBmbllYaGhLcEtEZUx4VDVQa0R1QjZOT0doRjZkdXJ5X1pKOEVNUnNzNHlXYzU5akF4ODFVRVR2TTFyVjNHOG1VMm04dlVqR3IyZjdtM1g2UE9Vb0J4dkZ0QlVWQTZIdE1JX1YtTlpZR3pJN0tzN2VmUURuX1JOd3daVkRxR0RmY3FYakpabUFhQVJTeUNOTTVjZzQ1OEh2R2QxMDc4d3M4ckZvc1dQRGl4eGhNR21Vd2FsSDBveF9yRUh3?oc=5"
+   },
+   {
     "date": "2026-12-06",
     "text": "产业面小幅偏正：入选英国 ProQure，联合 Nu Quantum、Riverlane 建离子阱容错开发平台（英国本土大规模容错机第一步），金额未披露，基本面影响暂无法量化（新闻稿口径）。",
     "url": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/"
@@ -173,6 +178,11 @@
   ],
   "AMZN": [
    {
+    "date": "2026-12-19",
+    "text": "产业面：SpaceX 用 Falcon 9 再送 24 颗 Amazon Leo 卫星入轨，Leo 部署依赖竞争对手运力，节奏有改善但瓶颈未消除。",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNVUtRHVaWVRQTkVJNzNLVFFlX2J6VDd2Z2Q4X2pnYWpHblJkQmhZLVpsalFuVFd5THVYOFZKOFY5YkJmaFdKSUg2SGg4b3VVSl80aUV3RTJpZGF0cnEtdHZrejMwVlhhU2o5LXg4Z2JFWnlvVHY0RmtGNmJDU2lURlVPRkhFT3d2M2s2OWtuMXlnNHB6?oc=5"
+   },
+   {
     "date": "2026-12-18",
     "text": "产业面偏正（据标题，细节未查证）：与竞争对手 Zipline 签约扩大无人机配送，自建 Prime Air 之外引入合作运力，低空配送规模化节奏可能加快。",
     "url": ""
@@ -191,11 +201,6 @@
     "date": "2026-12-14",
     "text": "资金面边际偏正：据 FT 获英伟达最长 364 天的先进 GPU 付款期（金额为数百亿美元级），推迟 AI 资本开支的现金流出；双方未置评。",
     "url": "https://www.marketscreener.com/news/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft-reports-ce7850dedf8df72c"
-   },
-   {
-    "date": "2026-12-14",
-    "text": "基本面 / 资金面（融资结构）中性偏正：BXDC 以 14.2 亿美元收购 AWS 密西西比 JAN 园区 4 栋（199.2MW），一半用 CMBS 融资、AWS 12 年租约，AWS 以售后回租把建筑资本开支移出表外。",
-    "url": "https://www.datacenterdynamics.com/en/news/blackstone-to-purchase-four-buildings-at-amazons-jan-campus-in-mississippi-for-142bn/"
    }
   ],
   "WULF": [
@@ -283,6 +288,11 @@
   ],
   "RKLB": [
    {
+    "date": "2026-12-19",
+    "text": "情绪面：Starship 12-20 双回收试飞是航天小盘的事件变量，成败会影响板块情绪；RKLB 自身基本面本周无新变化。",
+    "url": "https://teslanorth.com/2026/12/14/spacex-starship-flight-16-december-20-double-catch/"
+   },
+   {
     "date": "2026-12-18",
     "text": "产业面↑（已确认）：完成约 80 亿美元收购 Iridium，并执行 2.66 亿美元太空军合同的首次发射；收 59.93（+5.6%），高于 2027 中值。",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOekJlXzRHYzlsdEVHYXdJVmpqM0VBYmE4bmJKZE1hdnoxRmk3N0k4NVh2M25zUU9JemxSc1A3RlkzSmlOVUpzdlBiS1YyQjZNdEo1bWIwNmZWQkRLOTNIVEJTd3ZIS2NZQXFxaFB2YXRiTTJISi1zTndER2wxeWc4dmI3bmNfVmhRWmtaSnhPTE1najhCRmVtQkN5MFRncUMwSmVtTkpYMlhLT00zc0l4TXduQ0VNS19E?oc=5"
@@ -301,11 +311,6 @@
     "date": "2026-12-16",
     "text": "情绪面偏负：据 Seeking Alpha 标题在 FCC 批准 Iridium 收购、Viasat 合同后盘中跌约 10%（原因未查证），利好兑现式回落，产业面判断不变。",
     "url": "https://seekingalpha.com/symbol/RKLB/news?source=feed_symbol_RKLB"
-   },
-   {
-    "date": "2026-12-16",
-    "text": "产业面 / 基本面偏正：获 Viasat 5.91 亿美元合同为 Equatys 建 160 个卫星平台（潜在追加约 10 亿美元），D2D 链从频谱（Iridium）延伸到批量制造。",
-    "url": "https://www.datacenterdynamics.com/en/news/rocket-lab-secures-591m-viasat-contract-to-build-satellites-for-equatys/"
    }
   ],
   "ASTS": [
@@ -404,6 +409,11 @@
   "TSLA": [
    {
     "date": "2026-12-19",
+    "text": "预期面（安全 / 监管）偏负：Cybercab 12-15 撞护栏后 Round Rock、Pflugerville 服务一度封锁，局部恢复后高速路段仍受限、公司未发声明——扩区快于高速场景验证。",
+    "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/"
+   },
+   {
+    "date": "2026-12-19",
     "text": "基本面（资本开支）边际↓：据 Tom's Hardware 标题 Terafab 研发晶圆厂造价八个月内上调约 167% 至约 80 亿美元（细节未查证，与 8 月公布的 168 亿美元一期口径不同）。",
     "url": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex"
    },
@@ -421,11 +431,6 @@
     "date": "2026-12-18",
     "text": "情绪面 / 监管小幅变化：Cybercab 事故据标题警方称车辆采取“规避动作”（细节未查证），但 NHTSA 记录上线约两个月 8 起事故，扩区节奏的监管约束未解除。",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQanNza2prcGNWUGtvMmVQZm0xVXJrTFAwa2NvcTh3N1doVEtFSGUwQUlPYkhMNF82SUJQb2dNd2ZHMkxKRWdmMXFzZDdMUS1wTFVvbENmeHBOUG9KU3FnMi0tWFg5SHV5Q1ZvLURIUFJZVlU5V2FweTVPdUJqV3NJR2pDU3pjdkJzOUNiSDFsTWRDMmNpeWNwU3Fmc0xKNW8?oc=5"
-   },
-   {
-    "date": "2026-12-16",
-    "text": "预期面 / 情绪面偏负：据 Electrek 标题，Round Rock Robotaxi 上线约两周后因事故暂停（细节未查证），Robotaxi 扩区节奏的安全约束重新显现。",
-    "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/"
    }
   ],
   "MSFT": [
@@ -789,6 +794,11 @@
   ],
   "PANW": [
    {
+    "date": "2026-12-19",
+    "text": "资金面：同属 BofA“反 AI 交易”逻辑，一周 +10.8%、触发「回调风险」，处 2027 前瞻中值~上沿；基本面数据本周未变。",
+    "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories"
+   },
+   {
     "date": "2026-12-03",
     "text": "情绪面 / 预期面（偏正）：Anthropic 格密码发现 + NSA 与八家科技公司催促后量子迁移，安全股普涨，PANW +14.2%；CNBC 引 Unit 42 案件量增四倍，是需求侧证据，但 ARR 数据未变。",
     "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
@@ -807,11 +817,6 @@
     "date": "2026-11-23",
     "text": "产业面向下（判断）：CRWD+ZS 把端点与网络安全合并为一个平台，直接对标 PANW 的平台化路线；股价仍低于 2027 前瞻下沿。",
     "url": "https://siliconangle.com/2026/11/23/crowdstrikes-zscaler-deal-is-a-44b-vote-for-platformization-and-a-long-term-threat-to-palo-alto-networks/"
-   },
-   {
-    "date": "2026-11-19",
-    "text": "预期面修复：财报次日 +6.4% 至 361.73，大盘下跌中逆势，但仍低于 2027 前瞻下沿 448.59。",
-    "url": "https://www.cnbc.com/2026/11/19/palo-alto-networks-earnings-applied-compute.html"
    }
   ],
   "AMPX": [
@@ -1277,6 +1282,11 @@
   ],
   "CRWD": [
    {
+    "date": "2026-12-19",
+    "text": "资金面：BofA 把网络安全称为“反 AI 交易”，资金把安全股当作 AI 风险的对冲；股价一周 +10.3%、触发「回调风险」，高于 2027 前瞻中值。",
+    "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories"
+   },
+   {
     "date": "2026-12-18",
     "text": "预期面（卖方）↑：据 Seeking Alpha，Wells Fargo、Wedbush 列为 2027 首选，+5.8% 收 255.14，高于 2027 中值；信号仍为「回调风险」。",
     "url": "https://seekingalpha.com/symbol/CRWD/news?source=feed_symbol_CRWD"
@@ -1295,11 +1305,6 @@
     "date": "2026-11-23",
     "text": "资金面 / 预期面：全股票收购 ZS 后股价 −8.9%，市场为稀释与整合定价；产业面上平台化逻辑被分析师视为对 PANW 的长期威胁。",
     "url": "https://siliconangle.com/2026/11/23/crowdstrikes-zscaler-deal-is-a-44b-vote-for-platformization-and-a-long-term-threat-to-palo-alto-networks/"
-   },
-   {
-    "date": "2026-11-23",
-    "text": "产业面 / 预期面：全股票约 439 亿美元收购 Zscaler，合并 ARR 超 100 亿美元；三季度净新增 ARR 4.19 亿美元创纪录，基本面向上，整合与稀释是新变量。",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm"
    }
   ],
   "AAOI": [
@@ -1794,6 +1799,11 @@
   ],
   "UBER": [
    {
+    "date": "2026-12-19",
+    "text": "预期面偏负（叙事）：Cramer 以 Waymo / Tesla 逼近为由看空；与此同时 Waymo 在华盛顿特区受阻，头部无人车自营扩张受地方监管牵制，两者方向相反。",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcDZfdEFyYU0tb0RpYTlYZjZJT0xpQjJUZnc5Y0NWbFJqWFV2R1NseTJGaXBzOVV3RW4yZ3JpRF9XM2ZGQUZhbXpNSmRSU0gyZnlJcWRjaEM2eE9ZWnBDZDNFN3ZKam9QX0JyOEZiUlVDUVdyRUhfbm5DM3cwV0xYU19WajlVcnJiTVowNFJRajlFTXByQ2ZBQzQycnNMZVdBdXloaFdhWHBiTHF2QmZ2ZklULVB5OVhFUTl1SlROUHRpU3RuOWJxRTU0QXBNaEVCMW1aaUZIVFdzLS01SFJwZkdwZk5XckxR?oc=5"
+   },
+   {
     "date": "2026-12-02",
     "text": "产业面偏正：Motional 在拉斯维加斯经 Uber 开启完全无人驾驶，平台聚合路径多一个落地城市。",
     "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
@@ -2241,7 +2251,7 @@
   "ai": [
    {
     "date": "2026-12-19",
-    "text": "12-19：Anthropic 宣布下一版 Opus 拦截预训练研究、对外研究能力不超过 Opus 5.5，并呼吁 60~90 天立法等待期，被批反竞争（TechCrunch）；继 12-08 加密漏洞研究禁令后又一次按学科关闭能力，前沿模型“对内 / 对外”能力分化成为新的预期面变量。"
+    "text": "资金面：Goldman 称 AI 资本开支约占 2026 年标普盈利增长一半；BofA 把网络安全定位为“反 AI 交易”。政策面：对华芯片出口内部分歧据称已理顺（路透标题）。"
    },
    {
     "date": "2026-12-18",
@@ -2330,6 +2340,10 @@
   ],
   "autonomous": [
    {
+    "date": "2026-12-19",
+    "text": "Tesla Cybercab 在 Round Rock 撞护栏后服务一度封锁、高速路段受限（Electrek）：Robotaxi 扩区速度与安全验证之间的张力，预期面（监管）偏负。"
+   },
+   {
     "date": "2026-12-18",
     "text": "12-18：Tesla Cybercab 在德州无人驾驶名单上超过 Waymo、Hyundai Robotaxi 完全无人；纽约成立 Robotaxi 工作组并收紧测试规则，监管分化。"
    },
@@ -2344,10 +2358,6 @@
    {
     "date": "2026-12-14",
     "text": "Swiss Re 第三份研究（2.207 亿英里）显示 Waymo 人身伤害理赔少 95.2%、财产理赔少 93.7%；特斯拉迈阿密 Cybercab 开始公开载客、中国 FSD 订阅仍未上线——安全数据与商业化地域同时推进，产业面偏正。"
-   },
-   {
-    "date": "2026-12-11",
-    "text": "Rivian D2 给 Uber 的 Robotaxi 2028 年起投放首批 1 万辆；Wells Fargo 以 Robotaxi 竞争为由下调 Uber、Lyft，市场开始把自动驾驶当作对网约车平台的替代。"
    }
   ]
  },
@@ -2355,32 +2365,108 @@
  "daily": [
   {
    "date": "2026-12-19",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【07:28 更新】隔夜新信息不多。据 Tom's Hardware 标题，特斯拉 Terafab 的研发晶圆厂造价在不到八个月内上调约 167% 至约 80 亿美元，厂房约 200 万平方英尺（细节未查证；公开资料里 8 月公布的是与 SpaceX 合计 168 亿美元的一期投资，两者口径不同）。这是 TSLA 基本面（资本开支）的边际负面、产业面（自研芯片垂直整合）的延续，不改变“股价主要在为 Robotaxi / Optimus 定价”的判断。其余新闻为评论文章或旧数据（Rocket Lab 估值评论、OpenAI 产品安全评论、RIA 历史订单数据），未改变五个面的判断，整体结论与 12-18 相同。【12:28 更新，含 Summizer 新增的 1 篇】据 TechCrunch，Anthropic 联合创始人 Sam McCandlish 宣布下一版 Opus 将拦截预训练相关研究（被拦截时可见地回退到旧模型），目标是对外模型的 AI 研究能力不显著超过 Opus 5.5，并呼吁立法设 60~90 天等待期；Epic CEO Tim Sweeney、David Sacks 等批评其为反竞争（“对内开放、对外关闭”）。这是 AI 板块预期面（政策 / 监管叙事）的又一步收紧，延续 12-18“前沿训练带上政策折扣”的判断；产业面上，外部实验室拿不到“算力乘数”反而更依赖堆芯片和开源权重模型，对基础设施需求不构成压制。五个面整体结论不变，主要影响在 Anthropic 本身（12-21 进入纳斯达克 100）的情绪与舆论，本站股票池无直接受影响公司。",
+   "market": "【14:30 完整研判；周六休市，行情仍为 12-18 收盘，07:28 与 12:28 两次增量已并入，上次研判后 Summizer 无新增文章、alert_log 无新记录】资金面仍为“钱贵（紧缩）”、得分 15：10 年期美债 4.98%（一年 +83bp）、3 个月美债 4.29%（一年 +75bp）、美元指数 106.29（一年 +8.1%）、高收益债相对长期国债近 3 个月 −1.2%，与昨天一致；TIKR 转述 Goldman 称 AI 资本开支约占 2026 年标普盈利增长的一半，指数对资本开支的依赖度很高。情绪面中性偏暖：VIX 17.4（近一年 48% 分位）、CNN 恐贪 40（一周前 28）、综合热度 44，但本页只有 34% 的公司站上 200 日线，周五三巫日的普涨集中在量子、航天、小型核电等投机性小盘，属于情绪修复而不是趋势确认。浪位与昨日收盘一致：AI 一浪“财报已改善、价格未反映”、二浪“启动初期”；量子一浪“价格先行、财报待验证”；航空航天一浪“财报已改善、价格未反映”、二浪“启动初期”；机器人与自动驾驶仅三浪“价格先行、财报待验证”。周末新信息：Tesla Cybercab 12-15 在 Round Rock 撞护栏后服务一度被封锁、高速路段仍受限（Electrek）；特朗普称贝森特与卢特尼克的对华芯片出口分歧已“理顺”（路透标题，细节未查证）；Anthropic 对 Claude 的 AI 研究能力加限制引发业界批评（TechCrunch、The Information）；BofA 把网络安全称为“反 AI 交易”（MarketWatch）；Starship 第 16 次试飞定于 12-20 尝试双回收（待监管批准，若推迟则顺延到 1 月 4 日）。宏观博主（美投，11-28）认为短期关键变量是联储而非 AI 需求，与本站资金面“钱贵”一致；不一致在于情绪面已从恐惧回升到中性，但这主要来自期权到期和投机板块，尚无政策转向。整体结论不变：需求端（资本开支）仍在扩张、资金面偏紧，周五的反弹需要下周的广度和 Anthropic 进入纳斯达克 100（12-21）后的资金流来确认。",
    "sectors": {
-    "ai": "【12:28】Anthropic 将在下一版 Opus 拦截预训练研究、对外 AI 研究能力封顶在 Opus 5.5 水平（TechCrunch）：预期面（监管 / 竞争格局）收紧，开源权重路线和自建算力的相对吸引力上升；对算力需求是支撑而非压制，板块结论不变。",
-    "quantum": "无重要新信息",
-    "robotics": "无重要新信息",
-    "aerospace": "无重要新信息",
-    "autonomous": "【07:28】TSLA：据 Tom's Hardware 标题 Terafab 研发晶圆厂造价升至约 80 亿美元（+167%，细节未查证），资本开支压力边际上升；现价 393.33 位于 2027 前瞻区间（114.7 / 322.0 / 797.2）的中值~上沿。"
+    "ai": "预期面（政策）两条相反方向的消息：① 路透标题称特朗普说贝森特与卢特尼克的对华芯片出口分歧已“理顺”，11 月两人曾因 Megaspeed 黑名单公开分歧（Al Jazeera）——若属实，出口规则的执行不确定性下降，但具体方向（收紧还是放宽）未见细节；② Anthropic 限制对外模型的 AI 研究能力，被批评为反竞争（TechCrunch），前沿模型的政策 / 舆论折扣加深。资金面：Goldman 称 AI 资本开支约占今年标普盈利增长一半（据 TIKR 转述），资本开支一旦放缓会传导到整个指数；BofA 把网络安全定位为对冲 AI 的“反向交易”，CRWD、PANW、ZS、NET 等现已触发「回调风险」。NVDA 收 141.22，位于 2027 前瞻区间 95.8 / 173.0 / 254.1 的下沿~中值。",
+    "quantum": "产业面：Quantum Computing Report 报道 Quantinuum 发布三篇 Helios 预印本，研究重心从二维基准测试转向三维物理模拟和自适应执行（细节未逐篇核对）；此前公开的 Helios 自适应综合征提取把双比特门用量减少约 33%（PostQuantum）。这属于技术里程碑，不改变 2027 年收入预期；QNT 周五 +16.2%、一周 +33.7%，收 67.7，高于 2027 前瞻中值 56.8，已触发「回调风险」，一浪仍是“价格先行、财报待验证”。",
+    "robotics": "无重要新信息（周六）。三浪“价格先行、财报待验证”，一、二浪尚未启动。",
+    "aerospace": "Starship 第 16 次试飞定于 12-20 尝试首次双回收（船与助推器都用塔臂接住），载 24 颗 Starlink V3，第 15 次只接住了船、助推器爆炸，这次增加了返场和着陆燃料余量（Tesla North、Aerospace Global News）；能否成功和是否推迟（顺延到 1 月 4 日）是下周航天小盘情绪面的主要变量。SpaceX 用 Falcon 9 再送 24 颗 Amazon Leo 卫星入轨（WESH），竞争对手之间的运力合作说明发射运力仍是星座部署的瓶颈，产业面不变。二浪“启动初期”。",
+    "autonomous": "预期面（安全 / 监管）偏负：Tesla Cybercab 12-15 在 Round Rock 一处 45 英里时速路段撞上护栏端头，无人受伤，次日该区域与 Pflugerville 显示“服务封锁”，12-17 起局部恢复但高速路段仍受限，特斯拉未发声明（Electrek、Drive Tesla Canada）。这发生在奥斯汀服务区扩大 56% 后两周，说明扩区速度快于车辆在高速场景的验证（判断）。Waymo 在华盛顿特区遇阻、费城申请网约车许可（据 WJLA、Hoodline 标题，细节未查证）；Jim Cramer 以 Waymo / Tesla 逼近为由看空 UBER（24/7 Wall St.）。三浪“价格先行、财报待验证”。"
    },
    "watch": [
     {
      "t": "TSLA",
-     "why": "Terafab 研发晶圆厂造价据报上调 167% 至约 80 亿美元（细节未查证）；收 393.33（+4.6%），高于 2027 前瞻中值 322.0 约 22%，处中值~上沿。"
+     "why": "Cybercab 12-15 撞护栏、Round Rock 服务一度封锁、高速路段仍受限；另据报 Terafab 研发晶圆厂造价升至约 80 亿美元。收 393.33（+4.6%，一周 +12.7%），高于 2027 前瞻中值 322.0 约 22%，处中值~上沿（114.7 / 322.0 / 797.2）。"
+    },
+    {
+     "t": "NVDA",
+     "why": "路透标题称对华芯片出口分歧已“理顺”，叠加董事会就黄仁勋复任咨询国安官员的治理线索。收 141.22（一周 +10.7%），处 2027 前瞻下沿~中值（95.8 / 173.0 / 254.1），离中值约 +22%。"
+    },
+    {
+     "t": "CRWD",
+     "why": "BofA 把网络安全称为“反 AI 交易”；周五 +5.8%、一周 +10.3%，收 255.14，已触发「回调风险」，高于 2027 前瞻中值 208.8，处中值~上沿（143.4 / 208.8 / 330.4）。"
+    },
+    {
+     "t": "PANW",
+     "why": "同属 BofA“反 AI 交易”逻辑；收 487.45（一周 +10.8%），「回调风险」，处 2027 前瞻中值~上沿（211.1 / 399.0 / 709.5）。"
+    },
+    {
+     "t": "QNT",
+     "why": "三篇 Helios 预印本（Quantum Computing Report）是技术进展；股价一周 +33.7% 至 67.7，「回调风险」，高于 2027 前瞻中值 56.8，处中值~上沿（40.6 / 56.8 / 85.2）。"
+    },
+    {
+     "t": "RKLB",
+     "why": "Starship 12-20 双回收试飞是航天板块情绪面的事件变量；RKLB 收 59.93（+5.6%），刚完成 Iridium 收购，处 2027 前瞻中值~上沿（36.5 / 50.3 / 71.7）。"
+    },
+    {
+     "t": "AMZN",
+     "why": "SpaceX 再送 24 颗 Amazon Leo 卫星入轨，运力依赖竞争对手；收 264.38，信号「谨慎」，处 2027 前瞻中值~上沿（137.1 / 216.4 / 340.8）。"
+    },
+    {
+     "t": "UBER",
+     "why": "Cramer 以 Waymo / Tesla 逼近为由看空；同时 Waymo 扩城仍受地方监管牵制。收 59.83（一周 −0.9%），处 2027 前瞻下沿~中值（40.1 / 73.3 / 122.0），离中值约 +22%。"
     }
    ],
    "sources": [
     [
-     "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months（Tom's Hardware）",
-     "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex"
+     "Tesla suspends Robotaxi in Round Rock after crash（Electrek）",
+     "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/"
     ],
     [
-     "Terafab 一期 168 亿美元（Electrek）",
-     "https://electrek.co/2026/08/06/tesla-spacex-terafab-grimes-county-16-8-billion/"
+     "Tesla Cybercab crash, Round Rock restrictions（Drive Tesla Canada）",
+     "https://driveteslacanada.ca/news/tesla-cybercab-crash-round-rock-robotaxi-restrictions/"
     ],
     [
-     "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?（TechCrunch）",
+     "Trump says Bessent, Lutnick 'straightened out' China chip export dispute（Reuters，经 Google 新闻）",
+     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5"
+    ],
+    [
+     "Bessent vs Lutnick: Who is winning the China chip debate?（Al Jazeera）",
+     "https://www.aljazeera.com/economy/2026/11/17/bessent-vs-lutnick-who-is-winning-the-china-chip-debate"
+    ],
+    [
+     "Why cybersecurity stocks are a ‘contra-AI trade’（MarketWatch）",
+     "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories"
+    ],
+    [
+     "AI Capex ‘About Half of S&P Earnings Growth in 2026,’ per Goldman（TIKR）",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRnNkNUhOWkd4WjhiUG5XY0xOMlBjSTJ6eHNZSHNiUzdfS2Y4eGlCa1FUNlVtV21EaFFYWEdjcjM0QkpMRnNIOWowQ3M5YXJaWkFmd1FmR1RuTkJEUU1CVzBmeUcxQy10a19OVEJuNC1nQ2dVam9VMzFwZlQ2TzJ2cVFOb0lCQXRIZkJTOGJMaHYzSEtwa3ZUSmRGUlYzN2NzYjdBYjFKTFhWQXN2ajFmVVRGbnk2elNYWXdieU9iUU00M0k?oc=5"
+    ],
+    [
+     "Starship Flight 16 Dec 20 double catch（Tesla North）",
+     "https://teslanorth.com/2026/12/14/spacex-starship-flight-16-december-20-double-catch/"
+    ],
+    [
+     "SpaceX targets double Starship catch on Flight 16（Aerospace Global News）",
+     "https://aerospaceglobalnews.com/news/spacex-targets-double-starship-catch-flight-16/"
+    ],
+    [
+     "SpaceX delivers 24 more Amazon Leo satellites（WESH）",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNVUtRHVaWVRQTkVJNzNLVFFlX2J6VDd2Z2Q4X2pnYWpHblJkQmhZLVpsalFuVFd5THVYOFZKOFY5YkJmaFdKSUg2SGg4b3VVSl80aUV3RTJpZGF0cnEtdHZrejMwVlhhU2o5LXg4Z2JFWnlvVHY0RmtGNmJDU2lURlVPRkhFT3d2M2s2OWtuMXlnNHB6?oc=5"
+    ],
+    [
+     "Quantinuum’s Three Helios Preprints（Quantum Computing Report）",
+     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWGF4NWtJa2tJNDFDa1lTSmlrNDBGLVF0S1lEQWljam1rbFphNTYybE03QTRydk9rcXcxbFBoczRHU3U5TjJfbXUzd0hRQ2I5MmVHbnNOQ3czZDRrcjdVa01TRmdPRG5Cd1lBMW83RnFqWV90NEVrU21vcDJRZU82aEZHLXU1SzhOSi1Rbl9qYkNabEpJRDg3R1Vsdi1BV2FUUXVKbURqQWZUUjF3bGJ6NHB5WmI0Tms0Q3pBZ3lzMFdmWjVoZS1aWXpKYVlhZ0p1cUZ4OENoMUvSAd4BQVVfeXFMTk12eFozdUVXVnFZbUd4NnlGZUdaRmZGaTdJOTBmbllYaGhLcEtEZUx4VDVQa0R1QjZOT0doRjZkdXJ5X1pKOEVNUnNzNHlXYzU5akF4ODFVRVR2TTFyVjNHOG1VMm04dlVqR3IyZjdtM1g2UE9Vb0J4dkZ0QlVWQTZIdE1JX1YtTlpZR3pJN0tzN2VmUURuX1JOd3daVkRxR0RmY3FYakpabUFhQVJTeUNOTTVjZzQ1OEh2R2QxMDc4d3M4ckZvc1dQRGl4eGhNR21Vd2FsSDBveF9yRUh3?oc=5"
+    ],
+    [
+     "Waymo hits roadblock in DC（WJLA）",
+     "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQQnpZdFJmZmRsSlpjVVBwbVRPdXBXQlZUb2JRZ1lwcG43enN5UGgwWHBVcmM1eWtKUlNDQVdtdEFBMmZvekkwR2U3eUkxTno3T0ozNndVeXhPQkpyNENQZDJ5SGhaRU9XeWo5UnI5dzhxVm5kY1Iza2ZId1g1ZFAwUk5FaV9mM3N5aXZJUGt6bmw2dndrME9ydy1CSjVJZlJ6NkhZaW1JZUxMcWFJdXExRnk3QXFBbDg5SGg1c1BteTV2MzB2T0VKZUdEcDI2WXFISXN4dGJmTFRveks0SzFNUEhpYnRWOWFuTXEzNkdrRVVTRDF5NFU0RDhjNVhUZGt6X0tIVmNXMV90T0QtOUVPZzFfamt6RXNqekVIQTROcjhuUGZRaW0xVmhHQ3lVRjlSaHcxbXpUQmptSDV3bXhacUQweC13NEFL?oc=5"
+    ],
+    [
+     "Waymo Files for Philadelphia Ride-Hailing License（Hoodline）",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZkxweTM0Sy1KMTQ1bVpYNkhBaXNEbXlKQ0RqX28wZi1GXzBfUTNhTzdWT3FfOUpETU1xNG9wMnNybXNCbDFOWmo2eUpRNU8tRFFBMXVuenVrc21Fdy1mZHZtNGhsR2pwaUxmRUFkQjBuRnFKakY2WmdJeWd0MG83c0pYb3VCS3VlRGxIRHVva2VKUXBDVEQwMEt1bUFRVVU?oc=5"
+    ],
+    [
+     "Jim Cramer Says Avoid Uber as Robotaxis Close In（24/7 Wall St.）",
+     "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcDZfdEFyYU0tb0RpYTlYZjZJT0xpQjJUZnc5Y0NWbFJqWFV2R1NseTJGaXBzOVV3RW4yZ3JpRF9XM2ZGQUZhbXpNSmRSU0gyZnlJcWRjaEM2eE9ZWnBDZDNFN3ZKam9QX0JyOEZiUlVDUVdyRUhfbm5DM3cwV0xYU19WajlVcnJiTVowNFJRajlFTXByQ2ZBQzQycnNMZVdBdXloaFdhWHBiTHF2QmZ2ZklULVB5OVhFUTl1SlROUHRpU3RuOWJxRTU0QXBNaEVCMW1aaUZIVFdzLS01SFJwZkdwZk5XckxR?oc=5"
+    ],
+    [
+     "Is Anthropic restricting AI research…?（TechCrunch）",
      "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    ],
+    [
+     "Tesla R&D Terafab cost jumps 167%（Tom's Hardware）",
+     "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex"
     ]
    ]
   },
@@ -4814,7 +4900,7 @@
    ]
   }
  ],
- "updated": "2026-12-19T12:28",
+ "updated": "2026-12-19T14:27",
  "trend": {
   "NVDA": {
    "date": "2026-12-17",
@@ -5021,12 +5107,16 @@
    ]
   },
   "AMZN": {
-   "date": "2026-12-02",
+   "date": "2026-12-19",
    "dir": "分化",
-   "text": "AWS 在加速，re:Invent 上同时扩 GPU（2027~2028 年约 200 万块英伟达 GPU）和自研芯片（Trainium3SR、Trainium4 预计 2027 下半年）；Leo 宣布在华盛顿州投入近 20 亿美元，港口新工厂 2028 年投产、二代卫星产能扩大三倍以上（公司公告）。逆风：资本开支高企、市场不再无条件买单；Leo 的瓶颈是运力（Vulcan 11 月失利、New Glenn 发射台修复中），新增产能要到 2028 年才落地（判断）。",
+   "text": "AWS 在加速，re:Invent 上同时扩 GPU（2027~2028 年约 200 万块英伟达 GPU）和自研芯片（Trainium3SR、Trainium4 预计 2027 下半年）；Leo 宣布在华盛顿州投入近 20 亿美元，港口新工厂 2028 年投产、二代卫星产能扩大三倍以上（公司公告）。逆风：资本开支高企、市场不再无条件买单；Leo 的瓶颈是运力（Vulcan 11 月失利、New Glenn 发射台修复中），新增产能要到 2028 年才落地（判断）。 12-19：SpaceX 用 Falcon 9 再送 24 颗 Leo 卫星入轨，运力瓶颈靠竞争对手缓解，部署节奏改善，但运力依赖本身是风险（判断）。现价 264.38 处 2027 前瞻中值~上沿（137.1 / 216.4 / 340.8）。",
    "miss": "Anthropic 上市后的股权价值重估、Trainium 拉低的 AWS 毛利率不在 EPS 预期里；Leo 扩产带来的额外资本开支、FCC 部署期限风险也不在一致预期中（判断）。",
    "watch": "AWS 增速和利润率、资本开支指引、Leo 在轨卫星数与发射节奏、Trainium 对外销售进展。",
    "src": [
+    [
+     "WESH：SpaceX delivers 24 more Amazon Leo satellites to orbit",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNVUtRHVaWVRQTkVJNzNLVFFlX2J6VDd2Z2Q4X2pnYWpHblJkQmhZLVpsalFuVFd5THVYOFZKOFY5YkJmaFdKSUg2SGg4b3VVSl80aUV3RTJpZGF0cnEtdHZrejMwVlhhU2o5LXg4Z2JFWnlvVHY0RmtGNmJDU2lURlVPRkhFT3d2M2s2OWtuMXlnNHB6?oc=5"
+    ],
     [
      "Amazon：Amazon Leo to build satellite facility at Port of Seattle, R&D hub in Bellevue",
      "https://aboutamazon.com/news/amazon-leo/amazon-leo-satellite-factory-seattle-bellevue"
@@ -5251,12 +5341,20 @@
    ]
   },
   "UBER": {
-   "date": "2026-12-02",
+   "date": "2026-12-19",
    "dir": "分化",
-   "text": "它在赌“自动驾驶公司需要 Uber 的需求网络”：已接入 Waymo、Zoox、文远知行、小马智行、Lucid + Nuro，12-02 Motional 在拉斯维加斯经 Uber 开启完全无人驾驶，拉斯维加斯成为 Uber 上同时有 Motional 与 Zoox 的首个美国城市（TechCrunch）。逆风：Waymo 在多数城市自营，特斯拉自建网络并在扩大服务区，头部玩家可能绕开平台（判断）。",
+   "text": "它在赌“自动驾驶公司需要 Uber 的需求网络”：已接入 Waymo、Zoox、文远知行、小马智行、Lucid + Nuro，12-02 Motional 在拉斯维加斯经 Uber 开启完全无人驾驶，拉斯维加斯成为 Uber 上同时有 Motional 与 Zoox 的首个美国城市（TechCrunch）。逆风：Waymo 在多数城市自营，特斯拉自建网络并在扩大服务区，头部玩家可能绕开平台（判断）。 12-19：Cramer 以 Waymo / Tesla 自营 Robotaxi 逼近为由看空（24/7 Wall St.）；但同周 Tesla Cybercab 在 Round Rock 出事故后限行、Waymo 在华盛顿特区受阻，说明无人车自营扩张受安全和地方监管牵制，平台模式的过渡期可能比看空者假设的长（判断）。现价 59.83 处 2027 前瞻下沿~中值（40.1 / 73.3 / 122.0）。",
    "miss": "估值基于现有网约车业务的盈利，没有反映头部自动驾驶公司自营后 Uber 长期抽成率被压低的风险，也没有反映平台为争取无人车伙伴可能承担的车队资本开支（判断）。",
    "watch": "接入无人车的城市数和订单占比、Waymo 自营与合作的比例、自动驾驶相关资本承诺。",
    "src": [
+    [
+     "24/7 Wall St.：Jim Cramer Says Avoid Uber as Waymo and Tesla Robotaxis Close In",
+     "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcDZfdEFyYU0tb0RpYTlYZjZJT0xpQjJUZnc5Y0NWbFJqWFV2R1NseTJGaXBzOVV3RW4yZ3JpRF9XM2ZGQUZhbXpNSmRSU0gyZnlJcWRjaEM2eE9ZWnBDZDNFN3ZKam9QX0JyOEZiUlVDUVdyRUhfbm5DM3cwV0xYU19WajlVcnJiTVowNFJRajlFTXByQ2ZBQzQycnNMZVdBdXloaFdhWHBiTHF2QmZ2ZklULVB5OVhFUTl1SlROUHRpU3RuOWJxRTU0QXBNaEVCMW1aaUZIVFdzLS01SFJwZkdwZk5XckxR?oc=5"
+    ],
+    [
+     "WJLA：Waymo hits roadblock in DC",
+     "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQQnpZdFJmZmRsSlpjVVBwbVRPdXBXQlZUb2JRZ1lwcG43enN5UGgwWHBVcmM1eWtKUlNDQVdtdEFBMmZvekkwR2U3eUkxTno3T0ozNndVeXhPQkpyNENQZDJ5SGhaRU9XeWo5UnI5dzhxVm5kY1Iza2ZId1g1ZFAwUk5FaV9mM3N5aXZJUGt6bmw2dndrME9ydy1CSjVJZlJ6NkhZaW1JZUxMcWFJdXExRnk3QXFBbDg5SGg1c1BteTV2MzB2T0VKZUdEcDI2WXFISXN4dGJmTFRveks0SzFNUEhpYnRWOWFuTXEzNkdrRVVTRDF5NFU0RDhjNVhUZGt6X0tIVmNXMV90T0QtOUVPZzFfamt6RXNqekVIQTROcjhuUGZRaW0xVmhHQ3lVRjlSaHcxbXpUQmptSDV3bXhacUQweC13NEFL?oc=5"
+    ],
     [
      "TechCrunch：Motional goes driverless in Las Vegas via Uber",
      "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
@@ -5264,12 +5362,20 @@
    ]
   },
   "TSLA": {
-   "date": "2026-12-15",
+   "date": "2026-12-19",
    "dir": "分化",
-   "text": "市场给的倍数远高于按增速应得的倍数，股价的大部分是在给 Robotaxi 和 Optimus 定价，而不是卖车。公司正在把重心从车转向 Robotaxi（明年拆除 Cybertruck 产线），但自营 Robotaxi 规模仍很小、Cybercab 仍待监管豁免。 12-06：奥斯汀服务区一个月内第二次扩大，至约 690 平方英里（+56%，媒体按地图测算），北扩到 Round Rock；但车队规模仍未披露，批评者称扩区只是“在少量车辆外画更大的圈”。合并传闻仍无已宣布协议。现价 410.65 高于 2027 前瞻中值约 22%（判断：这部分是事件与期权定价）。 12-07：SEC 文件确认与 SpaceX 的合并谈判因估值等条款分歧终止、特斯拉特别委员会解散，盘前跌约 8%——此前一周的合并溢价被移除，股价重新回到由 Robotaxi / Optimus 期权价值定价。 12-14：迈阿密 Cybercab 12-10 开始公开载客（首次走出德州），英文支持页把中国列入 FSD 订阅市场，但中国官网仍只卖买断版、客服称未接到通知；收涨 3.8% 至 362.57 美元。Stifel 目标价 491→426 美元，中国前 11 个月零售约 −16%。同日 Swiss Re 研究显示 Waymo 理赔大幅低于人类司机，竞争对手的安全数据先行（判断：对整个 Robotaxi 赛道的监管接受度偏正，对特斯拉的相对位置中性偏负）。判断维持“分化”。 12-15：据 Reuters，欧盟成员国投票支持辅助驾驶全欧推广（待欧委会公布），盘前约 +2.4%；加拿大 HW3 集体诉讼为法律逆风。判断维持“分化”。",
+   "text": "市场给的倍数远高于按增速应得的倍数，股价的大部分是在给 Robotaxi 和 Optimus 定价，而不是卖车。公司正在把重心从车转向 Robotaxi（明年拆除 Cybertruck 产线），但自营 Robotaxi 规模仍很小、Cybercab 仍待监管豁免。 12-06：奥斯汀服务区一个月内第二次扩大，至约 690 平方英里（+56%，媒体按地图测算），北扩到 Round Rock；但车队规模仍未披露，批评者称扩区只是“在少量车辆外画更大的圈”。合并传闻仍无已宣布协议。现价 410.65 高于 2027 前瞻中值约 22%（判断：这部分是事件与期权定价）。 12-07：SEC 文件确认与 SpaceX 的合并谈判因估值等条款分歧终止、特斯拉特别委员会解散，盘前跌约 8%——此前一周的合并溢价被移除，股价重新回到由 Robotaxi / Optimus 期权价值定价。 12-14：迈阿密 Cybercab 12-10 开始公开载客（首次走出德州），英文支持页把中国列入 FSD 订阅市场，但中国官网仍只卖买断版、客服称未接到通知；收涨 3.8% 至 362.57 美元。Stifel 目标价 491→426 美元，中国前 11 个月零售约 −16%。同日 Swiss Re 研究显示 Waymo 理赔大幅低于人类司机，竞争对手的安全数据先行（判断：对整个 Robotaxi 赛道的监管接受度偏正，对特斯拉的相对位置中性偏负）。判断维持“分化”。 12-15：据 Reuters，欧盟成员国投票支持辅助驾驶全欧推广（待欧委会公布），盘前约 +2.4%；加拿大 HW3 集体诉讼为法律逆风。判断维持“分化”。 12-19：Cybercab 12-15 在 Round Rock 撞护栏（无人受伤），该区域服务一度封锁、高速路段仍受限，距服务区扩大 56% 仅两周；另据 Tom's Hardware 标题 Terafab 研发晶圆厂造价升至约 80 亿美元。安全事件和资本开支两条线都是边际负面，但不改变“股价主要在为 Robotaxi / Optimus 期权定价”的结构；现价 393.33 高于 2027 前瞻中值 322.0 约 22%。判断维持“分化”。",
    "miss": "前瞻区间按汽车 EPS 算，反映不了 Robotaxi / Optimus 的期权价值——上下两个方向都是：兑现则远高于区间，失败则倍数会大幅压缩。",
    "watch": "Robotaxi 车队规模和无安全员城市数、单位里程订单量；Cybercab 监管豁免；加州机场接客许可（CPUC 正式公告）；合并终止后马斯克时间与资源分配的表态。",
    "src": [
+    [
+     "Electrek：Tesla suspends Robotaxi in Round Rock after crash",
+     "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/"
+    ],
+    [
+     "Tom's Hardware：Terafab 研发晶圆厂造价 +167%",
+     "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex"
+    ],
     [
      "Reuters：Tesla assisted driving system wins EU-wide approval",
      "https://www.rte.ie/news/business/2026/1215/1602984-teslas-assisted-driving-system-wins-eu-wide-approval/"
@@ -5285,22 +5391,6 @@
     [
      "CBS News：Tesla and SpaceX end merger talks",
      "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/"
-    ],
-    [
-     "TechCrunch：Tesla, SpaceX call off merger over valuation",
-     "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
-    ],
-    [
-     "Basenor：Tesla Expands Austin Robotaxi Zone 56% to 690 Square Miles",
-     "https://www.basenor.com/blogs/news/tesla-expands-austin-robotaxi-zone-56-to-690-square-miles"
-    ],
-    [
-     "Drive Tesla Canada：Tesla expands Austin Robotaxi geofence",
-     "https://driveteslacanada.ca/news/tesla-robotaxi-austin-geofence-expansion/"
-    ],
-    [
-     "Yahoo Finance：Anthropic, Tesla shares rise as tech stocks continue strong comeback",
-     "https://finance.yahoo.com/markets/stocks/articles/anthropic-tesla-shares-rise-tech-170044425.html"
     ]
    ]
   },
@@ -5363,15 +5453,19 @@
    ]
   },
   "CEG": {
-   "date": "2026-11-08",
+   "date": "2026-12-19",
    "dir": "顺风",
-   "text": "核电是数据中心最理想的电源（全天、零碳），与微软、Meta、谷歌都签了长期协议，是电力里确定性最高的一类。",
-   "miss": "中期选举后数据中心面临地方阻力，FERC 对核电站直供数据中心有限制；这些影响新合同的签约节奏，不影响已签合同。",
-   "watch": "新签购电协议、机组增容进度、FERC 规则。",
+   "text": "核电仍是数据中心最理想的全天候零碳电源；三季度更新显示公司签下首份 270 兆瓦 Peak+ 协议、以 7.15 亿美元收购 609 兆瓦罗德岛燃气电厂，并推进增容与重启（ANS）；Futurum 提到能源部对核电增容的 50 亿美元有条件贷款承诺。逆风是中期选举后民主党控制国会，数据中心建设和核电直供面临地方与监管阻力，股价一周 +21.1% 已在中值以上。",
+   "miss": "现价 273.67 处 2027 前瞻中值~上沿（180.5 / 255.2 / 354.6）。区间按一致预期算，没有反映新购电协议签约节奏的政治风险（地方反对、FERC 直供规则），也没有反映电价周期高点时长期合约重新定价的上行空间（判断）。",
+   "watch": "新签购电协议的规模与价格、增容与重启进度、FERC 关于核电站直供数据中心的规则。",
    "src": [
     [
-     "CNBC：民主党横扫国会，交易员押注数据中心建设放缓",
-     "https://www.cnbc.com/2026/11/03/stock-market-today-live-updates.html"
+     "ANS：Constellation Q3 updates: New Peak+, uprates, restart, midterm elections",
+     "https://www.ans.org/news/2026-11-12/article-8576/constellation-q3-updates-new-peak-uprates-restart-midterm-elections/"
+    ],
+    [
+     "Futurum：Constellation's Nuclear PPAs Make It the Grid Backbone for AI",
+     "https://futurumgroup.com/insights/constellations-nuclear-ppas-make-it-the-grid-backbone-for-ai/"
     ]
    ]
   },
@@ -5555,12 +5649,20 @@
    ]
   },
   "PANW": {
-   "date": "2026-12-03",
+   "date": "2026-12-19",
    "dir": "分化",
-   "text": "顺风：AI 带来的攻击面扩大正变成采购理由——国土安全部长在国会警告 AI 驱动攻击后安全股集体上涨；一季度收入约 34.4 亿美元（+39%）、NGS ARR 97.3 亿美元（+66%，高于自身指引），全年收入指引从 141~142 亿上调到 145.2~145.7 亿美元。逆风：高增速很大部分来自 CyberArk 等并表，全年 NGS ARR 指引只有 +26%~27%（TradingKey 指出 66% 不可持续）；GAAP 经营利润从 3.09 亿降到 9,600 万美元，又以约 45 亿美元全股票收购 Applied Compute，股本继续扩张。 11-23：CRWD 宣布全股票收购 ZS，SiliconANGLE 分析师认为这是对平台化的投票、长期威胁 PANW——竞争者从“单品类联盟”变成“直接对标的平台”，产业面逆风加大（判断）。 11-30：Anthropic 后量子加密“理论攻击”传闻带动安全股，PANW +10.1%（CIBR +3.6%）；传闻指向格密码的理论弱点，若属实是加速后量子迁移的采购理由，但当天涨幅属情绪面，基本面数据未变（判断）。 12-03：再涨 14.2% 至 461.91，仍低于 2027 前瞻下沿 555；Unit 42 案件量增四倍（CNBC）是需求侧证据。两次单日暴涨都由“AI 破解密码”叙事触发，基本面数据尚未跟上（判断）。",
-   "miss": "12-03 收 461.91 仍低于 2027 前瞻下沿 555；区间没有反映连续全股票收购的稀释与整合费用、CRWD+ZS 平台竞争对定价的压力；反过来也没有反映后量子迁移若成为强制采购时的有机增长上修（判断）。",
+   "text": "顺风：AI 带来的攻击面扩大正变成采购理由——国土安全部长在国会警告 AI 驱动攻击后安全股集体上涨；一季度收入约 34.4 亿美元（+39%）、NGS ARR 97.3 亿美元（+66%，高于自身指引），全年收入指引从 141~142 亿上调到 145.2~145.7 亿美元。逆风：高增速很大部分来自 CyberArk 等并表，全年 NGS ARR 指引只有 +26%~27%（TradingKey 指出 66% 不可持续）；GAAP 经营利润从 3.09 亿降到 9,600 万美元，又以约 45 亿美元全股票收购 Applied Compute，股本继续扩张。 11-23：CRWD 宣布全股票收购 ZS，SiliconANGLE 分析师认为这是对平台化的投票、长期威胁 PANW——竞争者从“单品类联盟”变成“直接对标的平台”，产业面逆风加大（判断）。 11-30：Anthropic 后量子加密“理论攻击”传闻带动安全股，PANW +10.1%（CIBR +3.6%）；传闻指向格密码的理论弱点，若属实是加速后量子迁移的采购理由，但当天涨幅属情绪面，基本面数据未变（判断）。 12-03：再涨 14.2% 至 461.91，仍低于 2027 前瞻下沿 555；Unit 42 案件量增四倍（CNBC）是需求侧证据。两次单日暴涨都由“AI 破解密码”叙事触发，基本面数据尚未跟上（判断）。 12-19：BofA 把网络安全称为“几乎在任何情景下都能赢的反 AI 交易”（MarketWatch）；BofA 9 月报告曾上调多家目标价但维持中性评级，认为 AI 安全溢价已部分反映。股价一周 +10.8%，信号转为「回调风险」——这一轮上涨主要来自资金面（对冲需求），基本面数据未变（判断）。",
+   "miss": "现价 487.45 处 2027 前瞻中值~上沿（211.1 / 399.0 / 709.5）；区间没有反映连续全股票收购带来的股本稀释和整合风险，也没有反映“安全股作为 AI 对冲”这一资金面溢价在 AI 交易回暖时可能撤出（判断）。",
    "watch": "二季度 NGS ARR 指引 102.0~102.2 亿美元能否兑现、有机增速（剔除 CyberArk）、GAAP 经营利润率、Applied Compute 收购完成后的股本数。 Anthropic 研究正式发布后的独立评估（是否可实用）、PQC 相关订单是否出现在指引里。",
    "src": [
+    [
+     "MarketWatch：Why cybersecurity stocks are a ‘contra-AI trade’（BofA）",
+     "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories"
+    ],
+    [
+     "BofA 9 月报告解读：AI 安全担忧支撑网络安全估值",
+     "https://www.aicoin.com/en/article/553609"
+    ],
     [
      "CNBC：AI is fueling a cyberattack explosion, the cryptography finding is a 'major earthquake'",
      "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
@@ -5576,18 +5678,6 @@
     [
      "SiliconANGLE：CrowdStrike 收购 Zscaler 是对平台化的投票、长期威胁 Palo Alto",
      "https://siliconangle.com/2026/11/23/crowdstrikes-zscaler-deal-is-a-44b-vote-for-platformization-and-a-long-term-threat-to-palo-alto-networks/"
-    ],
-    [
-     "Palo Alto Networks：2027 财年一季报新闻稿",
-     "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-reports-fiscal-first-quarter-2027-financial"
-    ],
-    [
-     "BigGo：PANW 上调指引、全股票收购 Applied Compute",
-     "https://finance.biggo.com/news/a7523c3b-8062-46b8-b559-85915d2ef929"
-    ],
-    [
-     "TradingKey：PANW 一季报 ARR 大增、GAAP 经营利润下降",
-     "https://www.tradingkey.com/news/earnings/262311769-"
     ]
    ]
   },
@@ -6999,10 +7089,18 @@
   },
   "QNT": {
    "dir": "分化",
-   "text": "顺风：三季度收入 910 万美元（+233%），全年指引上调至 3100~3400 万美元，期末现金 19.4 亿美元，融资能力强；12-03 后量子叙事带动 +27.6% 至 56.15。逆风：净亏损扩大到 1.18 亿美元/季，收入规模相对市值很小，今天的涨幅来自主题外溢而非公司里程碑（判断）。",
-   "miss": "前瞻区间基于很少的分析师和极小的收入基数，对收入预期的微小变化非常敏感；量子主题情绪一旦降温，估值回撤会远大于基本面变化（判断）。",
-   "watch": "季度收入与云合同、现金消耗速度、逻辑量子比特 / 纠错里程碑。",
+   "text": "顺风：三季度收入 910 万美元（+233%），全年指引上调至 3100~3400 万美元，期末现金 19.4 亿美元，融资能力强；12-03 后量子叙事带动 +27.6% 至 56.15。逆风：净亏损扩大到 1.18 亿美元/季，收入规模相对市值很小，今天的涨幅来自主题外溢而非公司里程碑（判断）。 12-19：Quantum Computing Report 报道三篇 Helios 预印本，研究重心从二维基准转向三维物理模拟和自适应执行；此前公开的自适应综合征提取把双比特门用量减少约 33%、执行时间缩短约 23%（PostQuantum）。股价一周 +33.7%，触发「回调风险」。",
+   "miss": "前瞻区间基于很少的分析师和极小的收入基数，对收入预期的微小变化非常敏感；现价 67.7 已高于 2027 中值 56.8，技术里程碑（预印本）不会直接进入收入预期，主题情绪降温时回撤会远大于基本面变化（判断）。",
+   "watch": "季度收入与云合同、现金消耗速度、逻辑量子比特 / 纠错里程碑能否从预印本走向客户可用。",
    "src": [
+    [
+     "Quantum Computing Report：Quantinuum’s Three Helios Preprints",
+     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWGF4NWtJa2tJNDFDa1lTSmlrNDBGLVF0S1lEQWljam1rbFphNTYybE03QTRydk9rcXcxbFBoczRHU3U5TjJfbXUzd0hRQ2I5MmVHbnNOQ3czZDRrcjdVa01TRmdPRG5Cd1lBMW83RnFqWV90NEVrU21vcDJRZU82aEZHLXU1SzhOSi1Rbl9qYkNabEpJRDg3R1Vsdi1BV2FUUXVKbURqQWZUUjF3bGJ6NHB5WmI0Tms0Q3pBZ3lzMFdmWjVoZS1aWXpKYVlhZ0p1cUZ4OENoMUvSAd4BQVVfeXFMTk12eFozdUVXVnFZbUd4NnlGZUdaRmZGaTdJOTBmbllYaGhLcEtEZUx4VDVQa0R1QjZOT0doRjZkdXJ5X1pKOEVNUnNzNHlXYzU5akF4ODFVRVR2TTFyVjNHOG1VMm04dlVqR3IyZjdtM1g2UE9Vb0J4dkZ0QlVWQTZIdE1JX1YtTlpZR3pJN0tzN2VmUURuX1JOd3daVkRxR0RmY3FYakpabUFhQVJTeUNOTTVjZzQ1OEh2R2QxMDc4d3M4ckZvc1dQRGl4eGhNR21Vd2FsSDBveF9yRUh3?oc=5"
+    ],
+    [
+     "PostQuantum：Quantinuum Helix 纠错码与自适应综合征提取",
+     "https://postquantum.com/industry-news/quantinuum-helix-compact-qec-code-computes/"
+    ],
     [
      "The Quantum Insider：Quantinuum 上调收入指引",
      "https://thequantuminsider.com/2026/11/05/quantinuum-raises-revenue-outlook-after-landing-its-largest-cloud-agreement/"
@@ -7012,7 +7110,7 @@
      "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
     ]
    ],
-   "date": "2026-12-03"
+   "date": "2026-12-19"
   },
   "AI": {
    "dir": "逆风",
@@ -7906,6 +8004,40 @@
     [
      "NRC：Oklo Aurora Powerhouse 预申请活动页面",
      "https://www.nrc.gov/reactors/new-reactors/advanced/who-were-working-with/pre-application-activities/oklo-aurora-powerhouse"
+    ]
+   ]
+  },
+  "KVHI": {
+   "date": "2026-12-19",
+   "dir": "分化",
+   "text": "KVH 已从卖海事天线转成卖 Starlink 等低轨卫星的海事通信服务：一、二季度收入同比各约 +27%，三季度服务收入 +30%、产品收入 +79%，全年收入指引收窄到 1.37~1.43 亿美元、调整后 EBITDA 1300~1500 万美元（Quartr 摘要）。顺风是船队换用低轨卫星的渗透；逆风是它本质上是 Starlink 的转售商，毛利和定价受上游左右——12-01 起上调 Starlink 套餐价，公司预计服务收入上升但服务毛利率下降、毛利额基本不变。",
+   "miss": "前瞻区间（2027：7.5 / 10.0 / 13.0）按一致预期外推增长，没有反映对单一上游（Starlink）的依赖：上游直接面向船东销售或调整数据池价格都会压缩中间商利润；另外上半年为 Starlink 数据池预付约 2200 万美元，现金流受承诺量牵制（判断）。",
+   "watch": "服务收入增速与服务毛利率、Starlink 数据池使用率、库存减值是否继续。",
+   "src": [
+    [
+     "Quartr：KVH Industries Q3 2026 earnings summary",
+     "https://quartr.com/events/kvh-industries-inc-kvhi-q3-2026_ofn9mJD0"
+    ],
+    [
+     "24/7 Wall St.：KVH Q3 2026 revenue beats, EPS misses on write-downs",
+     "https://247wallst.com/cards/kvh-industries-q3-2026-earnings-kvhi-01m6nzp1sa16w8p3tr7gstbys5"
+    ]
+   ]
+  },
+  "GILT": {
+   "date": "2026-12-19",
+   "dir": "分化",
+   "text": "Gilat 在 11-10 把 2026 年收入指引从 5.0~5.2 亿美元下调到 4.55~4.75 亿美元、调整后 EBITDA 6100~6300 万美元，原因是低轨和同步轨道卫星的研制与发射推迟、网络设备订单后移（Zacks）。顺风在国防：三季度国防收入同比 +53%，12-14 又宣布多笔军用卫星通信订单；待完成的 Comtech 收购预计让 2027 年国防收入翻倍以上。",
+   "miss": "前瞻区间（2027：4.5 / 6.5 / 9.4）没有充分反映卫星运营商资本开支节奏的不确定（客户星座推迟会直接推迟地面设备订单），以及收购 Comtech 带来的整合与负债风险；反过来，国防订单的放量也可能快于商用一致预期（判断）。",
+   "watch": "商用卫星网络订单是否恢复、国防收入增速、Comtech 交割与整合后的利润率。",
+   "src": [
+    [
+     "Zacks：Gilat cuts its 2026 revenue outlook",
+     "https://zacks.com/stock/news/3036328/gilat-cuts-its-2026-revenue-outlook-can-growth-rebound-in-2027"
+    ],
+    [
+     "Finviz：Gilat secures orders for military SATCOM systems",
+     "https://finviz.com/news/433033/gilat-secures-multiple-millions-of-dollars-in-orders-for-military-satcom-systems-and-infrastructure-support"
     ]
    ]
   }
