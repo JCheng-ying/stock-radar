@@ -11280,5 +11280,285 @@
     ]
    }
   ]
+ },
+ "ai/assistant/orchestr": {
+  "updated": "2026-12-20",
+  "note": "把 GPU 集群“管起来”的软件分两派：一派从企业私有云出发（Nutanix、Red Hat OpenShift、NetApp / Everpure 存储），卖的是让企业在自己机房里跑 AI 推理；另一派是大型云自带的调度（Azure 等），不单独收费。路线分歧在于推理是留在企业私有环境还是上公有云，以及存储层要不要自己做向量化 / RAG。",
+  "companies": {
+   "NTNX": {
+    "products": "Nutanix Enterprise AI（NAI）、Nutanix Kubernetes Platform（NKP）、Nutanix Unified Storage",
+    "what": "让企业在自己的机房或私有云里部署大模型推理：一套软件把服务器、GPU、存储和 Kubernetes 容器统一管理，模型以 NVIDIA NIM 微服务形式跑起来。",
+    "diff": "从超融合（计算 + 存储一体）虚拟化起家，承接从 VMware 迁出的客户；NAI 可跑在任何 CNCF 认证的 Kubernetes 上，不绑定自家硬件。2026-10 宣布与英伟达、Supermicro、Netris 合作，计划首日支持英伟达 Vera CPU（计划，尚未交付）。",
+    "ties": "英伟达（NIM、NeMo、Vera）、Dell（AI Factory 内可用 NVIDIA AI Enterprise 授权）、Supermicro、Cisco。",
+    "src": [
+     [
+      "Entrepreneur India：Nutanix Announces AI Tie-Ups with Nvidia, Supermicro, Netris",
+      "https://india.entrepreneur.com/business-news/nutanix-announces-ai-tie-ups-with-nvidia-supermicro-netris"
+     ],
+     [
+      "Nutanix：英伟达合作页",
+      "https://www.nutanix.com/partners/technology-alliances/nvidia"
+     ]
+    ]
+   },
+   "IBM": {
+    "products": "Red Hat OpenShift AI（RHOAI 3.x）、Red Hat AI Inference、llm-d 分布式推理",
+    "what": "Red Hat 的 OpenShift 是企业用的 Kubernetes 平台；OpenShift AI 在上面加了模型训练和推理工具，llm-d 把一个大模型的推理拆到多台 GPU 服务器上协同跑，提高 GPU 利用率。",
+    "diff": "走开源路线：llm-d 由 Google、英伟达、IBM Research、CoreWeave 共同发起，Red Hat 负责企业版和支持服务；强调跨公有云 / 私有云一致。",
+    "ties": "英伟达、Google、CoreWeave（llm-d 共同发起方）；IBM 自身咨询业务。",
+    "src": [
+     [
+      "Red Hat：What is llm-d?",
+      "https://redhat.com/en/topics/ai/what-is-llm-d"
+     ],
+     [
+      "Red Hat 文档：Distributed Inference with llm-d",
+      "https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/deploy-llmd_overview"
+     ]
+    ]
+   },
+   "NTAP": {
+    "products": "AFX 分离式全闪存、AI Data Engine（AIDE）",
+    "what": "AI 训练和推理要快速读写海量数据。AFX 是把控制器和容量拆开、可以分别扩容的存储系统；AIDE 在存储层直接做数据同步、敏感数据分类和向量化，让数据不用搬出去就能给大模型做检索增强（RAG）。",
+    "diff": "把“向量化 / RAG 端点”下沉到存储层（AIDE 的 Data Curator 用 NVIDIA NIM 生成向量），与只卖容量和带宽的存储厂商不同；AFX 公司称最高 4TB/s、可扩展到 EB 级，通过 DGX SuperPOD 认证。AIDE 原计划 2026 年一季度正式上市，是否按期上市未查到当期来源。",
+    "ties": "英伟达（AI Data Platform 参考架构、DGX SuperPOD 认证、RTX PRO 服务器）。",
+    "src": [
+     [
+      "TechTarget：NetApp adds AI Data Engine, expands Nvidia partnership",
+      "https://www.techtarget.com/searchstorage/news/366632757/NetApp-adds-AI-Data-Engine-expands-Nvidia-partnership"
+     ],
+     [
+      "NetApp：AFX 产品页",
+      "https://www.netapp.com/afx/"
+     ]
+    ]
+   },
+   "P": {
+    "products": "Everpure（原 Pure Storage）全闪存与数据管理平台",
+    "what": "原 Pure Storage，2026 年 2 月改名 Everpure，并宣布收购数据安全公司 1touch，从卖闪存阵列转向“面向 AI 的数据管理”；股票代码由 PSTG 改为 P（公司公告 4 月 17 日起）。",
+    "diff": "改名本身说明存储厂商都在往数据管理 / 治理上走，与 NetApp AIDE 路线相近。本站链条里记为“代码已无行情”的 PSTG 即此公司。",
+    "ties": "—",
+    "unverified": true,
+    "src": [
+     [
+      "Everpure：Pure Storage becomes Everpure",
+      "https://www.purestorage.com/company/newsroom/press-releases/pure-storage-becomes-everpure.html"
+     ],
+     [
+      "Nasdaq：Everpure to Change Ticker Symbol to P",
+      "https://www.nasdaq.com/press-release/everpure-change-ticker-symbol-p-2026-04-07"
+     ]
+    ]
+   },
+   "MSFT": {
+    "products": "Azure 平台（AKS、Azure AI Foundry 等）",
+    "what": "大型云自带的 GPU 调度与模型托管，客户直接按用量付费，不单独买调度软件。",
+    "diff": "调度能力是云服务的一部分，和私有云软件厂商是替代关系：推理越多上公有云，NTNX / Red Hat 的私有部署空间越小（判断）。",
+    "ties": "OpenAI 等。",
+    "unverified": true,
+    "src": []
+   }
+  },
+  "relations": [
+   {
+    "a": "NTNX",
+    "b": "NVDA",
+    "type": "合作",
+    "desc": "Nutanix Enterprise AI 支持 NIM / NeMo，计划首日支持 Vera CPU",
+    "src": [
+     "Entrepreneur India：Nutanix AI tie-ups",
+     "https://india.entrepreneur.com/business-news/nutanix-announces-ai-tie-ups-with-nvidia-supermicro-netris"
+    ]
+   },
+   {
+    "a": "NTNX",
+    "b": "SMCI",
+    "type": "合作",
+    "desc": "共同设计 8 卡 Blackwell Ultra 私有推理系统（计划）",
+    "src": [
+     "Entrepreneur India：Nutanix AI tie-ups",
+     "https://india.entrepreneur.com/business-news/nutanix-announces-ai-tie-ups-with-nvidia-supermicro-netris"
+    ]
+   },
+   {
+    "a": "IBM",
+    "b": "NVDA",
+    "type": "合作",
+    "desc": "Red Hat 与英伟达、Google、CoreWeave 共同发起 llm-d 分布式推理项目",
+    "src": [
+     "Red Hat：What is llm-d?",
+     "https://redhat.com/en/topics/ai/what-is-llm-d"
+    ]
+   },
+   {
+    "a": "IBM",
+    "b": "CRWV",
+    "type": "合作",
+    "desc": "llm-d 共同发起方",
+    "src": [
+     "Red Hat：What is llm-d?",
+     "https://redhat.com/en/topics/ai/what-is-llm-d"
+    ]
+   },
+   {
+    "a": "NTAP",
+    "b": "NVDA",
+    "type": "合作",
+    "desc": "AFX 通过 DGX SuperPOD 认证，AIDE 用 NIM 做向量化，进入英伟达 AI Data Platform 参考架构",
+    "src": [
+     "TechTarget：NetApp expands Nvidia partnership",
+     "https://www.techtarget.com/searchstorage/news/366632757/NetApp-adds-AI-Data-Engine-expands-Nvidia-partnership"
+    ]
+   },
+   {
+    "a": "NTAP",
+    "b": "P",
+    "type": "竞争",
+    "desc": "都在从存储阵列转向 AI 数据管理",
+    "src": [
+     "Everpure：Pure Storage becomes Everpure",
+     "https://www.purestorage.com/company/newsroom/press-releases/pure-storage-becomes-everpure.html"
+    ]
+   }
+  ]
+ },
+ "ai/chip/bond": {
+  "updated": "2026-12-20",
+  "note": "HBM 是把 12~16 层 DRAM 芯片叠起来，键合设备决定能叠多高、多薄、良率多少。现役主流是热压键合（TCB，韩美半导体占大头），下一代分歧在于：继续改良 TCB（库力索法的无助焊剂 TCB）还是换成铜对铜直接接合的混合键合（BESI + 应用材料）。各家都称自己的路线适合 HBM4/HBM5，换代时间点尚无定论。",
+  "companies": {
+   "KLIC": {
+    "products": "无助焊剂热压键合（Fluxless TCB）、APTURA WSX 面板级系统",
+    "what": "热压键合机用加热加压把芯片叠在一起；库力索法的版本不用助焊剂（用甲酸原位还原），省去清洗步骤、接点更干净，适合 HBM 和先进逻辑封装。",
+    "diff": "主张无助焊剂 TCB 是混合键合之外的“强替代方案”；FY2026 一季度称已装机 120 台 TCB（约一半无助焊剂），预计 FY2026 TCB 收入超 1 亿美元；首台 HBM 设备 2025 年 12 月季度交付某大型存储客户、在美国工厂认证，量产预计 FY2027；2026-11 向两家台湾客户交付面板级无助焊剂系统。",
+    "ties": "大型存储客户（公司未点名）、台湾封装客户。",
+    "src": [
+     [
+      "Yahoo Finance：Kulicke & Soffa Q1 earnings",
+      "https://finance.yahoo.com/news/kulicke-soffa-industries-q1-earnings-015803535.html"
+     ],
+     [
+      "SEMI：Kulicke and Soffa earns 2026 SEMI Award",
+      "https://www.semi.org/en/semi-press-release/kulicke-and-soffa-earns-2026-semi-award-for-north-america-at-semicon-west"
+     ],
+     [
+      "StreetInsider：APTURA WSX 面板级系统",
+      "https://www.streetinsider.com/dr/news.php?id=27370109"
+     ]
+    ]
+   },
+   "AMAT": {
+    "products": "Kinex 一体化芯片对晶圆混合键合系统（与 BESI 合作）",
+    "what": "混合键合不用凸点，直接让上下两层芯片的铜触点和介质层贴合，间距可以做得更小、叠得更薄。应用材料把清洗、等离子活化、量测和 BESI 的键合头整合进一台机器，控制各工序之间的等待时间。",
+    "diff": "卖的是“整套工序”而不是单台键合机；据 BESI 2026 投资者材料转述，应用材料新加坡卓越中心已接待 25 个客户评估，主要 HBM 厂商都在评估混合键合（评估不等于量产订单）。",
+    "ties": "BESI（共同开发）。",
+    "src": [
+     [
+      "Applied Materials：Kinex 产品页",
+      "https://www.appliedmaterials.com/us/en/product-library/kinex-integrated-die-to-wafer-hybrid-bonding-system.html"
+     ],
+     [
+      "CryptoBriefing：Applied Materials and Besi expand partnership",
+      "https://cryptobriefing.com/applied-materials-besi-hybrid-bonding-ai-packaging/"
+     ]
+    ]
+   },
+   "~BESI": {
+    "products": "混合键合机（Datacon 8800 Chameleon 等）、TCB",
+    "what": "荷兰公司，混合键合设备的公认领先者，键合头同时供给应用材料的 Kinex。",
+    "diff": "押注 HBM 和逻辑芯片换代到混合键合；Futurum 2025-10 报告认为 HBM 采用混合键合目前仍有限，时间点取决于更多因素。",
+    "ties": "应用材料（合作开发、股东）。",
+    "unverified": true,
+    "src": [
+     [
+      "Futurum：Hybrid Bonding at Scale",
+      "https://futurumgroup.com/wp-content/uploads/2025/10/Hybrid-Bonding-at-Scale-Powering-the-Next-Era-of-Semiconductor-Packaging.pdf"
+     ],
+     [
+      "TrendForce：hybrid bonder market near $2B by 2028",
+      "https://www.trendforce.com/news/2025/10/07/news-hybrid-bonder-equipment-market-reportedly-near-2b-by-2028-as-korean-makers-race-to-next-gen-hbm-tools/"
+     ]
+    ]
+   },
+   "~韩美半导体": {
+    "products": "TC Bonder 4 / 4.5 Griffin（HBM4）、2.5D TC Bonder、Wide TC Bonder（2027）",
+    "what": "韩国公司，SK 海力士 HBM 产线的主力 TC 键合机供应商。",
+    "diff": "TechInsights 统计 2025 年前三季度 HBM TC 键合机收入份额约 71.2%（2025 年数据）；2026-06 获 SK 海力士 442 亿韩元 HBM4 用 TC Bonder 4.5 订单；混合键合机投入 1000 亿韩元研发、瞄准 HBM6。董事长称 2027 年底 HBM4/5 份额目标 95%（目标，非实绩）。",
+    "ties": "SK 海力士（大客户）、美光。",
+    "src": [
+     [
+      "亚洲经济：Hanmi 71% TC bonder share",
+      "https://view.asiae.co.kr/en/article/2025122209224722092"
+     ],
+     [
+      "Herald：Hanmi SK hynix TC Bonder 4.5 order",
+      "https://biz.heraldcorp.com/article/10778245"
+     ],
+     [
+      "Herald：Hanmi at Semicon Taiwan 2026",
+      "https://biz.heraldcorp.com/article/10860306"
+     ]
+    ]
+   },
+   "COHU": {
+    "products": "测试分选机",
+    "what": "芯片封装后做最终测试时，负责抓取、加温、分选芯片的设备。",
+    "diff": "不直接参与键合，属后道测试环节；本次未查到与 HBM 相关的当期来源。",
+    "ties": "—",
+    "unverified": true,
+    "src": []
+   }
+  },
+  "relations": [
+   {
+    "a": "AMAT",
+    "b": "BESI",
+    "type": "合作",
+    "desc": "共同开发 Kinex 一体化混合键合系统，BESI 提供键合头",
+    "src": [
+     "Applied Materials：Kinex 产品页",
+     "https://www.appliedmaterials.com/us/en/product-library/kinex-integrated-die-to-wafer-hybrid-bonding-system.html"
+    ]
+   },
+   {
+    "a": "韩美半导体",
+    "b": "SK 海力士",
+    "type": "供应",
+    "desc": "2026-06 获 442 亿韩元 HBM4 用 TC Bonder 4.5 订单",
+    "src": [
+     "Herald：Hanmi SK hynix order",
+     "https://biz.heraldcorp.com/article/10778245"
+    ]
+   },
+   {
+    "a": "KLIC",
+    "b": "韩美半导体",
+    "type": "竞争",
+    "desc": "HBM 用 TCB：库力索法以无助焊剂 TCB 切入，首台 HBM 设备在客户认证中",
+    "src": [
+     "Fintool：KLIC Q1 2026",
+     "https://fintool.com/app/research/companies/KLIC/earnings/Q1 2026"
+    ]
+   },
+   {
+    "a": "KLIC",
+    "b": "BESI",
+    "type": "替代",
+    "desc": "无助焊剂 TCB 与混合键合是下一代 HBM 的两条竞争路线",
+    "src": [
+     "Insider Monkey：KLIC Q1 2026 call",
+     "https://www.insidermonkey.com/blog/kulicke-and-soffa-industries-inc-nasdaqklic-q1-2026-earnings-call-transcript-1690157/"
+    ]
+   },
+   {
+    "a": "韩美半导体",
+    "b": "BESI",
+    "type": "竞争",
+    "desc": "韩美开发混合键合机瞄准 HBM6，BESI 在混合键合领先",
+    "src": [
+     "TrendForce：hybrid bonder market",
+     "https://www.trendforce.com/news/2025/10/07/news-hybrid-bonder-equipment-market-reportedly-near-2b-by-2028-as-korean-makers-race-to-next-gen-hbm-tools/"
+    ]
+   }
+  ]
  }
 }
