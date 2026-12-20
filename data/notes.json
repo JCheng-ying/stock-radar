@@ -2,6 +2,11 @@
  "companies": {
   "NVDA": [
    {
+    "date": "2026-12-20",
+    "text": "预期面（政策）偏负：参院一致通过芯片出口管制法案包并送众议院（12-21 表决需三分之二多数），出口执法与位置核验要求可能由行政规则升级为法律，政策逆风持续时间拉长；英伟达此前已支持防走私要求，增量有限。",
+    "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+   },
+   {
     "date": "2026-12-19",
     "text": "预期面（政策）：路透标题称特朗普说贝森特与卢特尼克的对华芯片出口分歧已“理顺”，出口执行的不确定性可能下降，但具体规则方向未见细节。",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5"
@@ -20,11 +25,6 @@
     "date": "2026-12-18",
     "text": "预期面（治理 / 政策）逆风延续：据标题向国会说明复任黄仁勋的经过、涉及与特朗普政府的接触（细节未查证）；商务部实体清单新增 47 个名称（含 Megaspeed Indonesia），走私执法继续收紧。",
     "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
-   },
-   {
-    "date": "2026-12-18",
-    "text": "预期面（政策 / 商业模式）不确定性略降：区域云条款细节出炉，Vera Rubin 非美出货只租不卖、多年期承诺、每 GPU 小时前 5 美元归 Nvidia（DCD 转引 Bloomberg，条款未定）；收入从一次性销售部分转向持续分成，海外需求是否打折待观察。",
-    "url": "https://www.datacenterdynamics.com/en/news/nvidia-begins-to-lay-out-terms-for-regional-cloud-providers/"
    }
   ],
   "ANET": [
@@ -2370,10 +2370,10 @@
  "daily": [
   {
    "date": "2026-12-20",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 1 篇】周日休市，行情仍为 12-18 收盘，资金面（钱贵、得分 15）、情绪面（中性偏暖）与浪位均沿用 12-19 完整研判。新信息只有两条产业面细节：DataCenterDynamics 观点专栏讨论数据中心按 20~30 年寿命建设、而 AI 机架密度已从 10~20kW 升到 100~150kW 以上的时间错配，强化了液冷和电力冗余预留的需求逻辑，但没有新的公司或财务数据；Agility 的 Digit 5 人形机器人公开了更多规格与安全架构（The Robot Report）。两者都不改变五面整体结论；今天的主要变量仍是 Starship 第 16 次试飞（窗口 12-20 15:00 美中部时间）。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 1 篇】周日休市，行情仍为 12-18 收盘，资金面（钱贵、得分 15）、情绪面（中性偏暖）与浪位均沿用 12-19 完整研判。新信息只有两条产业面细节：DataCenterDynamics 观点专栏讨论数据中心按 20~30 年寿命建设、而 AI 机架密度已从 10~20kW 升到 100~150kW 以上的时间错配，强化了液冷和电力冗余预留的需求逻辑，但没有新的公司或财务数据；Agility 的 Digit 5 人形机器人公开了更多规格与安全架构（The Robot Report）。两者都不改变五面整体结论；今天的主要变量仍是 Starship 第 16 次试飞（窗口 12-20 15:00 美中部时间）。 【10:28 更新，含 Summizer 新增的 1 篇】参议院周日凌晨以一致同意通过芯片出口管制法案包（各报道列出的法案不完全一致：AI OVERWATCH、Chip Security、MATCH 三项，部分报道还提到 BLADE 法案和提高违规民事罚款），送众议院；众议院预计 12-21 以暂停规则方式表决、需三分之二多数，结果未定，若未完成需明年 1 月重来（CNBC、The Hill）。这把 NVDA 已有的政策逆风从“行政规则”推进到“立法固化”，属预期面偏负，但位置追踪 / 防走私要求英伟达此前已表态支持，增量有限。Summizer 新文章是 SiliconANGLE 一篇有利益相关的 PQC 迁移专栏（作者经营主权 AI 平台），核心是瓶颈在供应商而非算法，属产业面定性材料。两者都不改变五面整体结论。",
    "sectors": {
-    "ai": "【06:28】产业面（Summizer · DataCenterDynamics 观点）：AI 训练机架密度已到 100~150kW 以上，液冷从小众变主流，部分按传统云业务设计的机房在开工前设计假设就被推翻；作者主张在设计阶段预留电力 / 散热余量与液冷管路，“现在多花 1 美元好过以后多花 10 美元”。这是对液冷、配电改造需求的定性支持，与此前 sidecar 液冷、800VDC 等文章同一方向，无新数字，不改变一浪“财报已改善、价格未反映”的判断。",
-    "quantum": "无重要新信息（周日）。",
+    "ai": "【06:28】产业面（Summizer · DataCenterDynamics 观点）：AI 训练机架密度已到 100~150kW 以上，液冷从小众变主流，部分按传统云业务设计的机房在开工前设计假设就被推翻；作者主张在设计阶段预留电力 / 散热余量与液冷管路，“现在多花 1 美元好过以后多花 10 美元”。这是对液冷、配电改造需求的定性支持，与此前 sidecar 液冷、800VDC 等文章同一方向，无新数字，不改变一浪“财报已改善、价格未反映”的判断。 【10:28】预期面（政策）偏负：参院一致通过芯片出口管制法案包并送众议院，12-21 众院表决需三分之二多数；对 NVDA / AMD 的影响主要是执法和位置核验要求被写进法律、持续时间拉长，而不是新的禁运范围（细节以法案文本为准，各报道列出的法案组成有出入）。",
+    "quantum": "无重要新信息（周日）。【10:28】Summizer · SiliconANGLE 专栏（作者有利益相关）：认为 PQC 迁移的触发因素是 AI 而非量子、真正卡点是供应商没有带日期的迁移方案，受益次序是大型云 / Cloudflare、密钥管理与 HSM 厂商、网络安全平台；并明确攻击仍需“没人造出来的计算机”。对量子硬件公司是中性：不意味着容错量子机更近，不改变一浪“价格先行、财报待验证”。",
     "robotics": "【06:28】产业面：The Robot Report 报道 Agility Digit 5 改用常规前弯膝的新腿（摆线执行器，可反复搬运约 50 磅 / 22.7kg）、电池升级，并配独立安全控制器，可在无物理围栏的情况下靠近人作业；Automate 称续航 90 分钟、充电 9 分钟（与 11 月上市时披露的“续航 20 小时”口径不同，可能是单次续航与日工作时长的区别，未核实）。有媒体称已获约 3 亿美元订单（GCN 标题，细节未查证）。产品成熟度提升属于产业面小幅正面，但人形机器人在动态平衡类机器人的安全标准上仍未定型；三浪仍是“价格先行、财报待验证”。",
     "aerospace": "无新信息；Starship 第 16 次试飞今天 15:00（美中部时间）窗口，结果将决定航天小盘下周的情绪面。",
     "autonomous": "无重要新信息（周日）；Seeking Alpha 一篇 TSLA 技术分析看空评论，属观点文章，不计入。"
@@ -2382,6 +2382,10 @@
     {
      "t": "AGLT",
      "why": "Digit 5 规格与安全架构细节公开（The Robot Report）。现价 13.49、一周 +29.5%、一月 +96.9%，RSI 72.9，位于 2027 前瞻区间 1.29 / 11.08 / 42.42 的中值~上沿（高于中值约 22%），信号「谨慎」、热度 77；2027 年收入一致预期分歧极大（约 170 万~3775 万美元），估值主要靠预期支撑。"
+    },
+    {
+     "t": "NVDA",
+     "why": "参院通过芯片出口管制法案包，12-21 众院表决（需三分之二）。12-18 收 141.22，处 2027 前瞻下沿~中值（95.8 / 173.0 / 254.1），低于中值约 18%。"
     }
    ],
    "sources": [
@@ -2396,6 +2400,18 @@
     [
      "Agility's Digit v5 update brings more safety features, better battery and new knees（Automate）",
      "https://www.automate.org/robotics/industry-insights/agilitys-digit-v5-update-brings-more-safety-features-better-battery-and-new-knees"
+    ],
+    [
+     "CNBC：Senate approves chip export control bills amid Nvidia scandal, sends to House",
+     "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+    ],
+    [
+     "The Hill：Senate passes chip export bills to block China's AI access",
+     "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/"
+    ],
+    [
+     "SiliconANGLE：RSA encryption armageddon? Nobody broke the lock. They dented the spare",
+     "https://siliconangle.com/2026/12/20/rsa-encryption-armageddon-nobody-broke-the-lock-they-dented-the-spare/"
     ]
    ]
   },
@@ -4825,15 +4841,19 @@
    ]
   }
  ],
- "updated": "2026-12-20T09:28",
+ "updated": "2026-12-20T10:28",
  "trend": {
   "NVDA": {
-   "date": "2026-12-17",
+   "date": "2026-12-20",
    "dir": "分化",
-   "text": "顺风：数据中心需求没有新的负面数据，大型云（约占数据中心收入一半以上）不受出口管制新做法影响，AVGO / MU 等同链公司今天反弹。逆风从“下游融资”进一步变成“商业模式改变”：对部分区域云改为自持整机、按期出租（Vera Rubin 起），配合实地检查与位置核验；国会审视扩展到行政部门。12-11 收 127.53（+1.6%），一个月 −26.5%。判断：需求端顺风、交付和收入确认方式逆风，短期由政策与 neocloud 融资链主导。 12-13：USTR Greer 称不会为避免报复而放松对华管制；国会推进芯片位置追踪立法（据 WSJ），英伟达已转为支持行业通用防走私要求；12-15 特朗普—习近平 G20 晚宴，白宫称不预期公告。判断：政策面是持续的慢逆风，而不是一次性事件。 12-14：据 NYT，英伟达与 Nscale 讨论为其西弗吉尼亚园区（对应 Anthropic 最多 446 亿美元的算力合同）提供贷款担保，Nscale 已停工待融资、目标 2027Q1 完成；Jim Chanos 等认为自持出租模式会挤压 CoreWeave、Nebius 等 neocloud。收 123.62 美元（−3.1%）。判断维持“分化”，但逆风的重心从政策转向“为客户兜底融资”（判断）。 12-14 晚：据 FT 给 Amazon 最长 364 天账期，应收约 810 亿美元，‘为客户兜底融资’的判断得到又一条证据。 12-15：据 Reuters 独家，暂停多款合规芯片对华发货（中国及香港上季约 110.5 亿美元收入），原因未披露——政策逆风从“外部限制”变为“公司主动收缩”，近期收入有被下修的风险（判断）。判断维持“分化”。 12-15 晚：特朗普称已就黄仁勋指控与习近平交谈，治理问题政治化——政策与治理两条逆风开始交织（判断）。判断维持“分化”。 12-17：Lutnick 作证焦点转向执法（边际缓和），但参院两党同日要求董事会 1 月公开作证（据 TechCrunch），治理逆风从 CEO 扩到董事会，持续时间延长（判断）。盘中 +11%。判断维持“分化”。 12-17 收盘：+11.8% 收 137.77 美元（处 2027 前瞻下沿 93.41~中值 168.73 之间）；Lutnick 另称下月出规则要求受管制芯片入华可远程“变砖”（据 TechCrunch），给海外客户增加“可被停用”的顾虑；据 Bloomberg 标题向云厂商提出新的收入分成条款。判断维持“分化”。",
+   "text": "顺风：数据中心需求没有新的负面数据，大型云（约占数据中心收入一半以上）不受出口管制新做法影响，AVGO / MU 等同链公司今天反弹。逆风从“下游融资”进一步变成“商业模式改变”：对部分区域云改为自持整机、按期出租（Vera Rubin 起），配合实地检查与位置核验；国会审视扩展到行政部门。12-11 收 127.53（+1.6%），一个月 −26.5%。判断：需求端顺风、交付和收入确认方式逆风，短期由政策与 neocloud 融资链主导。 12-13：USTR Greer 称不会为避免报复而放松对华管制；国会推进芯片位置追踪立法（据 WSJ），英伟达已转为支持行业通用防走私要求；12-15 特朗普—习近平 G20 晚宴，白宫称不预期公告。判断：政策面是持续的慢逆风，而不是一次性事件。 12-14：据 NYT，英伟达与 Nscale 讨论为其西弗吉尼亚园区（对应 Anthropic 最多 446 亿美元的算力合同）提供贷款担保，Nscale 已停工待融资、目标 2027Q1 完成；Jim Chanos 等认为自持出租模式会挤压 CoreWeave、Nebius 等 neocloud。收 123.62 美元（−3.1%）。判断维持“分化”，但逆风的重心从政策转向“为客户兜底融资”（判断）。 12-14 晚：据 FT 给 Amazon 最长 364 天账期，应收约 810 亿美元，‘为客户兜底融资’的判断得到又一条证据。 12-15：据 Reuters 独家，暂停多款合规芯片对华发货（中国及香港上季约 110.5 亿美元收入），原因未披露——政策逆风从“外部限制”变为“公司主动收缩”，近期收入有被下修的风险（判断）。判断维持“分化”。 12-15 晚：特朗普称已就黄仁勋指控与习近平交谈，治理问题政治化——政策与治理两条逆风开始交织（判断）。判断维持“分化”。 12-17：Lutnick 作证焦点转向执法（边际缓和），但参院两党同日要求董事会 1 月公开作证（据 TechCrunch），治理逆风从 CEO 扩到董事会，持续时间延长（判断）。盘中 +11%。判断维持“分化”。 12-17 收盘：+11.8% 收 137.77 美元（处 2027 前瞻下沿 93.41~中值 168.73 之间）；Lutnick 另称下月出规则要求受管制芯片入华可远程“变砖”（据 TechCrunch），给海外客户增加“可被停用”的顾虑；据 Bloomberg 标题向云厂商提出新的收入分成条款。判断维持“分化”。 12-20：参院一致通过芯片出口管制法案包送众议院（12-21 表决需三分之二），政策逆风开始立法固化（判断）。判断维持“分化”。",
    "miss": "前瞻区间按分析师 EPS 外推，没有反映：区域云业务改为出租后收入确认递延、资产留在自身资产负债表上带来的折旧与资金占用；neocloud 客户融资失败导致订单推迟；调查结论可能带来的罚款与出口限制（判断）。",
    "watch": "2027-02-24 财报：数据中心收入里大型云与 neocloud 的占比、是否披露出租式供货的规模与会计处理；Lutnick 12-17 参院作证；Nscale / CoreWeave 融资与项目复工。",
    "src": [
+    [
+     "CNBC：Senate approves chip export control bills amid Nvidia scandal",
+     "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+    ],
     [
      "TechCrunch：Lutnick says he will require tech to 'brick' chips smuggled into China",
      "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
