@@ -227,6 +227,11 @@
   ],
   "AGLT": [
    {
+    "date": "2026-12-20",
+    "text": "产业面小幅正面：Digit 5 公开新腿（可搬约 22.7kg）、电池升级和独立安全控制器，可无围栏近人作业；但股价一月近翻倍、高于 2027 前瞻中值，预期面已提前反映，基本面待订单落地验证。",
+    "url": "https://www.therobotreport.com/agilitys-digit-5-humanoid-has-new-legs-batteries-safety-upgrades/"
+   },
+   {
     "date": "2026-11-08",
     "text": "经与 Churchill Capital Corp XI 合并在纳斯达克上市，募资 4.65 亿美元，用于推出 Digit 5（续航 20 小时、摆线驱动执行器）并扩产。",
     "url": "https://siliconangle.com/2026/11/05/humanoid-robot-maker-agility-robotics-debuts-on-the-nasdaq-after-spac-merger/"
@@ -2363,6 +2368,37 @@
  },
  "margin_debt": null,
  "daily": [
+  {
+   "date": "2026-12-20",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 1 篇】周日休市，行情仍为 12-18 收盘，资金面（钱贵、得分 15）、情绪面（中性偏暖）与浪位均沿用 12-19 完整研判。新信息只有两条产业面细节：DataCenterDynamics 观点专栏讨论数据中心按 20~30 年寿命建设、而 AI 机架密度已从 10~20kW 升到 100~150kW 以上的时间错配，强化了液冷和电力冗余预留的需求逻辑，但没有新的公司或财务数据；Agility 的 Digit 5 人形机器人公开了更多规格与安全架构（The Robot Report）。两者都不改变五面整体结论；今天的主要变量仍是 Starship 第 16 次试飞（窗口 12-20 15:00 美中部时间）。",
+   "sectors": {
+    "ai": "【06:28】产业面（Summizer · DataCenterDynamics 观点）：AI 训练机架密度已到 100~150kW 以上，液冷从小众变主流，部分按传统云业务设计的机房在开工前设计假设就被推翻；作者主张在设计阶段预留电力 / 散热余量与液冷管路，“现在多花 1 美元好过以后多花 10 美元”。这是对液冷、配电改造需求的定性支持，与此前 sidecar 液冷、800VDC 等文章同一方向，无新数字，不改变一浪“财报已改善、价格未反映”的判断。",
+    "quantum": "无重要新信息（周日）。",
+    "robotics": "【06:28】产业面：The Robot Report 报道 Agility Digit 5 改用常规前弯膝的新腿（摆线执行器，可反复搬运约 50 磅 / 22.7kg）、电池升级，并配独立安全控制器，可在无物理围栏的情况下靠近人作业；Automate 称续航 90 分钟、充电 9 分钟（与 11 月上市时披露的“续航 20 小时”口径不同，可能是单次续航与日工作时长的区别，未核实）。有媒体称已获约 3 亿美元订单（GCN 标题，细节未查证）。产品成熟度提升属于产业面小幅正面，但人形机器人在动态平衡类机器人的安全标准上仍未定型；三浪仍是“价格先行、财报待验证”。",
+    "aerospace": "无新信息；Starship 第 16 次试飞今天 15:00（美中部时间）窗口，结果将决定航天小盘下周的情绪面。",
+    "autonomous": "无重要新信息（周日）；Seeking Alpha 一篇 TSLA 技术分析看空评论，属观点文章，不计入。"
+   },
+   "watch": [
+    {
+     "t": "AGLT",
+     "why": "Digit 5 规格与安全架构细节公开（The Robot Report）。现价 13.49、一周 +29.5%、一月 +96.9%，RSI 72.9，位于 2027 前瞻区间 1.29 / 11.08 / 42.42 的中值~上沿（高于中值约 22%），信号「谨慎」、热度 77；2027 年收入一致预期分歧极大（约 170 万~3775 万美元），估值主要靠预期支撑。"
+    }
+   ],
+   "sources": [
+    [
+     "Back to the future: Are we designing data centers for tomorrow or yesterday?（DataCenterDynamics）",
+     "https://www.datacenterdynamics.com/en/opinions/back-to-the-future-are-we-designing-data-centers-for-tomorrow-or-yesterday/"
+    ],
+    [
+     "Agility's Digit 5 humanoid has new legs, batteries, and safety upgrades（The Robot Report）",
+     "https://www.therobotreport.com/agilitys-digit-5-humanoid-has-new-legs-batteries-safety-upgrades/"
+    ],
+    [
+     "Agility's Digit v5 update brings more safety features, better battery and new knees（Automate）",
+     "https://www.automate.org/robotics/industry-insights/agilitys-digit-v5-update-brings-more-safety-features-better-battery-and-new-knees"
+    ]
+   ]
+  },
   {
    "date": "2026-12-19",
    "market": "【14:30 完整研判；周六休市，行情仍为 12-18 收盘，07:28 与 12:28 两次增量已并入，上次研判后 Summizer 无新增文章、alert_log 无新记录】资金面仍为“钱贵（紧缩）”、得分 15：10 年期美债 4.98%（一年 +83bp）、3 个月美债 4.29%（一年 +75bp）、美元指数 106.29（一年 +8.1%）、高收益债相对长期国债近 3 个月 −1.2%，与昨天一致；TIKR 转述 Goldman 称 AI 资本开支约占 2026 年标普盈利增长的一半，指数对资本开支的依赖度很高。情绪面中性偏暖：VIX 17.4（近一年 48% 分位）、CNN 恐贪 40（一周前 28）、综合热度 44，但本页只有 34% 的公司站上 200 日线，周五三巫日的普涨集中在量子、航天、小型核电等投机性小盘，属于情绪修复而不是趋势确认。浪位与昨日收盘一致：AI 一浪“财报已改善、价格未反映”、二浪“启动初期”；量子一浪“价格先行、财报待验证”；航空航天一浪“财报已改善、价格未反映”、二浪“启动初期”；机器人与自动驾驶仅三浪“价格先行、财报待验证”。周末新信息：Tesla Cybercab 12-15 在 Round Rock 撞护栏后服务一度被封锁、高速路段仍受限（Electrek）；特朗普称贝森特与卢特尼克的对华芯片出口分歧已“理顺”（路透标题，细节未查证）；Anthropic 对 Claude 的 AI 研究能力加限制引发业界批评（TechCrunch、The Information）；BofA 把网络安全称为“反 AI 交易”（MarketWatch）；Starship 第 16 次试飞定于 12-20 尝试双回收（待监管批准，若推迟则顺延到 1 月 4 日）。宏观博主（美投，11-28）认为短期关键变量是联储而非 AI 需求，与本站资金面“钱贵”一致；不一致在于情绪面已从恐惧回升到中性，但这主要来自期权到期和投机板块，尚无政策转向。整体结论不变：需求端（资本开支）仍在扩张、资金面偏紧，周五的反弹需要下周的广度和 Anthropic 进入纳斯达克 100（12-21）后的资金流来确认。\n【21:28 更新，含 Summizer 新增的 1 篇】NASASpaceflight 的 Flight 16 前瞻补充了监管细节：FAA 12-14、12-17 发布的许可修订仍只授权 Flight 16 单次任务，Flight 17 需再申请；这影响航空航天板块的产业面节奏（发射频率受单次审批约束），不改变五面整体结论，航天小盘情绪仍看 12-20 试飞结果。",
@@ -4787,124 +4823,9 @@
      "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html"
     ]
    ]
-  },
-  {
-   "date": "2026-12-06",
-   "market": "（周日完整研判，合并 06:28~13:28 各小时增量；之后 Summizer 新增 1 篇，推送无新记录）周日无行情，数据截至 12-04 收盘：资金面得分 16“钱贵（紧缩）”不变（10 年期 5.02%、一年 +96bp），情绪热度 46“中性”，VIX 21.7、CNN 恐贪 40（一周前 30）；浪位与周五一致——AI 一浪 / 三浪“财报已改善价格未反映”、二浪“价格先行财报待验证”，量子二浪、航天一二浪“财报已改善价格未反映”，自动驾驶三浪“尚未启动”。今天新增的三条线：① 预期面（NVDA）边际缓和——司法部长称没有英伟达或黄仁勋犯罪的证据，调查对象是出口管制链条上的交易对手，但 10-Q（最晚 12-09）和 12-10 作证仍未落地；② 监管面（AI 模型）新增变量——Reuters 独家称 NSA 在考虑限制 AI 公司的密码学研究（安全许可、NSA 先看重大发现等），Google、OpenAI、Anthropic 已应 NSA 要求暂停相关研究，草案是否成为正式要求未定，这是“前沿模型能力受国家安全约束”的又一例（判断）；③ AI 应用层继续出清——估值 1 亿美元的 vibe coding 公司 Anything 关停应用构建器并把用户推给 Replit，与上周 Rocket 关停同向，资金流向模型与算力层、独立应用层估值压缩（Summizer 文章观点）。宏观博主（美投，2026-10-17）认为加息是预防性、2~3 次温和加息已被定价，与本站资金面“钱贵”一致；本周的冲击来自 AI 需求侧和龙头披露风险，不在他列的尾部风险里。整体结论不变：资金面偏紧 + 情绪中性偏恐惧，下周看 SNPS / AVAV（12-08）、FOMC 与 AVGO / ADBE（12-09）、NVDA 10-Q、CIEN / PL（12-10）。【16:28 更新】NVDA 监管线有两条新标题、方向与上午一致：据 Seeking Alpha 标题，司法部在调查 Megaspeed 前高管（细节未查证）；据 Reuters / Seeking Alpha 标题，国会议员质询商务部长 Lutnick 对英伟达出口的监管，并讨论收紧芯片管制（细节未查证）。已查证的部分：司法部牵头的 Megaspeed 刑事调查始于 2024 年，英伟达被当作证人而非调查对象。这把压力从“公司刑事风险”进一步移向“出口管制立法收紧”，属于预期面（中国收入上限）的慢变量；五个面结论不变，验证点仍是 10-Q（最晚 12-09）和 12-10 作证。【22:28 更新】两条周末标题，均不改变五个面结论：① 据 Seeking Alpha 标题，特斯拉 / 通用的电池供应商 LG 新能源因网络攻击停止全球生产（细节未查证；能查到的公开报道只涉及其海外单一工厂遭勒索软件攻击、总部和其它工厂未受影响，与“全球停产”说法有分歧），若属实是 TSLA 供应链（基本面）的短期扰动，周一需看公司公告；② CNBC 报道德意志银行把 SpaceX 的太阳能设备供应商 Singulus（德国上市，非本站覆盖）称为“马斯克的太阳能工具店”，已查证 SpaceX 已签一条超 6000 万欧元的 HJT 产线、首线 2027 上半年交付，“100GW/年”是远期目标，属于航天板块产业面的题材线，249% 上涨空间的数字未查证。",
-   "sectors": {
-    "ai": "监管面：Reuters 称 NSA 在考虑限制 AI 公司的密码学研究（安全许可、NSA 先看重大发现、限制商用 AI 寻找加密算法漏洞），Google 11 月起、Anthropic 10 月起已暂停相关工作；Reuters 无法确认草案是否会成为正式要求、由谁执行。对模型厂商是能力边界的约束，对后量子迁移服务是需求加速（判断）。预期面：NVDA 刑事风险折价下降（司法部长称无犯罪证据），10-Q 仍决定短期定价。产业面：Anything 关停 AI 应用构建器（12-11 停编辑器、2027-01-04 停托管），独立 vibe coding 层出清，对基础设施层中性。早间增量里的电力约束线（DCD / NBC：一季度 75 个数据中心项目、约 1300 亿美元被阻止或延误）不变。【16:28】据标题：议员质询 Lutnick 的出口监管并讨论收紧芯片管制，司法部调查 Megaspeed 前高管（细节未查证）；对 NVDA 是中国收入上限的慢变量，刑事风险叙事未再恶化。",
-    "quantum": "产业面小幅偏正：英国 ProQure 授予 Quantinuum 离子阱容错开发平台合同（金额未披露）。后量子迁移线继续升温——NSA 一边要求 AI 公司暂停密码学研究、一边推后量子加密，利好 PQC 迁移服务与量子安全，不是量子硬件（判断）。",
-    "robotics": "无重要新信息",
-    "aerospace": "产业面：Planet 12-02 与 Exolaunch 签多次发射协议，首批卫星（含 Pelican）2027 年末搭日本 H3 发射，目的是降低对 SpaceX 拼车的依赖（金额未披露）；Rocket Lab Neutron 首飞仍在 2027 年、未给新日期。关于“空军部长把金穹列为首要优先”的标题，未查到原始讲话，不写入判断。【22:28】德意志银行把 SpaceX 太阳能设备供应商 Singulus 称作“马斯克的太阳能工具店”；已签一条 >6000 万欧元 HJT 产线，100GW/年为远期目标，产业面题材、尚无本站覆盖公司直接受益。",
-    "autonomous": "产业面偏正：特斯拉 12-02 把奥斯汀 Robotaxi 服务区从约 442.5 扩到约 690 平方英里（+56%，一个月内第二次扩区，媒体按地图测算），但车队规模仍未披露，扩区≠扩车（判断）。上周“CPUC 5:0 投票开放机场接客”的说法仍未找到 CPUC 原文，KQED 报道的是一份取消单独审批通知的规则草案，以 CPUC 公告为准。三浪价格面仍“尚未启动”。【22:28】据 Seeking Alpha 标题，LG 新能源因网络攻击停产（细节未查证，公开报道仅涉及单一海外工厂），TSLA 电池供应的短期扰动待周一公告确认。"
-   },
-   "watch": [
-    {
-     "t": "NVDA",
-     "why": "12-04 收 138.81（−7.8%），处 2027 前瞻区间 94.22 / 170.01 / 250.02 的下沿~中值之间，距中值约 +22%；司法部长称无犯罪证据，但 10-Q 最晚 12-09、12-10 作证；热度 12。 16:28：议员质询 Lutnick、讨论收紧芯片管制（据标题），调查焦点仍在 Megaspeed 等交易对手。"
-    },
-    {
-     "t": "AVGO",
-     "why": "12-09 盘后财报，一致预期 EPS 3.83；公司指引 Q4 收入约 348 亿美元、AI 芯片 217 亿美元；前收 317.18（−7.8%），处 2027 区间下沿 264.03 ~ 中值 388.46 之间，距中值约 +22%。"
-    },
-    {
-     "t": "ADBE",
-     "why": "12-09 财报，一致预期 EPS 6.33；信号“关注买点”、热度 23；前收 218.60，处 2027 区间下沿 166.09 ~ 中值 267.73 之间。AI 应用层出清对“有分发和客户基础”的平台是相对利好还是压价，财报里的 AI ARR 是验证点（判断）。"
-    },
-    {
-     "t": "SNPS",
-     "why": "12-08 盘后财报，一致预期 EPS 4.13；看 EDA 有机增长能否两位数；前收 406.45（−4.6%），处 2027 区间下沿 343.07 ~ 中值 497.80 之间，热度 30。"
-    },
-    {
-     "t": "AVAV",
-     "why": "12-08 盘后 FQ2，一致预期 EPS 0.42；在手订单纪录 15 亿美元但交付集中在下半年；前收 104.06，处 2027 区间下沿 74.33 ~ 中值 127.45 之间，热度 17。"
-    },
-    {
-     "t": "CIEN",
-     "why": "12-10 盘前财报，一致预期 EPS 2.08；指引 Q4 收入 17.5 亿 ±0.5 亿美元；前收 278.01（−5.2%），处 2027 区间下沿 242.17 ~ 中值 340.49 之间。"
-    },
-    {
-     "t": "PL",
-     "why": "12-10 财报，一致预期 EPS −0.03；12-02 与 Exolaunch 签多次发射协议（H3，2027 年末首发），发射渠道多元化；前收 11.31（−7.2%），处 2027 区间下沿 8.92 ~ 中值 12.17 之间，热度 9。"
-    },
-    {
-     "t": "TSLA",
-     "why": "奥斯汀 Robotaxi 服务区扩至约 690 平方英里（+56%），车队规模未披露；前收 410.65，处 2027 区间中值 336.13 ~ 上沿 834.05 之间、高于中值约 22%，溢价主要是 Robotaxi 与合并预期（判断）。"
-    },
-    {
-     "t": "RKLB",
-     "why": "Neutron 首飞仍定在 2027 年、未给新日期（一级贮箱复合材料穹顶缺陷返工），12-04 −7.0% 收 55.93，处 2027 区间中值 46.97 ~ 上沿 66.91 之间，已高于中值约 19%。"
-    }
-   ],
-   "sources": [
-    [
-     "Reuters 独家：US NSA weighing restrictions on AI-powered cryptography work（Investing.com 转载）",
-     "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735"
-    ],
-    [
-     "The Block：NSA weighs restrictions as Google, OpenAI and Anthropic pause work",
-     "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
-    ],
-    [
-     "TechCrunch：Vibe-coding startup Anything shuts down its AI app builder",
-     "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
-    ],
-    [
-     "Basenor：Tesla Expands Austin Robotaxi Zone 56% to 690 Square Miles",
-     "https://www.basenor.com/blogs/news/tesla-expands-austin-robotaxi-zone-56-to-690-square-miles"
-    ],
-    [
-     "KQED：California lawmakers and drivers pressure regulators to rein in AVs（CPUC 机场规则草案）",
-     "https://www.kqed.org/news/12107317/california-lawmakers-and-drivers-pressure-regulators-to-reign-in-autonomous-vehicles"
-    ],
-    [
-     "ASDNews：Planet, Exolaunch Sign Multi-Launch Agreement",
-     "https://asdnews.com/news/defense/2026/12/03/planet-exolaunch-sign-multilaunch-agreement"
-    ],
-    [
-     "Space.com：Rocket Lab pushes 1st launch of Neutron rocket to 2027",
-     "https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-pushes-1st-launch-of-next-gen-neutron-rocket-to-2027"
-    ],
-    [
-     "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
-     "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/"
-    ],
-    [
-     "Why every CFO in the data center industry is suddenly worried about energy",
-     "https://www.datacenterdynamics.com/en/opinions/why-every-cfo-in-the-data-center-industry-is-suddenly-worried-about-energy/"
-    ],
-    [
-     "MIT scientists reveal the hidden death toll of America's data centers",
-     "https://www.sciencedaily.com/releases/2026/11/261130075012.htm"
-    ],
-    [
-     "TNW：Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang",
-     "https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week"
-    ],
-    [
-     "Arab News（Reuters）：Blanche says US is investigating Nvidia 'because of who they are'",
-     "https://www.arabnews.com/world/blanche-says-us-is-investigating-nvidia-because-of-who-they-are-3015466"
-    ],
-    [
-     "US details criminal probe of Nvidia customer Megaspeed (SCMP)",
-     "https://scmp.com/tech/tech-war/article/3374742/us-details-criminal-probe-nvidia-customer-megaspeed-over-potential-chip-diversion"
-    ],
-    [
-     "The Hill: US investigates Megaspeed Nvidia chips",
-     "https://thehill.com/policy/technology/6224649-us-investigates-megaspeed-nvidia-chips/amp/"
-    ],
-    [
-     "Tesla and GM battery supplier LG Energy Solution halts global production after cyberattack（Seeking Alpha 标题）",
-     "https://therecord.media/lg-energy-solution-ransomware-incident-battery-maker"
-    ],
-    [
-     "Singulus Aktie: Musks Solar-Werkstatt",
-     "https://www.stock-world.de/singulus-aktie-musks-solar-werkstatt/"
-    ]
-   ]
   }
  ],
- "updated": "2026-12-19T21:28",
+ "updated": "2026-12-20T06:33",
  "trend": {
   "NVDA": {
    "date": "2026-12-17",
