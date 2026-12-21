@@ -11560,5 +11560,235 @@
     ]
    }
   ]
+ },
+ "aerospace/defense/nuke": {
+  "updated": "2026-12-21",
+  "note": "这个零件其实是两门生意：舰艇反应堆已经有多年期大订单，太空核能还在设计阶段。NASA 的 20 千瓦月面反应堆 LR-1 招标在 2026-12-21 截止（另有一家媒体写 12-23），目标 2030 年底具备发射条件，首个任务单只覆盖设计和硬件演示；投标方尚未公布。",
+  "companies": {
+   "BWXT": {
+    "products": "海军舰艇反应堆部件与燃料；Project Pele 1.5 兆瓦可运输微堆；TRISO 燃料",
+    "what": "为美国核潜艇和航母制造反应堆部件和燃料，让舰艇长期不用加油。Pele 是能用运输工具搬动的小型反应堆，给偏远基地供电；TRISO 是把铀包在多层耐高温外壳里的颗粒燃料。",
+    "diff": "三家里唯一以核部件制造为主业的公司，收入来自已签的海军合同；2025-07 宣布约 26 亿美元合同（含未来年度选项）。Pele 燃料已于 2025-11 运到爱达荷国家实验室，但未查到反应堆交付的最新确认日期。",
+    "ties": "美国海军；美国国防部（Pele）；Antares（TRISO 燃料客户）。",
+    "src": [
+     [
+      "Naval Technology：BWXT wins $2.6bn contracts",
+      "https://www.naval-technology.com/news/bwxt-us-navy-reactor-contract/"
+     ],
+     [
+      "BWXT：Project Pele 手册（2026-05）",
+      "https://www.bwxt.com/wp-content/uploads/2026/05/Pele-Brochure-Digital.pdf"
+     ],
+     [
+      "BWXT 2026 年三季度电话会纪要",
+      "https://stockanalysis.com/stocks/bwxt/transcripts/722804-q3-2026/"
+     ]
+    ]
+   },
+   "LMT": {
+    "products": "月面裂变电源方案（2022 年概念合同）；DRACO 核热火箭（已终止）",
+    "what": "做的是整套系统：把反应堆、发电和散热装进能上天的设备。月面电源给月球基地在漫长黑夜里供电；核热火箭用反应堆加热推进剂，比化学火箭更省燃料。",
+    "diff": "角色是系统总承包，反应堆由 BWXT 等伙伴提供。DRACO 因 NASA 2026 财年预算申请取消核热推进经费而终止；是否投标 LR-1 未查到确认。",
+    "ties": "NASA / 能源部；BWXT、Creare（2022 年月面方案伙伴）。",
+    "src": [
+     [
+      "Engadget：NASA picks three companies（2022）",
+      "https://www.engadget.com/nasa-doe-nuclear-fission-system-moon-contracts-190515915.html"
+     ],
+     [
+      "BusinessWire：BWXT 为 DRACO 提供反应堆（2023）",
+      "https://businesswire.com/news/home/20230726525537/en/5493820/BWXT-to-Provide-Nuclear-Reactor-Engine-and-Fuel-for-DARPA-Space-Project"
+     ],
+     [
+      "Orbital Wire：NASA opens bidding for lunar reactor",
+      "https://orbital-wire.com/agency-program-news/nasa-opens-bidding-lunar-reactor-2030/"
+     ]
+    ]
+   },
+   "GD": {
+    "products": "哥伦比亚级、弗吉尼亚级核潜艇（Electric Boat）",
+    "what": "建造以核反应堆为动力的潜艇。它负责整艘船的设计和总装，反应堆部件由专门的核供应商制造。",
+    "diff": "不做太空核能，也不是反应堆制造商，受益点是潜艇数量。2026 年三季度海事系统收入 49.6 亿美元（+21.1%）；公司材料显示新增 5 艘哥伦比亚级和 9 艘弗吉尼亚级订单，合计约 716 亿美元。",
+    "ties": "美国海军；HII 纽波特纽斯船厂（共同建造）。",
+    "src": [
+     [
+      "General Dynamics 10-Q（2026 年三季度）",
+      "https://www.sec.gov/Archives/edgar/data/0000040533/000004053326000038/gd-20261004.htm"
+     ],
+     [
+      "Investing.com：GD Q3 slides, backlog doubles on submarine deals",
+      "https://uk.investing.com/news/stock-market-news/general-dynamics-q3-2026-slides-backlog-doubles-on-submarine-deals-93CH-4947292"
+     ]
+    ]
+   },
+   "~X-energy / Westinghouse": {
+    "products": "X-energy：Xe-100 与 2022 年月面电源概念（与 Intuitive Machines 合资的 IX）；Westinghouse：太空微堆设计",
+    "what": "两家核电公司都想把小型反应堆缩小到能送上月球，给基地供电；X-energy 的主业仍是地面的小型核电站。",
+    "diff": "Westinghouse 在 2025-01 获 NASA / 能源部合同继续太空微堆设计；X-energy 近期重点在地面，12-21 与 Vistra、Amazon 研究 12 台 Xe-100。两家是否投标 LR-1 未查到。",
+    "ties": "NASA / 能源部；Amazon、Vistra（X-energy 地面项目）。",
+    "src": [
+     [
+      "Westinghouse：NASA-DOE contract",
+      "https://info.westinghousenuclear.com/news/westinghouse-awarded-nasa-doe-contract-to-continue-development-of-space-microreactor-concept"
+     ],
+     [
+      "Engadget：2022 年三份概念合同",
+      "https://www.engadget.com/nasa-doe-nuclear-fission-system-moon-contracts-190515915.html"
+     ],
+     [
+      "StockAnalysis：Beaver Valley 研究",
+      "https://stockanalysis.com/news/amazon-vistra-beaver-valley-nuclear-x-energy/"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "LMT",
+    "b": "BWXT",
+    "type": "合作",
+    "desc": "2022 年 NASA 月面裂变电源概念合同中，洛克希德与 BWXT、Creare 组队",
+    "src": [
+     "Engadget",
+     "https://www.engadget.com/nasa-doe-nuclear-fission-system-moon-contracts-190515915.html"
+    ]
+   },
+   {
+    "a": "BWXT",
+    "b": "LMT",
+    "type": "供应",
+    "desc": "BWXT 曾为洛克希德牵头的 DRACO 核热火箭提供反应堆和燃料，项目后因预算取消而终止",
+    "src": [
+     "BusinessWire（2023）",
+     "https://businesswire.com/news/home/20230726525537/en/5493820/BWXT-to-Provide-Nuclear-Reactor-Engine-and-Fuel-for-DARPA-Space-Project"
+    ]
+   },
+   {
+    "a": "BWXT",
+    "b": "美国海军",
+    "type": "供应",
+    "desc": "2025-07 约 26 亿美元反应堆部件合同，主要用于弗吉尼亚级、哥伦比亚级潜艇，也包括福特级航母部件",
+    "src": [
+     "Naval Technology",
+     "https://www.naval-technology.com/news/bwxt-us-navy-reactor-contract/"
+    ]
+   },
+   {
+    "a": "LMT",
+    "b": "Westinghouse",
+    "type": "竞争",
+    "desc": "2022 年各自获得约 500 万美元月面裂变电源概念合同",
+    "src": [
+     "Engadget",
+     "https://www.engadget.com/nasa-doe-nuclear-fission-system-moon-contracts-190515915.html"
+    ]
+   },
+   {
+    "a": "X-energy",
+    "b": "VST",
+    "type": "合作",
+    "desc": "2026-12-21 宣布研究在 Beaver Valley 建 12 台 Xe-100（最多 960MW），Amazon 出资支持前期工作；地面项目，非太空核能",
+    "src": [
+     "StockAnalysis",
+     "https://stockanalysis.com/news/amazon-vistra-beaver-valley-nuclear-x-energy/"
+    ]
+   }
+  ]
+ },
+ "aerospace/rocket/fairing": {
+  "updated": "2026-12-21",
+  "note": "整流罩的整件制造集中在 Beyond Gravity 这类专业厂，美股公司多在上游材料或一般结构件，和整流罩的直接关联比名单看起来弱。需求看火箭发射频率；Starship 用自带舱门的飞船部署卫星，不用传统的可抛整流罩，长期是替代风险（判断）。",
+  "companies": {
+   "HXL": {
+    "products": "HexWeb 铝蜂窝、碳纤维与预浸料",
+    "what": "蜂窝是一种六角孔的轻质夹芯，夹在两层碳纤维面板之间，让很大的头锥又轻又硬。赫氏卖的是这类材料，不是整流罩成品。",
+    "diff": "位于材料层，主业是商用飞机；2026 年三季度“国防、太空及其他”收入 1.661 亿美元（-8.7%），公司提到太空业务量下降。",
+    "ties": "CompositesWorld 早年参观报道称，其铝蜂窝用于 RUAG Space（现 Beyond Gravity）的整流罩，面板预浸料来自 Solvay；该供货是否延续至今未查到。",
+    "src": [
+     [
+      "Hexcel 2026 年三季度业绩",
+      "https://investors.hexcel.com/investor-relations/news/news-details/2026/Hexcel-Reports-2026-Third-Quarter-Results/default.aspx"
+     ],
+     [
+      "CompositesWorld：RUAG Space 工厂参观",
+      "https://www.compositesworld.com/articles/plant-tour-ruag-space-decatur-alabama-us"
+     ]
+    ]
+   },
+   "~Beyond Gravity": {
+    "products": "Ariane 6 短 / 长整流罩、Vulcan 整流罩、隔热罩与级间段转接结构、卫星分配器",
+    "what": "瑞士公司，制造火箭最前端的碳纤维保护罩。它在起飞时挡住气流、噪声和热量，到高空后分成两半脱落，让卫星露出来。",
+    "diff": "直接做整件，并同时供应欧洲和美国的主力火箭；2026-07 与 ArianeGroup 签约供应 27 套 Ariane 6 整流罩（第 16~42 号）。",
+    "ties": "ArianeGroup；ULA（2022 年 38 套 Vulcan 合同）；Amazon（卫星分配器）。",
+    "src": [
+     [
+      "CompositesWorld：27 套 Ariane 6 整流罩",
+      "https://www.compositesworld.com/kc/tech-days-space/articles/arianegroup-secures-long-term-supply-of-cfrp-payload-fairings-from-beyond-gravity"
+     ],
+     [
+      "CompositesWorld：ULA 合同",
+      "https://www.compositesworld.com/news/beyond-gravity-to-supply-ula-with-composite-payload-fairings-adds-to-amazon-satellite-contract"
+     ]
+    ]
+   },
+   "DCO": {
+    "products": "钛合金与复合材料结构件、导弹与航天结构部件",
+    "what": "按客户图纸制造飞机、导弹和航天器上的金属及复合材料零件，再交给总装厂。",
+    "diff": "没有查到它直接生产火箭整流罩的来源，关联主要是一般航天结构件；2026 年三季度收入 2.27 亿美元，结构系统部门 9,740 万美元。",
+    "ties": "大型防务与航空总装厂；未查到具体整流罩客户。",
+    "unverified": true,
+    "src": [
+     [
+      "Ducommun 2026 年三季度新闻稿（SEC）",
+      "https://www.sec.gov/Archives/edgar/data/0000030305/000162828026070480/dcoex99_1q32026earningsrel.htm"
+     ]
+    ]
+   },
+   "TXT": {
+    "products": "碳 / 碳复合材料隔热部件（Textron Systems）",
+    "what": "制造能承受极高温度的复合材料，用在高超音速飞行器的头锥和隔热部位。",
+    "diff": "没有查到当前的整流罩产品或合同；相关性在耐热复合材料，不在整流罩整件。",
+    "ties": "DARPA（Carbon Crunch 项目第一阶段）。",
+    "unverified": true,
+    "src": [
+     [
+      "CompositesWorld：Textron Systems wins DARPA contract",
+      "https://www.compositesworld.com/news/textron-systems-wins-darpa-contract-opens-new-facility-to-speed-cc-densification"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "Beyond Gravity",
+    "b": "ArianeGroup",
+    "type": "供应",
+    "desc": "2026-07 签约供应 27 套 Ariane 6 碳纤维整流罩，对应第 16~42 号火箭",
+    "src": [
+     "CompositesWorld",
+     "https://www.compositesworld.com/kc/tech-days-space/articles/arianegroup-secures-long-term-supply-of-cfrp-payload-fairings-from-beyond-gravity"
+    ]
+   },
+   {
+    "a": "Beyond Gravity",
+    "b": "ULA",
+    "type": "供应",
+    "desc": "2022 年获 38 套 Vulcan 结构件合同，包括整流罩、隔热罩和级间段转接结构，用于 Amazon 卫星发射",
+    "src": [
+     "CompositesWorld",
+     "https://www.compositesworld.com/news/beyond-gravity-to-supply-ula-with-composite-payload-fairings-adds-to-amazon-satellite-contract"
+    ]
+   },
+   {
+    "a": "HXL",
+    "b": "Beyond Gravity",
+    "type": "供应",
+    "desc": "早年工厂参观报道称整流罩使用赫氏铝蜂窝；当前供货状态未确认",
+    "src": [
+     "CompositesWorld",
+     "https://www.compositesworld.com/articles/plant-tour-ruag-space-decatur-alabama-us"
+    ]
+   }
+  ]
  }
 }
