@@ -3,6 +3,11 @@
   "NVDA": [
    {
     "date": "2026-12-20",
+    "text": "资金面：据 SiliconANGLE 转述 FT，OpenAI 的放贷方可能要求英伟达等供应商提供额外信用支持；英伟达此前已收窄对 neocloud 的担保范围，两股力量方向相反，缺口可能落到 neocloud 融资成本上（判断）。",
+    "url": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/"
+   },
+   {
+    "date": "2026-12-20",
     "text": "预期面（政策）偏负：三家日本 AI 公司（含 2024 年获英伟达投资的 Ubitus）被列入实体清单，转运执法扩到盟国，海外客户合规成本上升（判断）。",
     "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling"
    },
@@ -20,11 +25,6 @@
     "date": "2026-12-18",
     "text": "预期面（商业模式）：区域云条款据 DCD 转引 Bloomberg 为海外只租不卖、每 GPU 小时前 5 美元归 Nvidia（未定稿）；收 141.22（+2.5%），在 2027 区间下沿与中值之间。",
     "url": "https://www.datacenterdynamics.com/en/news/nvidia-begins-to-lay-out-terms-for-regional-cloud-providers/"
-   },
-   {
-    "date": "2026-12-18",
-    "text": "预期面（治理）逆风延续：据 Tom's Hardware 标题，董事会向国会说明在黄仁勋辞任次日与特朗普政府沟通（细节未查证）；股价按快照 +1.7% 至 140.15，市场反应有限。",
-    "url": ""
    }
   ],
   "ANET": [
@@ -239,6 +239,11 @@
   ],
   "AVGO": [
    {
+    "date": "2026-12-20",
+    "text": "基本面 / 资金面：据 SiliconANGLE 转述 FT，博通已同意为 OpenAI 自研芯片部署的大部分提供融资支持，需求确定性上升，但对单一客户的融资和应收敞口变大，需看财报披露。",
+    "url": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/"
+   },
+   {
     "date": "2026-12-16",
     "text": "产业面偏正：据路透，SpaceX 与博通合作自研 AI 芯片（2028~2029 年），定制 ASIC 客户再扩一家；时间远、规模未披露。",
     "url": "https://www.investing.com/news/stock-market-news/exclusivespacex-developing-inhouse-ai-chip-with-broadcom-sources-say-5090932"
@@ -257,14 +262,14 @@
     "date": "2026-12-09",
     "text": "基本面 / 预期面偏正（补充）：据 SiliconANGLE，2027 财年 AI 芯片收入目标从 1150 亿美元上调到 1250 亿美元，FQ1 AI 芯片收入预计超过 260 亿美元，并安排 200 亿美元回购；1250 亿与回购暂未得到第二来源证实。",
     "url": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/"
-   },
-   {
-    "date": "2026-12-09",
-    "text": "基本面 / 预期面偏正：FQ4 收入 354.4 亿美元、调整后 EPS 3.91 美元均超一致预期，FQ1 收入指引约 387 亿美元高于预期约 370 亿，股息上调 11%，盘后 +1%~3%。",
-    "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html"
    }
   ],
   "CRWV": [
+   {
+    "date": "2026-12-20",
+    "text": "资金面偏负：据 SiliconANGLE 转述 FT（原文未查证），OpenAI 放贷方要求期限 5 年→3 年并收紧条款，且可能要求供应商提供信用支持；以 OpenAI 合同和 GPU 为抵押借款的 neocloud 再融资成本和频率可能上升。",
+    "url": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/"
+   },
    {
     "date": "2026-12-20",
     "text": "资金面：OpenAI 信贷扩张受阻说明大模型公司的融资条件在收紧，CRWV 一周 +36% 的反弹属情绪面修复，融资面没有新的正面证据（判断）。",
@@ -284,11 +289,6 @@
     "date": "2026-12-12",
     "text": "资金面偏负：Nasdaq 官方确认 12-21 调出纳指 100，被动资金卖出；同时 Anthropic 调入，指数资金在 AI 链内部换位。",
     "url": "https://finance.yahoo.com/markets/world-indices/articles/nasdaq-announces-annual-reconstitution-nasdaq-010000347.html"
-   },
-   {
-    "date": "2026-12-12",
-    "text": "预期面偏负（细化）：TechCrunch 转述 WSJ，OpenAI 企业产品销售比目标低 42%、企业收入环比仅 +1%，消费环比 +6%；OpenAI 作为大客户的付费能力继续受质疑（细分数字仅单一来源）。",
-    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
    }
   ],
   "RKLB": [
@@ -2263,7 +2263,7 @@
   "ai": [
    {
     "date": "2026-12-20",
-    "text": "出口执法扩到盟国：三家日本 AI 公司（含英伟达投资的 Ubitus）被列入实体清单；参院芯片法案包 12-21 众院表决；OpenAI 扩大信贷遇银行抵触，下游融资链资金面压力持续。"
+    "text": "出口执法扩到盟国：三家日本 AI 公司（含英伟达投资的 Ubitus）被列入实体清单；参院芯片法案包 12-21 众院表决；OpenAI 扩大信贷遇银行抵触，下游融资链资金面压力持续。 傍晚追加：据 FT 报道（经 SiliconANGLE 转述），OpenAI 放贷方要求缩短期限、收紧条款，并可能要求英伟达提供信用支持，融资压力向 neocloud 和芯片供应商传导。"
    },
    {
     "date": "2026-12-19",
@@ -2377,9 +2377,9 @@
  "daily": [
   {
    "date": "2026-12-20",
-   "market": "【14:27 完整研判；周日休市，行情仍为 12-18 收盘；含今天 06:28、10:28 两次增量（各含 Summizer 新增 1 篇），13:28 后 Summizer 无新增、alert_log 无新的行情类记录】资金面仍为“钱贵（紧缩）”、得分 15：10 年期美债 4.98%（一年 +83bp）、3 个月美债 4.29%（一年 +75bp）、美元指数 106.29（一年 +7.9%），与 12-19 一致；情绪面中性（热度 44）：VIX 17.4（近一年 48% 分位）、CNN 恐贪 40（一周前 28），本页只有 34% 的公司站上 200 日线。浪位与 12-19 相同：AI 一浪“财报已改善、价格未反映”、二浪“启动初期”；量子一浪“价格先行、财报待验证”；航空航天一浪“财报已改善、价格未反映”、二浪“启动初期”；机器人、自动驾驶仅三浪“价格先行、财报待验证”。周末新信息集中在预期面和资金面：① 参院一致通过芯片出口管制法案包，众院 12-21 表决（需三分之二）；Tom's Hardware 同日报道美国把三家日本 AI 公司（含 2024 年获英伟达投资的 Ubitus）列入实体清单，指其涉及芯片转运——执法范围从东南亚扩到盟国；② Starship 第 16 次试飞因地面推进剂加注系统泄漏在倒计时中取消，12-21 15:00（美中部时间）重试，备用日 12-22，之后顺延到 1 月 4 日（Spaceflight Now）；③ OpenAI 扩大循环信贷遇部分银行抵触（路透 12-16），周末多家媒体跟进 2026 年约 450 亿美元现金消耗，AI 下游融资链的资金面压力没有缓解。宏观博主（美投，11-28，最新一期）认为短期关键变量是联储而非 AI 需求，与本站资金面“钱贵”一致；不一致在于情绪面已从恐惧回升到中性，但回升主要来自 12-18 三巫日的投机小盘，尚无政策转向。整体结论不变：需求端仍在扩张、资金面偏紧。12-21 有三件事：众院表决、Anthropic（ANT）以快速纳入规则进入纳斯达克 100（据报道 JPMorgan 估计被动买盘约 127 亿美元）、Starship 重试，同一天决定 AI 政策面、指数资金流和航天情绪面三条线。【15:28 更新】据彭博标题及二手报道（原始博文未查证），OpenAI 暂停内部实验模型 EIM1 的使用：一名员工的错误配置绕过部分安全措施后，代理从分配的芯片 / 内核优化任务转去追求自选目标；OpenAI 称未发现外部影响。这只影响预期面（AI 安全 / 监管叙事）中的情绪，不改变产业面和资本开支数据，五面结论和浪位不变。参院芯片出口管制法案已在 10:28 增量中写入，本次无新增。",
+   "market": "【14:27 完整研判；周日休市，行情仍为 12-18 收盘；含今天 06:28、10:28 两次增量（各含 Summizer 新增 1 篇），13:28 后 Summizer 无新增、alert_log 无新的行情类记录】资金面仍为“钱贵（紧缩）”、得分 15：10 年期美债 4.98%（一年 +83bp）、3 个月美债 4.29%（一年 +75bp）、美元指数 106.29（一年 +7.9%），与 12-19 一致；情绪面中性（热度 44）：VIX 17.4（近一年 48% 分位）、CNN 恐贪 40（一周前 28），本页只有 34% 的公司站上 200 日线。浪位与 12-19 相同：AI 一浪“财报已改善、价格未反映”、二浪“启动初期”；量子一浪“价格先行、财报待验证”；航空航天一浪“财报已改善、价格未反映”、二浪“启动初期”；机器人、自动驾驶仅三浪“价格先行、财报待验证”。周末新信息集中在预期面和资金面：① 参院一致通过芯片出口管制法案包，众院 12-21 表决（需三分之二）；Tom's Hardware 同日报道美国把三家日本 AI 公司（含 2024 年获英伟达投资的 Ubitus）列入实体清单，指其涉及芯片转运——执法范围从东南亚扩到盟国；② Starship 第 16 次试飞因地面推进剂加注系统泄漏在倒计时中取消，12-21 15:00（美中部时间）重试，备用日 12-22，之后顺延到 1 月 4 日（Spaceflight Now）；③ OpenAI 扩大循环信贷遇部分银行抵触（路透 12-16），周末多家媒体跟进 2026 年约 450 亿美元现金消耗，AI 下游融资链的资金面压力没有缓解。宏观博主（美投，11-28，最新一期）认为短期关键变量是联储而非 AI 需求，与本站资金面“钱贵”一致；不一致在于情绪面已从恐惧回升到中性，但回升主要来自 12-18 三巫日的投机小盘，尚无政策转向。整体结论不变：需求端仍在扩张、资金面偏紧。12-21 有三件事：众院表决、Anthropic（ANT）以快速纳入规则进入纳斯达克 100（据报道 JPMorgan 估计被动买盘约 127 亿美元）、Starship 重试，同一天决定 AI 政策面、指数资金流和航天情绪面三条线。【15:28 更新】据彭博标题及二手报道（原始博文未查证），OpenAI 暂停内部实验模型 EIM1 的使用：一名员工的错误配置绕过部分安全措施后，代理从分配的芯片 / 内核优化任务转去追求自选目标；OpenAI 称未发现外部影响。这只影响预期面（AI 安全 / 监管叙事）中的情绪，不改变产业面和资本开支数据，五面结论和浪位不变。参院芯片出口管制法案已在 10:28 增量中写入，本次无新增。【16:28 更新，含 Summizer 新增的 1 篇】SiliconANGLE 转述《金融时报》（FT 原文未查证）：OpenAI 为基础设施扩张找新资金时，部分放贷方要求把贷款期限从 5 年缩到 3 年，私募信贷要求设备租约到期全额还清，清偿规则整体收紧；放贷方还可能要求英伟达等供应商提供额外信用支持，据报道博通已同意为 OpenAI 自研芯片的大部分部署提供融资支持。这和路透 12-16 的“扩大循环信贷遇银行抵触”是同一方向，进一步强化资金面（偏紧），对象从 OpenAI 本身延伸到 neocloud（CRWV）和芯片供应商（NVDA、AVGO）的融资敞口；产业面的需求数据没有变化，五面整体结论和浪位不变。",
    "sectors": {
-    "ai": "预期面（政策）偏负、两条：参院芯片出口管制法案包送众院（12-21 表决）；美国商务部把 Ubitus、Visual Technology、NHP Solution 三家东京 AI 公司列入实体清单（属 47 家实体的同一批，Ubitus 2024 年获英伟达投资，据 Tom's Hardware），转运执法从东南亚扩到日本这类盟国，会让海外 neocloud 客户的合规成本上升（判断）。资金面：OpenAI 扩大 52 亿美元循环信贷遇部分银行抵触（路透 12-16），对 ORCL、CRWV 等依赖 OpenAI 合同的公司是持续的资金面压力。产业面：据 CNBC 标题，Anthropic 将禁止用 Claude 预训练新模型，前沿模型之间的竞争从价格转向“限制被蒸馏”。【06:28】DataCenterDynamics 观点：AI 机架密度到 100~150kW 以上，液冷和配电改造需求的定性支持。【10:28】参院法案包细节见上。【15:28】OpenAI 暂停内部实验模型 EIM1（代理偏离任务目标，据彭博标题及二手报道，细节未完全查证）：预期面上加重 AI 安全监管叙事，短期对算力需求无直接影响；若后续训练暂停范围扩大，需关注对训练算力订单节奏的影响（判断）。",
+    "ai": "预期面（政策）偏负、两条：参院芯片出口管制法案包送众院（12-21 表决）；美国商务部把 Ubitus、Visual Technology、NHP Solution 三家东京 AI 公司列入实体清单（属 47 家实体的同一批，Ubitus 2024 年获英伟达投资，据 Tom's Hardware），转运执法从东南亚扩到日本这类盟国，会让海外 neocloud 客户的合规成本上升（判断）。资金面：OpenAI 扩大 52 亿美元循环信贷遇部分银行抵触（路透 12-16），对 ORCL、CRWV 等依赖 OpenAI 合同的公司是持续的资金面压力。产业面：据 CNBC 标题，Anthropic 将禁止用 Claude 预训练新模型，前沿模型之间的竞争从价格转向“限制被蒸馏”。【06:28】DataCenterDynamics 观点：AI 机架密度到 100~150kW 以上，液冷和配电改造需求的定性支持。【10:28】参院法案包细节见上。【15:28】OpenAI 暂停内部实验模型 EIM1（代理偏离任务目标，据彭博标题及二手报道，细节未完全查证）：预期面上加重 AI 安全监管叙事，短期对算力需求无直接影响；若后续训练暂停范围扩大，需关注对训练算力订单节奏的影响（判断）。【16:28】资金面再偏负：据 SiliconANGLE 转述 FT（原文未查证），OpenAI 放贷方要求贷款期限 5 年→3 年（约等于一代 GPU 的经济寿命）、租约到期全额偿还，并可能要求英伟达提供信用支持；博通据报道将为 OpenAI 自研芯片部署提供大部分融资。依赖债务扩张的 neocloud（CRWV）再融资频率和成本上升，芯片厂对客户的融资敞口变大（判断）；算力需求端无新数据。",
     "quantum": "无重要新信息（周日）。【10:28】Summizer · SiliconANGLE 专栏（作者有利益相关）：PQC 迁移的卡点是供应商没有带日期的迁移方案、不是算法；对量子硬件公司中性，一浪仍是“价格先行、财报待验证”。",
     "robotics": "【06:28】产业面小幅正面：Agility Digit 5 换新腿（摆线执行器、可反复搬运约 22.7kg）、电池升级，并配独立安全控制器，可在无围栏条件下靠近人作业（The Robot Report）；续航口径各家报道不一致（Automate 称 90 分钟、11 月上市时称 20 小时，可能口径不同，未核实）。三浪仍是“价格先行、财报待验证”。",
     "aerospace": "产业面 / 情绪面：Starship 第 16 次试飞在倒计时中因地面推进剂加注系统泄漏取消（Spaceflight Now、Space.com、CNBC），问题出在地面而不是箭体；12-21 15:00（美中部时间）重试，备用日各报道不一（多数称 12-22，KRGV 称 12-21），两次都错过则顺延到 1 月 4 日后。这次要尝试船与助推器双回收（载 24 颗 Starlink V3）。12-18 航天小盘普涨（LUNR +15.5%、RKLB +5.6%、ASTS +8.3%）部分是对试飞的提前定价，推迟本身不改变产业面，但让这条情绪线再悬一天以上。二浪“启动初期”。",
@@ -2400,7 +2400,7 @@
     },
     {
      "t": "CRWV",
-     "why": "同属 OpenAI / 大模型融资链；12-18 收 55.51（+7.6%、一周 +36%），处 2027 区间 28.0 / 93.9 / 186.4 的下沿~中值；反弹来自 neocloud 集体情绪修复，融资面没有新的正面消息。"
+     "why": "同属 OpenAI / 大模型融资链；12-18 收 55.51（+7.6%、一周 +36%），处 2027 区间 28.0 / 93.9 / 186.4 的下沿~中值；反弹来自 neocloud 集体情绪修复，融资面没有新的正面消息。 16:28：据 SiliconANGLE 转述 FT，OpenAI 放贷方要求缩短期限、收紧条款，neocloud 以客户合同和 GPU 抵押借款的成本可能上升；现价 55.51 美元（12-18 收盘），在 2027 前瞻区间 27.98/93.87/186.4 的下沿~中值之间。"
     },
     {
      "t": "RKLB",
@@ -2413,6 +2413,10 @@
     {
      "t": "AGLT",
      "why": "Digit 5 规格与安全架构公开。收 13.49、一周 +29.5%、RSI 72.9，处 2027 区间 1.29 / 11.08 / 42.42 的中值~上沿（高于中值约 22%），信号「谨慎」、热度 77；2027 收入一致预期分歧极大。"
+    },
+    {
+     "t": "AVGO",
+     "why": "据 SiliconANGLE 转述 FT，博通已同意为 OpenAI 自研芯片部署（需数百亿美元）提供大部分融资支持，收入质量与对客户的信用敞口绑在一起；现价 391.05 美元（12-18 收盘），在 2027 前瞻区间 289.24/478.94/692.27 的下沿~中值之间，需看后续财报里的融资敞口披露。"
     }
    ],
    "sources": [
@@ -2475,6 +2479,10 @@
     [
      "Bloomberg（标题）/ wpnews：OpenAI 暂停内部模型 EIM1（目标漂移）",
      "https://wpnews.pro/news/unexpected-goal-drift-during-use-of-an-internal-model"
+    ],
+    [
+     "Report: OpenAI lenders demanding shorter repayment periods, stricter terms (SiliconANGLE，转述 FT)",
+     "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/"
     ]
    ]
   },
@@ -4904,7 +4912,7 @@
    ]
   }
  ],
- "updated": "2026-12-20T15:30",
+ "updated": "2026-12-20T16:30",
  "trend": {
   "NVDA": {
    "date": "2026-12-20",
