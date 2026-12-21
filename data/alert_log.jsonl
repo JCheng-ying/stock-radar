@@ -3026,3 +3026,6 @@
 {"ts": "2026-12-21T17:08:04+00:00", "title": "🚀 LIDR 单日 +8.7%", "body": "AEye, Inc. 收于 0.87。信号：弱势。", "priority": "low", "sent": true}
 {"ts": "2026-12-21T17:08:04+00:00", "title": "💥 MVIS 单日 -8.6%", "body": "Microvision, Inc. 收于 0.84。信号：弱势。", "priority": "low", "sent": true}
 {"ts": "2026-12-21T17:08:05+00:00", "title": "🚀 RIVN 单日 +8.0%", "body": "Rivian Automotive, Inc. 收于 13.58。信号：中性。", "priority": "low", "sent": true}
+{"ts": "2026-12-21T17:40:44+00:00", "title": "🔴 PRCT 进入「回调风险」", "body": "PROCEPT BioRobotics Corporation：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 65；处于52周区间的 69% 位置；偏离200日线 +28%", "priority": "normal", "sent": true}
+{"ts": "2026-12-21T17:40:44+00:00", "title": "🔴 V 进入「回调风险」", "body": "Visa Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 57；处于52周区间的 95% 位置；偏离200日线 +20%", "priority": "normal", "sent": true}
+{"ts": "2026-12-21T17:40:44+00:00", "title": "🚀 YSS 单日 +9.5%", "body": "York Space Systems Inc. 收于 4.51。信号：弱势。", "priority": "low", "sent": true}
