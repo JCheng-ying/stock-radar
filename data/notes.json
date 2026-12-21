@@ -41,6 +41,11 @@
   ],
   "BE": [
    {
+    "date": "2026-12-21",
+    "text": "产业面偏正但有执行风险：Jupiter 2.45GW 燃料电池电站的供气管道获 FERC 批准，电站空气许可仍未签发；Bloom 在表后供电中的份额叙事延续。",
+    "url": "https://www.datacenterdynamics.com/en/news/ferc-approves-natural-gas-pipeline-set-to-power-oracles-25gw-project-jupiter-data-center-in-new-mexico/"
+   },
+   {
     "date": "2026-12-01",
     "text": "产业面偏正 / 监管待定：SpaceX Starmind 园区计划用 4.3GW Bloom 燃料电池；Bloom 称明年底产能达每年 4~5GW（翻倍）。排放许可是否与同址燃气轮机合并计算待德州裁定。",
     "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
@@ -1437,6 +1442,11 @@
   ],
   "ORCL": [
    {
+    "date": "2026-12-21",
+    "text": "产业面中性：FERC 批准 Project Jupiter 供气支线并驳回州总检察长环评请求，但燃料电池电站空气许可（听证会无限期推迟）与 5 英里连接管道仍未落地，交付节奏的约束从资金转到许可。",
+    "url": "https://www.datacenterdynamics.com/en/news/ferc-approves-natural-gas-pipeline-set-to-power-oracles-25gw-project-jupiter-data-center-in-new-mexico/"
+   },
+   {
     "date": "2026-12-20",
     "text": "资金面偏负：OpenAI 扩大信贷遇银行抵触（路透 12-16），周末跟进报道称其 2026 年现金消耗约 450 亿美元；据报道 ORCL 剩余履约义务中超过 3000 亿美元来自 OpenAI，客户融资能力是前瞻估值之外的主要变量。",
     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/16/openai-faces-resistance-from-banks-in-bid-for-additional-credit-sources-say"
@@ -1455,11 +1465,6 @@
     "date": "2026-12-14",
     "text": "资金面结构更清楚但方向不变：资金到位依赖约 400 亿美元客户预付、约 450 亿美元客户自带硬件、250 亿美元供应商融资（157 亿美元授信供应商待 10-Q 披露），风险从 ORCL 转向客户与供应商，而非消除。",
     "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
-   },
-   {
-    "date": "2026-12-14",
-    "text": "产业面 / 预期面边际偏正：420 亿美元新签合同客户包括 Google、Meta，OCI 将上线 Google TPU，客户集中于 OpenAI 的风险边际缓和；下季指引收入 +36~40%、云收入 +75~81%，略高于预期。资金面（自由现金流 −244 亿美元、负债约 1,350 亿美元）不变。",
-    "url": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/"
    }
   ],
   "ADI": [
@@ -2389,12 +2394,12 @@
  "daily": [
   {
    "date": "2026-12-21",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:29 更新，含 Summizer 新增的 12 篇】周一开盘前，行情仍为 12-18 收盘；资金面“钱贵（紧缩）”、情绪面中性与浪位均沿用 12-20 研判。今晨新信息主要落在资金面和预期面：① 纳斯达克 100 年度调整今天开盘前生效，Anthropic（ANT）以快速纳入规则进入，CoreWeave（CRWV）在纳入约六个月后与另外四家一起被剔除（The Next Web 等；纳斯达克未说明个别剔除原因，并非严格一对一替换）——被动资金对 CRWV 是净卖出，对 neocloud 的资金面偏负；② 英伟达股东提案：个人股东 Chevedden 12-08 提交把罢免董事 / 修改章程门槛从三分之二降到简单多数的提案，另一份要求披露游说支出，报道称 1 月 12 日截止前还会有更多（含数据中心融资议题），治理逆风从国会延伸到股东层面（预期面偏负，幅度小）；③ Nscale 西弗吉尼亚 Monarch 园区局部坍塌有了细节（DCD 转述 FT）：坍塌发生在停工前几天、当时无人，内部人士称因极端天气，损失和工期影响未披露——昨晚标题级信息得到部分确认，产业面（交付执行）小幅偏负；④ 正面一侧：Amazon 与 Vistra（VST）、X-energy 在宾州 Beaver Valley 核电站推进 960MW 小型堆项目（12 台 Xe-100），Amazon 承诺做首个买电客户，但没有完工时间表，属产业面（电力约束）的长期缓解信号；量子方面 Pasqal（PSQL）与越南 FPT 签七年协议、出售一台 140 量子比特中性原子机（2027 年投入运行，金额未披露），叠加首尔、印度、德国的政府项目，主权需求叙事继续。整体结论不变：需求端仍在扩张、资金面偏紧；今天的关键仍是众院对芯片出口管制法案包的表决、指数调整后的资金流和 Starship 重试（美中部时间 15:00）。另：The Robot Report 的“Agility 与 Manhattan Associates 合作并裁员”为 2024 年 4 月旧闻被重新推送，不计入。\n【07:28 更新，含 Summizer 新增的 2 篇】开盘后最大的新信息在航空航天：AT&T、T-Mobile、Verizon 三大运营商的合资公司把 AST SpaceMobile（ASTS）选为首个手机直连卫星战略伙伴（目前是原则性协议，最终协议待签，服务目标 2027 年；24/7 Wall St、Investing.com 等），ASTS 盘中 +23.5% 至 34.72，已高于 2027 前瞻中值 27.61（区间 10.34~63.26）；这是产业面 + 预期面同时偏正，叠加盘中航空航天一浪从“财报已改善、价格未反映”转为“启动初期”（上涨广度、收入增速、RPO 已满足）。AI 一侧，Amazon 通过 Shopping MCP 向第三方代理 Instinct 开放商品目录但结账仍留在 Alexa（TechCrunch），说明平台开放“货架”但守住交易和广告，产业面中性。PSQL 盘中 −15%、INVZ +27%，暂未查到对应新闻，只记价格。整体结论不变：资金面仍偏紧，今天的上涨集中在有具体合同 / 订单催化的小盘。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:29 更新，含 Summizer 新增的 12 篇】周一开盘前，行情仍为 12-18 收盘；资金面“钱贵（紧缩）”、情绪面中性与浪位均沿用 12-20 研判。今晨新信息主要落在资金面和预期面：① 纳斯达克 100 年度调整今天开盘前生效，Anthropic（ANT）以快速纳入规则进入，CoreWeave（CRWV）在纳入约六个月后与另外四家一起被剔除（The Next Web 等；纳斯达克未说明个别剔除原因，并非严格一对一替换）——被动资金对 CRWV 是净卖出，对 neocloud 的资金面偏负；② 英伟达股东提案：个人股东 Chevedden 12-08 提交把罢免董事 / 修改章程门槛从三分之二降到简单多数的提案，另一份要求披露游说支出，报道称 1 月 12 日截止前还会有更多（含数据中心融资议题），治理逆风从国会延伸到股东层面（预期面偏负，幅度小）；③ Nscale 西弗吉尼亚 Monarch 园区局部坍塌有了细节（DCD 转述 FT）：坍塌发生在停工前几天、当时无人，内部人士称因极端天气，损失和工期影响未披露——昨晚标题级信息得到部分确认，产业面（交付执行）小幅偏负；④ 正面一侧：Amazon 与 Vistra（VST）、X-energy 在宾州 Beaver Valley 核电站推进 960MW 小型堆项目（12 台 Xe-100），Amazon 承诺做首个买电客户，但没有完工时间表，属产业面（电力约束）的长期缓解信号；量子方面 Pasqal（PSQL）与越南 FPT 签七年协议、出售一台 140 量子比特中性原子机（2027 年投入运行，金额未披露），叠加首尔、印度、德国的政府项目，主权需求叙事继续。整体结论不变：需求端仍在扩张、资金面偏紧；今天的关键仍是众院对芯片出口管制法案包的表决、指数调整后的资金流和 Starship 重试（美中部时间 15:00）。另：The Robot Report 的“Agility 与 Manhattan Associates 合作并裁员”为 2024 年 4 月旧闻被重新推送，不计入。\n【07:28 更新，含 Summizer 新增的 2 篇】开盘后最大的新信息在航空航天：AT&T、T-Mobile、Verizon 三大运营商的合资公司把 AST SpaceMobile（ASTS）选为首个手机直连卫星战略伙伴（目前是原则性协议，最终协议待签，服务目标 2027 年；24/7 Wall St、Investing.com 等），ASTS 盘中 +23.5% 至 34.72，已高于 2027 前瞻中值 27.61（区间 10.34~63.26）；这是产业面 + 预期面同时偏正，叠加盘中航空航天一浪从“财报已改善、价格未反映”转为“启动初期”（上涨广度、收入增速、RPO 已满足）。AI 一侧，Amazon 通过 Shopping MCP 向第三方代理 Instinct 开放商品目录但结账仍留在 Alexa（TechCrunch），说明平台开放“货架”但守住交易和广告，产业面中性。PSQL 盘中 −15%、INVZ +27%，暂未查到对应新闻，只记价格。整体结论不变：资金面仍偏紧，今天的上涨集中在有具体合同 / 订单催化的小盘。\n【08:28 更新，含 Summizer 新增的 5 篇】新增信息集中在 AI 的电力 / 许可链条，整体结论不变。① FERC 批准 Energy Transfer 为 Oracle（ORCL）新墨西哥 2.5GW Project Jupiter（为 OpenAI 建设）供气的 17.8 英里 Green Chile 支线，并驳回州总检察长先做环评的请求；但 Bloom Energy（BE）2.45GW 燃料电池电站的空气许可仍未签发（原定 12-07 听证会已无限期推迟），连接园区的 5 英里管道也不在本次批准范围内（DCD）——产业面看，瓶颈从电网排队转到燃料与许可，对 ORCL 交付节奏偏中性。② 中国就国防法案中的出口管制条款（含 18 个月 Blackwell 级禁售、盟国设备限制）再次警告将反制（Tom's Hardware）；这是 12-10~12 已有表态的重复，法案仍未签署，NVDA 预期面风险没有新变化。其余（英伟达退出 SBTi、Power Upp 得州 200MW 离网园区、太空军称 Starshield / SDN 由军方控制）为边际信息。",
    "sectors": {
-    "ai": "【06:29】资金面：CRWV 今天被剔出纳斯达克 100、ANT 纳入，被动资金从 neocloud 转向模型公司；Nscale Monarch 坍塌细节部分确认（DCD 转述 FT，范围与工期影响未披露），neocloud 风险从融资扩到施工执行（判断）。产业面正面：Amazon / Vistra / X-energy 960MW 小型堆（无时间表）、Aggreko 推出 UPS 租赁车队，说明电力设备跟不上建设速度、开始出现“租赁过桥”；Crusoe 与 Epochal 签 4 年 B300 合同，neocloud 靠交付速度拿新客户。英伟达股东提出降低罢免董事门槛、披露游说支出的提案，治理逆风延续。\n【07:28】Amazon 与 AI 代理 Instinct 签约：Instinct 可经 Amazon Shopping MCP 浏览目录、带入付费广告，但下单需转到 Alexa for Shopping；Amazon 仍未与 Meta 的 Muse 达成协议（TechCrunch）。代理电商的入口在开放，结账与抽成仍由平台掌握。",
+    "ai": "【06:29】资金面：CRWV 今天被剔出纳斯达克 100、ANT 纳入，被动资金从 neocloud 转向模型公司；Nscale Monarch 坍塌细节部分确认（DCD 转述 FT，范围与工期影响未披露），neocloud 风险从融资扩到施工执行（判断）。产业面正面：Amazon / Vistra / X-energy 960MW 小型堆（无时间表）、Aggreko 推出 UPS 租赁车队，说明电力设备跟不上建设速度、开始出现“租赁过桥”；Crusoe 与 Epochal 签 4 年 B300 合同，neocloud 靠交付速度拿新客户。英伟达股东提出降低罢免董事门槛、披露游说支出的提案，治理逆风延续。\n【07:28】Amazon 与 AI 代理 Instinct 签约：Instinct 可经 Amazon Shopping MCP 浏览目录、带入付费广告，但下单需转到 Alexa for Shopping；Amazon 仍未与 Meta 的 Muse 达成协议（TechCrunch）。代理电商的入口在开放，结账与抽成仍由平台掌握。\n【08:28】FERC 批准 Oracle Project Jupiter 供气管道，但 Bloom 燃料电池电站空气许可和 5 英里连接管道仍待批（DCD）：表后自发电绕开了电网排队，却换成燃料 + 许可的审批链条。中国对出口管制法案的反制警告为旧表态重复，法案未签署。",
     "quantum": "【06:29】产业面 / 预期面小幅正面：Pasqal（PSQL）与越南 FPT 签七年协议，出售 140 量子比特中性原子机 Orion Gamma（2027 年运行，是其在亚洲首笔整机销售，金额未披露、公司新闻稿口径）；首尔 2027 年量子预算 143 亿韩元（不造整机、做行业用例）、印度安得拉邦将发布首颗国产设计量子芯片（预告，参数未披露）、德国 900 万欧元量子通信项目 OrQa。主权 / 政府需求在扩大，但单笔金额小，一浪仍是“价格先行、财报待验证”。\n【07:28】PSQL 盘中 −15%（12-18 已 −7.1%），暂未查到对应新闻，可能是早间 FPT 协议后的获利回吐（判断）。",
     "robotics": "无重要新信息。（The Robot Report 推送的 Agility 合作并裁员为 2024 年旧闻，不计入。）",
-    "aerospace": "无重要新信息。Starship 第 16 次试飞今天美中部时间 15:00 重试，备用日 12-22。\n【07:28】三大运营商合资公司选 ASTS 为首个直连卫星伙伴（原则性协议，服务目标 2027 年），ASTS 盘中 +23.5%，三个交易日累计约 +60% 但仍较 5 月高点约 −74%（24/7 Wall St）；航空航天一浪盘中转为“启动初期”。对 SpaceX（SPCX，盘中 −1.2%）的星链直连业务是竞争面的边际负面（判断）。",
+    "aerospace": "无重要新信息。Starship 第 16 次试飞今天美中部时间 15:00 重试，备用日 12-22。\n【07:28】三大运营商合资公司选 ASTS 为首个直连卫星伙伴（原则性协议，服务目标 2027 年），ASTS 盘中 +23.5%，三个交易日累计约 +60% 但仍较 5 月高点约 −74%（24/7 Wall St）；航空航天一浪盘中转为“启动初期”。对 SpaceX（SPCX，盘中 −1.2%）的星链直连业务是竞争面的边际负面（判断）。\n【08:28】太空军提名人 Miller 在 12-10 听证会称 SpaceX 建造的 240 颗星 SDN Backbone（原 Starshield）由军方控制（DCD），军方通信预算以“承包商”而非“服务商”方式给 SpaceX，对 SPCX 属中性信息。",
     "autonomous": "无重要新信息。"
    },
    "watch": [
@@ -2421,6 +2426,14 @@
     {
      "t": "ASTS",
      "why": "AT&T / T-Mobile / Verizon 合资公司选其为首个直连卫星战略伙伴（原则性协议，服务目标 2027 年），盘中 +23.5% 至 34.72，高于 2027 前瞻中值 27.61（区间 10.34~63.26），处“中值~上沿”；12-30 BlueBird 14~16 发射是下一个验证点。"
+    },
+    {
+     "t": "ORCL",
+     "why": "FERC 批准 Project Jupiter 供气支线，空气许可与连接管道仍待批；现价 121.1，位于 2027 前瞻区间 92.2~235.2 的下沿与中值 148.3 之间。"
+    },
+    {
+     "t": "BE",
+     "why": "Jupiter 的 2.45GW 燃料电池电站卖方，空气许可听证会无限期推迟；现价 208.7，低于 2027 前瞻中值 224.9（区间 92.7~406.7）。"
     }
    ],
    "sources": [
@@ -2459,6 +2472,18 @@
     [
      "TechCrunch：AI agent Instinct now lets you browse Amazon",
      "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-you-ll-need-to-use-alexa-to-check-out/"
+    ],
+    [
+     "FERC approves natural gas pipeline set to power Oracle's 2.5GW Project Jupiter (DCD)",
+     "https://www.datacenterdynamics.com/en/news/ferc-approves-natural-gas-pipeline-set-to-power-oracles-25gw-project-jupiter-data-center-in-new-mexico/"
+    ],
+    [
+     "China warns of retaliation if Trump signs new export controls into law (Tom's Hardware)",
+     "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions"
+    ],
+    [
+     "US military, not SpaceX, calls shots on Starshield (DCD)",
+     "https://www.datacenterdynamics.com/en/news/us-military-not-spacex-calls-shots-on-starshield-senators-told/"
     ]
    ]
   },
@@ -4796,7 +4821,7 @@
    ]
   }
  ],
- "updated": "2026-12-21T07:28",
+ "updated": "2026-12-21T08:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-21",
