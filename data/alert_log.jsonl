@@ -3038,3 +3038,8 @@
 {"ts": "2026-12-21T20:08:01+00:00", "title": "🔴 APPN 进入「回调风险」", "body": "Appian Corporation：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 50；处于52周区间的 91% 位置；偏离200日线 +60%", "priority": "normal", "sent": true}
 {"ts": "2026-12-21T20:08:01+00:00", "title": "🔴 KMX 进入「回调风险」", "body": "CarMax Inc：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 65；处于52周区间的 82% 位置；偏离200日线 +17%", "priority": "normal", "sent": true}
 {"ts": "2026-12-21T20:08:01+00:00", "title": "🔴 V 进入「回调风险」", "body": "Visa Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 57；处于52周区间的 95% 位置；偏离200日线 +20%", "priority": "normal", "sent": true}
+{"ts": "2026-12-21T20:40:21+00:00", "title": "💥 BTDR 单日 -8.3%", "body": "Bitdeer Technologies Group 收于 3.14。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-21T20:40:21+00:00", "title": "🚀 SATL 单日 +8.3%", "body": "Satellogic Inc. 收于 3.08。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-21T21:08:45+00:00", "title": "🔴 CR 进入「回调风险」", "body": "Crane Company：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 60；处于52周区间的 97% 位置；偏离200日线 +13%", "priority": "normal", "sent": true}
+{"ts": "2026-12-21T21:08:45+00:00", "title": "🚀 CAR 单日 +8.8%", "body": "Avis Budget Group, Inc. 收于 148.46。信号：中性。", "priority": "low", "sent": true}
+{"ts": "2026-12-21T21:08:46+00:00", "title": "💥 LAES 单日 -9.5%", "body": "SEALSQ Corp 收于 2.95。信号：中性。", "priority": "low", "sent": true}
