@@ -179,6 +179,11 @@
   "AMZN": [
    {
     "date": "2026-12-21",
+    "text": "产业面中性偏正：向第三方 AI 代理 Instinct 开放商品目录（Shopping MCP），但结账留在 Alexa、广告可延伸到第三方推荐，守住交易与广告收入。",
+    "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-you-ll-need-to-use-alexa-to-check-out/"
+   },
+   {
+    "date": "2026-12-21",
     "text": "产业面：在华盛顿州、印第安纳州之后，第三个 960MW 小型堆项目落在 Vistra 宾州 Beaver Valley 厂址（与 X-energy，2039 年前 5GW 计划一部分），电力锁定从存量核电扩到增量核电；无时间表，属长期资本开支承诺。",
     "url": "https://www.datacenterdynamics.com/en/news/amazon-partners-with-vistra-and-x-energy-on-960mw-smr-project-at-beaver-valley-nuclear-plant-in-pennsylvania/"
    },
@@ -196,11 +201,6 @@
     "date": "2026-12-18",
     "text": "产业面偏正（约束缓解）：为密西西比 Canton 最高 1GW 园区投入 1.54 亿美元改造当地供水与污水系统，冷却用水 100% 来自再生废水，2027 年秋完工——水资源成为 GW 级园区的获批前提。",
     "url": "https://www.datacenterdynamics.com/en/news/amazon-to-deploy-reclaimed-wastewater-cooling-system-at-up-to-1gw-mississippi-data-center-campus/"
-   },
-   {
-    "date": "2026-12-17",
-    "text": "预期面：CEO 称 AWS 可成万亿美元业务，但需先承担约 2,200 亿美元投入（据 MarketWatch 标题），资本开支压力与增长叙事并存。",
-    "url": "https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories"
    }
   ],
   "WULF": [
@@ -320,6 +320,11 @@
   ],
   "ASTS": [
    {
+    "date": "2026-12-21",
+    "text": "产业面 + 预期面偏正：三大运营商合资公司选 AST 为首个手机直连卫星战略伙伴，服务目标 2027 年；目前只是原则性协议，最终协议和分成条款未披露。盘中 +23.5%。",
+    "url": "https://247wallst.com/investing/2026/12/21/ast-spacemobile-soars-21-as-the-big-three-wireless-carriers-joint-venture-picks-it-as-its-first-satellite-partner-the-stock-is-still-down-52-this-year/"
+   },
+   {
     "date": "2026-12-11",
     "text": "产业面小幅偏正：AT&T 称与 AST 完成首批原生 VoLTE 通话在地面网络与 BlueBird 卫星之间无缝切换（公司自述，未独立验证），D2D 商用体验门槛推进。",
     "url": "https://www.datacenterdynamics.com/en/news/att-touts-ast-spacemobile-volte-calls-hand-off-success/"
@@ -338,11 +343,6 @@
     "date": "2026-11-16",
     "text": "基本面风险：Blacklift 交易条款披露——向 Firefly 支付 8 亿美元前期对价（4 亿现金 + 1000 万~1400 万股，有稀释）、2.5 亿美元发动机、三年 2.5 亿美元工程支持；Miranda 发动机未真实飞行过（DCD）。",
     "url": "https://www.datacenterdynamics.com/en/news/ast-spacemobile-to-build-its-own-20-ton-blacklift-rockets-with-firefly-aerospace-engines/"
-   },
-   {
-    "date": "2026-11-12",
-    "text": "宣布自研三级火箭 Blacklift（首飞目标 2028 年底），原因是拿不到准时的发射；未展示硬件，新增研发支出和执行风险（基本面向下的风险）。",
-    "url": "https://spacenews.com/ast-spacemobile-presses-case-for-developing-own-launch-vehicle/"
    }
   ],
   "LUNR": [
@@ -2342,6 +2342,10 @@
   ],
   "aerospace": [
    {
+    "date": "2026-12-21",
+    "text": "手机直连卫星从单一运营商合作走向美国三大运营商联合采购：合资公司选 ASTS 为首个伙伴（原则性协议，服务 2027 年），板块一浪盘中转为“启动初期”。"
+   },
+   {
     "date": "2026-12-20",
     "text": "Starship 第 16 次试飞因地面推进剂泄漏取消，12-21 重试、备用 12-22，之后顺延到 1 月 4 日；航天小盘情绪催化剂顺延。"
    },
@@ -2356,10 +2360,6 @@
    {
     "date": "2026-12-15",
     "text": "FCC 批准 Rocket Lab 收购 Iridium；HEI FQ4 收入 +21%、营业利润率 25.8%，为三浪“价格先行，财报待验证”提供正面验证；系统浪位一、二浪升至“财报已改善，价格未反映”。"
-   },
-   {
-    "date": "2026-12-12",
-    "text": "中型可复用火箭首飞普遍推迟到 2027（Rocket Lab Neutron 10 月宣布，Firefly / Northrop Eclipse 同样在 2027），发射服务环节的主升浪触发点后移；HEI 12-15 财报是三浪价格先行能否被财报确认的第一个样本。"
    }
   ],
   "autonomous": [
@@ -2389,12 +2389,12 @@
  "daily": [
   {
    "date": "2026-12-21",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:29 更新，含 Summizer 新增的 12 篇】周一开盘前，行情仍为 12-18 收盘；资金面“钱贵（紧缩）”、情绪面中性与浪位均沿用 12-20 研判。今晨新信息主要落在资金面和预期面：① 纳斯达克 100 年度调整今天开盘前生效，Anthropic（ANT）以快速纳入规则进入，CoreWeave（CRWV）在纳入约六个月后与另外四家一起被剔除（The Next Web 等；纳斯达克未说明个别剔除原因，并非严格一对一替换）——被动资金对 CRWV 是净卖出，对 neocloud 的资金面偏负；② 英伟达股东提案：个人股东 Chevedden 12-08 提交把罢免董事 / 修改章程门槛从三分之二降到简单多数的提案，另一份要求披露游说支出，报道称 1 月 12 日截止前还会有更多（含数据中心融资议题），治理逆风从国会延伸到股东层面（预期面偏负，幅度小）；③ Nscale 西弗吉尼亚 Monarch 园区局部坍塌有了细节（DCD 转述 FT）：坍塌发生在停工前几天、当时无人，内部人士称因极端天气，损失和工期影响未披露——昨晚标题级信息得到部分确认，产业面（交付执行）小幅偏负；④ 正面一侧：Amazon 与 Vistra（VST）、X-energy 在宾州 Beaver Valley 核电站推进 960MW 小型堆项目（12 台 Xe-100），Amazon 承诺做首个买电客户，但没有完工时间表，属产业面（电力约束）的长期缓解信号；量子方面 Pasqal（PSQL）与越南 FPT 签七年协议、出售一台 140 量子比特中性原子机（2027 年投入运行，金额未披露），叠加首尔、印度、德国的政府项目，主权需求叙事继续。整体结论不变：需求端仍在扩张、资金面偏紧；今天的关键仍是众院对芯片出口管制法案包的表决、指数调整后的资金流和 Starship 重试（美中部时间 15:00）。另：The Robot Report 的“Agility 与 Manhattan Associates 合作并裁员”为 2024 年 4 月旧闻被重新推送，不计入。",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:29 更新，含 Summizer 新增的 12 篇】周一开盘前，行情仍为 12-18 收盘；资金面“钱贵（紧缩）”、情绪面中性与浪位均沿用 12-20 研判。今晨新信息主要落在资金面和预期面：① 纳斯达克 100 年度调整今天开盘前生效，Anthropic（ANT）以快速纳入规则进入，CoreWeave（CRWV）在纳入约六个月后与另外四家一起被剔除（The Next Web 等；纳斯达克未说明个别剔除原因，并非严格一对一替换）——被动资金对 CRWV 是净卖出，对 neocloud 的资金面偏负；② 英伟达股东提案：个人股东 Chevedden 12-08 提交把罢免董事 / 修改章程门槛从三分之二降到简单多数的提案，另一份要求披露游说支出，报道称 1 月 12 日截止前还会有更多（含数据中心融资议题），治理逆风从国会延伸到股东层面（预期面偏负，幅度小）；③ Nscale 西弗吉尼亚 Monarch 园区局部坍塌有了细节（DCD 转述 FT）：坍塌发生在停工前几天、当时无人，内部人士称因极端天气，损失和工期影响未披露——昨晚标题级信息得到部分确认，产业面（交付执行）小幅偏负；④ 正面一侧：Amazon 与 Vistra（VST）、X-energy 在宾州 Beaver Valley 核电站推进 960MW 小型堆项目（12 台 Xe-100），Amazon 承诺做首个买电客户，但没有完工时间表，属产业面（电力约束）的长期缓解信号；量子方面 Pasqal（PSQL）与越南 FPT 签七年协议、出售一台 140 量子比特中性原子机（2027 年投入运行，金额未披露），叠加首尔、印度、德国的政府项目，主权需求叙事继续。整体结论不变：需求端仍在扩张、资金面偏紧；今天的关键仍是众院对芯片出口管制法案包的表决、指数调整后的资金流和 Starship 重试（美中部时间 15:00）。另：The Robot Report 的“Agility 与 Manhattan Associates 合作并裁员”为 2024 年 4 月旧闻被重新推送，不计入。\n【07:28 更新，含 Summizer 新增的 2 篇】开盘后最大的新信息在航空航天：AT&T、T-Mobile、Verizon 三大运营商的合资公司把 AST SpaceMobile（ASTS）选为首个手机直连卫星战略伙伴（目前是原则性协议，最终协议待签，服务目标 2027 年；24/7 Wall St、Investing.com 等），ASTS 盘中 +23.5% 至 34.72，已高于 2027 前瞻中值 27.61（区间 10.34~63.26）；这是产业面 + 预期面同时偏正，叠加盘中航空航天一浪从“财报已改善、价格未反映”转为“启动初期”（上涨广度、收入增速、RPO 已满足）。AI 一侧，Amazon 通过 Shopping MCP 向第三方代理 Instinct 开放商品目录但结账仍留在 Alexa（TechCrunch），说明平台开放“货架”但守住交易和广告，产业面中性。PSQL 盘中 −15%、INVZ +27%，暂未查到对应新闻，只记价格。整体结论不变：资金面仍偏紧，今天的上涨集中在有具体合同 / 订单催化的小盘。",
    "sectors": {
-    "ai": "【06:29】资金面：CRWV 今天被剔出纳斯达克 100、ANT 纳入，被动资金从 neocloud 转向模型公司；Nscale Monarch 坍塌细节部分确认（DCD 转述 FT，范围与工期影响未披露），neocloud 风险从融资扩到施工执行（判断）。产业面正面：Amazon / Vistra / X-energy 960MW 小型堆（无时间表）、Aggreko 推出 UPS 租赁车队，说明电力设备跟不上建设速度、开始出现“租赁过桥”；Crusoe 与 Epochal 签 4 年 B300 合同，neocloud 靠交付速度拿新客户。英伟达股东提出降低罢免董事门槛、披露游说支出的提案，治理逆风延续。",
-    "quantum": "【06:29】产业面 / 预期面小幅正面：Pasqal（PSQL）与越南 FPT 签七年协议，出售 140 量子比特中性原子机 Orion Gamma（2027 年运行，是其在亚洲首笔整机销售，金额未披露、公司新闻稿口径）；首尔 2027 年量子预算 143 亿韩元（不造整机、做行业用例）、印度安得拉邦将发布首颗国产设计量子芯片（预告，参数未披露）、德国 900 万欧元量子通信项目 OrQa。主权 / 政府需求在扩大，但单笔金额小，一浪仍是“价格先行、财报待验证”。",
+    "ai": "【06:29】资金面：CRWV 今天被剔出纳斯达克 100、ANT 纳入，被动资金从 neocloud 转向模型公司；Nscale Monarch 坍塌细节部分确认（DCD 转述 FT，范围与工期影响未披露），neocloud 风险从融资扩到施工执行（判断）。产业面正面：Amazon / Vistra / X-energy 960MW 小型堆（无时间表）、Aggreko 推出 UPS 租赁车队，说明电力设备跟不上建设速度、开始出现“租赁过桥”；Crusoe 与 Epochal 签 4 年 B300 合同，neocloud 靠交付速度拿新客户。英伟达股东提出降低罢免董事门槛、披露游说支出的提案，治理逆风延续。\n【07:28】Amazon 与 AI 代理 Instinct 签约：Instinct 可经 Amazon Shopping MCP 浏览目录、带入付费广告，但下单需转到 Alexa for Shopping；Amazon 仍未与 Meta 的 Muse 达成协议（TechCrunch）。代理电商的入口在开放，结账与抽成仍由平台掌握。",
+    "quantum": "【06:29】产业面 / 预期面小幅正面：Pasqal（PSQL）与越南 FPT 签七年协议，出售 140 量子比特中性原子机 Orion Gamma（2027 年运行，是其在亚洲首笔整机销售，金额未披露、公司新闻稿口径）；首尔 2027 年量子预算 143 亿韩元（不造整机、做行业用例）、印度安得拉邦将发布首颗国产设计量子芯片（预告，参数未披露）、德国 900 万欧元量子通信项目 OrQa。主权 / 政府需求在扩大，但单笔金额小，一浪仍是“价格先行、财报待验证”。\n【07:28】PSQL 盘中 −15%（12-18 已 −7.1%），暂未查到对应新闻，可能是早间 FPT 协议后的获利回吐（判断）。",
     "robotics": "无重要新信息。（The Robot Report 推送的 Agility 合作并裁员为 2024 年旧闻，不计入。）",
-    "aerospace": "无重要新信息。Starship 第 16 次试飞今天美中部时间 15:00 重试，备用日 12-22。",
+    "aerospace": "无重要新信息。Starship 第 16 次试飞今天美中部时间 15:00 重试，备用日 12-22。\n【07:28】三大运营商合资公司选 ASTS 为首个直连卫星伙伴（原则性协议，服务目标 2027 年），ASTS 盘中 +23.5%，三个交易日累计约 +60% 但仍较 5 月高点约 −74%（24/7 Wall St）；航空航天一浪盘中转为“启动初期”。对 SpaceX（SPCX，盘中 −1.2%）的星链直连业务是竞争面的边际负面（判断）。",
     "autonomous": "无重要新信息。"
    },
    "watch": [
@@ -2417,6 +2417,10 @@
     {
      "t": "SPCX",
      "why": "Starship 第 16 次试飞今天美中部时间 15:00 重试（双回收），备用日 12-22，之后顺延到 1 月 4 日。"
+    },
+    {
+     "t": "ASTS",
+     "why": "AT&T / T-Mobile / Verizon 合资公司选其为首个直连卫星战略伙伴（原则性协议，服务目标 2027 年），盘中 +23.5% 至 34.72，高于 2027 前瞻中值 27.61（区间 10.34~63.26），处“中值~上沿”；12-30 BlueBird 14~16 发射是下一个验证点。"
     }
    ],
    "sources": [
@@ -2443,6 +2447,18 @@
     [
      "The Quantum Insider：Seoul Plans 14.3 Billion Won Investment in Quantum Industry for 2027",
      "https://thequantuminsider.com/2026/12/21/seoul-14-3-billion-won-quantum-industry-investment-2027/"
+    ],
+    [
+     "24/7 Wall St：AST SpaceMobile Soars 21% as the Big Three Wireless Carriers' Joint Venture Picks It",
+     "https://247wallst.com/investing/2026/12/21/ast-spacemobile-soars-21-as-the-big-three-wireless-carriers-joint-venture-picks-it-as-its-first-satellite-partner-the-stock-is-still-down-52-this-year/"
+    ],
+    [
+     "CNBC：Stocks making the biggest moves Monday",
+     "https://cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html"
+    ],
+    [
+     "TechCrunch：AI agent Instinct now lets you browse Amazon",
+     "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-you-ll-need-to-use-alexa-to-check-out/"
     ]
    ]
   },
@@ -4780,7 +4796,7 @@
    ]
   }
  ],
- "updated": "2026-12-21T06:29",
+ "updated": "2026-12-21T07:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-21",
@@ -5413,12 +5429,16 @@
    "src": []
   },
   "ASTS": {
-   "date": "2026-12-18",
-   "dir": "分化",
-   "text": "顺风：手机直连卫星正在变成各国的“国家备份通信”项目——11 月 9 日与乐天成立 Rakuten AST（乐天 51%、AST 49%），日本总务省最多提供 1480 亿日元（约 10 亿美元），AST 供应卫星，目标 2029 年 3 月底开通。逆风：执行仍在早期，Light Reading 指出目前在轨只有 13 颗卫星；星链直连手机是直接竞争者。 三季度收入 4230 万美元（+187%）但低于预期，维持全年 1.5~2 亿美元指引，账上现金 32 亿美元。 12-18：Advanced Television 12-01 报道 BlueBird 14~16（Block 2，带宽为 Block 1 的约 10 倍）定于 12-30 由 Falcon 9 发射，17~19 计划 2027 年一季度由 New Glenn 发射（取决于其 5 月事故后复飞）。当日 +8.3% 收 28.12，高于 2027 中值 22.4。",
+   "date": "2026-12-21",
+   "dir": "顺风",
+   "text": "顺风：手机直连卫星正在变成各国的“国家备份通信”项目——11 月 9 日与乐天成立 Rakuten AST（乐天 51%、AST 49%），日本总务省最多提供 1480 亿日元（约 10 亿美元），AST 供应卫星，目标 2029 年 3 月底开通。逆风：执行仍在早期，Light Reading 指出目前在轨只有 13 颗卫星；星链直连手机是直接竞争者。 三季度收入 4230 万美元（+187%）但低于预期，维持全年 1.5~2 亿美元指引，账上现金 32 亿美元。 12-18：Advanced Television 12-01 报道 BlueBird 14~16（Block 2，带宽为 Block 1 的约 10 倍）定于 12-30 由 Falcon 9 发射，17~19 计划 2027 年一季度由 New Glenn 发射（取决于其 5 月事故后复飞）。当日 +8.3% 收 28.12，高于 2027 中值 22.4。 12-21：AT&T、T-Mobile、Verizon 的合资公司选 AST 为首个直连卫星战略伙伴（原则性协议，最终协议待签，服务目标 2027 年），从单家运营商合作升级为美国三大运营商联合渠道，产业面和预期面同时改善；盘中 +23.5% 至 34.72，三日约 +60%，高于 2027 前瞻中值 27.61。",
    "miss": "前瞻区间按分析师收入预期算，而这些预期依赖卫星按计划发射和运营商分成落地；发射节奏推迟会直接推迟收入。股价距高点 −72%，现价仍高于 2027 前瞻中值，说明市场定价的是远期而非 2027 年的收入。融资需求和股权稀释在估值里也体现不到。",
-   "watch": "12-30 发射是否按期、New Glenn 复飞时间、每季度在轨卫星数、运营商商业化收入与融资。",
+   "watch": "最终协议何时签、分成条款；12-30 BlueBird 14~16 发射是否按期；New Glenn 复飞时间；在轨卫星数与融资稀释。",
    "src": [
+    [
+     "24/7 Wall St：三大运营商合资公司选 AST 为首个卫星伙伴（12-21）",
+     "https://247wallst.com/investing/2026/12/21/ast-spacemobile-soars-21-as-the-big-three-wireless-carriers-joint-venture-picks-it-as-its-first-satellite-partner-the-stock-is-still-down-52-this-year/"
+    ],
     [
      "Advanced Television：Dec 30th for AST SpaceMobile launch（12-01）",
      "https://www.advanced-television.com/2026/12/01/dec-30th-for-ast-spacemobile-launch/"
