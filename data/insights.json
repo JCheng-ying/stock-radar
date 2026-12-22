@@ -11790,5 +11790,214 @@
     ]
    }
   ]
+ },
+ "aerospace/rocket/sep": {
+  "updated": "2026-12-22",
+  "note": "这个零件分三类：把卫星装上火箭的适配环（Moog）、入轨后松开卫星的分离环（Rocket Lab 收购的 Lightband，以及传统的夹带加火工品），和触发分离的火工装置（Ensign-Bickford，未上市）。SpaceX 的一份发射合同要求客户自备经认可的分离系统，所以买家常常是卫星方，不只是火箭公司。Starlink 这类自有星座和 Starship 的复用路线会减少外购需求（判断）。",
+  "companies": {
+   "KRMN": {
+    "products": "有效载荷保护与部署系统、级间段系统、推进与发射系统",
+    "what": "为火箭和导弹做“保护、连接、释放”的部件：飞行中护住载荷，到位置后让各段或载荷脱开。",
+    "diff": "同时覆盖导弹和航天发射，需求不只看火箭发射次数；2026 年三季度收入 2.02 亿美元、积压订单 17 亿美元，均创纪录。公司没有单独披露分离系统的收入。",
+    "ties": "美国导弹与航天发射项目；具体火箭型号和客户未查到。",
+    "src": [
+     [
+      "Karman 2026 年三季度业绩（SEC）",
+      "https://www.sec.gov/Archives/edgar/data/0002040127/000119312526449899/krmn-ex99_1.htm"
+     ]
+    ]
+   },
+   "MOG-A": {
+    "products": "ESPA / ESPA Grande 适配环、CASPAR、平板适配器、SoftRide 隔振系统",
+    "what": "ESPA 是装在火箭和主卫星之间的金属环，侧面开了多个接口，一次发射可以顺带多颗小卫星；SoftRide 像减震垫，减轻发射时的振动。",
+    "diff": "强项是适配和隔振，不是分离机构本身；ESPA Grande 单个接口可承载约 700 公斤的卫星。",
+    "ties": "公司称适配 Falcon 9、Atlas V、Vulcan、New Glenn 等；ORBCOMM OG2、NASA GRAIL 用过其平板适配器。",
+    "src": [
+     [
+      "Moog：Space Payload Adapters and Structures",
+      "https://www.moog.com/products/spacecraft-payload-interfaces.html"
+     ],
+     [
+      "Moog：ESPA Ring 数据表",
+      "https://www.moog.com/content/dam/moog/literature/sdg/space/structures/moog-sais-espa-ring-datasheet.pdf"
+     ]
+    ]
+   },
+   "RKLB": {
+    "products": "Motorized Lightband、Advanced Lightband、卫星分配器",
+    "what": "Lightband 是一圈可以张开的环，发射时把卫星牢牢扣在火箭上，入轨后松开并把卫星轻轻推出去。",
+    "diff": "来自 2021 年收购的 Planetary Systems Corporation；自己既造火箭又卖分离环，也能卖给其他火箭的客户（后半句为判断）。",
+    "ties": "未查到 Lightband 的分客户收入。",
+    "src": [
+     [
+      "Rocket Lab：公司介绍（产品目录）",
+      "https://rocketlabcorp.com/about/about-us/"
+     ]
+    ]
+   },
+   "CW": {
+    "products": "飞行终止接收机、遥测发射机、箭载数据采集与记录设备",
+    "what": "这些设备记录火箭飞行数据并传回地面，出现危险时接收自毁指令。",
+    "diff": "没有查到它生产星箭分离机构或火工品，和这个零件只是间接相关，更贴近箭载航电。",
+    "ties": "NASA 会议资料列出其 ACRA 产品线用于 Delta II、Falcon 1、Falcon 9。",
+    "unverified": true,
+    "src": [
+     [
+      "Curtiss-Wright：Space COTS products for Launchers",
+      "https://www.curtisswrightds.com/system/files/2023-10/Space-COTS-products-for-Launchers.pdf"
+     ]
+    ]
+   },
+   "~Ensign-Bickford / PSEMC": {
+    "products": "分离螺母、分离螺栓、切割器、线性爆炸组件、点火系统",
+    "what": "用很小、很精确的爆炸力，在指定瞬间切断或松开连接件，让火箭的各段或飞船分开。",
+    "diff": "两家都未上市；这类部件只工作一次，看重可靠性和认证。双方曾为点火系统专利打官司。",
+    "ties": "Boeing（2015 年选用 Ensign-Bickford 为 CST-100 载人飞船提供火工分系统）；近期火箭合同未查到。",
+    "src": [
+     [
+      "Ensign-Bickford：入选 Boeing 商业载人项目",
+      "https://www.eba-d.com/news-and-events/ensign-bickford-aerospace-and-defense-selected-by-boeing-for-commercial-crew-program"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "Ensign-Bickford",
+    "b": "BA",
+    "type": "供应",
+    "desc": "2015 年获选为 CST-100 载人飞船提供火工分系统，包括分离螺母、分离螺栓和切割器",
+    "src": [
+     "Ensign-Bickford 新闻稿",
+     "https://www.eba-d.com/news-and-events/ensign-bickford-aerospace-and-defense-selected-by-boeing-for-commercial-crew-program"
+    ]
+   },
+   {
+    "a": "Ensign-Bickford",
+    "b": "PacSci EMC",
+    "type": "竞争",
+    "desc": "双方在火工点火系统上竞争，2010 年起为相关专利诉讼（历史事件，现状未查到）",
+    "src": [
+     "Justia 法院文件",
+     "https://law.justia.com/cases/federal/district-courts/arizona/azdce/2:2010cv02252/559794/54/"
+    ]
+   }
+  ]
+ },
+ "aerospace/sat/batt": {
+  "updated": "2026-12-22",
+  "note": "卫星每绕地球一圈都会进入阴影，期间靠电池供电，所以电池要能反复充放、多年不出故障。专业供应商主要是 EnerSys（ABSL）、Saft 和 EaglePicher，后两家没有单独上市；TI 和 Vicor 卖的是把电压变换、分配给芯片的电源器件。上市公司里航天电池都只是小业务，星座放量对收入的拉动有限（判断）。",
+  "companies": {
+   "ENS": {
+    "products": "ABSL 航天锂离子电池",
+    "what": "给卫星、望远镜和火箭用的可充电电池，太阳照不到时供电。",
+    "diff": "公司称 ABSL 已用于 300 多个航天器和运载火箭。原计划 4~5GWh 的南卡锂电芯工厂，2026-07 缩减到最多 1GWh，转向航空航天和国防客户；航天电池收入没有单独披露。",
+    "ties": "NASA 罗曼太空望远镜（经 ESA 合作供货，2026-08-30 由 Falcon Heavy 发射）；美国能源部预计补助约 1.5 亿美元。",
+    "src": [
+     [
+      "EnerSys：ABSL 支持罗曼望远镜",
+      "https://www.enersys.com/en/about-us/news/enersys-absl-space-batteries-support-nasas-nancy--grace-roman-space-telescope-mission-through-esa--collaboration/"
+     ],
+     [
+      "EnerSys 8-K：锂电工厂计划（2026-07-23）",
+      "https://www.sec.gov/Archives/edgar/data/0001289308/000128930826000014/ens-20260723.htm"
+     ]
+    ]
+   },
+   "~Saft（道达尔）": {
+    "products": "VL10ES 等航天锂离子电芯与电池组",
+    "what": "法国电池厂，为卫星提供在阴影区供电的可充电电池。",
+    "diff": "2024-07 拿到公司史上最大的卫星电池订单，超过 250 套，说明低轨星座能带来批量需求。",
+    "ties": "MDA Space（AURORA 平台，首要客户是 Telesat Lightspeed）；历史客户有 Boeing、Lockheed Martin。",
+    "src": [
+     [
+      "Saft：入选 MDA AURORA 供应链",
+      "https://saft.com/en/media-resources/press-releases/saft-batteries-selected-mda-aurora%E2%84%A2-supply-chain-satellite"
+     ]
+    ]
+   },
+   "~EAGLE": {
+    "products": "航天锂离子电池、锂氟化碳电池、银锌电池",
+    "what": "既做可反复充电的卫星电池，也做只用一次、但能量很高的任务电池。",
+    "diff": "历史最长的美国航天电池厂之一，哈勃望远镜最初用的就是它的镍氢电池。当前股权归属各来源说法不一，未能确认。",
+    "ties": "NASA Artemis（SLS 火箭和 Orion 飞船；据报道 SLS 电池合同签到 Artemis VI）。",
+    "src": [
+     [
+      "EaglePicher：Space Exploration",
+      "https://www.eaglepicher.com/industries/space/space-exploration/"
+     ],
+     [
+      "Yahoo News：EaglePicher supports Artemis missions",
+      "https://www.yahoo.com/news/articles/eaglepicher-supports-artemis-missions-return-233100727.html"
+     ]
+    ]
+   },
+   "VICR": {
+    "products": "耐辐射 DC-DC 电源模块（BCM3423 等，SM-ChiP 封装）",
+    "what": "把卫星上 100V 的电变成通信芯片需要的低电压、大电流；它不是电池。",
+    "diff": "用两路相同电路并联做冗余来抵抗辐射，经 Boeing 测试可承受 50 krad 总剂量，单套可供电约 300W。",
+    "ties": "Boeing 制造的 SES O3b mPOWER 卫星；未查到 2026 年的新卫星客户。",
+    "src": [
+     [
+      "Vicor：Boeing satellites use radiation-tolerant power modules",
+      "https://www.vicorpower.com/press-room/boeing-satellites"
+     ]
+    ]
+   },
+   "TXN": {
+    "products": "航天级 GaN 栅极驱动器 TPS7H60x3-SP、PWM 控制器 TPS7H502x、降压转换器",
+    "what": "控制卫星上电力转换的芯片，把太阳能板和电池的电稳定地送到各个设备。",
+    "diff": "卖芯片而不是整个模块，电压覆盖 22V~200V；2025-02 推出公司所称业界首款航天级 200V GaN 驱动器。航天只占公司很小一部分（判断）。",
+    "ties": "卫星客户未披露。",
+    "src": [
+     [
+      "TI：space-grade 200V GaN FET gate driver",
+      "https://ti.com/about-ti/newsroom/news-releases/2025/industrys-first-space-grade-200V-GaN-FET-gate-driver-from-TI-helps-satellites-become-smaller-and-more-efficient.html"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "Saft",
+    "b": "MDA Space",
+    "type": "供应",
+    "desc": "2024-07 签约供应超过 250 套锂离子电池，用于 AURORA 卫星平台，首要客户为 Telesat Lightspeed",
+    "src": [
+     "Saft 新闻稿",
+     "https://saft.com/en/media-resources/press-releases/saft-batteries-selected-mda-aurora%E2%84%A2-supply-chain-satellite"
+    ]
+   },
+   {
+    "a": "ENS",
+    "b": "NASA",
+    "type": "供应",
+    "desc": "ABSL 锂离子电池用于罗曼太空望远镜的供电系统，通过 ESA 的合作供货",
+    "src": [
+     "EnerSys 新闻稿",
+     "https://www.enersys.com/en/about-us/news/enersys-absl-space-batteries-support-nasas-nancy--grace-roman-space-telescope-mission-through-esa--collaboration/"
+    ]
+   },
+   {
+    "a": "VICR",
+    "b": "BA",
+    "type": "供应",
+    "desc": "耐辐射电源模块用于 Boeing 制造的 O3b mPOWER 卫星",
+    "src": [
+     "Vicor 新闻稿",
+     "https://www.vicorpower.com/press-room/boeing-satellites"
+    ]
+   },
+   {
+    "a": "EaglePicher",
+    "b": "NASA",
+    "type": "供应",
+    "desc": "为 Artemis 的 SLS 火箭和 Orion 飞船供应电池",
+    "src": [
+     "Yahoo News",
+     "https://www.yahoo.com/news/articles/eaglepicher-supports-artemis-missions-return-233100727.html"
+    ]
+   }
+  ]
  }
 }

@@ -114,7 +114,9 @@ CASH_ROWS = {"Operating Cash Flow": "ocf", "Capital Expenditure": "capex", "Free
              "Stock Based Compensation": "sbc"}
 BAL_ROWS = {"Cash Cash Equivalents And Short Term Investments": "cash", "Total Debt": "debt",
             "Current Deferred Revenue": "defrev", "Stockholders Equity": "equity", "Inventory": "inv"}
-FUND_VERSION = 2
+# 2026-12-08 前后起（12-22 才发现）Yahoo 的利润表不再返回 Total Revenue / EBITDA / Diluted EPS 三行，用下面这些行还原
+FALLBACK_ROWS = {"Operating Revenue": "_oprev", "EBIT": "_ebit", "Reconciled Depreciation": "_dep"}
+FUND_VERSION = 3
 
 
 def _collect(frame, mapping, rows):
@@ -127,16 +129,29 @@ def _collect(frame, mapping, rows):
         pass
 
 
+def _fill_missing(rows):
+    """收入 = 毛利 + 成本（没有毛利就用 Operating Revenue）；EBITDA = EBIT + 折旧摊销。EPS 无法还原，留空。"""
+    for v in rows.values():
+        oprev, ebit, dep = v.pop("_oprev", None), v.pop("_ebit", None), v.pop("_dep", None)
+        if v.get("rev") is None:
+            gp, cogs = v.get("gp"), v.get("cogs")
+            v["rev"] = gp + cogs if gp is not None and cogs is not None else oprev
+        if v.get("ebitda") is None and ebit is not None and dep is not None:
+            v["ebitda"] = ebit + dep
+    return rows
+
+
 def _quarters(t):
     """最近几个季度的利润表 / 现金流 / 资产负债表主要科目，按时间从旧到新。"""
     rows = {}
-    for getter, mapping in ((lambda: t.quarterly_income_stmt, INCOME_ROWS),
+    for getter, mapping in ((lambda: t.quarterly_income_stmt, {**INCOME_ROWS, **FALLBACK_ROWS}),
                             (lambda: t.quarterly_cashflow, CASH_ROWS),
                             (lambda: t.quarterly_balance_sheet, BAL_ROWS)):
         try:
             _collect(getter(), mapping, rows)
         except Exception:
             pass
+    _fill_missing(rows)
     out = [dict(end=k, **v) for k, v in sorted(rows.items()) if v.get("rev")]
     return out[-6:]
 
@@ -144,10 +159,11 @@ def _quarters(t):
 def _annual(t):
     rows = {}
     try:
-        _collect(t.income_stmt, INCOME_ROWS, rows)
+        _collect(t.income_stmt, {**INCOME_ROWS, **FALLBACK_ROWS}, rows)
         _collect(t.cashflow, CASH_ROWS, rows)
     except Exception:
         pass
+    _fill_missing(rows)
     return [dict(end=k, **v) for k, v in sorted(rows.items()) if v.get("rev")][-4:]
 
 
@@ -246,6 +262,9 @@ def fetch_fundamentals(tickers, force=False, cache_only=False):
         if d["info"] or d["quarters"]:
             state["fails"] = 0
             state["new"] += 1
+            for k in ("quarters", "annual"):      # 报表接口单独出问题时，不让空报表覆盖旧数据
+                if not d.get(k) and old and old.get(k):
+                    d[k] = old[k]
             # 刚过财报日但新季度还没出现在数据源里：标记成"短缓存"，3 小时后再查
             d["fast"] = bool(old and _earnings_window(old) and old.get("quarters") and d["quarters"]
                              and old["quarters"][-1]["end"] == d["quarters"][-1]["end"])

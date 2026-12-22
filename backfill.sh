@@ -5,7 +5,7 @@ for i in $(seq 1 12); do
   python -m src.main --no-push 2>&1 | grep -E "财报：|完成：" 
   left=$(python - <<'P'
 import json,glob
-print(sum(json.load(open(f)).get('v')!=2 for f in glob.glob('data/cache/fund_*.json')))
+print(sum(json.load(open(f)).get('v')!=3 for f in glob.glob('data/cache/fund_*.json')))
 P
 )
   echo "$(date '+%H:%M') 第 $i 轮结束，还有 $left 家是旧版数据"
