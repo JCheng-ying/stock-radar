@@ -111,6 +111,13 @@ def build_snapshot(force=False, quick=False):
         log.error("行情缺少 SPY（多半是被限流），本轮放弃，保留上一版快照")
         raise SystemExit(1)
     spy = px["SPY"]["Close"]
+    try:                          # Yahoo 偶尔会漏掉最新交易日，行情倒退会造成假的浪位 / 信号变化
+        prev = json.loads((config.DATA / "snapshot.json").read_text()).get("as_of", "")
+    except Exception:
+        prev = ""
+    if str(spy.index[-1].date()) < prev:
+        log.error("行情倒退（%s 早于上一版 %s），本轮放弃，保留上一版快照", spy.index[-1].date(), prev)
+        raise SystemExit(1)
     log.info("基本面与一致预期")
     funds = fetch.fetch_fundamentals(tickers, force=force, cache_only=quick)
     log.info("SEC RPO")
