@@ -1021,6 +1021,11 @@
   ],
   "ASML": [
    {
+    "date": "2026-12-21",
+    "text": "预期面偏负：含 MATCH 法案的管制包过两院、待总统签署，对华 DUV 浸没式设备受限从假设变成临近事件；JPMorgan 估计收入减少约 10%。维修是全面禁止还是需美国许可，各来源说法不一。",
+    "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+   },
+   {
     "date": "2026-12-14",
     "text": "预期面偏负：美国 MATCH 法案拟禁止对华 DUV 浸没式及服务，荷兰拒绝美方让步、首相将于 12-14~15 G20 与特朗普直接谈；Bernstein 估最坏情形约 16% 收入受影响，下一检验点是是否并入国防授权法（二手来源汇总）。",
     "url": "https://www.yahoo.com/news/trump-push-hard-asml-export-182755186.html"
@@ -2336,7 +2341,7 @@
   "ai": [
    {
     "date": "2026-12-21",
-    "text": "芯片出口管制法案包过两院（众院 331-0），待总统签署；其中 MATCH 法案限制对华销售芯片制造设备，设备股预期面偏负。电力侧，Amazon 锁定 Beaver Valley 1,872MW 现有核电 20 年。"
+    "text": "芯片出口管制法案包过两院（众院 331-0），待总统签署；其中 MATCH 法案限制对华销售芯片制造设备，设备股预期面偏负。电力侧，Amazon 锁定 Beaver Valley 1,872MW 现有核电 20 年。 盟国侧：欧盟对 MATCH 法案表示遗憾，ASML 对华设备与维修收入成为下一个政策变量。"
    },
    {
     "date": "2026-12-21",
@@ -2450,11 +2455,11 @@
  "daily": [
   {
    "date": "2026-12-21",
-   "market": "【收盘完整研判，合并今天早间各次增量】今天最重要的变化在预期面（政策）：众院以 331 比 0 通过芯片出口管制法案包，已送总统签署（CNBC）；其中 MATCH 法案限制对华销售芯片制造设备，设备股领跌（KLAC -3.8%、AMAT -3.2%），而 NVDA 仅 +0.2%。资金面没有改善：得分 14（满分 100，钱贵 / 紧缩），10 年期美债 5.01%、美元指数 106.16；情绪面中性，综合热度 46，VIX 17.0，CNN 恐贪 40（一周前 26），但本页只有 36% 的公司站上 200 日线。标普 500 涨 0.66%、纳指涨 0.52%，连涨第四天，由 Alphabet、Meta 带动；费城半导体指数跌 0.67%（Reuters、MLQ.ai）。浪位上，航空航天一浪从“财报已改善、价格未反映”转为“启动初期”，催化剂是 ASTS 拿到三大运营商合资公司的原则性协议，以及 Starship 第 16 次试飞接住助推器；飞船入轨，回收预计在 12-22，双回收尚未完成。AI 一浪仍是“财报已改善、价格未反映”。整体结论：需求端仍有长期合同支撑（Amazon 与 Vistra 签 1,872MW、20 年核电购电协议），但资金偏紧，政策限制正在写进法律，涨幅集中在有具体催化的个股和大型平台，不算普涨。宏观博主（美投，11-28）认为短期关键是联储而不是 AI 需求，这与本站资金面读数一致；但他当时描述的悲观情绪，与本站目前的中性读数已不一致。含盘后 Summizer 新增的 3 篇。",
+   "market": "【收盘完整研判，合并今天早间各次增量】今天最重要的变化在预期面（政策）：众院以 331 比 0 通过芯片出口管制法案包，已送总统签署（CNBC）；其中 MATCH 法案限制对华销售芯片制造设备，设备股领跌（KLAC -3.8%、AMAT -3.2%），而 NVDA 仅 +0.2%。资金面没有改善：得分 14（满分 100，钱贵 / 紧缩），10 年期美债 5.01%、美元指数 106.16；情绪面中性，综合热度 46，VIX 17.0，CNN 恐贪 40（一周前 26），但本页只有 36% 的公司站上 200 日线。标普 500 涨 0.66%、纳指涨 0.52%，连涨第四天，由 Alphabet、Meta 带动；费城半导体指数跌 0.67%（Reuters、MLQ.ai）。浪位上，航空航天一浪从“财报已改善、价格未反映”转为“启动初期”，催化剂是 ASTS 拿到三大运营商合资公司的原则性协议，以及 Starship 第 16 次试飞接住助推器；飞船入轨，回收预计在 12-22，双回收尚未完成。AI 一浪仍是“财报已改善、价格未反映”。整体结论：需求端仍有长期合同支撑（Amazon 与 Vistra 签 1,872MW、20 年核电购电协议），但资金偏紧，政策限制正在写进法律，涨幅集中在有具体催化的个股和大型平台，不算普涨。宏观博主（美投，11-28）认为短期关键是联储而不是 AI 需求，这与本站资金面读数一致；但他当时描述的悲观情绪，与本站目前的中性读数已不一致。含盘后 Summizer 新增的 3 篇。【16:29 更新，含 Summizer 新增的 2 篇】预期面（政策）偏负的范围从美国设备商扩到盟国设备商：欧盟对 MATCH 法案获得通过表示“遗憾”，称域外管制不适合亲密伙伴；JPMorgan 11 月估计法案会使 ASML 收入减少约 10%（NBC）。存量设备维修是关键分歧：JPMorgan 当时按“禁止维修”理解，EU Insider 12-10 称妥协文本已放宽为“经美国许可可维修”，最终文本未核实。总统是否签署仍不明确，中国也没有公布具体反制；稀土反制目前是媒体和研究者的推测。整体结论不变。",
    "sectors": {
-    "ai": "预期面偏负（设备）：法案包过两院待签，合并了 AI Overwatch、MATCH、Chip Security 三项内容，KLAC、AMAT、LRCX 对华收入面临下修风险（判断）；对 NVDA 主要是把现有禁令写成法律，并增加防转运要求。产业面偏正（电力）：Amazon 买下 Beaver Valley 现有两台机组 1,872MW、20 年电力，2027 年起供、2029 年初足额，价格未披露；960MW 小型堆仍只是可行性研究。资金面分化：CRWV 被剔出纳斯达克 100，ANT 纳入首日跌 4.2%。软件 / 安全：Nadella 批评前沿实验室抬高防御成本，OpenAI 同日向部分审核过的团队开放 GPT-6.2 Cyber（价格未披露），争议在于安全支出归平台还是归模型商。OpenAI 称 GPT-Ada 设计的 RISC-V 核在仿真中平均快五倍，属公司自测，没有面积和功耗数据；它利好验证工具需求，但“软件省硬件”对 GPU 需求是双向的（判断）。",
+    "ai": "预期面偏负（设备）：法案包过两院待签，合并了 AI Overwatch、MATCH、Chip Security 三项内容，KLAC、AMAT、LRCX 对华收入面临下修风险（判断）；对 NVDA 主要是把现有禁令写成法律，并增加防转运要求。产业面偏正（电力）：Amazon 买下 Beaver Valley 现有两台机组 1,872MW、20 年电力，2027 年起供、2029 年初足额，价格未披露；960MW 小型堆仍只是可行性研究。资金面分化：CRWV 被剔出纳斯达克 100，ANT 纳入首日跌 4.2%。软件 / 安全：Nadella 批评前沿实验室抬高防御成本，OpenAI 同日向部分审核过的团队开放 GPT-6.2 Cyber（价格未披露），争议在于安全支出归平台还是归模型商。OpenAI 称 GPT-Ada 设计的 RISC-V 核在仿真中平均快五倍，属公司自测，没有面积和功耗数据；它利好验证工具需求，但“软件省硬件”对 GPU 需求是双向的（判断）。【16:29】设备限制的下一个看点是维修许可和盟国跟进：妥协文本给盟国 150 天对齐期（EU Insider 12-10，最终文本未核实），ASML 对华收入直接受影响。产业面小幅偏正：micro1 以超过 1 亿美元收购 agent 平台 OpenHands，训练数据公司开始争夺 agent 的真实运行数据；Amazon 仅对 Instinct 放行，其他多数外部购物代理仍被禁，且结账留在自家渠道，算有限试点而不是全面开放（判断）。",
     "quantum": "产业面小幅偏正：Pasqal 与越南 FPT 签七年协议、出售一台 140 量子比特机器（2027 年运行，金额未披露），首尔公布 2027 年 143 亿韩元量子预算。但 PSQL 当天 -13.8%，未查到对应利空，政府订单还没有转成可见的收入。一浪仍是“价格先行、财报待验证”。",
-    "robotics": "没有改变产业面的新信息。AGLT +19.9% 收 16.17，延续 12-16 业务更新后的上涨；公司称 Digit 5 多年期订单超 3 亿美元，但收入仍很少，属情绪面推动（判断）。一、二浪仍“尚未启动”。",
+    "robotics": "没有改变产业面的新信息。AGLT +19.9% 收 16.17，延续 12-16 业务更新后的上涨；公司称 Digit 5 多年期订单超 3 亿美元，但收入仍很少，属情绪面推动（判断）。一、二浪仍“尚未启动”。【16:29】潜在风险：若中国以稀土反制芯片设备限制，关节电机所用永磁体的成本和交付会受影响；目前没有任何具体措施，仅为推演（判断）。",
     "aerospace": "产业面与情绪面同时偏正：Starship V3 助推器首次被塔架接住，飞船已入轨并部署 24 颗 Starlink V3，回收要等 12-22，且取决于系统检查。ASTS 获 AT&T、T-Mobile、Verizon 合资公司选为首个直连卫星伙伴，目前是原则性协议，目标 2027 年服务。一浪转为“启动初期”。",
     "autonomous": "预期面小幅偏正：RIVN +10.3%，报道归因于自动驾驶预期、R2 销量和年末抄底资金，Uber 的 10,000 辆 R2 订单要到 2028 年才投放。INVZ +35.3%，未查到经核实的新消息，不作基本面解读。一、二浪仍“尚未启动”。"
    },
@@ -2469,7 +2474,7 @@
     },
     {
      "t": "AMAT",
-     "why": "同受 MATCH 法案影响，跌幅较午间的 5% 收窄；接下来看总统是否签署、实施细则是否覆盖设备维护服务。收 317.75（-3.2%），2027 前瞻区间 240.13 / 389.16 / 629.24，处于下沿~中值。"
+     "why": "同受 MATCH 法案影响，跌幅较午间的 5% 收窄；接下来看总统是否签署、实施细则是否覆盖设备维护服务。收 317.75（-3.2%），2027 前瞻区间 240.13 / 389.16 / 629.24，处于下沿~中值。【16:29】维护服务的口径有分歧：妥协文本据称为“经美国许可可维修”，最终文本未核实。"
     },
     {
      "t": "VST",
@@ -2498,6 +2503,10 @@
     {
      "t": "CRWV",
      "why": "今天起被剔出纳斯达克 100，跟踪基金需要卖出；融资环境没有改善。收 54.86（-1.2%），2027 前瞻区间 28.01 / 92.26 / 182.48，处于下沿~中值。"
+    },
+    {
+     "t": "ASML",
+     "why": "MATCH 法案限制对华 DUV 浸没式设备，JPMorgan 估计收入减少约 10%；公司预计 2026 年中国占收入约 20%（ITdaily 引 VRT）。下一检验点是总统是否签署、维修许可口径和荷兰的应对。收 1,408.56（-1.8%），2027 前瞻区间 849.23 / 1725.13 / 2512.62，处于下沿~中值。"
     }
    ],
    "sources": [
@@ -2644,6 +2653,30 @@
     [
      "ABC News：House to vote on Senate-passed chip export control package",
      "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+    ],
+    [
+     "NBC News：House passes AI chip export restrictions",
+     "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+    ],
+    [
+     "EU Insider：MATCH 法案与 ASML（12-10）",
+     "https://www.euinsider.eu/news/match-act-ndaa-asml-netherlands-nvidia-smuggling-2026"
+    ],
+    [
+     "ITdaily：US Senate passes Match Act, ASML exports to China under pressure",
+     "https://itdaily.com/news/business/match-act-senate-asml-chip-machines/"
+    ],
+    [
+     "SiliconANGLE：China warns it will oppose new export controls",
+     "https://siliconangle.com/2026/12/21/china-warns-it-will-oppose-new-export-controls-after-u-s-senate-votes-to-impose-tighter-restrictions-on-chip-sales/"
+    ],
+    [
+     "SiliconANGLE：Micro1 acquires OpenHands",
+     "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/"
+    ],
+    [
+     "CNBC：Amazon strikes AI shopping deal with Instinct",
+     "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
     ]
    ]
   },
@@ -4981,7 +5014,7 @@
    ]
   }
  ],
- "updated": "2026-12-21T15:28",
+ "updated": "2026-12-21T16:29",
  "trend": {
   "NVDA": {
    "date": "2026-12-21",
@@ -7802,12 +7835,24 @@
    ]
   },
   "ASML": {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "dir": "分化",
-   "text": "顺风：EPS 一致预期增速约 38%、收入约 30%，AI 带动先进制程与存储扩产，EUV 仍无替代。逆风：中国 2025 年占销售 33%，美国 MATCH 法案拟全面禁止对华 DUV 浸没式出口和存量设备服务，并要求荷兰 / 日本 150 天内跟进，Morningstar 估受威胁的中国销售约 50~70 亿欧元；荷兰政府表示反对并在 G20 期间游说，法案是否并入年度国防授权法说法不一。收 1,271.57 美元（−3.2%），处 2027 前瞻区间下沿~中值。判断：长期需求顺风，未来半年的预期面由政策主导。",
+   "text": "顺风：EPS 一致预期增速约 38%、收入约 30%，AI 带动先进制程与存储扩产，EUV 仍无替代。逆风：中国 2025 年占销售 33%，美国 MATCH 法案拟全面禁止对华 DUV 浸没式出口和存量设备服务，并要求荷兰 / 日本 150 天内跟进，Morningstar 估受威胁的中国销售约 50~70 亿欧元；荷兰政府表示反对。12-21：法案随出口管制包以 331-0 过众院、待总统签署；欧盟表示遗憾，JPMorgan 估计收入减少约 10%；2026 年中国占比预计已降到约 20%，敞口小于 2025 年。维修条款据 12-10 报道放宽为“经美国许可可维修”，最终文本未核实。收 1,408.56 美元（−1.8%），处 2027 前瞻区间下沿~中值。判断：长期需求顺风，未来半年的预期面由政策主导。",
    "miss": "前瞻区间没有反映：中国收入在法案通过后的断崖（含服务收入）、中国本土光刻替代加速的长期份额损失，以及半导体资本开支周期在 2028 年放缓的可能（判断）。",
-   "watch": "MATCH 法案是否并入国防授权法；1-27 财报的中国收入占比与订单；2027 年收入指引。",
+   "watch": "总统是否签署；维修许可口径与盟国对齐期限；荷兰与欧盟的应对；1-27 财报的中国收入占比、订单与 2027 年收入指引。",
    "src": [
+    [
+     "NBC News：House passes AI chip export restrictions（12-21）",
+     "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+    ],
+    [
+     "ITdaily：Match Act 与 ASML（12-21）",
+     "https://itdaily.com/news/business/match-act-senate-asml-chip-machines/"
+    ],
+    [
+     "EU Insider：维修条款与 150 天期限（12-10）",
+     "https://www.euinsider.eu/news/match-act-ndaa-asml-netherlands-nvidia-smuggling-2026"
+    ],
     [
      "Netherlands opposes MATCH Act（TrendForce）",
      "https://www.trendforce.com/news/2026-11-27/news-netherlands-opposes-match-acts-tighter-curbs-on-asmls-china-sales-eyes-eu-countermeasures/"
