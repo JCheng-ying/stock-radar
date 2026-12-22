@@ -3156,3 +3156,5 @@
 {"ts": "2026-12-22T18:17:42+00:00", "title": "🌊 航空航天 二浪：启动初期", "body": "此前：价格先行，财报待验证。已满足：上涨广度、收入增速、RPO（长期大单）", "priority": "high", "sent": true}
 {"ts": "2026-12-22T18:17:42+00:00", "title": "💥 FLNC 单日 -8.5%", "body": "Fluence Energy, Inc. 收于 6.05。信号：弱势。", "priority": "low", "sent": true}
 {"ts": "2026-12-22T18:17:42+00:00", "title": "💥 SOUN 单日 -8.5%", "body": "SoundHound AI, Inc. 收于 2.59。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-22T18:29:08+00:00", "title": "📝 研判更新 10:29", "body": "标普把英伟达长期评级从 AA 下调到 AA-、展望负面（内控缺陷与出口合规调查，违规尚未认定）；以色列政府与 Nebius 签六年约 7.78 亿美元算力合同。整体结论不变。涉及：NVDA NBIS", "priority": "normal", "sent": true}
+{"ts": "2026-12-22T18:37:29+00:00", "title": "🔴 ATI 进入「回调风险」", "body": "ATI Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 63；处于52周区间的 85% 位置；偏离200日线 +17%", "priority": "normal", "sent": true}
