@@ -5,10 +5,12 @@ RPO（SEC XBRL）、恐贪指数（CNN）。
 """
 import json
 import logging
+import re
 import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
+import pandas as pd
 import requests
 import yfinance as yf
 
@@ -73,7 +75,42 @@ def fetch_prices(tickers):
             break
         time.sleep(60)
         _price_pass(missing, out)
+    try:
+        n = _fill_last_bar(out)
+        if n:
+            log.info("最新日线缺失，用腾讯行情补齐：%d 只", n)
+    except Exception:
+        log.exception("腾讯行情补齐失败，沿用 Yahoo 日线")
     return out
+
+
+def _fill_last_bar(out):
+    """Yahoo 有时缺一部分股票的最新一根日线（2026-12-23 发现），不补会把前一天的涨跌当成今天的。
+    用腾讯行情补一根；只有腾讯的前收盘与 Yahoo 最后收盘相差不到 0.5% 才补，避免拆股、除权或缺多天时错配。"""
+    codes = {("us" + t.replace("-", ".")): t for t in out if not re.search(r"[\^=]|\.", t)}
+    keys, n = list(codes), 0
+    for i in range(0, len(keys), 60):
+        try:
+            r = requests.get("https://qt.gtimg.cn/q=" + ",".join(keys[i:i + 60]), timeout=15)
+            text = r.content.decode("gbk", "ignore")
+        except Exception:
+            continue
+        for code, body in re.findall(r'v_(us[^=]+)="([^"]*)"', text):
+            f, t = body.split("~"), codes.get(code)
+            if t is None or len(f) < 31:
+                continue
+            try:
+                price, prev, vol, day = float(f[3]), float(f[4]), float(f[6]), pd.Timestamp(f[30][:10])
+            except ValueError:
+                continue
+            sub = out[t]
+            last = float(sub["Close"].iloc[-1])
+            if price <= 0 or prev <= 0 or day <= sub.index[-1] or abs(prev / last - 1) > 0.005:
+                continue
+            out[t] = pd.concat([sub, pd.DataFrame({"Close": [price], "Volume": [vol]}, index=[day])])
+            n += 1
+        time.sleep(0.2)
+    return n
 
 
 def _price_pass(tickers, out):

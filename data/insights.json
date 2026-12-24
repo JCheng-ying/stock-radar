@@ -11999,5 +11999,290 @@
     ]
    }
   ]
+ },
+ "ai/phone/camera": {
+  "updated": "2026-12-23",
+  "note": "手机摄像头由两类零件组成：把光变成图像的传感器（Sony 领先，三星、豪威追赶）和测距离、认人脸的 3D 感测激光（Coherent、Lumentum、ST）。最大的变量是 Apple 据报道让三星在得州生产部分传感器，可能打破 Sony 的独供；目前没有查到已经量产的确认。",
+  "companies": {
+   "SONY": {
+    "products": "LYTIA 系列手机图像传感器（LYT-901，2 亿像素）",
+    "what": "手机摄像头里的“底片”：把镜头收进来的光变成数字图像，拍照的清晰度和夜景效果主要由它决定。",
+    "diff": "LYT-901 尺寸 1/1.12 英寸、像素 0.7 微米，大于三星 HP2 的 1/1.3 英寸、0.6 微米。但 2026 年 7~9 月影像与传感业务收入 5,776 亿日元，同比约 -6%，公司归因于手机传感器销量下降。全年指引的调整幅度各来源说法不一，这里不引用。",
+    "ties": "Apple（iPhone 长期供应商）；与 TSMC 拟设合资公司，在熊本合志新厂建线，预计 2029 年量产。",
+    "src": [
+     [
+      "TechInsights：Sony LYT-901",
+      "https://www.techinsights.com/blog/sony-launches-first-200mp-smartphone-sensor-lytia-901"
+     ],
+     [
+      "Zacks：Sony 2026 财年二季度业绩",
+      "https://www.zacks.com/stock/news/3023888/sony-q2-earnings-revenues-rise-on-gaming-pictures-strength"
+     ],
+     [
+      "Sony 6-K：与 TSMC 的合资公司",
+      "https://www.sec.gov/Archives/edgar/data/0000313838/000110465926093634/tm2622696d1_6k.htm"
+     ]
+    ]
+   },
+   "COHR": {
+    "products": "VCSEL（垂直腔面发射激光器）",
+    "what": "一颗很小的激光芯片，向人脸投射看不见的红外光，手机靠反射回来的光点认出主人。",
+    "diff": "在得州 Sherman 用 6 英寸晶圆自产。合同金额没有披露；公司的增长重心在数据中心光模块，手机激光不是主要驱动（判断）。",
+    "ties": "Apple：2025-08 签新的多年协议，用于 iPhone 和 iPad 的 Face ID。",
+    "src": [
+     [
+      "Coherent 新闻稿：与 Apple 的 VCSEL 多年协议",
+      "https://www.coherent.com/news/press-releases/coherent-and-apple-expand-strategic-partnership"
+     ]
+    ]
+   },
+   "LITE": {
+    "products": "3D 感测激光芯片",
+    "what": "和 Coherent 的产品作用相同，为人脸识别和测距提供红外光源。",
+    "diff": "最新季报新闻稿只按“器件 7.54 亿、系统 5.08 亿美元”披露，本次没有查到 3D 感测的单独数字；公司正被 Marvell 以约 1,150 亿美元全股票收购，买的是数据中心光学能力，不是手机业务（判断）。",
+    "ties": "早年是 Apple 的 3D 感测供应商，当前供货关系未能确认。",
+    "src": [
+     [
+      "Lumentum 2027 财年一季度业绩",
+      "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx"
+     ],
+     [
+      "SEC：Marvell 收购 Lumentum（8-K 附件）",
+      "https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442758/d163169dex991.htm"
+     ]
+    ],
+    "unverified": true
+   },
+   "STM": {
+    "products": "FlightSense dToF 测距模块（VL53 系列）",
+    "what": "发出一束光再计算它弹回来的时间，用来测距离，帮摄像头快速对焦。",
+    "diff": "把超表面平面光学做进 300mm 产线；自 2022 年起采用 Metalenz 技术的光学件出货超过 1.4 亿颗。最新的 VL53L9 主要面向机器人和边缘 AI，而不是手机。",
+    "ties": "据第三方拆解，用在三星 Galaxy S23 Ultra、Google Pixel 8 Pro 和 iPad Pro M4；公司没有逐一确认。",
+    "src": [
+     [
+      "Optica：ST 与 Metalenz 新授权协议",
+      "https://www.optica.org/about/newsroom/corporate_member_news/2025/stmicroelectronics_and_metalenz_sign_a_new_license_agreement_to_accelerate_metasurface_optics_adopti"
+     ],
+     [
+      "ID Tech：Metalenz / ST 授权扩大与拆解结果",
+      "https://idtechwire.com/metalenz-and-stmicroelectronics-expand-metasurface-optics-licensing-deal/"
+     ]
+    ]
+   },
+   "ON": {
+    "products": "Hyperlux 图像传感器（含 Hyperlux ID 深度传感器）",
+    "what": "也是“电子底片”，但主要装在汽车、工厂相机和扫码设备上。",
+    "diff": "官方定位是汽车、工业和商业场景，不是手机主摄，放在这里只作同类技术的参照（判断）。",
+    "ties": "未查到手机客户。",
+    "src": [
+     [
+      "onsemi：Hyperlux 产品页",
+      "https://onsemi.com/solutions/technology/hyperlux"
+     ]
+    ]
+   },
+   "~大立光 / 舜宇 / 豪威": {
+    "products": "大立光、舜宇：手机镜头；豪威：OV50X 等传感器",
+    "what": "镜头负责把光聚准，传感器负责成像；这三家是亚洲的主要供应商。",
+    "diff": "大立光 11 月营收 49.79 亿新台币（同比 -6.3%），三季度毛利率 42.21%，据 DIGITIMES 为 13 年来最低。豪威 OV50X 是 1 英寸、5,000 万像素的旗舰传感器。舜宇的最新数据本次没有查到。",
+    "ties": "豪威 OV50X 由 TechInsights 从小米 17 Ultra 主摄中拆出。",
+    "src": [
+     [
+      "光电行业简报（引 DIGITIMES）：大立光 11 月营收",
+      "https://jpozo.substack.com/p/pozos-photonics-intelligence-briefing-64c"
+     ],
+     [
+      "TechInsights：OV50X 拆解",
+      "https://techinsights.com/ja/node/61348"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "COHR",
+    "b": "AAPL",
+    "type": "供应",
+    "desc": "多年协议，在得州 Sherman 为 iPhone / iPad 的 Face ID 生产 VCSEL（2025-08 公布，金额未披露）",
+    "src": [
+     "Coherent 新闻稿：与 Apple 的 VCSEL 多年协议",
+     "https://www.coherent.com/news/press-releases/coherent-and-apple-expand-strategic-partnership"
+    ]
+   },
+   {
+    "a": "三星",
+    "b": "SONY",
+    "type": "竞争",
+    "desc": "据报道，Apple 的部分 iPhone 传感器将由三星在得州奥斯汀生产，Sony 独供可能被打破；未查到量产确认",
+    "src": [
+     "MacRumors：iPhone 18 传感器将在得州生产（2025-12，据报道）",
+     "https://www.macrumors.com/2025/12/24/iphone-18-camera-sensor-to-be-made-in-texas/"
+    ]
+   },
+   {
+    "a": "SONY",
+    "b": "TSM",
+    "type": "合作",
+    "desc": "拟成立合资公司，在熊本合志新厂建设图像传感器产线，预计 2029 年量产",
+    "src": [
+     "Sony 6-K：与 TSMC 的合资公司",
+     "https://www.sec.gov/Archives/edgar/data/0000313838/000110465926093634/tm2622696d1_6k.htm"
+    ]
+   },
+   {
+    "a": "STM",
+    "b": "Metalenz",
+    "type": "技术授权",
+    "desc": "2025-07 新授权协议，ST 可在自己的 300mm 产线生产超表面光学件",
+    "src": [
+     "Optica：ST 与 Metalenz 新授权协议",
+     "https://www.optica.org/about/newsroom/corporate_member_news/2025/stmicroelectronics_and_metalenz_sign_a_new_license_agreement_to_accelerate_metasurface_optics_adopti"
+    ]
+   },
+   {
+    "a": "MRVL",
+    "b": "LITE",
+    "type": "收购",
+    "desc": "2026-11-02 宣布全股票收购，企业价值约 1,150 亿美元，每股换 4.5 股 Marvell，预计 2028 年上半年完成",
+    "src": [
+     "SEC：Marvell 收购 Lumentum（8-K 附件）",
+     "https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442758/d163169dex991.htm"
+    ]
+   }
+  ]
+ },
+ "ai/phone/pmic": {
+  "updated": "2026-12-23",
+  "note": "这些芯片管充电、声音和震动，单价低但每部手机都要用。Cirrus 几乎只靠 Apple 一家；TI、ADI、ST 产品分散，手机只占小部分；Knowles 已经把手机麦克风业务卖掉，不再直接受益于手机销量。",
+  "companies": {
+   "CRUS": {
+    "products": "音频放大器 / 编解码器、触觉驱动、摄像头控制器",
+    "what": "让手机喇叭更响更清楚、让按键产生逼真的震动感，并控制摄像头的对焦和防抖。",
+    "diff": "2026 年 7~9 月收入 5.595 亿美元，同比持平；音频占 56%，高性能混合信号占 44%。第四代摄像头控制器已流片。下一季指引 5.1~5.7 亿美元，中值同比 -7%。",
+    "ties": "单一客户占收入约 93%（一年前约 90%），即 Apple；客户集中度是最大的风险（判断）。",
+    "src": [
+     [
+      "Cirrus Logic 2027 财年二季度股东信（SEC）",
+      "https://www.sec.gov/Archives/edgar/data/0000772406/000077240626000053/shareholderletter.htm"
+     ],
+     [
+      "Cirrus Logic：旗舰手机方案",
+      "https://cirrus.com/applications/smartphones/flagship-smartphones"
+     ],
+     [
+      "Kalkine：Apple 占 Cirrus 净销售额 93%",
+      "https://kalkine.ca/news/technology/can-cirrus-logic-nasdaqcrus-hold-its-earnings-with-apple-at-93-of-net-sales"
+     ]
+    ]
+   },
+   "TXN": {
+    "products": "BQ25 系列开关电容快充芯片（BQ25960 等）",
+    "what": "把充电器送来的电高效地灌进电池，充得快又不让手机太烫。",
+    "diff": "BQ25960 支持 8A 充电，峰值效率 98.1%。三季度个人电子收入同比大致持平，公司 +28% 的增长来自工业、汽车和数据中心。",
+    "ties": "未披露具体手机客户。",
+    "src": [
+     [
+      "TI：BQ25960 产品页",
+      "https://ti.com/product/BQ25960"
+     ],
+     [
+      "TI 2026 年三季度电话会摘要",
+      "https://www.dailypolitical.com/2026/10/21/texas-instruments-q3-earnings-call-highlights.html"
+     ]
+    ]
+   },
+   "ADI": {
+    "products": "D 类智能功放、电量计、单电感多路电源（SIMO）",
+    "what": "功放驱动小喇叭，电量计告诉你电池还剩多少，SIMO 用一个电感给多路电路供电，省空间。",
+    "diff": "公开方案以耳机和可穿戴为主。2026 财年四季度消费类收入约 4.29 亿美元（+7%），约占总收入 43.7 亿美元的一成。",
+    "ties": "未查到公开的手机客户。",
+    "src": [
+     [
+      "ADI：消费类方案",
+      "https://www.analog.com/en/solutions/consumer.html"
+     ],
+     [
+      "Futurum：ADI 2026 财年四季度",
+      "https://futurumgroup.com/insights/analog-devices-q4-fy-2026-optical-demand-drives-data-center-growth/"
+     ]
+    ]
+   },
+   "STM": {
+    "products": "模拟芯片、MEMS 运动传感器",
+    "what": "感知手机的转动和晃动，并为各种小电路供电。",
+    "diff": "三季度模拟、MEMS 与传感器业务收入 +8.8%，主要由 MEMS 带动；公司称个人电子收入上升，但本次没有查到具体数字。",
+    "ties": "手机客户没有在本次查到的业绩稿中点名。",
+    "src": [
+     [
+      "ST 2026 年三季度业绩",
+      "https://finviz.com/news/411093/stmicroelectronics-reports-q3-2026-financial-results"
+     ]
+    ]
+   },
+   "KN": {
+    "products": "（已退出手机麦克风）平衡电枢喇叭、助听器麦克风、电容和射频滤波器",
+    "what": "过去做手机里的小麦克风，现在主要做助听器零件和工业、国防用的电容。",
+    "diff": "2024-12-30 已把消费类 MEMS 麦克风业务以 1.5 亿美元（7,000 万现金 + 8,000 万 Syntiant 优先股）卖给 Syntiant，手机销量对它基本没有直接影响。",
+    "ties": "仍持有 Syntiant 优先股。",
+    "src": [
+     [
+      "Knowles：完成出售消费类 MEMS 麦克风业务",
+      "https://investor.knowles.com/news/news-details/2024/Knowles-Corporation-Completes-the-Sale-of-Its-Consumer-MEMS-Microphone-Business-to-Syntiant/default.aspx"
+     ]
+    ]
+   },
+   "~歌尔 / 瑞声": {
+    "products": "扬声器、麦克风、触觉马达",
+    "what": "手机的“嘴巴、耳朵和震动器”。",
+    "diff": "瑞声 2026 年上半年收入约 145 亿元（约 +9%），毛利率从 20.7% 升到 22.4%；歌尔上半年收入 400.5 亿元（+6.7%），精密零组件收入 77.6 亿元（+2.0%）、毛利率 24.9%（+1.4 个百分点），零件业务基本停在低增长。",
+    "ties": "歌尔：Apple 供应链。",
+    "src": [
+     [
+      "Quartr：瑞声科技 2026 年上半年",
+      "https://quartr.com/events/aac-technologies-holdings-inc-2018-h1-2026_FG2bFO8c"
+     ],
+     [
+      "科技日报：歌尔 2026 年半年报",
+      "https://www.stdaily.com/web/gdxw/2026-08/23/content_568425.html"
+     ],
+     [
+      "Longport：歌尔的 Apple 链议价能力",
+      "https://longportapp.cn/news/296491089"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "CRUS",
+    "b": "AAPL",
+    "type": "供应",
+    "desc": "Apple 约占 Cirrus 最近一季收入的 93%，经多家代工厂采购",
+    "src": [
+     "Kalkine：Apple 占 Cirrus 净销售额 93%",
+     "https://kalkine.ca/news/technology/can-cirrus-logic-nasdaqcrus-hold-its-earnings-with-apple-at-93-of-net-sales"
+    ]
+   },
+   {
+    "a": "Syntiant",
+    "b": "KN",
+    "type": "收购",
+    "desc": "2024-12-30 完成收购 Knowles 的消费类 MEMS 麦克风业务，总对价 1.5 亿美元",
+    "src": [
+     "Knowles：完成出售消费类 MEMS 麦克风业务",
+     "https://investor.knowles.com/news/news-details/2024/Knowles-Corporation-Completes-the-Sale-of-Its-Consumer-MEMS-Microphone-Business-to-Syntiant/default.aspx"
+    ]
+   },
+   {
+    "a": "歌尔",
+    "b": "AAPL",
+    "type": "供应",
+    "desc": "为 Apple 供应声学零件和整机组装，据分析面临持续的价格压力",
+    "src": [
+     "Longport：歌尔的 Apple 链议价能力",
+     "https://longportapp.cn/news/296491089"
+    ]
+   }
+  ]
  }
 }
