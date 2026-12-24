@@ -1603,8 +1603,7 @@
      "cos": [
       "QCOM|基带",
       "AVGO|Wi-Fi / 滤波器",
-      "QRVO|Qorvo",
-      "SWKS|Skyworks",
+      "SWKS|Skyworks（2026-10-05 合并 Qorvo）",
       "?MRVL|",
       "~村田|日本上市"
      ],

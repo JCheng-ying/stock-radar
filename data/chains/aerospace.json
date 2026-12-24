@@ -459,7 +459,7 @@
      "role": "通信载荷，射频芯片用量随天线面积增长。",
      "cos": [
       "?ADI|波束成形芯片",
-      "?QRVO|Qorvo（Anokiwave）",
+      "?SWKS|原 Qorvo（Anokiwave），2026-10-05 并入 Skyworks",
       "MTSI|MACOM",
       "MRCY|",
       "?KRMN|",

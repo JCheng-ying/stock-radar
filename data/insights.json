@@ -12284,5 +12284,292 @@
     ]
    }
   ]
+ },
+ "aerospace/sat/twta": {
+  "updated": "2026-12-24",
+  "note": "这个零件其实是两类东西：行波管功放负责把信号放大，可展开天线负责把信号集中射向地面。美国的太空行波管长期只有 Stellant 一家，Elve 正在成为第二家；低轨卫星则更多用半导体功放，给 MACOM 这类芯片公司留出空间（判断）。上市公司里没有纯粹做这个零件的。",
+  "companies": {
+   "LHX": {
+    "products": "可展开网状反射面天线（固定网面、可收拢、周边桁架式）",
+    "what": "像一把在太空里撑开的大伞：发射时收起来，入轨后展开，把信号集中到地面，让手机或小终端也能收到。",
+    "diff": "周边桁架天线 2026 年随 ViaSat-3 F3 首飞并成功展开，公司称比行业标准同类产品紧凑 30%；累计交付超过 130 副大型可展开反射面。注意：行波管业务已在 2021 年卖出，现在属于 Stellant。",
+    "ties": "Viasat（ViaSat-3 F3）；2023 年 Maxar 订购两副 9 米天线。",
+    "src": [
+     [
+      "L3Harris：周边桁架天线首飞成功（2026-08）",
+      "https://www.l3harris.com/newsroom/editorial/2026/08/l3harris-achieves-historic-first-flight-success-perimeter-truss"
+     ],
+     [
+      "L3Harris：Maxar 天线合同（2023）",
+      "https://www.l3harris.com/newsroom/press-release/2023/03/maxar-awards-l3harris-large-deployable-reflectors-contract"
+     ]
+    ]
+   },
+   "NOC": {
+    "products": "AstroMesh 网状反射面天线（Astro Aerospace）",
+    "what": "同样是在太空里展开的大型网状天线，用于移动通信和对地观测卫星。",
+    "diff": "有 Inmarsat、Alphasat 和 NASA SMAP 等飞行记录；本次没有查到 2026 年的新客户公告，在公司总收入里占比很小（判断）。",
+    "ties": "历史客户：空客（Inmarsat-6，两颗卫星的 9 米 L 波段天线）、NASA JPL。",
+    "src": [
+     [
+      "Shephard：为 Inmarsat-6 提供 L 波段天线",
+      "https://www.shephardmedia.com/news/digital-battlespace/astro-deliver-l-band-mesh-reflectors/"
+     ]
+    ],
+    "unverified": true
+   },
+   "MTSI": {
+    "products": "氮化镓功放、V 波段线性化器、卫星光通信芯片",
+    "what": "把卫星或地面站的信号放大，并修正放大过程中的失真，让同样的功率传更多数据。",
+    "diff": "走半导体路线，不做行波管；从 HRL 获得 40 纳米氮化镓工艺独家授权，可做更高频率。2026 财年四季度收入 4.248 亿美元，电信收入 7,210 万美元，其中还包括 5G。",
+    "ties": "公司称服务四到五家主要低轨卫星客户，没有点名。",
+    "src": [
+     [
+      "MACOM 2026 财年四季度电话会",
+      "https://statementdog.com/analysis/MTSI/earnings_calls/322160"
+     ],
+     [
+      "Motley Fool：2025 财年四季度电话会（HRL 授权）",
+      "https://www.fool.com/earnings/call-transcripts/2025/11/06/macom-mtsi-q4-2025-earnings-call-transcript"
+     ]
+    ]
+   },
+   "~Stellant（TransDigm 拟收购）": {
+    "products": "太空行波管及配套功放",
+    "what": "在真空管里用电子束把微弱信号放大很多倍，效率高、耐用，常用在大功率通信卫星上。",
+    "diff": "自称美国唯一的太空级行波管制造商；前身是 L3Harris 的电子器件业务。TransDigm 2025-12-31 宣布以约 9.6 亿美元收购，本次没有查到完成交割的公告。",
+    "ties": "美国战争部 2026 年 8 月投资 1,140 万美元，扩大其 Torrance 工厂的产能。",
+    "src": [
+     [
+      "Microwaves & RF：政府投资 Stellant",
+      "https://www.mwrf.com/markets/defense/article/55403025/microwaves-rf-dow-invests-in-stellant-systems-twtas-for-space"
+     ],
+     [
+      "TransDigm：收购 Stellant 公告",
+      "https://www.sec.gov/Archives/edgar/data/1260221/000126022125000084/exhibit991pressreleasestel.htm"
+     ]
+    ]
+   },
+   "~Elve": {
+    "products": "100 瓦毫米波太空行波管功放",
+    "what": "作用与传统行波管相同，但按更容易批量制造的方式设计，面向大规模低轨星座。",
+    "diff": "2026 年 8 月达到 TRL 8（太空环境鉴定完成），有望成为美国第二家供应商；还没有公布首个飞行客户。DARPA 文件称其 2026 年春季完成 3,500 万美元 B 轮融资。",
+    "ties": "投资方包括洛克希德·马丁风投；太空军 SBIR 合同支持研发。",
+    "src": [
+     [
+      "SatNews：Elve 挑战唯一供应商",
+      "https://satnews.com/2026/08/30/elves-trl-8-challenges-americas-lone-space-twta-supplier/"
+     ],
+     [
+      "DARPA：Elve 案例",
+      "https://www.darpa.mil/sites/default/files/attachment/2026-10/elve-success-story.pdf"
+     ],
+     [
+      "Aviation Week：洛马风投投资 Elve",
+      "https://aviationweek.com/aerospace/commercial-space/lm-ventures-invests-millimeter-wave-amplifier-developer-elve"
+     ]
+    ]
+   },
+   "~Thales（巴黎上市）": {
+    "products": "通信、导航、雷达卫星用行波管，Ku / Ka 双管",
+    "what": "欧洲体系里通信卫星和导航卫星的主力信号放大器。",
+    "diff": "自称全球第一大太空行波管供应商，在轨超过 23,200 支（公司口径，没有查到独立份额数据）。",
+    "ties": "为 Thales Alenia Space 制造的 ASTRA 1Q 卫星供应双行波管。",
+    "src": [
+     [
+      "Thales：通信卫星行波管",
+      "https://www.thalesgroup.com/en/solutions-catalogue/space/travelling-wave-tubes-space-telecommunications"
+     ],
+     [
+      "Thales：为 ASTRA 1Q 交付双行波管",
+      "https://www.thalesgroup.com/en/worldwide/space/press_release/thales-delivers-dual-travelling-wave-tubes-astra-1q-satellite-built"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "LHX",
+    "b": "VSAT",
+    "type": "供应",
+    "desc": "L3Harris 的周边桁架天线随 ViaSat-3 F3 入轨并成功展开，是该设计首次飞行",
+    "src": [
+     "L3Harris：周边桁架天线首飞成功",
+     "https://www.l3harris.com/newsroom/editorial/2026/08/l3harris-achieves-historic-first-flight-success-perimeter-truss"
+    ]
+   },
+   {
+    "a": "Elve",
+    "b": "Stellant",
+    "type": "竞争",
+    "desc": "Elve 的 100 瓦功放完成太空鉴定，美国太空行波管功放有望从一家供应商变成两家",
+    "src": [
+     "SatNews：Elve 挑战唯一供应商",
+     "https://satnews.com/2026/08/30/elves-trl-8-challenges-americas-lone-space-twta-supplier/"
+    ]
+   },
+   {
+    "a": "TDG",
+    "b": "Stellant",
+    "type": "收购",
+    "desc": "2025-12-31 宣布以约 9.6 亿美元现金收购；本次没有查到完成交割的公告",
+    "src": [
+     "TransDigm：收购 Stellant 公告",
+     "https://www.sec.gov/Archives/edgar/data/1260221/000126022125000084/exhibit991pressreleasestel.htm"
+    ]
+   },
+   {
+    "a": "Thales",
+    "b": "Thales Alenia Space",
+    "type": "供应",
+    "desc": "为 ASTRA 1Q 通信卫星交付双行波管",
+    "src": [
+     "Thales：ASTRA 1Q",
+     "https://www.thalesgroup.com/en/worldwide/space/press_release/thales-delivers-dual-travelling-wave-tubes-astra-1q-satellite-built"
+    ]
+   }
+  ]
+ },
+ "ai/phone/rf": {
+  "updated": "2026-12-24",
+  "note": "最大的变量是 Apple 自研：基带和 Wi-Fi 芯片正在被自家产品替代，但高端滤波器仍要外购。因此 Qualcomm 在丢份额，Broadcom 靠滤波器续约到 2031 年，Skyworks 与 Qorvo 则在 2026-10-05 合并，用规模和多元化应对。",
+  "companies": {
+   "QCOM": {
+    "products": "骁龙 X 系列 5G 基带、射频前端",
+    "what": "基带负责把手机的数据翻译成蜂窝信号，决定能不能上网、网速多快。",
+    "diff": "2026 财年四季度手机芯片收入 51.4 亿美元，同比 -26%；汽车收入 19.9 亿美元，同比 +89%，在对冲手机下滑。",
+    "ties": "Apple 份额快速下降：据分析，新一代 iPhone 中占比远低于 20%，12 月季度来自 Apple 的收入预计比上季减少约一半；与 Apple、华为、传音的专利授权已续签。",
+    "src": [
+     [
+      "SEC-API：Qualcomm 2026 财年分析",
+      "https://sec-api.io/insights/qualcomm-qcom-fy2026-and-q4-fy2026-earnings-sec-filing-analysis-apple-modem-exit-and-data-center-ramp"
+     ],
+     [
+      "TechPowerUp：Qualcomm 四季度业绩",
+      "https://www.techpowerup.com/354494/qualcomm-announces-fourth-quarter-and-fiscal-2026-results"
+     ]
+    ]
+   },
+   "AVGO": {
+    "products": "FBAR 滤波器、射频前端器件、Wi-Fi / 蓝牙芯片",
+    "what": "滤波器像筛子，在拥挤的频段里只留下需要的信号；频段越多，手机里用的滤波器越多。",
+    "diff": "FBAR 适合高频段，自有工厂生产，正投资 15 亿美元扩建科罗拉多州 Fort Collins 工厂。来源有分歧：Yole 称 Apple 自研 N1 已在 2025 年替代其 Wi-Fi / 蓝牙芯片，MacRumors 则称其连接芯片仍用于 Apple 产品线。",
+    "ties": "Apple：2026 年 7 月宣布的新协议预计超过 300 亿美元，据 Yole 延续到 2031 年；金额也包含定制芯片，没有拆分。",
+    "src": [
+     [
+      "Yole：Apple 与 Broadcom 延长合作到 2031 年",
+      "https://www.yolegroup.com/strategy-insights/apple-and-broadcom-extend-commitment-to-2031-the-deal-behind-the-deal/"
+     ],
+     [
+      "MacRumors：Apple 宣布 300 亿美元 Broadcom 协议",
+      "https://www.macrumors.com/2026/07/08/apple-announces-30-billion-broadcom-deal/"
+     ]
+    ]
+   },
+   "SWKS": {
+    "products": "射频前端模组、功放、滤波器、开关（含原 Qorvo 产品线）",
+    "what": "把手机发出的信号放大、把收到的信号过滤干净，并在不同频段之间切换。",
+    "diff": "2026-10-05 完成与 Qorvo 的合并。合并前单独口径：9 月季度收入 10.46 亿美元，其中广泛市场约 4.16 亿美元（+9%）；合并后 12 月季度收入指引 18~19 亿美元，手机收入预计环比下降低双位数。",
+    "ties": "最大客户 Apple 在 2026 财年三季度约占收入 57%（一年前 63%）；四季度比例本次没有查到。",
+    "src": [
+     [
+      "Skyworks 8-K：完成合并",
+      "https://www.sec.gov/Archives/edgar/data/0000004127/000110465926113538/tm2626934d1_8k.htm"
+     ],
+     [
+      "Finviz：Skyworks 业绩与指引",
+      "https://finviz.com/news/415023/skyworks-tops-consensus-but-misses-the-whisper-as-qorvo-deal-reframes-the-story-around-diversification-synergies-and-a-softer-smartphone-guide"
+     ],
+     [
+      "Semiconductor Today：财年三季度客户占比",
+      "https://semiconductor-today.com/news_items/2026/aug/skyworks-060826.shtml"
+     ]
+    ]
+   },
+   "MRVL": {
+    "products": "（已退出）原 Wi-Fi / 蓝牙业务",
+    "what": "过去做无线连接芯片，现在主要做数据中心芯片，与手机射频基本无关。",
+    "diff": "2019-12-06 以 17.6 亿美元把 Wi-Fi 和蓝牙业务卖给 NXP；2025 年 8 月又把车载以太网卖给英飞凌。",
+    "ties": "无手机射频客户可列；手机销量对它基本没有直接影响（判断）。",
+    "src": [
+     [
+      "NXP：完成收购 Marvell 无线连接资产",
+      "https://www.nxp.com/company/about-nxp/newsroom/NW-ACQUISITION-MARVELL"
+     ],
+     [
+      "Marvell：完成出售车载以太网",
+      "https://investor.marvell.com/news-events/press-releases/detail/88/marvell-completes-divestiture-of-automotive-ethernet-business-to-infineon-for-2-5-billion-in-all-cash-transaction"
+     ]
+    ]
+   },
+   "~村田（东京上市）": {
+    "products": "高频模组、SAW 滤波器、连接模组、多层树脂基板",
+    "what": "把功放、滤波器、开关等小零件封装成一个模组，帮手机省空间。",
+    "diff": "公司半年报称手机用高频模组、连接模组和树脂基板收入下降，陶瓷电容上升；整体增长由数据中心带动，全年收入指引上调到 2.26 万亿日元。",
+    "ties": "本次没有查到官方点名的手机客户。",
+    "src": [
+     [
+      "村田：截至 2026 年 9 月的半年报",
+      "https://corporate.murata.com/-/media/corporate/about/newsroom/news/irnews/irnews/2026/1030/26q2-e-fls.ashx"
+     ],
+     [
+      "Quartr：村田 2026-10-30 业绩摘要",
+      "https://quartr.com/events/murata-manufacturing-co-ltd-6981-q2-2027_FGZDVf8r"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "SWKS",
+    "b": "Qorvo",
+    "type": "收购",
+    "desc": "2026-10-05 完成合并，Qorvo 成为 Skyworks 全资子公司，QRVO 不再单独交易",
+    "src": [
+     "Skyworks 8-K：完成合并",
+     "https://www.sec.gov/Archives/edgar/data/0000004127/000110465926113538/tm2626934d1_8k.htm"
+    ]
+   },
+   {
+    "a": "AVGO",
+    "b": "AAPL",
+    "type": "供应",
+    "desc": "新协议预计超过 300 亿美元，包括在美国生产的 FBAR 滤波器和其他无线、定制芯片",
+    "src": [
+     "MacRumors：Apple 宣布 300 亿美元 Broadcom 协议",
+     "https://www.macrumors.com/2026/07/08/apple-announces-30-billion-broadcom-deal/"
+    ]
+   },
+   {
+    "a": "AAPL",
+    "b": "QCOM",
+    "type": "替代",
+    "desc": "Apple 用自研基带 C1 / C1X 替代 Qualcomm，据分析 12 月季度来自 Apple 的收入预计环比减少约一半",
+    "src": [
+     "SEC-API：Qualcomm 2026 财年分析",
+     "https://sec-api.io/insights/qualcomm-qcom-fy2026-and-q4-fy2026-earnings-sec-filing-analysis-apple-modem-exit-and-data-center-ramp"
+    ]
+   },
+   {
+    "a": "AAPL",
+    "b": "AVGO",
+    "type": "替代",
+    "desc": "据 Yole，Apple 自研 N1 从 2025 年起替代 Broadcom 的 Wi-Fi / 蓝牙芯片；MacRumors 的描述与此不同",
+    "src": [
+     "Yole：Apple 与 Broadcom 延长合作",
+     "https://www.yolegroup.com/strategy-insights/apple-and-broadcom-extend-commitment-to-2031-the-deal-behind-the-deal/"
+    ]
+   },
+   {
+    "a": "NXPI",
+    "b": "MRVL",
+    "type": "收购",
+    "desc": "2019-12-06 完成收购 Marvell 的 Wi-Fi 和蓝牙业务",
+    "src": [
+     "NXP：完成收购",
+     "https://www.nxp.com/company/about-nxp/newsroom/NW-ACQUISITION-MARVELL"
+    ]
+   }
+  ]
  }
 }
