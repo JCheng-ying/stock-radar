@@ -3184,3 +3184,6 @@
 {"ts": "2026-12-24T03:02:21+00:00", "title": "🚀 EVGO 单日 +18.6%", "body": "EVgo Inc. 收于 1.47。信号：中性。", "priority": "low", "sent": true}
 {"ts": "2026-12-24T03:02:21+00:00", "title": "💥 KSCP 单日 -10.0%", "body": "Knightscope, Inc. 收于 0.41。信号：观察。", "priority": "low", "sent": true}
 {"ts": "2026-12-24T03:02:21+00:00", "title": "还有 2 条更新", "body": "💥 SATL 单日 -8.6%\n💥 SSTK 单日 -8.8%", "priority": "low", "sent": true}
+{"ts": "2026-12-24T08:14:58+00:00", "title": "🌊 AI 二浪：尚未启动", "body": "此前：价格先行，财报待验证。已满足：收入增速、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-24T08:14:58+00:00", "title": "🚀 GETY 单日 +100.0%", "body": "Getty Images Holdings, Inc. 收于 0.0。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-24T10:12:23+00:00", "title": "🌊 AI 二浪：价格先行，财报待验证", "body": "此前：尚未启动。已满足：相对强度、收入增速、RPO（长期大单）", "priority": "high", "sent": true}

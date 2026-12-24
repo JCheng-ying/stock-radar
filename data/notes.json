@@ -2,6 +2,11 @@
  "companies": {
   "NVDA": [
    {
+    "date": "2026-12-24",
+    "text": "预期面（监管）小幅偏负：新加坡将在 12-28 对芯片买家 Megaspeed 提出两项指控，涉及交易未公开，英伟达不是被告；趋势判断不变。",
+    "url": "https://finance.yahoo.com/news/megaspeed-international-charged-singapore-court-051034203.html"
+   },
+   {
     "date": "2026-12-23",
     "text": "产业面偏正、基本面质量待验证：据报道 SpaceX 2027 年采购约 2,500 亿美元，附带折扣和优先供货；双方未确认。",
     "url": "https://techstrong.ai/articles/spacex-eyes-250-billion-nvidia-chip-order-report/"
@@ -20,11 +25,6 @@
     "date": "2026-12-22",
     "text": "预期面（政策 + 治理）偏负：法案待总统签署，标普下调评级至 AA-，收盘 -4.6%；需求端没有新的负面数据。",
     "url": "https://thecircuitry.to/article/sp-500-falls-042-to-731807-as-chip-export-bill-ends-a-four-day-rally-mxz80zl3"
-   },
-   {
-    "date": "2026-12-22",
-    "text": "预期面（治理）小幅偏正：公司已写好紧急接班方案，CEO 突然缺位时由“临时首席运营团队”接手；但没有指定接班人，方案仍在完善，对创始人的依赖没有消除（判断）。",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-says-nvidia-emergency-172729059.html"
    }
   ],
   "ANET": [
@@ -231,6 +231,11 @@
    }
   ],
   "AGLT": [
+   {
+    "date": "2026-12-24",
+    "text": "产业面小幅偏负：双足机器人的安全标准可能到 2028 年才定稿，部分同行先推轮式底座，双足放量的节奏存在推迟风险（判断）。",
+    "url": "https://spectrum.ieee.org/wheeled-humanoid-robot"
+   },
    {
     "date": "2026-12-20",
     "text": "产业面小幅正面：Digit 5 公开新腿（可搬约 22.7kg）、电池升级和独立安全控制器，可无围栏近人作业；但股价一月近翻倍、高于 2027 前瞻中值，预期面已提前反映，基本面待订单落地验证。",
@@ -2265,6 +2270,11 @@
   ],
   "VST": [
    {
+    "date": "2026-12-24",
+    "text": "产业面偏正、预期面（政策）偏负：PJM 2029/2030 容量缺口扩大到 16.3GW，价格顶在上限；但 PJM 公开批评大用户包下现有电厂，存量核电签约的政策风险上升，“顺风”判断不变。",
+    "url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf"
+   },
+   {
     "date": "2026-12-22",
     "text": "产业面偏正（长期）：EIA 列出 Perry 核电站到 2031 年 7 月增容 213MW（+16%），为 PJM 内最大一项；近期收入不受影响。",
     "url": "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates/"
@@ -2412,6 +2422,11 @@
   ],
   "MP": [
    {
+    "date": "2026-12-24",
+    "text": "情绪面继续回落：美中休战延长后，12-24 盘前据报道跌约 5%~6%；保底价和国防磁体规定没有变化，趋势判断不变。",
+    "url": "https://in.investing.com/news/stock-market-news/why-is-mp-materials-stock-sliding-today-93CH-5772926"
+   },
+   {
     "date": "2026-12-23",
     "text": "情绪面回落：美中休战延长到 7 月 10 日，稀土断供溢价收窄；中方是否同步延长暂停管制尚待确认。",
     "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
@@ -2428,6 +2443,11 @@
    }
   ],
   "CEG": [
+   {
+    "date": "2026-12-24",
+    "text": "产业面偏正、预期面（政策）偏负：PJM 容量价格连续触及上限，支撑存量核电价值；PJM 同时批评大用户直接签下现有电厂，后续长约可能受到更多审查（判断）。",
+    "url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf"
+   },
    {
     "date": "2026-12-22",
     "text": "产业面偏正（长期）：与 Google、Amazon 的协议合计支持 1.08GW 核电增容，未计入 EIA 约 1GW 的统计；首个 Google 项目预计 2028 年完成，近期收入影响有限。",
@@ -2469,6 +2489,10 @@
  "sectors": {
   "ai": [
    {
+    "date": "2026-12-24",
+    "text": "PJM 2029/2030 容量缺口扩大到 16.3GW（上次约 6.8GW），新增供电设备的需求更确定，但数据中心在该区域的供电成本和上线风险上升；新加坡将起诉 Megaspeed，芯片转运的执法扩大到中转地。"
+   },
+   {
     "date": "2026-12-23",
     "text": "据《纽约时报》，SpaceX 2027 年将采购约 2,500 亿美元英伟达芯片（未经确认），需求集中到更少的大客户；特朗普对是否签署芯片出口管制法案未定，美中休战延长到 2027-07-10，政策面从偏负转为不确定。 数据中心融资出现新的审查点：Compass 在机房温度超标后推迟 3.8 亿美元债券（据转述 Bloomberg 的报道，公司未确认）。"
    },
@@ -2483,10 +2507,6 @@
    {
     "date": "2026-12-21",
     "text": "资金流向切换：CRWV 被剔出纳斯达克 100、ANT 纳入，被动资金从 neocloud 转向模型公司；Nscale 园区坍塌（停工前、因极端天气，影响未披露）把 neocloud 风险扩到施工执行；电力端 Amazon 第三个 960MW 小型堆项目落地 Vistra 厂址（无时间表）。 政策面：众院表决出口管制法案包当天，半导体设备股普跌约 3%~5%，NVDA 持平，压力重心落在设备限制条款（判断）。"
-   },
-   {
-    "date": "2026-12-20",
-    "text": "出口执法扩到盟国：三家日本 AI 公司（含英伟达投资的 Ubitus）被列入实体清单；参院芯片法案包 12-21 众院表决；OpenAI 扩大信贷遇银行抵触，下游融资链资金面压力持续。 傍晚追加：据 FT 报道（经 SiliconANGLE 转述），OpenAI 放贷方要求缩短期限、收紧条款，并可能要求英伟达提供信用支持，融资压力向 neocloud 和芯片供应商传导。"
    }
   ],
   "quantum": [
@@ -2513,6 +2533,10 @@
   ],
   "robotics": [
    {
+    "date": "2026-12-24",
+    "text": "安全标准成为人形机器人进厂的瓶颈：双足标准可能到 2028 年才定稿，部分厂商先推轮式底座，腿部关节放量可能推迟（判断）。"
+   },
+   {
     "date": "2026-12-23",
     "text": "美中休战延长到 2027-07-10，稀土断供风险短期下降；中方仍在考虑以稀土管制反制芯片法案（Reuters），磁体供应风险没有解除。"
    },
@@ -2529,10 +2553,6 @@
     "date": "2026-11-23",
     "text": "Symbotic FY26 首个全年 GAAP 盈利、积压约 223 亿美元，但一季度收入指引偏弱，仓储自动化的需求确定、交付节奏有波动。",
     "url": "https://ir.symbotic.com/news-releases/news-release-details/symbotic-reports-fourth-quarter-and-fiscal-year-2026-results"
-   },
-   {
-    "date": "2026-11-18",
-    "text": "Atlas 据报将在格芯美国晶圆厂测试搬运晶圆（未获公司确认），人形机器人场景从汽车厂外溢；Hyster-Yale 可转债发行引发暴跌，传统叉车厂资金面承压。"
    }
   ],
   "aerospace": [
@@ -2582,6 +2602,85 @@
  },
  "margin_debt": null,
  "daily": [
+  {
+   "date": "2026-12-24",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）整体结论不变：昨天的反弹主要靠政策延期和一条未经确认的大订单报道，利率压力没有减轻。新读到的信息影响两个面。产业面（电力）：美国最大的区域电网 PJM 12-22 公布（昨天的研判未收录） 2029/2030 年度容量拍卖，缺口 16.3GW，是上一次（约 6.8GW）的两倍多，价格仍顶在联邦批准的上限；新建电源的需求更迫切，但在 PJM 区域内新建数据中心的供电风险也在上升。预期面（监管）小幅偏负：据 Reuters 援引法庭记录，新加坡将在 12 月 28 日对英伟达芯片买家 Megaspeed 提出两项指控，公司否认违规。资金面仍为“钱贵（紧缩）”，得分 13；情绪面中性，热度 51。浪位：AI 二浪在凌晨的两次推送里先降为“尚未启动”，两小时后又回到“价格先行，财报待验证”，期间美股没有常规交易，更可能是数据刷新造成的来回切换，不作产业信号（判断）。",
+   "sectors": {
+    "ai": "电力是今天的主要变化。PJM 拍卖加上场外承诺共锁定 142.4GW 容量，而 2029/2030 年度预测峰值负荷为 171.9GW，比上次拍卖所用的预测高约 6GW；新建和扩容机组只中标 1.34GW。成交价为每兆瓦日 337.83 美元。对板块的影响分两头（判断）：燃气轮机、燃料电池、储能等能新增供电的环节，需求更确定；数据中心则面临更高的供电成本和更慢的上线节奏，PJM 正在设计的方案会让不自带电源的新大用户在缺电时先断电。存量核电的签约也多了政策风险：PJM 首席运营官公开批评大用户直接包下现有电厂。监管：Megaspeed 案由新加坡自己起诉，罪名涉及犯罪所得，说明芯片转运的执法不再只靠美国；指控涉及哪些交易尚未公开，受压的主要是东南亚独立 GPU 云（判断）。需求扩散的小例子：澳洲 Megaport 洽谈约 1.4 亿美元的 AI 基础设施合同，客户预付 4,000 万美元，合同未签（据 DCD 报道的 Summizer 摘要）。",
+    "quantum": "无重要新信息。The Quantum Insider 的年度研究盘点都是已公开的成果；西北大学与 Ciena 在约 35 公里、同时承载普通流量的现有光纤上完成纠缠分发，说明量子网络未必需要重铺光纤，但没有公布速率和保真度，也没有订单。",
+    "robotics": "产业面中性，路线出现分化：据 IEEE Spectrum，部分人形机器人公司改用或加配轮式底座，因为工厂已有针对轮式机器人的安全标准，而双足机器人对应的 ISO 25785-1 可能到 2028 年才定稿。如果属实，2027 年进入人机混合产线的可能以轮式为主，腿部关节的放量会推迟，手臂和灵巧手受影响较小（判断）；说“客户多数不要腿”的是正在卖轮式产品的公司，需要打折扣。磁体供应：休战延长后稀土股盘前回落，断供担忧减轻。",
+    "aerospace": "无重要新信息。Kioxia 获日本 JAXA 资助，研究让商用 SSD 用固件应对太空辐射，金额未披露，离收入很远。SpaceX 限制乌克兰 Starlink 速度一事已写入昨天的研判，没有新的政府行动。",
+    "autonomous": "无重要新信息。"
+   },
+   "watch": [
+    {
+     "t": "VST",
+     "why": "PJM 缺口扩大、容量价格顶在上限，对存量机组是支撑；但价格已封顶，且 PJM 点名批评大用户直接包下现有电厂，而 Amazon 刚签下 Beaver Valley 现有 1,872MW。看点是监管会不会限制这类合同。12-23 收 147.92（-0.2%），2027 前瞻区间 110.32 / 181.16 / 285.09，处于下沿~中值。"
+    },
+    {
+     "t": "BE",
+     "why": "PJM 新建机组只中标 1.34GW，数据中心自带电源的动力增强，燃料电池是可选方案之一；目前没有与这次拍卖直接相关的新订单（判断）。12-23 收 217.51（+5.1%），2027 前瞻区间 94.65 / 229.58 / 415.13，处于下沿~中值。"
+    },
+    {
+     "t": "NVDA",
+     "why": "12 月 28 日看新加坡对 Megaspeed 的指控是否写明交易和金额，英伟达不是被告。另有小幅利好：特拉华州法院的司法官建议驳回一名股东查阅对华芯片协议内部记录的请求，尚非最终裁决。12-23 收 140.81（+4.4%），2027 前瞻区间 95.48 / 172.46 / 253.36，处于下沿~中值。"
+    },
+    {
+     "t": "MP",
+     "why": "美中休战延长后，12-24 盘前据报道跌约 5%~6%，稀土断供的溢价继续回落。注意部分报道写的“周三涨约 10%”是盘中数字，当天尾盘已全部回吐。12-23 收 40.08（-1.8%），2027 前瞻区间 25.4 / 37.55 / 59.41，处于中值~上沿。"
+    },
+    {
+     "t": "AGLT",
+     "why": "主打双足机器人，若工厂客户在 2028 年标准定稿前先选轮式，2027 年放量的节奏会受影响；公司也展示过轮式底座概念图。12-23 收 14.54（-8.1%），2027 前瞻区间 1.37 / 11.94 / 45.78，处于中值~上沿。"
+    }
+   ],
+   "sources": [
+    [
+     "PJM：2029/2030 容量拍卖结果（12-22）",
+     "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf"
+    ],
+    [
+     "DCD：PJM 缺口扩大到 16.3GW",
+     "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/"
+    ],
+    [
+     "Reuters（经 Yahoo Finance）：Megaspeed 将在新加坡被起诉",
+     "https://finance.yahoo.com/news/megaspeed-international-charged-singapore-court-051034203.html"
+    ],
+    [
+     "Nikkei Asia：新加坡将起诉 Megaspeed",
+     "https://asia.nikkei.com/business/technology/singapore-to-charge-megaspeed-over-criminal-proceeds-court-records-show"
+    ],
+    [
+     "MLQ：特拉华州司法官建议驳回查阅英伟达记录的请求",
+     "https://mlq.ai/news/delaware-magistrate-rejects-investors-bid-for-nvidia-china-chip-records/"
+    ],
+    [
+     "Investing.com（经 Yahoo Finance）：休战延长后稀土股回落",
+     "https://finance.yahoo.com/markets/stocks/articles/asia-rare-earth-stocks-fall-075654870.html"
+    ],
+    [
+     "Investing.com：MP Materials 盘前下跌",
+     "https://in.investing.com/news/stock-market-news/why-is-mp-materials-stock-sliding-today-93CH-5772926"
+    ],
+    [
+     "IEEE Spectrum：人形机器人转向轮式底座",
+     "https://spectrum.ieee.org/wheeled-humanoid-robot"
+    ],
+    [
+     "DCD：Megaport 洽谈 1.4 亿美元合同",
+     "https://www.datacenterdynamics.com/en/news/megaport-in-talks-to-supply-140m-worth-of-ai-infrastructure-through-latitudesh/"
+    ],
+    [
+     "The Quantum Insider：共用光纤的量子网络演示",
+     "https://thequantuminsider.com/2026/12/24/the-conversation-the-quantum-internet-is-coming-heres-what-it-will-do-and-why-we-need-it/"
+    ],
+    [
+     "DCD：Kioxia 太空 SSD 固件",
+     "https://www.datacenterdynamics.com/en/news/kioxia-studying-cosmic-radiation-fault-tolerance-firmware-for-ssds-in-low-earth-orbit/"
+    ]
+   ]
+  },
   {
    "date": "2026-12-23",
    "market": "【收盘完整研判，含 Summizer 新增的 5 篇】标普 500 收涨 0.82%、纳指涨 1.14%，收回了昨天的跌幅，主要靠英伟达（+4.4%）和政策压力暂缓。预期面（政策）从偏负转为不确定：美中贸易休战从 2027-01-10 延长到 07-10；特朗普说芯片出口管制法案可能引发贸易战，还没决定签不签。资金面仍是“钱贵（紧缩）”，得分 13（昨天 14）：11 月核心 PCE 同比 3.4%，是三年最高，市场估计 1 月加息的概率约 85%，10 年期美债 5.03%、美元指数 106.22。情绪面中性，综合热度 49（昨天 46），VIX 从 17.4 降到 15.7，CNN 恐贪 49。浪位上，AI 三浪和航空航天没有变化；量子一浪从“价格先行、财报待验证”退回“尚未启动”，站上 50 日线的公司占比为 50%，低于 55% 的门槛。整体结论：反弹由一条未经确认的大订单报道和政策延期推动，利率压力没有减轻，盈利预期也没有新的上修证据；接下来看法案是否在 1 月 1 日前后生效，以及 1 月的联储会议。宏观博主（美投，11-28）认为短期关键在联储，与本站资金面读数一致。【更正两点】一，昨天写的“下一个关键日期是 1 月 10 日”需要修改：美方已宣布延长到 7 月 10 日，但中方暂停稀土管制的通知目前仍写到 1 月 10 日，尚未查到中方正式延长的公告。二，今晚 Yahoo 缺了 331 只股票的 12-23 日线，傍晚发出的一条汇总推送把部分公司 12-22 的涨跌当成了当天的（例如 MP，今天实际收跌 1.8%）；现已用腾讯行情补齐，本页数字以补齐后的为准。\n【19:38 更新，含 Summizer 新增的 12 篇】整体结论不变。资金面（数据中心融资）小幅偏负：据 CTOL 等转述 Bloomberg，Compass 推迟了 3.8 亿美元资产支持债券，此前一处机房温度超出合同上限 148 分钟，投资者退出；Compass 未确认，目前只是个例。预期面（政策）仍不确定：芯片出口管制法案在众院 331-0、参院一致同意通过，即使总统否决，国会也有推翻的票数基础，所以“否决”不等于风险结束（判断）。浪位补充：量子二浪从“启动初期”降为“财报已改善，价格未反映”，变化来自价格一侧，不是新的利好。",
@@ -5102,152 +5201,9 @@
      "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/"
     ]
    ]
-  },
-  {
-   "date": "2026-12-10",
-   "market": "【完整研判，含前一晚 20:05 增量与当晚 Summizer 新增的 2 篇；行情已刷新到 12-10 收盘】资金面再收紧：加息次日公布的 11 月 CPI 同比 3.7%（环比 −0.1%，核心同比 2.9%），市场开始押注 2027 年继续加息；本站资金面得分从 19 降到 17，仍是“钱贵（紧缩）”，10 年期美债 4.93%（一年 +74bp）、美元指数升到 105.66（一年 +6.5%），高收益债相对长期国债近 3 个月 −4.0%，资金在避险。情绪面明显转冷：三大指数跌约 3%（纳指 −3.03%、标普 −2.9% 收 7,046.57，11 个板块全部下跌），VIX 收 26.23（近一年 94% 分位）、期限结构倒挂到 1.015，CNN 恐贪 24（极度恐惧，一周前 42），只有 31% 的公司站上 200 日线；情绪热度从 43“中性”降到 32“偏悲观”，但三倍杠杆 ETF 成交占比仍在 71% 分位，散户杠杆并没有出清。下跌主线是“AI 融资链”：Nscale 因资金不到位暂停为 Anthropic 建设的西弗吉尼亚园区（称预计 2027 Q1 完成融资后复工），叠加 NVDA 10-Q 里 neocloud 融资、土地、电力受阻的披露和 ERCOT 审核取消 18 个数据中心项目（约 11.2GW），抛售从 GPU / neocloud（NVDA −5.5%、NBIS −9.9%、CRWV −6.4%）扩散到设备、电力和建设（AMAT −8.9%、CAT −7.8%、VRT −7.9%、GEV −6.7%）；AVGO 逆势 +2.0%。浪位：AI 一浪“财报已改善，价格未反映”、二浪“启动初期”不变；航天二浪由“启动初期”退回“财报已改善，价格未反映”，三浪由“价格先行”退回“尚未启动”；量子二浪“财报已改善，价格未反映”；机器人、自动驾驶三浪均未启动。宏观博主（美投，11-28）认为 12-09 议息若不转向、又没有 AI 的意外好消息，恐慌“恐怕在所难免”；实际是加息并暗示明年继续加，次日即出现 VIX 26 的普跌，与本站资金面“钱贵”、情绪面“偏悲观”的读数一致；不一致在于他担心的是需求，而今天的直接导火索是 AI 基建的融资端。整体结论：资金面偏紧加深、情绪面转向恐惧；产业面上 AI 需求本身没有出现新的负面数据（AVGO、CIEN 指引都在上调、TSMC 11 月营收同比约 +63%），压力集中在“谁来出钱建”这一环。",
-   "sectors": {
-    "ai": "产业面偏负（下游部署 / 融资）：Nscale 停工 + ERCOT 审核取消 18 个项目（约 11.2GW，原因是缺客户证明、设备订单或财务担保）说明瓶颈从芯片转到“融资 + 电力 + 审批”；抛售外溢到 CAT、VRT、GEV、PWR 等数据中心电力与建设链。基本面仍偏正：CIEN FQ4 收入 18.0 亿美元（+33%），FY27 收入指引上调到 86 亿 ±2 亿美元，但 1.28 亿美元存货减值使调整后 EPS 1.89 美元低于预期 2.08，收跌 11.6%；TSMC 11 月营收约 5,619 亿新台币、同比约 +63.5%。预期面分化加深：AVGO（大客户自有资金的 ASIC）+2.0%，GPU + neocloud 链下跌；设备股还受 TSMC CEO 12-04 批评设备商“给的工具不够”的余波影响（AMAT −8.9%、LRCX −7.2%）。Summizer：光子测试约占光子制造成本近三分之一（Havuja 新闻稿口径）、AI 机架光纤芯数从 Hopper 的 144 芯升到 Vera Rubin NVL72 的 2,304 芯（AFL 厂商口径），都属未经独立验证的方向性信号。",
-    "quantum": "预期面偏正（长期）：IBM 量子日给出约 300 亿美元/年的十年收入潜力（CEO 称保守，2035 年区间 300~1,000 亿），2030 年量子在手合同约 50 亿美元/年；这是目标而非已实现收入。但当天量子股随大盘下跌（IONQ −6.7%、QBTS −7.3%），量子二浪仍为“财报已改善，价格未反映”。",
-    "robotics": "无重要新信息（据 The Robot Report 标题，Teradyne Robotics 就协作机器人专利起诉中国越疆 Dobot，细节未查证）。",
-    "aerospace": "预期面偏负：PL 三季度收入 1.071 亿美元（+31.8%）超预期，调整后 EBITDA 指引上调，但全年收入指引上沿从 4.41 亿降到 4.35 亿（公司称卫星交付时点），盘后跌 15%~22%（各来源不一）。航天二浪浪位由“启动初期”退回“财报已改善，价格未反映”、三浪由“价格先行”退回“尚未启动”，主要是普跌带来的价格面变化。RKLB 获 NASA GDC 空间天气星座首批合同（Photon 卫星 + Electron 发射，最早 2027 年底），产业面小幅偏正。",
-    "autonomous": "无重要新信息。特斯拉与 SpaceX 已于 12-07 终止合并谈判（估值谈不拢），TSLA 当日基本持平（−0.3%）；Rivian D2 Robotaxi 2028 年才投入 Uber 运营的判断沿用 12-09。三浪仍未启动。"
-   },
-   "watch": [
-    {
-     "t": "NVDA",
-     "why": "−5.5% 收 125.57，七个交易日第六次下跌、接近 52 周低点；Nscale 停工把 10-Q 里的 neocloud 融资风险变成具体项目。现价处于 2027 前瞻区间 85.23 / 153.79 / 226.17 的下沿~中值之间，到中值约 +22%。"
-    },
-    {
-     "t": "AVGO",
-     "why": "普跌中逆势 +2.0% 收 322.66（盘中涨幅更大，此前增量里“约 +8%”为盘中标题口径，收盘以本站数据为准）；FQ1 收入指引约 387 亿美元。现价处于 2027 前瞻区间 268.43 / 395.18 / 597.78 的下沿~中值之间。"
-    },
-    {
-     "t": "CIEN",
-     "why": "FQ4 收入 18.0 亿美元（+33%）、FY27 收入指引 86 亿 ±2 亿，但 1.28 亿美元存货减值使调整后 EPS 1.89 美元不及 2.08 预期，收跌 11.6% 至 233.57；现价处于 2027 前瞻区间 203.46 / 286.06 / 404.97 的下沿~中值之间，靠近下沿。"
-    },
-    {
-     "t": "PL",
-     "why": "收入 +31.8% 超预期，但全年收入指引上沿下调到 4.35 亿美元，盘后跌 15%~22%；常规交易收 12.36（+4.6%）。2027 前瞻区间 9.62 / 13.13 / 17.70，按盘后跌幅约在 9.6~10.5，已接近下沿。"
-    },
-    {
-     "t": "NBIS",
-     "why": "−9.9% 收 90.23，24/7 Wall St 称近一个月跌约 34%；Nscale 停工让 neocloud 的融资成本和项目进度成为焦点。现价处于 2027 前瞻区间 72.5 / 116.7 / 178.63 的下沿~中值之间。"
-    },
-    {
-     "t": "CAT",
-     "why": "−7.8% 收 530.2，彭博称因 Nscale 停工引发 AI 交易担忧；三季度积压创纪录 780 亿美元、电力发电外部销售 +30%，数据中心是主要拉动。现价处于 2027 前瞻区间 432.74 / 649.36 / 908.07 的下沿~中值之间。"
-    },
-    {
-     "t": "AMAT",
-     "why": "−8.9% 收 296.9，24/7 Wall St 称一个月跌约 19%；普跌叠加 TSMC CEO 批评设备商供货不足的余波，Citi 下调目标价但维持买入（据报道）。现价处于 2027 前瞻区间 232.33 / 363.63 / 583.07 的下沿~中值之间。"
-    },
-    {
-     "t": "TSM",
-     "why": "11 月营收约 5,619 亿新台币，同比约 +63.5%、环比约 −4.3%，1~11 月累计 +45.3%，但随大盘 −4.7% 收 324.26。现价处于 2027 前瞻区间 272.85 / 397.14 / 570.40 的下沿~中值之间。"
-    },
-    {
-     "t": "IBM",
-     "why": "量子日给出约 300 亿美元/年的十年收入潜力、2030 年量子在手合同约 50 亿美元/年，当天仅 −1.8% 收 278.38，明显抗跌；现价处于 2027 前瞻区间 182.72 / 262.27 / 352.02 的中值~上沿之间，已高于中值。"
-    }
-   ],
-   "sources": [
-    [
-     "Reuters（Yahoo 转载）：Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-     "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
-    ],
-    [
-     "新华社：U.S. stocks tumble as AI financing fears, rate worries hit Wall Street",
-     "https://english.news.cn/20261211/923eb13feb1a494c890b386ee78bd46e/c.html"
-    ],
-    [
-     "CNBC：U.S. consumer prices dip in November, but annual rate still 3.7%",
-     "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
-    ],
-    [
-     "CBS News：U.S. inflation eased in November as energy costs drop",
-     "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
-    ],
-    [
-     "Reuters（MarketScreener 转载）：Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
-     "https://www.marketscreener.com/news/nvidia-backed-nscale-halts-work-on-anthropic-data-center-over-funding-crunch-ce7850dbd08df225"
-    ],
-    [
-     "Silicon Republic：Nscale halts data centre build for Anthropic amid cash troubles",
-     "https://www.siliconrepublic.com/business/nscale-halts-data-centre-build-for-anthropic-amid-cash-troubles"
-    ],
-    [
-     "InvestingLive：ERCOT disqualifies 18 Texas data center projects worth 11 GW",
-     "https://investinglive.com/stocks/ercot-disqualifies-18-texas-data-center-projects-worth-11-gw-in-abbott-ordered-audit/"
-    ],
-    [
-     "Ciena FQ4 2026 新闻稿（SEC 8-K）",
-     "https://www.sec.gov/Archives/edgar/data/0000936395/000162828026078279/ex9912026q4earningspressre.htm"
-    ],
-    [
-     "Investing.com：Ciena Q4 2026 results miss EPS, stock falls",
-     "https://www.investing.com/news/transcripts/earnings-call-transcript-ciena-q4-2026-results-miss-eps-stock-falls-93CH-5079765"
-    ],
-    [
-     "Bloomberg：Planet Labs Plunges After Trimming Sales Outlook",
-     "https://www.bloomberg.com/news/articles/2026-12-10/satellite-firm-planet-labs-plunges-after-trimming-sales-outlook"
-    ],
-    [
-     "Seeking Alpha：Planet Labs shares plunge as company cuts revenue outlook",
-     "https://seekingalpha.com/news/4681413-planet-labs-shares-plunge-as-company-cuts-revenue-outlook"
-    ],
-    [
-     "IBM Newsroom：IBM Projects Annual Revenue Potential of $30 Billion Within a Decade",
-     "https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade"
-    ],
-    [
-     "CNBC：IBM sees $30 billion in annual quantum revenue potential within a decade",
-     "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html"
-    ],
-    [
-     "TSMC 6-K：November 2026 Revenue Report（SEC）",
-     "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000870/tsm-revenue20261210.htm"
-    ],
-    [
-     "24/7 Wall St：Applied Materials tumbles 8% as broad tech selloff deepens",
-     "https://247wallst.com/investing/2026/12/10/applied-materials-tumbles-8-as-a-broad-tech-selloff-deepens-leaving-the-chip-equipment-maker-down-19-in-a-month"
-    ],
-    [
-     "TIKR：TSMC's CEO says toolmakers did not give us enough tools",
-     "https://www.tikr.com/blog/tsmcs-ceo-says-toolmakers-did-not-give-us-enough-tools-thats-good-news-for-asml?tlnk=yf-261207-6vr47c93"
-    ],
-    [
-     "Bloomberg：Caterpillar Shares Drop as Nscale Pause Raises AI Trade Fears",
-     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSHZsN2NnRXQ2ellRS2Q5cWFfdDR0VjVxQ1RWaDJmVTFWQUJxZHp5b3VxYm1jOF9tTkRaOVlTUEYyMFlMS1ExMTdfeGp5S2tETVBoUEV3WUdjblNzZ1pSc3JHZHdtZGtXMFBzZEEtUlFKR1QySWxfNkxldm9OeHhTMF9wTWlGRWpyanFsc0d3by1zSkgyR0xSeGIzb2s1alI0NFV5alJhcFh0amszcndTZkZn?oc=5"
-    ],
-    [
-     "Utility Dive：Caterpillar posts highest sales quarter ever on data centers",
-     "https://www.utilitydive.com/news/caterpillar-posts-highest-sales-quarter-ever-data-centers-q3-2026/873586/"
-    ],
-    [
-     "24/7 Wall St：Nebius drops 7%, down 34% in a month as Nscale pause puts AI cloud funding in focus",
-     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOREtZMjluSlJCN1ZvYjZ2aUNma1k5T1Q2N3JhVUxPNmNiR3NVS1p2bE1EbDBiMmlYRm96YmlSTTBzX3gwT01IdS1uMjN1cmtnTjFyQWtlbThPSVMyaG1nZzJBUjI5SjZURjdIeWpCQWhOM3VLeDV1RU5OLVlkeWswaUdxTWRvYjJ5MGFIWkNPUU9HdGdWdW1PNmxZWlFRZVg5dE1YVWNSSTJhT2RFUWhueDdEWXlWakFscmdsUHdaRUROWldIeFFVczdIU0hoRHJxMW1ZRG9lcHE3WWRncjRNSVBtLXpEQks3YlNKNUcybTQ?oc=5"
-    ],
-    [
-     "NASA selects first vendors for space weather constellation（GDC）",
-     "https://nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation"
-    ],
-    [
-     "TechCrunch：Tesla, SpaceX call off merger over disagreements on valuation",
-     "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
-    ],
-    [
-     "Summizer：Havuja 光子测试种子轮（The Quantum Insider）",
-     "https://thequantuminsider.com/2026/12/10/finnish-photonics-testing-startup-havuja-raises-e3-million-in-seed-funding/"
-    ],
-    [
-     "Summizer：Fiber can’t be an afterthought for AI data centers（DCD 赞助内容）",
-     "https://www.datacenterdynamics.com/en/marketwatch/fiber-cant-be-an-afterthought-for-ai-data-centers/"
-    ]
-   ]
   }
  ],
- "updated": "2026-12-23T20:27",
+ "updated": "2026-12-24T06:29",
  "trend": {
   "NVDA": {
    "date": "2026-12-23",
