@@ -3223,3 +3223,14 @@
 {"ts": "2026-12-24T16:08:15+00:00", "title": "💥 ARBE 单日 -8.7%", "body": "Arbe Robotics Ltd. 收于 0.23。信号：观察。", "priority": "low", "sent": true}
 {"ts": "2026-12-24T16:08:16+00:00", "title": "🚀 IREN 单日 +8.9%", "body": "IREN LIMITED 收于 13.78。信号：观察。", "priority": "low", "sent": true}
 {"ts": "2026-12-24T16:08:16+00:00", "title": "🚀 XNDU 单日 +10.0%", "body": "Xanadu Quantum Technologies Lim 收于 3.45。信号：中性。", "priority": "low", "sent": true}
+{"ts": "2026-12-24T16:29:08+00:00", "title": "📝 研判更新 08:29", "body": "AGLT 盘中涨约 21%，没有查到新订单，情绪热度 96，基本面判断不变。量子二浪、航空航天一浪升为启动初期，但仍跑输大盘。涉及：AGLT", "priority": "normal", "sent": true}
+{"ts": "2026-12-24T16:38:34+00:00", "title": "🟢 BSY 进入「关注买点」", "body": "Bentley Systems, Incorporated：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 33；处于52周区间的 51% 位置；偏离200日线 +5%", "priority": "high", "sent": true}
+{"ts": "2026-12-24T16:38:35+00:00", "title": "🟢 POWL 进入「关注买点」", "body": "Powell Industries, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 55；处于52周区间的 29% 位置；偏离200日线 -20%", "priority": "high", "sent": true}
+{"ts": "2026-12-24T16:38:35+00:00", "title": "🌊 航空航天 二浪：启动初期", "body": "此前：财报已改善，价格未反映。已满足：上涨广度、毛利率（产品力）、EBITDA 利润率（经营效率）、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-24T16:38:35+00:00", "title": "🚀 AIRG 单日 +9.3%", "body": "Airgain, Inc. 收于 3.54。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-24T16:38:35+00:00", "title": "🚀 BTDR 单日 +10.2%", "body": "Bitdeer Technologies Group 收于 3.4。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-24T16:38:36+00:00", "title": "🚀 GLXY 单日 +8.8%", "body": "Galaxy Digital Inc. 收于 10.69。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-24T16:38:36+00:00", "title": "🚀 MNTS 单日 +8.7%", "body": "Momentus Inc. 收于 1.86。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-24T17:10:33+00:00", "title": "🟢 CGNX 进入「关注买点」", "body": "Cognex Corporation：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 49；处于52周区间的 37% 位置；偏离200日线 -15%", "priority": "high", "sent": true}
+{"ts": "2026-12-24T17:10:33+00:00", "title": "🟢 CRNC 进入「关注买点」", "body": "Cerence Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 49；处于52周区间的 28% 位置；偏离200日线 -9%", "priority": "high", "sent": true}
+{"ts": "2026-12-24T17:10:33+00:00", "title": "🔴 VOD 进入「回调风险」", "body": "Vodafone Group Plc：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 74；处于52周区间的 78% 位置；偏离200日线 +8%", "priority": "normal", "sent": true}
