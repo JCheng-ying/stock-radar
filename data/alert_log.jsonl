@@ -3234,3 +3234,13 @@
 {"ts": "2026-12-24T17:10:33+00:00", "title": "🟢 CGNX 进入「关注买点」", "body": "Cognex Corporation：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 49；处于52周区间的 37% 位置；偏离200日线 -15%", "priority": "high", "sent": true}
 {"ts": "2026-12-24T17:10:33+00:00", "title": "🟢 CRNC 进入「关注买点」", "body": "Cerence Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 49；处于52周区间的 28% 位置；偏离200日线 -9%", "priority": "high", "sent": true}
 {"ts": "2026-12-24T17:10:33+00:00", "title": "🔴 VOD 进入「回调风险」", "body": "Vodafone Group Plc：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 74；处于52周区间的 78% 位置；偏离200日线 +8%", "priority": "normal", "sent": true}
+{"ts": "2026-12-24T17:38:35+00:00", "title": "🟢 BSY 进入「关注买点」", "body": "Bentley Systems, Incorporated：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 33；处于52周区间的 51% 位置；偏离200日线 +5%", "priority": "high", "sent": true}
+{"ts": "2026-12-24T17:38:35+00:00", "title": "🟢 MRVL 进入「关注买点」", "body": "Marvell Technology, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 50；处于52周区间的 36% 位置；偏离200日线 -18%", "priority": "high", "sent": true}
+{"ts": "2026-12-24T17:38:35+00:00", "title": "🚀 ONDS 单日 +11.3%", "body": "Ondas Inc 收于 5.23。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-24T17:38:35+00:00", "title": "🚀 RCAT 单日 +8.6%", "body": "Red Cat Holdings, Inc. 收于 2.45。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-24T18:08:57+00:00", "title": "🟢 CRS 进入「关注买点」", "body": "Carpenter Technology Corporatio：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 59；处于52周区间的 21% 位置；偏离200日线 -23%", "priority": "high", "sent": true}
+{"ts": "2026-12-24T18:08:58+00:00", "title": "🟢 LITE 进入「关注买点」", "body": "Lumentum Holdings Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 51；处于52周区间的 38% 位置；偏离200日线 -22%", "priority": "high", "sent": true}
+{"ts": "2026-12-24T18:08:58+00:00", "title": "🟢 SMTC 进入「关注买点」", "body": "Semtech Corporation：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 49；处于52周区间的 33% 位置；偏离200日线 -13%", "priority": "high", "sent": true}
+{"ts": "2026-12-24T18:08:58+00:00", "title": "🌊 航空航天 二浪：财报已改善，价格未反映", "body": "此前：启动初期。已满足：毛利率（产品力）、EBITDA 利润率（经营效率）、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-24T18:08:59+00:00", "title": "🔴 AJG 进入「回调风险」", "body": "Arthur J. Gallagher & Co.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 58；处于52周区间的 95% 位置；偏离200日线 +19%", "priority": "normal", "sent": true}
+{"ts": "2026-12-24T18:08:59+00:00", "title": "💥 INVZ 单日 -9.2%", "body": "Innoviz Technologies Ltd. 收于 2.16。信号：观察。", "priority": "low", "sent": true}
