@@ -736,6 +736,11 @@
   ],
   "CBRS": [
    {
+    "date": "2026-12-25",
+    "text": "基本面（毛利率可信度）/ 预期面偏负：投资者 12-22 提起集体诉讼，称芯片实际寿命撑不起 IPO 文件中 3~5 年的折旧年限。做空方 Culper 估计寿命为 1.5~2.5 年；若按 2.25 年折旧，上半年毛利率约 24%，公司披露为 29.9%。据报道公司否认，称退役的 CS-3 不到 0.5%。指控未经法院认定。",
+    "url": "https://www.businesswire.com/news/home/20261224042896/en/Cerebras-Shareholder-Alert-Kahn-Swick-Foti-LLC-Reminds-Investors-with-Losses-in-Excess-of-$100000-of-Lead-Plaintiff-Deadline-in-Class-Action-Lawsuit-Against-Cerebras-Systems-Inc.-CBRS"
+   },
+   {
     "date": "2026-12-04",
     "text": "预期面转负：OpenAI 是其最大合同客户（2028 年前 750MW），收入报道后 −17.7% 收 105.36；当周另有董事减持报道。基本面（三季度收入增长、全年指引上调）未变。",
     "url": "https://kalkine.com/news/technology/cerebras-nasdaqcbrs-stock-slides-14-as-openai-revenue-report-pressures-ai-stocks"
@@ -2656,6 +2661,45 @@
  },
  "margin_debt": null,
  "daily": [
+  {
+   "date": "2026-12-25",
+   "market": "（盘前 / 早间增量，完整研判 14:20 发布）美股今天休市，价格和资金面、情绪面读数沿用 12-24 收盘：资金面“钱贵（紧缩）”，得分 13；情绪面中性，综合热度 51。新信息集中在一家公司：Cerebras 因 IPO 文件中的芯片寿命和折旧假设被提起集体诉讼，基本面（毛利率的可信度）和预期面偏负。核心指控来自 10 月 28 日的做空报告，不是全新事实，也尚未经法院认定。芯片出口管制法案没有实质变化：特朗普称会签署，截至早间没有查到已签署的报道。整体结论不变。",
+   "sectors": {
+    "ai": "产业面（推理芯片）：Cerebras 诉讼的关键是设备能用几年。按 3~5 年折旧和按 1.5~2.5 年折旧，算出的毛利率不同；这个问题对自建机房、按用量卖推理算力的公司都适用，寿命假设越长，当期利润越好看（判断）。目前争议只针对 Cerebras 的晶圆级系统，没有证据说明 GPU 有同样的问题。",
+    "quantum": "无重要新信息。",
+    "robotics": "无重要新信息。",
+    "aerospace": "无重要新信息。",
+    "autonomous": "无重要新信息。"
+   },
+   "watch": [
+    {
+     "t": "CBRS",
+     "why": "投资者 12-22 在加州北区联邦法院起诉，称 IPO 文件夸大了晶圆级芯片的寿命；申请首席原告的截止日是 2027-02-22。看点是公司是否披露实际退役率、折旧年限会不会调整，以及四季度核心毛利率能否落在 47%~49% 的指引内。12-24 收 131.31（+0.8%），2027 前瞻区间 44.73 / 107.48 / 210.95，处于中值~上沿，比中值高约 22%。"
+    }
+   ],
+   "sources": [
+    [
+     "Kahn Swick & Foti：Cerebras 集体诉讼公告（12-24）",
+     "https://www.businesswire.com/news/home/20261224042896/en/Cerebras-Shareholder-Alert-Kahn-Swick-Foti-LLC-Reminds-Investors-with-Losses-in-Excess-of-$100000-of-Lead-Plaintiff-Deadline-in-Class-Action-Lawsuit-Against-Cerebras-Systems-Inc.-CBRS"
+    ],
+    [
+     "Tom's Hardware：诉讼称 Cerebras 晶圆级芯片损耗快于披露（12-25）",
+     "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus"
+    ],
+    [
+     "AkshayaAI：Culper 做空报告与 CEO 回应整理",
+     "https://www.akshayaai.com/research/cerebras-cbrs-culper-short-report"
+    ],
+    [
+     "Yahoo Finance：Culper 报告后 Cerebras 下跌约 4%",
+     "https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-drops-4-following-164118781.html"
+    ],
+    [
+     "The Hill：特朗普称会签署芯片出口法案，“细节”由他决定（12-24）",
+     "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/"
+    ]
+   ]
+  },
   {
    "date": "2026-12-24",
    "market": "【收盘完整研判，含 Summizer 新增的 1 篇】美股今天提前收盘：标普 500 涨 0.71% 到 7,430.93，纳指涨 0.63%，当周分别涨 1.78% 和 1.2%。资金面没有改善，仍是“钱贵（紧缩）”，得分 13：10 年期美债 5.03%，美元指数 106.06。情绪面中性，综合热度 51（昨天 49）；VIX 降到 14.8，处于近一年 6% 分位，CNN 恐贪从一周前的 37 回到 54，但本站公司中只有 37% 站上 200 日线，指数比个股强。预期面（政策）转为偏负：特朗普对 NBC 说会签署芯片出口管制法案，尚未正式签署；中方称将反制，刚延长的贸易休战多了一个风险点（判断）。浪位：航空航天一浪收盘为“启动初期”，二浪为“财报已改善，价格未反映”；量子二浪为“启动初期”。这几处今天都在门槛附近来回切换，不当作趋势确认。整体结论：指数靠大盘股和贸易缓和走高，但昨天反弹的理由之一“政策暂缓”已基本落空，利率压力也没有减轻。宏观博主（美投，11-28）认为短期关键在联储，与本站资金面读数一致。下一步看法案签署日期、12 月 28 日 Megaspeed 在新加坡的指控内容，以及 1 月联储会议。美股 12 月 25 日休市。【15:28 更新，含 Summizer 新增的 2 篇】产业面（网络安全）小幅偏正：五角大楼公布 2026 年网络战略的非机密摘要，提出由企业在其指挥和监督下按结果交付网络行动能力；同期 SOCRadar 报告称，运行 ARTEX 框架的 AI agent 攻击或探测了 51 个美国政府机构。两件事都说明需求方向，但战略没有给出金额和入选企业，基本面和预期面数据没有变化。量子二浪盘后曾短暂变为“价格先行，财报待验证”，随后回到“启动初期”，仍是门槛附近的切换。整体结论不变。【16:29 更新，含 Summizer 新增的 2 篇】预期面（政策）的偏负方向不变，但核对国会送签文本后，影响范围比“卖 GPU”更宽，时间表也更清楚。文本要求商务部在生效后 60 天内出台规则：中国等受关注国家的公司（含母公司总部在当地的）远程使用受控芯片，算力超过门槛就要许可，门槛由商务部另定；150 天内对先进封装设备（TSV 沉积和刻蚀、混合键合、热压键合）和浸没式 DUV 实施全国范围管制，可一次性延长最多 90 天。整体结论不变：法案尚未签署，这些期限都从生效日起算。【19:28 更新，含 Summizer 新增的 1 篇】产业面（芯片设计软件）对美国厂商长期小幅偏负：MiniMax 12-22 宣布与华大九天、概伦电子、芯和半导体等四家中国 EDA 公司合作，用 M4 模型和国产工具走完一款数字加速器从代码到版图的流程。这是公司自己公布的结果，只在 FPGA 上验证过，没有查到流片结果或合同金额，SNPS、CDNS 的基本面和预期面数据没有变化。整体结论不变。",
@@ -5292,140 +5336,9 @@
      "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
     ]
    ]
-  },
-  {
-   "date": "2026-12-11",
-   "market": "资金面仍是“钱贵（紧缩）”（得分 17）：联储 12-09 一致加息并暗示明年再加两次（Fortune），10 年期美债 4.88%、美元指数 105.48 一年 +6.8%；情绪面“偏悲观”（热度 34），CNN 恐贪 24.4 进入极度恐惧（一周前 34）、VIX 23.2 处一年 86% 分位，据 Reuters 本周美股基金因 AI 与利率担忧净流出。今天盘面是分化而不是反转：Reuters 称纳指、标普在科技抛售暂停和油价下跌中收高，但纳指本周仍跌近 3%；资金回到有利润的芯片（AVGO +8.7%、MU +6.6%、COHR +7.0%、TER +6.8%），离开靠借钱扩张的一环——CRWV −7.2%、NBIS −6.6%、IREN −12.2%、CIFR −10.3%、WULF −9.4%、DELL −8.8%（Reuters 把 DELL 的下跌归因于 Nscale 融资困难导致 AI 数据中心项目暂停，Seeking Alpha 另提英伟达供货方式改变和 PC 前景转弱）。浪位：AI 一、二浪均为“财报已改善，价格未反映”（二浪早盘由“启动初期”回落），量子二浪同样，航空航天三浪收盘升到“价格先行，财报待验证”（只满足上涨广度），机器人与自动驾驶三浪均未启动。宏观博主（美投，11-28）认为议息若不转向就难免恐慌，与本站资金面、情绪面读数一致；不一致在于压力的直接来源是 AI 基建融资端而不是需求端。整体结论：需求端（芯片订单、托管收入）没有新的负面数据，压力集中在 neocloud 融资与英伟达对区域云改为自持出租这两件事上；下周 ORCL（12-14）、HEI（12-15）、MU（12-17）财报是验证点。全天含 Summizer 新增 30 篇（已在各次增量中写入）。\n【16:28 更新，含 Summizer 新增的 1 篇】两条预期面信息、方向都偏负，但都延续本周已写入的主线：① 据 Bloomberg 标题，OpenAI 产品收入比目标少 42%（细节未查证；12-03 WSJ 的口径是四季度收入落后内部目标近 20%，两者口径可能不同）；② 据 WSJ 标题，Nscale 因融资卡住暂停给 Anthropic 的数据中心工程（细节未查证；此前报道称 Monarch 园区 460MW、合同 446 亿美元，Anthropic 在融资或交付不达标时可解约）。产业面另有一条中性偏正的：据 SiliconANGLE，Anthropic 披露内部未发布模型 Model 7 已能写出达到生产标准的训练改进，下一代模型预训练推迟到 1 月，并要把更多训练放进受限计算集群——长期算力需求不减，但前沿模型节奏受安全约束。整体结论不变：需求侧疑点（大客户收入）和融资端收紧仍是 AI 板块主要压力，下周 ORCL 财报（12-14）是验证点。\n【17:28 更新，含 Summizer 新增的 1 篇】盘后浪位读数回摆：AI 二浪由“财报已改善，价格未反映”回到“启动初期”（相对强度、收入增速、RPO 三项满足），航空航天三浪由“价格先行，财报待验证”退回“尚未启动”——两者都是本周反复跳动的临界读数，未经新财报或新数据确认，不改变五个面的判断。另据 TechCrunch，前 Zoox CEO 创办的 Hyprlabs 展示配送机器人 Roobot（公司自称每单成本约 20 美分、明年在美国一城市用 40 台试点），属产业面早期信息、无商业运营数据。整体结论不变，下周 ORCL（12-14）、HEI（12-15）、MU（12-17）财报仍是验证点。\n【18:28 更新，含 Summizer 新增的 1 篇】据 SiliconANGLE，OpenAI 推送新旗舰 GPT-6.3 Astra：OpenAI 自测在 Terminal-Bench 4.1 上完成 67.3%、每题成本约 4.4 美元，对比 Fable 5.2 的 65.8%、约 50 美元（公司自测，未经独立验证；上一代 GPT-6.2 Astra 自测优势在第三方评测中明显缩水）；同时 ChatGPT 付费用量上限提高到三倍，API/Codex 新增可连续运行一天以上的 persistent mode。属产业面信息：单位任务成本下降、长任务放开，方向上推高总推理用量（对算力需求偏正），但模型层价格战加剧、对模型公司收入端（本周 OpenAI 收入落后目标的报道）帮助有限。整体结论不变，资金面紧缩和 AI 基建融资端仍是主要压力。",
-   "sectors": {
-    "ai": "产业面分化：需求侧仍有支撑（Synergy 称 Q3 全球托管收入 200 亿美元、同比 +18%；ERCOT 预测 2032 年德州峰值负荷约为历史两倍），但 Bloomberg 称德州规划中的多数数据中心还没有客户，融资端继续收紧——Nscale 项目暂停拖累 DELL，英伟达对部分区域云改为“自持整机、出租式供货”（Vera Rubin 起，DCD）。预期面：芯片龙头反弹（AVGO +8.7%、MU +6.6%），neocloud / 矿企转型股继续下跌，资金在算力链内部从“借钱建”转向“有利润卖”。【16:28】据 Bloomberg 标题 OpenAI 产品收入比目标少 42%（细节未查证，与 WSJ“近 20%”口径不同），Nscale 暂停 Anthropic 数据中心工程（WSJ 标题，细节未查证）——收入端与融资端两头的疑点都在加深，对 ORCL、CRWV 等依赖大模型厂商订单的一环偏负；Anthropic 下一代预训练推迟到 1 月（SiliconANGLE），短期训练算力采购节奏可能后移（判断）。【18:28】OpenAI 发布 GPT-6.3 Astra（SiliconANGLE；自测单任务成本约为 Fable 5.2 的 9%，待第三方验证），用量上限三倍、persistent mode 可连续运行一天以上——产业面上单价降、总推理量升，利好推理算力与电力一侧；模型层定价权继续被压缩（判断）。",
-    "quantum": "预期面偏负：美国商务部对大型氦制冷系统、Cryo-ECAD 软件、超稳谐振腔、背面供电技术实施全球出口许可、无国家豁免（Bloomberg、Anadolu），量子硬件上游的海外交付和供应链多一道审批；不针对整机或云服务。量子股 IONQ −3.4%、QBTS −6.5%，IQMX 逆势 +9.5%。量子二浪“财报已改善，价格未反映”不变。",
-    "robotics": "无重要新信息（AGLT 单日 +14.1%，未查到当日专门报道）。【17:28】据 TechCrunch，Hyprlabs（前 Zoox CEO 创办，未上市）展示可走公路、人行道和室内的配送机器人，宣称零配送费、餐厅付 10% 平台费、单次成本约 20 美分（公司自述、未经验证），明年试点 40 台；与 SERV、Starship、DoorDash 同赛道，产业面竞争加剧但离商业化尚远。",
-    "aerospace": "浪位变化：三浪收盘读数升到“价格先行，财报待验证”（只满足上涨广度），盘中多次来回跳动，属临界升级、未经财报确认。产业面：Rocket Lab 敦促 FCC 批准收购 Iridium（SpaceNews 标题）；HEI 进入“回调风险”，12-15 盘后发财报。【17:28】盘后三浪读数退回“尚未启动”，确认此前升级只是临界跳动，等 HEI 12-15 财报验证。",
-    "autonomous": "产业面小幅偏正：Rivian 12-09 发布给 Uber 用的 D2 自动驾驶车（2028 年起首批 1 万辆、旧金山和迈阿密先行，Uber 追加释放 2.5 亿美元投资，Electrek），RIVN 今天 +8.8%；Wells Fargo 以 Tesla / Waymo 竞争为由下调 Uber、Lyft，说明市场开始把 Robotaxi 当成对网约车平台的替代而不是补充。自动驾驶三浪均未启动。"
-   },
-   "watch": [
-    {
-     "t": "DELL",
-     "why": "−8.8% 收 300.80，一个月 −19.5%。Reuters 归因于 Nscale 融资困难导致 AI 数据中心项目暂停（Dell 是 Nscale 的 GB300 机柜供应商），Seeking Alpha 另提英伟达对区域云的供货改变和 PC 前景转弱。现价处 2027 前瞻区间 246.57 / 359.06 / 512.55 的下沿~中值之间，到中值约 +19%。"
-    },
-    {
-     "t": "NVDA",
-     "why": "+1.6% 收 127.53，一个月 −26.5%。对部分区域云改为自持整机出租（Vera Rubin 起），收入确认方式可能改变；国会审视扩展到行政部门。处 2027 前瞻区间 86.31 / 156.19 / 229.04 下沿~中值，到中值约 +22%。"
-    },
-    {
-     "t": "CRWV",
-     "why": "−7.2% 收 40.75，一个月 −32.9%、三个月 −50.9%。英伟达新供货方式可能让它失去对 GPU 资产的所有权与抵押能力（TrendForce 点名，英伟达未确认），佛州 192.5MW 新园区仍在审批。处 2027 前瞻区间 17.49 / 73.15 / 151.30 下沿~中值，区间很宽，说明分析师之间分歧极大。"
-    },
-    {
-     "t": "AVGO",
-     "why": "+8.7% 收 350.80，12-09 财报后反弹；据 Yahoo Finance，分析师猜测其新的 AI 芯片神秘客户可能是 SpaceX（未经公司确认）。处 2027 前瞻区间 259.68 / 429.64 / 621.53 下沿~中值，到中值约 +22%。"
-    },
-    {
-     "t": "MU",
-     "why": "+6.6% 收 756.75，随芯片股反弹；12-17 盘后发 FY2027 Q1 财报，焦点是毛利率能否守住指引（Motley Fool、S&P Global 前瞻）。处 2027 前瞻区间 438.70 / 926.83 / 1985.51 下沿~中值。"
-    },
-    {
-     "t": "ORCL",
-     "why": "收 97.18（+0.4%），一个月 −24.3%；12-14 盘后发 Q2 FY2027 财报（公司公告），公司此前指引总收入 +30~34%、云收入 +65~71%，Seeking Alpha 前瞻称焦点是云收入与现金消耗。处 2027 前瞻区间 72.77 / 119.02 / 178.97 下沿~中值。 16:28：据 Bloomberg 标题 OpenAI 产品收入比目标少 42%（细节未查证），OpenAI 是 ORCL RPO 最大来源，财报电话会上 RPO 兑现节奏是焦点。"
-    },
-    {
-     "t": "IONQ",
-     "why": "−3.4% 收 29.00；BIS 对稀释制冷 / 低温电子等量子上游技术实施全球出口许可，海外交付多一道审批。处 2027 前瞻区间 15.37 / 24.10 / 34.23 的中值~上沿，前瞻估值已不便宜。"
-    },
-    {
-     "t": "RIVN",
-     "why": "+8.8% 收 11.98；D2 Robotaxi 揭幕后 Uber 释放第二笔 2.5 亿美元投资，Stifel 维持 22 美元目标价。处 2027 前瞻区间 9.10 / 14.66 / 21.17 下沿~中值。"
-    },
-    {
-     "t": "HEI",
-     "why": "进入“回调风险”（RSI 63，处 52 周区间 91% 位置），收 363.94；12-15 盘后发 Q4 FY2026 财报，Earnings Whispers 一致预期 EPS 约 1.62 美元、收入约 14.2 亿美元。现价已高于 2027 前瞻中值 297.90、低于上沿 410.77。"
-    }
-   ],
-   "sources": [
-    [
-     "Fortune：Fed unanimously hikes rates, signals two more next year（12-09）",
-     "https://fortune.com/2026/12/09/fed-unanimously-hikes-rates-signals-two-more-next-year-defying-trump"
-    ],
-    [
-     "Reuters：Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-     "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5"
-    ],
-    [
-     "Reuters：US equity funds post weekly outflows on AI and rate concerns",
-     "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUk1VT2NELU5JZXB3Q3paZ3JEVWFIV21MUkx5WXdzXzNLdjhlNGloY0FBQkZyaFVQcFZjUDZuM1N2V1dCR21iX2JUSmEyWUx5YVY3S0V6aXhLNldPNUUzVkFnUG80R1NLUHh4UjFsbEtUMTBVT3dTS2Y2WTNOS2xVaUxmaHYxMnpELUhPblhPdUkwMlUtdzV5U3E2Q1Uta1FReUdETExiSzQzMGViMlE?oc=5"
-    ],
-    [
-     "Reuters：Dell shares slide as Nscale financing woes put AI data center project on hold",
-     "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc1JfM3hOS240T1BkQTdwYjktWFRTMHNRcXl5RjJzODBFRkpfejNhWTBmaERvcEwyX08tNUpNaHo2bThPa3BxQnpUWE5WZHY3bWpjNm5Qa3cxa213UGMzb082SXJudkFROXdXOXpXTGpKVzByRDc5ME5yTHp1RmZKejVqNjlmVndxTnp2eFM3ekNCTlp6M19EWGJ0NjBWeHpJdEp0Y2l4TjF6NUF6UWRXaXMzcTFYRGc?oc=5"
-    ],
-    [
-     "Seeking Alpha：Dell falls nearly 8% amid Nvidia's supply shift, weakened PC market outlook",
-     "https://seekingalpha.com/symbol/DELL/news?source=feed_symbol_DELL"
-    ],
-    [
-     "DCD：Nvidia to stop selling GPUs to some regional cloud providers",
-     "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/"
-    ],
-    [
-     "Seeking Alpha：CoreWeave pushes further lower, drops another 7%",
-     "https://seekingalpha.com/symbol/CRWV/news?source=feed_symbol_CRWV"
-    ],
-    [
-     "Yahoo Finance：Broadcom's mystery AI chip customer could be SpaceX, analysts say",
-     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQlZRTU8yTTVLbjFxbU83VjNUSlhOVzJ6S3g1LUlTdjVmalNtTkxfZzdqel9qRkIxbzJfdFM1UHlmand3Z2tTU2VBYnVXcGJ2Nkh5bVlxY01xaUt6Q1lkUVFjdG05alVQM0dpRmVNMnYwSEF3ODNCQnJUTUVfMzN4bE4tUURkbkRURE1OYkFjX0R0akpMWkJ2bGZrQS00OVRKaXhGdlBPdXJ2ZXVFLWFCX25iY1FuVVYxQnNmM0lkcV8"
-    ],
-    [
-     "Motley Fool：Micron Reports Dec. 17: The Memory-Cycle Number to Watch",
-     "https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch"
-    ],
-    [
-     "Oracle：Sets the Date for its Q2 FY2027 Earnings Announcement",
-     "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
-    ],
-    [
-     "Bloomberg：US to Impose Export Curbs on Technology in Quantum Computing",
-     "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ3R1d1FoNUhPVlZIZVRrUkgxLWEtbXlDbXFVNkZfQV8yZGpvOVh1bzhHNjRBY0JmbHpjWEY0SzBrLTB2X1B6OTlvY3FkTlUzcXhqWU9tcEVEejdJeFpGQ2l2YlBRMWwwX3lkRm9veGl2dTVmSHdfSUtvcndjSDc1WUFsOHRrdzREUlhUMUJRWGYzYWVtaFV2VTJjd0Qzb2dHN1o3NWtYcXdWMFRJbHN4cXBn?oc=5"
-    ],
-    [
-     "Electrek：Rivian unveils D2, its lidar-equipped Uber set to debut in 2028",
-     "https://electrek.co/2026/12/09/rivian-unveils-d2-its-lidar-equipped-uber-set-to-debut-in-2028/"
-    ],
-    [
-     "Wells Fargo cuts Uber, Lyft on Tesla, Waymo robotaxi threat（Investing.com）",
-     "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcEhUekNycXFGWDNEdGtVU3dTdi0zbG5xQ0pyX2RrWlVSQjU4MHVqSXVUc3JERGFibl9hUTNSNTdaVWlwSnpNQVhUd05KWlBvdGRwaWlJNXJ4eWNkaTVqYmZ2aGZOS0x0V1p0Vl9YU1FFS05DUFUzVFVNbHd5ZC00czU3VWJyTzRhNDJkak5HZHV5OVNDYnlkcDF2S1dQZzdPTTFsZkh1cll1RVRMWDBqdDJNYkNtU1hIczJtbmZUWld"
-    ],
-    [
-     "HEICO：Announces Regular Quarterly Conference Call（Q4 FY2026，12-15 盘后）",
-     "https://www.accessnewswire.com/viewarticle.aspx?id=1548135"
-    ],
-    [
-     "Bloomberg：Most Data Centers Planned for Texas Don't Yet Have Customers",
-     "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbDBtNWhWWml2YVNHTWRLdGF1am9Sa201eHJXR0dhSndXZV9OTEdLSEFFMUtLaGRHdmdPZWs3VWtTVmpNcWY4ejN0Qk05RzI3Nmh6YzF5bzBqUDVIUkszNXphdFVCSkt6QS1JUlBHbnFSVF9JY1pMTEFjc1c3WnJmUlI4TEpuQXp0TkdyemxQNy1aSm5PT0prLXg5UzVkeFlGdFdBRWxzS0NYdGhVcm9WaA?oc=5"
-    ],
-    [
-     "Bloomberg（经 Google 新闻）：OpenAI Misses Product Revenue Goal by 42%, Report Says",
-     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb2VBUjFVaV8yWVpsd3hUdm5rOFpCaUxKSUllcFhWRmZaMEgtaGZjREdHdUFfS2g4YmtJNGdPeWQtZ1lLbFhsZnh6ZGxpVGZib2VDVEVCc2hMb3h1cWFHdC1vM2o4ZW10cDBBTjQzX2F2RXRiOG5WUjBCenp5bFJHeFZGOXJwZzNhemxUV203S1EycENWX05femlJM3RjOW1nUXc?oc=5"
-    ],
-    [
-     "WSJ（经 Google 新闻）：Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup",
-     "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZDhrMjhFVHZBWkVLNVBNQ1lfNUhNNjZlWUN3NjZrWFZqa0dnRHlQOVdQVEpxRl92ZjZnWER5Y2wwNmNrbFV0SlpfZWxTY1BqaVRaZUt1ME1zX2dSVzRfZjhqTG5SX191UmJOcXpCcXhudVFzUTF0cnA2TjhTOEVNcjhKY0UwRUJqVjJ2eGQ2WDVYZW5xQkhZVTdzOVRtS0lHUkdFeWZoMmdzeEQ5QmR5bjRQZw?oc=5"
-    ],
-    [
-     "SiliconANGLE：Anthropic shares AI risk update based on data from internal 'Model 7'",
-     "https://siliconangle.com/2026/12/11/anthropic-shares-ai-risk-update-based-on-data-from-internal-model-7/"
-    ],
-    [
-     "Zoox co-founder’s newest project is a shape-shifting delivery robot (TechCrunch)",
-     "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
-    ],
-    [
-     "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements (SiliconANGLE)",
-     "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/"
-    ]
-   ]
   }
  ],
- "updated": "2026-12-24T19:28",
+ "updated": "2026-12-25T06:29",
  "trend": {
   "NVDA": {
    "date": "2026-12-24",
@@ -6527,12 +6440,24 @@
    ]
   },
   "CBRS": {
-   "date": "2026-12-04",
+   "date": "2026-12-25",
    "dir": "分化",
-   "text": "推理需求是顺风：三季度收入大增、全年指引上调（CNBC 报核心收入 2.31 亿美元 +70%，Kalkine 报收入 2.108 亿美元 +55%，口径不同），微软、亚马逊、甲骨文已是客户。逆风是客户集中：OpenAI 1 月签约在 2028 年前购买 750MW 算力（CNBC 估值超 100 亿美元），12-04 OpenAI 收入停滞报道后 −17.7% 收 105.36；当周另有董事减持报道。",
-   "miss": "前瞻估值假设大客户合同按期执行；没有反映 OpenAI 收入停滞后削减或推迟算力采购的风险、晶圆级芯片产能和良率爬坡，以及英伟达 / 定制 ASIC 降价对其推理速度溢价的侵蚀（判断）。",
-   "watch": "OpenAI 合同执行进度、四季度收入与毛利率、前五大客户占比、2027 年指引。",
+   "text": "推理需求是顺风：三季度收入大增、全年指引上调（CNBC 报核心收入 2.31 亿美元 +70%，Kalkine 报收入 2.108 亿美元 +55%，口径不同），微软、亚马逊、甲骨文已是客户。逆风是客户集中：OpenAI 1 月签约在 2028 年前购买 750MW 算力（CNBC 估值超 100 亿美元），12-04 OpenAI 收入停滞报道后 −17.7% 收 105.36；当周另有董事减持报道。 12-25：新增一项逆风，投资者就 IPO 文件中的芯片寿命和折旧年限提起集体诉讼；指控主要沿用 10 月 28 日的做空报告，公司否认，方向判断维持“分化”。",
+   "miss": "前瞻估值假设大客户合同按期执行；没有反映 OpenAI 收入停滞后削减或推迟算力采购的风险、晶圆级芯片产能和良率爬坡，以及英伟达 / 定制 ASIC 降价对其推理速度溢价的侵蚀（判断）。 前瞻区间也没有反映折旧年限缩短的情形：若设备实际寿命短于 3~5 年，折旧会上升，毛利率和每股收益都会下降（判断）。",
+   "watch": "折旧年限与 CS-3 实际退役率的披露、诉讼进展（2027-02-22 首席原告申请截止）；OpenAI 合同执行进度、四季度收入与毛利率、前五大客户占比、2027 年指引。",
    "src": [
+    [
+     "Kahn Swick & Foti：Cerebras 集体诉讼公告（12-24）",
+     "https://www.businesswire.com/news/home/20261224042896/en/Cerebras-Shareholder-Alert-Kahn-Swick-Foti-LLC-Reminds-Investors-with-Losses-in-Excess-of-$100000-of-Lead-Plaintiff-Deadline-in-Class-Action-Lawsuit-Against-Cerebras-Systems-Inc.-CBRS"
+    ],
+    [
+     "Tom's Hardware：诉讼称 Cerebras 晶圆级芯片损耗快于披露（12-25）",
+     "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus"
+    ],
+    [
+     "AkshayaAI：Culper 做空报告与 CEO 回应整理",
+     "https://www.akshayaai.com/research/cerebras-cbrs-culper-short-report"
+    ],
     [
      "Kalkine：Cerebras slides as OpenAI revenue report pressures AI stocks",
      "https://kalkine.com/news/technology/cerebras-nasdaqcbrs-stock-slides-14-as-openai-revenue-report-pressures-ai-stocks"
