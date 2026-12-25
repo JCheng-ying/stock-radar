@@ -2,6 +2,11 @@
  "companies": {
   "NVDA": [
    {
+    "date": "2026-12-25",
+    "text": "预期面（政策）偏负但无新增：Megaspeed 12-28 应诉，两项罪名与犯罪所得有关，目前没有披露涉及服务器；转售市场过剩规模约 10 亿美元，对基本面影响很小（判断）。",
+    "url": "https://www.techtimes.com/articles/333000/20261225/singapore-charge-nvidia-buyer-megaspeed-over-crime-proceeds-not-chip-exports.htm"
+   },
+   {
     "date": "2026-12-24",
     "text": "预期面（政策）偏负：特朗普对 NBC 称会签署出口管制法案，对华销售的潜在增量基本关闭（判断）；季度指引原本不含中国数据中心收入，趋势判断维持“分化”。",
     "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
@@ -20,11 +25,6 @@
     "date": "2026-12-23",
     "text": "产业面偏正、基本面质量待验证：据报道 SpaceX 2027 年采购约 2,500 亿美元，附带折扣和优先供货；双方未确认。",
     "url": "https://techstrong.ai/articles/spacex-eyes-250-billion-nvidia-chip-order-report/"
-   },
-   {
-    "date": "2026-12-22",
-    "text": "资金面 / 产业面中性：据 CNBC，2026 年至少投资 700 亿美元，涉及 Anthropic、xAI 等客户；客户黏性增强，但需求对自身投资的依赖也加深（判断），趋势判断不变。",
-    "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
    }
   ],
   "ANET": [
@@ -232,6 +232,11 @@
   ],
   "AGLT": [
    {
+    "date": "2026-12-25",
+    "text": "产业面中性：中国腿式机器人出口许可 12-29 生效，中国整机出口变慢可能减轻竞争，上游零件的影响公司没有说明（判断）。",
+    "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html"
+   },
+   {
     "date": "2026-12-24",
     "text": "情绪面进一步过热，基本面未变：盘中 +21%，没有查到新订单。报道称超 3 亿美元的 Digit 5 订单附有条件；据 AktienCheck 援引 SEC 文件，大股东 DCVC 在 12-17 以均价 12.57 美元减持 40 万股，仍持有约 3,160 万股。多名高管也有 12-21 的交易申报，报道未说明买卖方向。",
     "url": "https://uk.investing.com/news/stock-market-news/why-is-agility-robotics-stock-surging-today-93CH-5052120"
@@ -428,6 +433,11 @@
   ],
   "TSLA": [
    {
+    "date": "2026-12-25",
+    "text": "预期面：主要券商的四季度交付预测都高于约 47.7 万辆的一致预期，达标门槛抬高。",
+    "url": "https://teslanewswire.com/articles/tesla-q4-2026-delivery-estimates-deutsche-bank-495000-ubs-485000-piper-sandler-482500-consensus-dec-2026"
+   },
+   {
     "date": "2026-12-23",
     "text": "产业面小幅偏正：Cybercab 开始向私人交付，目前确认的买家只有两位；联邦安全标准调查未结束。",
     "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
@@ -446,11 +456,6 @@
     "date": "2026-12-19",
     "text": "基本面（资本开支）边际↓：据 Tom's Hardware 标题 Terafab 研发晶圆厂造价八个月内上调约 167% 至约 80 亿美元（细节未查证，与 8 月公布的 168 亿美元一期口径不同）。",
     "url": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex"
-   },
-   {
-    "date": "2026-12-18",
-    "text": "产业面↑、预期面（安全 / 监管）↓：Cybercab 在德州无人驾驶名单上超过 Waymo、获批奥兰多基地；德州 Robotaxi 事故细节未查证；收 393.33（+4.6%）。",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUzBSb2ZjLVZmNlBBTUpZakxwNlRFeDQyRDN3TnVEazlZcDhaMVdPLTV5Q2ctdkNsaG0tSTBjQ0FCLVpHX190YWgxR3BOZ3BxRWxpN0d6U29TY2l3NlFYb1d5WWNCV0lFaExaUWJWRncyZW9KTDEzbVNtT1I5X2J0V0Fjc1Q2VlRQaHc?oc=5"
    }
   ],
   "MSFT": [
@@ -2376,6 +2381,11 @@
   ],
   "RNECY": [
    {
+    "date": "2026-12-25",
+    "text": "产业面小幅偏正：进入人形机器人芯片的联合开发，但只是备忘录，基本面没有变化。",
+    "url": "https://thenextweb.com/news/renesas-atom-humanoid-robot-chips-mou"
+   },
+   {
     "date": "2026-12-18",
     "text": "产业面：以 22.5 亿美元现金收购 PLM 软件商 Aras（约 13 倍收入，2027 上半年交割），继 Altium 后把芯片 + 电子设计 + 研发数据管理拼成工具链；基本面短期影响小，需看交割后软件收入占比。",
     "url": "https://siliconangle.com/2026/12/18/chipmaker-renesas-to-acquire-industrial-software-provider-aras-for-2-25b/"
@@ -2396,6 +2406,11 @@
    }
   ],
   "LRCX": [
+   {
+    "date": "2026-12-25",
+    "text": "基本面短期偏正、预期面偏负：中国在管制落地前仍在增加刻蚀和沉积设备进口，这部分需求可能是提前拉货（判断）。",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys"
+   },
    {
     "date": "2026-12-24",
     "text": "预期面（政策）偏负的范围更清楚：送签文本点名 TSV 沉积和刻蚀设备，规则在生效后 150 天内出台，可延长最多 90 天；法案尚未签署。",
@@ -2543,6 +2558,13 @@
     "text": "资金面（公司现金）偏正：出售最多 1.65 亿美元 45X 税收抵免，预计回收 1.35~1.485 亿美元现金，不稀释股权；基本面未变，1 号产线仍待恢复。",
     "url": "https://www.globenewswire.com/news-release/2026/12/22/3425937/0/en/eos-energy-to-receive-up-to-148-5-million-in-net-proceeds-through-sale-of-section-45x-production-tax-credits.html"
    }
+  ],
+  "RR": [
+   {
+    "date": "2026-12-25",
+    "text": "基本面和资金面偏负：股价低于 1 美元触发纳斯达克合规期限 2027-06-14，烧钱速度远高于收入。",
+    "url": "https://www.sec.gov/Archives/edgar/data/1963685/000121390026130133/ea0315789-8k_richtech.htm"
+   }
   ]
  },
  "sectors": {
@@ -2592,6 +2614,10 @@
   ],
   "robotics": [
    {
+    "date": "2026-12-25",
+    "text": "中国腿式机器人出口许可 12-29 生效：受控的是达到性能门槛的整机、大扭矩关节，以及专用软件和技术；多数双足整机不在整机管制内。同时 FT 指出真实场景部署不到 20%，出货量不等于需求（判断）"
+   },
+   {
     "date": "2026-12-24",
     "text": "安全标准成为人形机器人进厂的瓶颈：双足标准可能到 2028 年才定稿，部分厂商先推轮式底座，腿部关节放量可能推迟（判断）。"
    },
@@ -2607,11 +2633,6 @@
     "date": "2026-11-30",
     "text": "中国对高性能足式 / 轮足机器人及一体化关节、灵巧手等关键部件实施出口许可（12-29 生效，多数双足人形除外，范围报道有分歧）；叠加美国 7 月的进口禁令，中美机器人供应链加速分离，依赖中国关节 / 灵巧手的厂商产业面不确定性上升。",
     "url": "https://asia.nikkei.com/spotlight/supply-chain/china-to-impose-export-controls-on-certain-robots"
-   },
-   {
-    "date": "2026-11-23",
-    "text": "Symbotic FY26 首个全年 GAAP 盈利、积压约 223 亿美元，但一季度收入指引偏弱，仓储自动化的需求确定、交付节奏有波动。",
-    "url": "https://ir.symbotic.com/news-releases/news-release-details/symbotic-reports-fourth-quarter-and-fiscal-year-2026-results"
    }
   ],
   "aerospace": [
@@ -2663,21 +2684,85 @@
  "daily": [
   {
    "date": "2026-12-25",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）美股今天休市，价格和资金面、情绪面读数沿用 12-24 收盘：资金面“钱贵（紧缩）”，得分 13；情绪面中性，综合热度 51。新信息集中在一家公司：Cerebras 因 IPO 文件中的芯片寿命和折旧假设被提起集体诉讼，基本面（毛利率的可信度）和预期面偏负。核心指控来自 10 月 28 日的做空报告，不是全新事实，也尚未经法院认定。芯片出口管制法案没有实质变化：特朗普称会签署，截至早间没有查到已签署的报道。整体结论不变。",
+   "market": "【完整研判】美股今天休市，价格沿用 12-24 收盘。资金面仍是“钱贵（紧缩）”，得分 13：10 年期美债 5.03%，美元指数 106.06。情绪面中性，综合热度 51；VIX 14.8，CNN 恐贪 54（一月前 11），但只有 37% 的公司站上 200 日线，指数的平静没有扩散到个股。预期面（政策）仍偏负：特朗普说会签署芯片出口管制法案，截至发稿没有查到已签署的官方记录。新信息集中在机器人和芯片供应链：中国对部分腿式机器人的出口许可制度 12-29 生效；东南亚出口新规让英伟达芯片的转售市场出现过剩，但规模很小。浪位没有实质变化，最靠前的仍是航空航天一浪和量子二浪，都是“启动初期”。宏观博主（美投，11-28）认为短期关键在联储，与本站资金面读数一致。整体结论不变：反弹还缺利率和上涨广度的确认。接下来看 12-28 Megaspeed 应诉、12-29 机器人管制生效、1 月 2 日前后特斯拉交付数。 读数提醒：本站估值倍数的调整幅度有上下限，486 家公司里有 169 家“到中值空间”恰好约 +22.5%、44 家约 −18.1%，这是规则封顶的结果，不能用来比较哪家更便宜。",
    "sectors": {
-    "ai": "产业面（推理芯片）：Cerebras 诉讼的关键是设备能用几年。按 3~5 年折旧和按 1.5~2.5 年折旧，算出的毛利率不同；这个问题对自建机房、按用量卖推理算力的公司都适用，寿命假设越长，当期利润越好看（判断）。目前争议只针对 Cerebras 的晶圆级系统，没有证据说明 GPU 有同样的问题。",
-    "quantum": "无重要新信息。",
-    "robotics": "无重要新信息。",
-    "aerospace": "无重要新信息。",
-    "autonomous": "无重要新信息。"
+    "ai": "预期面（政策）偏负，没有新增：法案待签。产业面（算力）：据 Tom's Hardware，出口新规使部分英伟达服务器滞留在美国转售渠道，二手市场供过于求；这个市场每年约 10 亿美元，报道认为不足以冲击整体，是政策改变货流的信号，不是大客户需求下滑的证据（判断）。产业面（设备）：中国前 11 个月进口芯片设备 315 亿美元，同比 +3.3%，刻蚀和沉积设备增加、光刻减少；来自马来西亚和新加坡的占 32%，美国直接出口只占 4.6%，所以按原产地看会低估美国设备商对中国的依赖。基本面（可信度）：Cerebras 因 IPO 文件中的芯片寿命和折旧假设被起诉，尚未经法院认定；寿命假设越长，当期利润越好看，自建机房、卖推理算力的公司都适用（判断）。",
+    "quantum": "无重要新信息。二浪仍为“启动初期”，一浪为“价格先行，财报待验证”。",
+    "robotics": "产业面中性偏负：中国第 63 号公告 12-29 生效，达到重量、速度、续航等任一门槛的足式和轮足机器人出口要申请许可，配套的大扭矩一体化关节、所有腿式机器人的专用软件和灵巧手等技术也在内；不能拼接成受控整机的双足机器人不在整机管制内。这是许可制，不是禁令，影响大小要看审批速度。需求质量存疑：FT 称中国今年预计出货超过 5 万台，但 Interact Analysis 估计进入制造、物流等真实场景的不到 20%，近两年约 30 家公司倒闭或停业。产业面（芯片）小幅偏正：瑞萨与东京初创公司 Atom 签备忘录，开发人形机器人的处理器、关节控制器和触觉传感器，没有量产时间表。",
+    "aerospace": "无重要新信息。SpaceX 12-21 至 12-22 首次在同一次任务中回收两级火箭，已在前几天写过；下一个验证点是 2027 年初复飞回收的飞船。",
+    "autonomous": "产业面无重要新信息。预期面：特斯拉四季度交付数预计 1 月 2 日前后公布，Visible Alpha 一致预期约 47.7 万辆，主要券商预测在 48.25 万~49.5 万辆，高于一致预期，门槛已被抬高（判断）。Cybercab 是否符合联邦安全标准的调查仍未结束。"
    },
    "watch": [
+    {
+     "t": "NVDA",
+     "why": "12-28 Megaspeed 在新加坡被控两项与犯罪所得有关的罪名；目前披露的内容没有说涉及服务器，英伟达不是被告。看点是指控是否写明交易，以及法案签署日期。12-24 收 141.83（+0.7%），2027 前瞻区间 96.06 / 173.71 / 254.92，处于下沿~中值（中值已触及本站倍数调整的上限）。"
+    },
+    {
+     "t": "LRCX",
+     "why": "中国前 11 个月进口的刻蚀和沉积设备增加，正是它的主业；东南亚工厂发货占比上升，让它对中国的实际依赖不容易从美国出口数据里看出来。看点是法案是否覆盖海外工厂发货（判断）。12-24 收 179.05（-1.2%），2027 前瞻区间 124.41 / 174.07 / 241.33，处于中值~上沿。"
+    },
+    {
+     "t": "TSLA",
+     "why": "四季度交付数预计 1 月 2 日前后公布，一致预期约 47.7 万辆，德银 49.5 万、瑞银 48.5 万、Piper Sandler 约 48.25 万。股价主要反映 Robotaxi 和 Optimus，交付数更多影响短期预期（判断）。12-24 收 393.52（-0.1%），2027 前瞻区间 115.18 / 322.11 / 800.54，处于中值~上沿（中值已触及本站倍数调整的下限）。"
+    },
+    {
+     "t": "AGLT",
+     "why": "中国的机器人管制 12-29 生效。公司在 S-1 中称自己以美国本土供应链为主，直接影响可能较小，但没有查到它对这次管制的说明；中国同行出口受限，对它的竞争位置可能偏正（判断）。情绪热度 97。12-24 收 17.86（+22.8%），2027 前瞻区间 1.64 / 14.65 / 56.33，处于中值~上沿（中值已触及本站倍数调整的下限）。"
+    },
+    {
+     "t": "RR",
+     "why": "数据源显示 12-28 前后公布年报，没有查到公司确认的日期。12-14 收到纳斯达克通知，股价连续 30 个交易日低于 1 美元，须在 2027-06-14 前恢复合规。6 月季度收入约 137 万美元，自由现金流 −2,300 万美元。12-24 收 0.76（+15.3%），没有查到上涨原因；没有前瞻估值。"
+    },
+    {
+     "t": "RNECY",
+     "why": "与 Atom 的备忘录覆盖处理器、关节控制器、触觉传感器和功率器件，也考虑在自家工厂试用人形机器人。没有金额和量产时间，短期不影响收入；看点是会不会变成正式订单。本站因币种口径问题不提供前瞻估值。"
+    },
     {
      "t": "CBRS",
      "why": "投资者 12-22 在加州北区联邦法院起诉，称 IPO 文件夸大了晶圆级芯片的寿命；申请首席原告的截止日是 2027-02-22。看点是公司是否披露实际退役率、折旧年限会不会调整，以及四季度核心毛利率能否落在 47%~49% 的指引内。12-24 收 131.31（+0.8%），2027 前瞻区间 44.73 / 107.48 / 210.95，处于中值~上沿，比中值高约 22%。"
     }
    ],
    "sources": [
+    [
+     "商务部、海关总署公告 2026 年第 63 号（腿式机器人出口管制）",
+     "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html"
+    ],
+    [
+     "FT（经 To Vima）：China's robot takeover（12-24）",
+     "https://www.tovima.com/financial-times/chinas-robot-takeover/"
+    ],
+    [
+     "The Next Web：瑞萨与 Atom 签备忘录（12-24）",
+     "https://thenextweb.com/news/renesas-atom-humanoid-robot-chips-mou"
+    ],
+    [
+     "TechTimes：Megaspeed 将因犯罪所得被控，与芯片出口无关（12-25）",
+     "https://www.techtimes.com/articles/333000/20261225/singapore-charge-nvidia-buyer-megaspeed-over-crime-proceeds-not-chip-exports.htm"
+    ],
+    [
+     "Tom's Hardware：英伟达 AI 芯片转售市场过剩（12-24）",
+     "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers"
+    ],
+    [
+     "Tom's Hardware：中国前 11 个月进口芯片设备 315 亿美元（12-24）",
+     "https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys"
+    ],
+    [
+     "CBS News：特朗普称会签署出口管制法案",
+     "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+    ],
+    [
+     "Tesla News Wire：四季度交付预期汇总（12-22）",
+     "https://teslanewswire.com/articles/tesla-q4-2026-delivery-estimates-deutsche-bank-495000-ubs-485000-piper-sandler-482500-consensus-dec-2026"
+    ],
+    [
+     "Richtech Robotics 8-K：纳斯达克最低股价通知",
+     "https://www.sec.gov/Archives/edgar/data/1963685/000121390026130133/ea0315789-8k_richtech.htm"
+    ],
+    [
+     "Payload：Starship 首次双回收",
+     "https://payloadspace.com/spacex-starships-first-double-catch-marks-start-of-full-reusability/"
+    ],
     [
      "Kahn Swick & Foti：Cerebras 集体诉讼公告（12-24）",
      "https://www.businesswire.com/news/home/20261224042896/en/Cerebras-Shareholder-Alert-Kahn-Swick-Foti-LLC-Reminds-Investors-with-Losses-in-Excess-of-$100000-of-Lead-Plaintiff-Deadline-in-Class-Action-Lawsuit-Against-Cerebras-Systems-Inc.-CBRS"
@@ -5338,7 +5423,7 @@
    ]
   }
  ],
- "updated": "2026-12-25T13:28",
+ "updated": "2026-12-25T14:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-24",
@@ -6288,12 +6373,16 @@
    ]
   },
   "RNECY": {
-   "date": "2026-11-11",
+   "date": "2026-12-25",
    "dir": "分化",
-   "text": "汽车和工业 MCU 走出去库存周期：三季度收入 4352 亿日元（+30.2%），毛利率 59.4%，全年收入预计 +26.4%（剔除汇率约 +20%）；7 月已出售计时业务。但四季度毛利率预计降到 58.0%、营业利润率约 32%（环比 −2.6 个百分点），原因是产品结构、扩产投资和维护成本，财报后股价跌约 7%。",
-   "miss": "网页上的 2027 前瞻区间对这家公司不可信：Yahoo 的收入预期是日元、市值是美元，口径不一致导致“到中值空间”虚高，11-11 已修正代码、改为不显示区间。另外汽车电动化放缓和中国本土 MCU 替代是估值反映不到的风险（判断）。",
-   "watch": "四季度毛利率是否守住 58%、汽车业务收入、库存周转天数、2027 年资本开支。",
+   "text": "汽车和工业 MCU 走出去库存周期：三季度收入 4352 亿日元（+30.2%），毛利率 59.4%，全年收入预计 +26.4%（剔除汇率约 +20%）；7 月已出售计时业务。但四季度毛利率预计降到 58.0%、营业利润率约 32%（环比 −2.6 个百分点），原因是产品结构、扩产投资和维护成本，财报后股价跌约 7%。 12-25：与 Atom 签备忘录，开发人形机器人的处理器、关节控制器、触觉传感器和功率器件，量产时间未定。判断维持“分化”：机器人是长期选项，近两年的业绩仍由汽车和工业决定。",
+   "miss": "网页上的 2027 前瞻区间对这家公司不可信：Yahoo 的收入预期是日元、市值是美元，口径不一致导致“到中值空间”虚高，11-11 已修正代码、改为不显示区间。另外汽车电动化放缓和中国本土 MCU 替代是估值反映不到的风险（判断）。 机器人业务没有金额披露，不宜计入预期。",
+   "watch": "四季度毛利率是否守住 58%、汽车业务收入、库存周转天数、2027 年资本开支。 备忘录是否转为正式开发合同或订单。",
    "src": [
+    [
+     "The Next Web：瑞萨与 Atom 签备忘录（12-24）",
+     "https://thenextweb.com/news/renesas-atom-humanoid-robot-chips-mou"
+    ],
     [
      "Investing.com：瑞萨三季度收入超计划，利润率指引拖累股价",
      "https://www.investing.com/news/company-news/renesas-q3-2026-slides-revenue-beats-shares-fall-on-margin-outlook-93CH-4981379"
@@ -9043,6 +9132,129 @@
     [
      "Finviz：2027 年展望、项目推迟与收购",
      "https://finviz.com/news/406847/ttm-technologies-crushes-q3-and-issues-a-50-growth-2027-outlook-but-an-ai-program-slip-and-an-acquisition-spree-explain-a-skeptical-market"
+    ]
+   ]
+  },
+  "RR": {
+   "date": "2026-12-25",
+   "dir": "逆风",
+   "text": "顺风：机器人主题有交易热度，8 月宣布回购时曾大涨。逆风：6 月季度收入只有约 137 万美元（同比 +16.7%），自由现金流 −2,300 万美元；年内曾迟交季报并更正报表；12-14 因股价长期低于 1 美元收到纳斯达克通知。判断：生存和合规问题排在行业增长前面。",
+   "miss": "没有前瞻估值可用。反向拆股、增发稀释和内控问题都是数字之外的风险（判断）。",
+   "watch": "年报能否按时提交、审计意见、现金余额；2027-06-14 前股价能否回到 1 美元以上。",
+   "src": [
+    [
+     "Richtech Robotics 8-K：纳斯达克最低股价通知",
+     "https://www.sec.gov/Archives/edgar/data/1963685/000121390026130133/ea0315789-8k_richtech.htm"
+    ],
+    [
+     "Motley Fool：Richtech 上半年下跌原因与迟交季报",
+     "https://www.fool.com/investing/2026/07/22/why-richtech-robotics-stock-dived-by-nearly-35-in/"
+    ],
+    [
+     "Benzinga：回购获批后股价大涨",
+     "https://www.benzinga.com/trading-ideas/movers/26/08/61420150/richtech-robotics-stock-surges-following-buyback-approval-what-investors-need-to-know"
+    ]
+   ]
+  },
+  "ACLS": {
+   "date": "2026-12-25",
+   "dir": "分化",
+   "text": "顺风：三季度收入约 2.38 亿美元，四季度指引约 2.75 亿美元；公司预计 2027 年存储、功率和成熟制程都会增长，碳化硅开始进入数据中心供电。逆风：中国占收入 46%，与 Veeco 的合并只差中国监管批准，预计完成时间已推迟到 2027 年一季度末。判断：周期在回升，但收入和合并都系于中国。",
+   "miss": "本站的中值空间已触及规则上限，不代表精确的低估幅度。没有反映合并被附加条件或拖延、中国客户转向国产离子注入设备，以及韩元升值对毛利率的压力（判断）。",
+   "watch": "中国监管批准；中国收入占比；四季度毛利率能否达到 42.5%；存储订单。",
+   "src": [
+    [
+     "Motley Fool：Axcelis 三季度电话会",
+     "https://www.fool.com/earnings/call-transcripts/2026/11/05/axcelis-acls-q3-2026-earnings-call-transcript/"
+    ],
+    [
+     "Axcelis 10-Q（2026-09-30）",
+     "https://www.sec.gov/Archives/edgar/data/0001113232/000110465926123333/acls-20260930x10q.htm"
+    ]
+   ]
+  },
+  "ASMIY": {
+   "date": "2026-12-25",
+   "dir": "顺风",
+   "text": "顺风：三季度收入 11.59 亿欧元，按固定汇率 +44%；公司预计 2027 年收入超过 57 亿欧元，比原定的 2030 年目标提前三年，主要动力是 2nm 和 1.4nm。逆风：管理层预计 2027 年中国收入与今年相近、增长不多，出口管制法案是主要不确定因素。判断：先进制程换代带来的增长，比成熟制程扩产更持久。",
+   "miss": "本站的中值空间已触及规则上限，不代表精确的低估幅度。没有反映荷兰是否跟进美国管制；中国业务利润率较高，占比下降会拖累毛利率（判断）。",
+   "watch": "2027 年收入指引是否维持在 57 亿欧元以上；中国占比；毛利率能否守在 52% 附近；荷兰的配套规则。",
+   "src": [
+    [
+     "ASM：三季度业绩（10-27）",
+     "https://uk.finance.yahoo.com/news/asm-reports-third-quarter-2026-170000753.html"
+    ],
+    [
+     "Investing.com：ASM 三季度电话会",
+     "https://www.investing.com/news/transcripts/earnings-call-transcript-asm-international-posts-q3-2026-revenue-beat-lifts-outlook-93CH-4980018"
+    ]
+   ]
+  },
+  "AEIS": {
+   "date": "2026-12-25",
+   "dir": "顺风",
+   "text": "顺风：三季度收入 6.96 亿美元（+50%），其中半导体 3.22 亿美元（+64%）、数据中心 2.56 亿美元（+49%）；公司称 2027 年增速可能接近 30%，高于此前的 20% 以上。逆风：零件短缺仍限制出货，电信网络业务预计持平。判断：芯片设备和 AI 供电两条需求线同时向上，也意味着两条线会一起受资本开支下修影响。",
+   "miss": "本站的中值空间已触及规则上限，不代表精确的低估幅度。没有反映大型云客户集中、800V 供电方案的竞争，以及芯片设备客户对华销售受限的间接影响（判断）。",
+   "watch": "四季度收入能否达到 7.1~7.6 亿美元；数据中心新客户占比；存货和零件供应；800V 产品放量时间。",
+   "src": [
+    [
+     "Yahoo Finance（Zacks）：AEIS 三季度电话会要点",
+     "https://finance.yahoo.com/markets/stocks/articles/aeis-q3-earnings-call-highlights-134300613.html"
+    ],
+    [
+     "Advanced Energy：三季度业绩（11-02）",
+     "https://www.businesswire.com/news/home/20261102073709/en/Advanced-Energy-Reports-Third-Quarter-2026-Results"
+    ]
+   ]
+  },
+  "COHU": {
+   "date": "2026-12-25",
+   "dir": "顺风",
+   "text": "顺风：三季度收入 1.73 亿美元（+37%），订单同比 +126%；AI 处理器更大更热，带动它的温控测试分选机，公司计划 2027 年产量提高到约 3 倍，并预计收入增长 30%~40%。逆风：三季度订单中系统占 59%，经常性业务占 41%，对新设备周期更敏感。判断：增长来自 AI 芯片测试，持续性取决于少数大客户。",
+   "miss": "本站的中值空间已触及规则上限，不代表精确的低估幅度。没有反映客户集中、扩产后需求推迟，以及新项目从接触到产生收入要 9~12 个月的时间差（判断）。",
+   "watch": "四季度收入能否达到 1.71~1.85 亿美元；系统订单；2027 年毛利率能否达到 46%~48%。",
+   "src": [
+    [
+     "Motley Fool：Cohu 三季度电话会",
+     "https://www.fool.com/earnings/call-transcripts/2026/10/29/cohu-cohu-q3-2026-earnings-call-transcript/"
+    ],
+    [
+     "Cohu 8-K：三季度业绩",
+     "https://www.sec.gov/Archives/edgar/data/0000021535/000143774926033788/ex_1031381.htm"
+    ]
+   ]
+  },
+  "MKSI": {
+   "date": "2026-12-25",
+   "dir": "顺风",
+   "text": "顺风：三季度收入 14.13 亿美元，创新高；电子与封装收入 4.15 亿美元（+43%），化学设备产能已排满到 2027 年，新订单延伸到 2028 年。净杠杆从一年前约 3.9 倍降到 2.4 倍，并计划把 Ophir 光学业务卖给 TTM。逆风：新增化学设备产能放在广州，地缘风险上升。判断：先进封装和高端电路板是比芯片设备更独特的增长来源。",
+   "miss": "本站的中值空间已触及规则上限，不代表精确的低估幅度。没有反映可转债转股的稀释、中国产能受贸易反制的影响，以及设备周期回落时剩余债务的压力（判断）。",
+   "watch": "四季度电子与封装收入能否达到约 4.3 亿美元；化学耗材增速；Ophir 出售完成时间；净杠杆。",
+   "src": [
+    [
+     "Motley Fool：MKS 三季度电话会",
+     "https://www.fool.com/earnings/call-transcripts/2026/11/05/mks-mksi-q3-2026-earnings-call-transcript/"
+    ],
+    [
+     "MKS：三季度业绩",
+     "https://finance.yahoo.com/markets/stocks/articles/mks-inc-reports-third-quarter-213000757.html"
+    ]
+   ]
+  },
+  "ENTG": {
+   "date": "2026-12-25",
+   "dir": "顺风",
+   "text": "顺风：三季度收入约 10.06 亿美元（约 +25%），其中纯化业务 6.05 亿美元（+31%）；公司长期目标是 3~5 年内收入从 2025 年的 32 亿美元增到约 60 亿美元。材料和过滤耗材随晶圆产量重复采购，波动通常小于设备（判断）。逆风：仍有约 29 亿美元净债务，利率高时负担更重。",
+   "miss": "本站的中值空间已触及规则上限，不代表精确的低估幅度。长期目标假设先进制程持续扩产；没有反映晶圆厂开工率下降、客户去库存，以及出口管制对中国耗材销售的影响（判断）。",
+   "watch": "年底净杠杆能否降到约 2.7 倍；纯化业务增速；毛利率向 55% 目标的进展；中国收入披露。",
+   "src": [
+    [
+     "Entegris：资本市场日长期目标（11-09）",
+     "https://finance.yahoo.com/markets/stocks/articles/entegris-details-growth-strategy-long-213000855.html"
+    ],
+    [
+     "Entegris 8-K：三季度业绩",
+     "https://www.sec.gov/Archives/edgar/data/0001101302/000110130226000159/entgq32026ex991.htm"
     ]
    ]
   }
