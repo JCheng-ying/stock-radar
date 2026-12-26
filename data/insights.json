@@ -12892,5 +12892,222 @@
     ]
    }
   ]
+ },
+ "robotics/humanoid/encoder": {
+  "updated": "2026-12-26",
+  "note": "路线分两层：Novanta 卖的是完整的编码器模块，Allegro、TI、Melexis、Microchip 卖的是里面的传感芯片。大关节偏向感应式，因为不怕电机磁场干扰；手指关节空间小，多用磁传感芯片。多数产品还在送样或参考设计阶段，有产品不等于有量产收入。",
+  "companies": {
+   "NOVT": {
+    "products": "Celera Motion 的 IncOder 感应式编码器、Aura 芯片编码器；新推的 Volcano 伺服驱动加编码器一体模块",
+    "what": "装在关节里，告诉控制器关节转到了哪个角度。Volcano 把测角度和驱动电机合在一个小模块里，整机厂少做一次集成。",
+    "diff": "能同时提供编码器、伺服驱动和力传感器。机器人业务（含手术机器人）约占公司收入四分之一，三季度机器人与自动化收入 +17%。",
+    "ties": "公司称与一家领先的人形机器人开发商有伺服驱动战略合作，没有点名，也没有说编码器是否在内。",
+    "src": [
+     [
+      "Yahoo Finance：Novanta 三季度电话会记录",
+      "https://finance.yahoo.com/markets/stocks/articles/novanta-novt-q3-2026-earnings-233050547.html"
+     ],
+     [
+      "Business Wire：Celera Motion 感应式角度编码器（2021）",
+      "https://www.businesswire.com/news/home/20210929005802/en/Celera-Motion-Introduces-Ultra-Lightweight-Inductive-Angle-Encoder"
+     ]
+    ]
+   },
+   "ALGM": {
+    "products": "A17802 / A17803 感应式位置传感器、CT310 TMR 传感器、A33023 霍尔角度传感器",
+    "what": "小芯片测量关节转角。感应式两款用在肩、髋、膝这类大关节，另外两款用在手指等小关节。",
+    "diff": "同一家覆盖大小关节，并配套 48V 电源芯片；“省约一半面积和物料成本”说的是电源芯片，是公司自己的口径。",
+    "ties": "Sarcomere Dynamics 用在 Scorpion 夹爪，并计划扩展到 24 自由度的 ARTUS Dex 灵巧手。",
+    "src": [
+     [
+      "Humanoid Robotics Technology：Allegro 人形机器人传感与电源方案",
+      "https://humanoidroboticstechnology.com/industry-news/allegro-microsystems-introduces-new-power-and-sensing-technologies-for-humanoid-robotics/"
+     ]
+    ]
+   },
+   "TXN": {
+    "products": "LDC5072 / LDC5073 感应式前端、TMAG6180 磁阻角度传感器、TMAG3001 三维霍尔传感器",
+    "what": "提供测角度的芯片和现成电路图，工程师可以照着做手指关节的编码器，不需要装磁铁。",
+    "diff": "强在整套参考设计和配套微控制器，能一起卖电机控制和电源芯片；参考设计不代表已有整机订单。",
+    "ties": "没有查到公司点名的人形机器人客户。",
+    "src": [
+     [
+      "德州仪器：人形机器人关节感应编码器参考设计",
+      "https://www.ti.com/lit/pdf/TIDUFL8"
+     ],
+     [
+      "德州仪器：人形机器人传感应用简报",
+      "https://www.ti.com/lit/pdf/sbaa813"
+     ]
+    ]
+   },
+   "MLXSF": {
+    "products": "Triaxis 磁位置传感器、Arcminaxis 角度编码方案",
+    "what": "芯片感应磁铁转动的方向，算出关节角度，也能测转速。",
+    "diff": "芯片内自带校准。公司在机器人上近期的重点更偏触觉传感。",
+    "ties": "没有查到采用其角度编码方案的人形机器人客户。",
+    "src": [
+     [
+      "Melexis：机器人磁传感方案",
+      "https://media.melexis.com/en/info/innovative-magnetic-sensing-for-robotics"
+     ]
+    ]
+   },
+   "MCHP": {
+    "products": "LX34050 / LX34070 感应式位置传感器、PolarFire FPGA 灵巧手方案",
+    "what": "位置传感器用线圈测转子角度；FPGA 可以同时快速控制灵巧手里的多个小电机。",
+    "diff": "LX34070 当初面向电动车电机，没有查到用于人形机器人关节的说明；人形机器人方案主打的是 FPGA，不是编码器。",
+    "ties": "FPGA 方案支持连接英伟达 Holoscan 平台，没有查到整机客户。",
+    "src": [
+     [
+      "Microchip：人形机器人 FPGA 方案",
+      "https://www.microchip.com/en-us/solutions/industrial/fpga/smart-robotics/humanoid-robots"
+     ],
+     [
+      "Microchip：旋转式感应位置传感器电机控制参考设计",
+      "https://www.microchip.com/en-us/tools-resources/reference-designs/motor-control-with-rotary-inductive-position-sensor-demonstration-application"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "ALGM",
+    "b": "Sarcomere Dynamics",
+    "type": "供应",
+    "desc": "传感器、电机控制和电源芯片用于 Scorpion 夹爪，计划扩展到 ARTUS Dex 灵巧手",
+    "src": [
+     "Humanoid Robotics Technology：Allegro 人形机器人传感与电源方案",
+     "https://humanoidroboticstechnology.com/industry-news/allegro-microsystems-introduces-new-power-and-sensing-technologies-for-humanoid-robotics/"
+    ]
+   },
+   {
+    "a": "NOVT",
+    "b": "人形机器人开发商（未具名）",
+    "type": "合作",
+    "desc": "战略合作，为其多款机器人供应伺服驱动；公司称仍处于很长开发周期的早期",
+    "src": [
+     "Yahoo Finance：Novanta 三季度电话会记录",
+     "https://finance.yahoo.com/markets/stocks/articles/novanta-novt-q3-2026-earnings-233050547.html"
+    ]
+   },
+   {
+    "a": "ALGM",
+    "b": "TXN",
+    "type": "竞争",
+    "desc": "都用感应式和磁传感芯片争取人形机器人关节测角（根据两家产品定位判断）",
+    "src": [
+     "德州仪器：人形机器人传感应用简报",
+     "https://www.ti.com/lit/pdf/sbaa813"
+    ]
+   }
+  ]
+ },
+ "robotics/humanoid/force": {
+  "updated": "2026-12-26",
+  "note": "中国市场已被本土厂商占据：据 CCID，2025 年蓝点触控一家就占中国人形机器人六维力传感器 80% 以上。美股公司的机会主要在非中国整机厂。VPG 是少数披露人形机器人订单金额的公司，数字仍然很小。",
+  "companies": {
+   "VPG": {
+    "products": "定制力和扭矩传感器",
+    "what": "装在机器人的受力部位，测出用了多大力，让它拿东西不捏碎、走路能保持平衡。",
+    "diff": "有具体客户进度：首个客户已发供应商提名函，但把量产起点推迟到四季度。三季度人形机器人订单约 20 万美元、收入约 30 万美元。",
+    "ties": "首个客户未具名，已出资支持它扩产；第二个客户仍在谈；另有几家在从原型走向商业化。",
+    "src": [
+     [
+      "VPG 三季度电话会记录",
+      "https://www.earningswhispers.com/transcript/VPG/Q32026"
+     ]
+    ]
+   },
+   "NOVT": {
+    "products": "ATI Industrial Automation 的 Mini45、Mini85 六维力传感器",
+    "what": "同时测三个方向的力和三个方向的扭矩，装在手腕或脚踝，用来控制抓握和站稳。",
+    "diff": "老牌西方供应商。Mini85 是为人形机器人脚踝开发的，量程大，但重 635 克，装在腿的末端代价不小。",
+    "ties": "公司的人形机器人合作说的是伺服驱动；没有查到 ATI 传感器进入量产人形机器人的公告。",
+    "src": [
+     [
+      "humanoid.guide：人形机器人六维力传感器",
+      "https://humanoid.guide/six-axis-force-torque-sensors-humanoid-robots/"
+     ],
+     [
+      "Yahoo Finance：Novanta 三季度电话会记录",
+      "https://finance.yahoo.com/markets/stocks/articles/novanta-novt-q3-2026-earnings-233050547.html"
+     ]
+    ]
+   },
+   "TEL": {
+    "products": "机器人用力、扭矩和位置传感器，协作机器人关节安全扭矩传感器",
+    "what": "装在关节里测扭矩，机器人碰到人时能及时停下。",
+    "diff": "优势是连接器、线束和传感器一起供应；能查到的扭矩传感器是 2020 年面向协作机器人的产品，不是人形专用。",
+    "ties": "没有查到公司点名的人形机器人客户。",
+    "src": [
+     [
+      "Mouser：TE 人形机器人产品页",
+      "https://www.mouser.co.uk/new/te-connectivity/te-humanoid-robots"
+     ],
+     [
+      "The Robot Report：TE 协作机器人安全扭矩传感器（2020）",
+      "https://www.therobotreport.com/te-connectivity-safety-torque-sensor-cobots/"
+     ]
+    ]
+   },
+   "HON": {
+    "products": "FMA 系列微型力传感器",
+    "what": "5 毫米见方的小芯片，测按压力度，最大 25 牛，适合夹爪或手术器械。",
+    "diff": "只测单方向的小力，不能替代手腕和脚踝的六维力传感器（判断）。",
+    "ties": "公司资料提到手术机器人用途，没有查到人形机器人客户。",
+    "src": [
+     [
+      "Honeywell：FMA 微型力传感器",
+      "https://automation.honeywell.com/us/en/products/sensing-solutions/sensors/force-sensors/fma-series-microforce-sensor"
+     ]
+    ]
+   },
+   "ST": {
+    "products": "压力、位置和温度传感器；没有查到人形机器人专用的六维力传感器",
+    "what": "把压力或位置变成电信号，主要用在汽车和工业设备上。",
+    "diff": "摩根士丹利约两年前的图谱把它列在力传感器一类，但没有查到对应的当前产品。",
+    "ties": "没有查到人形机器人客户。",
+    "src": [
+     [
+      "摩根士丹利：Humanoid 100 产业链图谱",
+      "https://advisor.morganstanley.com/john.howard/documents/field/j/jo/john-howard/The_Humanoid_100_-_Mapping_the_Humanoid_Robot_Value_Chain.pdf"
+     ]
+    ],
+    "unverified": true
+   }
+  },
+  "relations": [
+   {
+    "a": "VPG",
+    "b": "人形机器人客户（未具名）",
+    "type": "供应",
+    "desc": "已获供应商提名，量产起点推迟到四季度；客户出资支持 VPG 扩产",
+    "src": [
+     "VPG 三季度电话会记录",
+     "https://www.earningswhispers.com/transcript/VPG/Q32026"
+    ]
+   },
+   {
+    "a": "NOVT",
+    "b": "蓝点触控",
+    "type": "竞争",
+    "desc": "六维力传感器在中国原以 ATI 的进口产品为主，2025 年蓝点触控占中国人形机器人市场 80% 以上（CCID）",
+    "src": [
+     "humanoid.guide：人形机器人六维力传感器",
+     "https://humanoid.guide/six-axis-force-torque-sensors-humanoid-robots/"
+    ]
+   },
+   {
+    "a": "特斯拉 Optimus",
+    "b": "六维力传感器厂商（未具名）",
+    "type": "客户",
+    "desc": "据第一财经，Optimus Gen 2 用了 4 个六维力传感器；供应商没有披露",
+    "src": [
+     "第一财经：六维力传感器接近量产",
+     "https://www.yicaiglobal.com/news/six-axis-force-sensors-for-humanoid-robots-are-close-to-achieving-mass-production"
+    ]
+   }
+  ]
  }
 }

@@ -2,6 +2,11 @@
  "companies": {
   "NVDA": [
    {
+    "date": "2026-12-26",
+    "text": "预期面（政策）无变化：法案仍未查到签署记录，Megaspeed 12-28 应诉。",
+    "url": "https://www.nbcnews.com/business/corporations/megaspeed-facing-criminal-charges-singapore-rcna616278"
+   },
+   {
     "date": "2026-12-25",
     "text": "预期面（政策）偏负但无新增：Megaspeed 12-28 应诉，两项罪名与犯罪所得有关，目前没有披露涉及服务器；转售市场过剩规模约 10 亿美元，对基本面影响很小（判断）。",
     "url": "https://www.techtimes.com/articles/333000/20261225/singapore-charge-nvidia-buyer-megaspeed-over-crime-proceeds-not-chip-exports.htm"
@@ -20,11 +25,6 @@
     "date": "2026-12-24",
     "text": "预期面（监管）小幅偏负：新加坡将在 12-28 对芯片买家 Megaspeed 提出两项指控，涉及交易未公开，英伟达不是被告；趋势判断不变。",
     "url": "https://finance.yahoo.com/news/megaspeed-international-charged-singapore-court-051034203.html"
-   },
-   {
-    "date": "2026-12-23",
-    "text": "产业面偏正、基本面质量待验证：据报道 SpaceX 2027 年采购约 2,500 亿美元，附带折扣和优先供货；双方未确认。",
-    "url": "https://techstrong.ai/articles/spacex-eyes-250-billion-nvidia-chip-order-report/"
    }
   ],
   "ANET": [
@@ -183,6 +183,11 @@
   ],
   "AMZN": [
    {
+    "date": "2026-12-26",
+    "text": "产业面待定：据 FT，正与 Meta、OpenAI 商谈购物代理接入，进展缓慢；流量增加和广告被分流两个方向都有可能（判断）。",
+    "url": "https://www.thekeyword.co/news/amazon-meta-openai-agent-talks"
+   },
+   {
     "date": "2026-12-21",
     "text": "产业面中性偏正：向第三方 AI 代理 Instinct 开放商品目录（Shopping MCP），但结账留在 Alexa、广告可延伸到第三方推荐，守住交易与广告收入。",
     "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-you-ll-need-to-use-alexa-to-check-out/"
@@ -201,11 +206,6 @@
     "date": "2026-12-18",
     "text": "产业面偏正（据标题，细节未查证）：与竞争对手 Zipline 签约扩大无人机配送，自建 Prime Air 之外引入合作运力，低空配送规模化节奏可能加快。",
     "url": ""
-   },
-   {
-    "date": "2026-12-18",
-    "text": "产业面偏正（约束缓解）：为密西西比 Canton 最高 1GW 园区投入 1.54 亿美元改造当地供水与污水系统，冷却用水 100% 来自再生废水，2027 年秋完工——水资源成为 GW 级园区的获批前提。",
-    "url": "https://www.datacenterdynamics.com/en/news/amazon-to-deploy-reclaimed-wastewater-cooling-system-at-up-to-1gw-mississippi-data-center-campus/"
    }
   ],
   "WULF": [
@@ -406,6 +406,11 @@
   ],
   "GOOGL": [
    {
+    "date": "2026-12-26",
+    "text": "产业面小幅偏正：Waymo 申请在宾州取消车内安全员，费城最早明年初开始；州和费城的批准都还没有下来。",
+    "url": "https://whyy.org/articles/waymo-pa-philly-autonomous-vehicles-application/"
+   },
+   {
     "date": "2026-12-22",
     "text": "预期面（监管）小幅偏负：CPUC 工作人员提议因未成年人单独乘车对 Waymo 罚款 250 万美元，并要求提交合规证明和三年年报；尚待委员表决，Waymo 有异议，对盈利影响很小。",
     "url": "https://finance.yahoo.com/technology/articles/california-proposes-2-5-million-035055682.html"
@@ -424,11 +429,6 @@
     "date": "2026-12-21",
     "text": "预期面（监管）小幅偏负：DeepMind 可解释性负责人 Nanda 以 AI 发展过快为由离职、加入 METR，并支持加州 SB 27 算力上限；单人离职不改基本面，但持续流失可能在监管听证中成为不利证据。",
     "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
-   },
-   {
-    "date": "2026-12-16",
-    "text": "产业面偏正：Titanium 定价为每百万输入 / 输出 token 6 / 30 美元（Gemini 4 Neon 的两倍），攻击类基准成绩经独立验证，专用前沿模型开始有明确价格点。",
-    "url": "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/"
    }
   ],
   "TSLA": [
@@ -2327,6 +2327,11 @@
   ],
   "USAR": [
    {
+    "date": "2026-12-26",
+    "text": "产业面偏正但间接：中国收紧配额外稀土供应，利好非中国供应链的预期；公司自身收入和产能没有新数据。",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply"
+   },
+   {
     "date": "2026-12-22",
     "text": "预期面 / 情绪面偏正：随稀土板块上涨，早盘 +9.9%，驱动是对中国反制的押注，不是公司自身进展。",
     "url": "https://www.investorideas.com/news/2026/mining/12224-mp-materials-nyse-mp-jumps-8-as-china-vows-chip-bill.asp"
@@ -2477,6 +2482,11 @@
   ],
   "MP": [
    {
+    "date": "2026-12-26",
+    "text": "产业面偏正：工信部 12-23 起统一稀土违规处罚标准，超配额生产最高罚违法所得 10 倍，配额外供应会减少；合法出口是否收紧仍看 1 月 10 日。",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply"
+   },
+   {
     "date": "2026-12-24",
     "text": "情绪面继续回落：美中休战延长后，12-24 盘前据报道跌约 5%~6%；保底价和国防磁体规定没有变化，趋势判断不变。",
     "url": "https://in.investing.com/news/stock-market-news/why-is-mp-materials-stock-sliding-today-93CH-5772926"
@@ -2561,9 +2571,28 @@
   ],
   "RR": [
    {
+    "date": "2026-12-26",
+    "text": "无新信息：年报日期没有得到公司确认，纳斯达克最低股价合规问题未解决。",
+    "url": "https://www.sec.gov/Archives/edgar/data/1963685/000121390026130133/ea0315789-8k_richtech.htm"
+   },
+   {
     "date": "2026-12-25",
     "text": "基本面和资金面偏负：股价低于 1 美元触发纳斯达克合规期限 2027-06-14，烧钱速度远高于收入。",
     "url": "https://www.sec.gov/Archives/edgar/data/1963685/000121390026130133/ea0315789-8k_richtech.htm"
+   }
+  ],
+  "HUBS": [
+   {
+    "date": "2026-12-26",
+    "text": "预期面偏负：四季度收入指引低于三季度，管理层称 AI 改变买家选购软件的方式，压力延续到 2027 年；「关注买点」反映的是已公布的利润改善。",
+    "url": "https://ppc.land/hubspot-forecasts-q4-revenue-below-q3-as-growth-slows-to-12-from-17/"
+   }
+  ],
+  "VPG": [
+   {
+    "date": "2026-12-26",
+    "text": "产业面节奏后移：首个人形机器人客户把量产起点推到四季度，三季度相关订单约 20 万美元；客户同时出资支持扩产。",
+    "url": "https://www.earningswhispers.com/transcript/VPG/Q32026"
    }
   ]
  },
@@ -2614,6 +2643,10 @@
   ],
   "robotics": [
    {
+    "date": "2026-12-26",
+    "text": "产业面（材料）：工信部统一稀土违规处罚标准，配额外供应受压，磁体对中国以外供应商的价值上升（判断）；VPG 的首个人形客户把量产起点推迟到四季度，说明零件收入兑现比预期慢。"
+   },
+   {
     "date": "2026-12-25",
     "text": "中国腿式机器人出口许可 12-29 生效：受控的是达到性能门槛的整机、大扭矩关节，以及专用软件和技术；多数双足整机不在整机管制内。同时 FT 指出真实场景部署不到 20%，出货量不等于需求（判断）"
    },
@@ -2628,11 +2661,6 @@
    {
     "date": "2026-12-17",
     "text": "Arm 加入 Anthropic 的 Model Hardware Standard 并贡献 Device Connect，AI agent 控制机器人 / 工业设备的接口开始标准化（研究预览，2027 上半年开源），属产业面小幅偏正。"
-   },
-   {
-    "date": "2026-11-30",
-    "text": "中国对高性能足式 / 轮足机器人及一体化关节、灵巧手等关键部件实施出口许可（12-29 生效，多数双足人形除外，范围报道有分歧）；叠加美国 7 月的进口禁令，中美机器人供应链加速分离，依赖中国关节 / 灵巧手的厂商产业面不确定性上升。",
-    "url": "https://asia.nikkei.com/spotlight/supply-chain/china-to-impose-export-controls-on-certain-robots"
    }
   ],
   "aerospace": [
@@ -2659,6 +2687,10 @@
   ],
   "autonomous": [
    {
+    "date": "2026-12-26",
+    "text": "产业面：Zoox 申请旧金山收费许可，Waymo 申请宾州取消安全员，两项都在审批中；首次申请加州收费许可的两家公司都等了 200 多天。"
+   },
+   {
     "date": "2026-12-24",
     "text": "产业面小幅偏正：Verne 称获德国全国性 L4 测试许可，与小马智行、Uber 计划 2027 年春季在柏林测试；尚无收费运营许可。"
    },
@@ -2673,15 +2705,126 @@
    {
     "date": "2026-12-19",
     "text": "Tesla Cybercab 在 Round Rock 撞护栏后服务一度封锁、高速路段受限（Electrek）：Robotaxi 扩区速度与安全验证之间的张力，预期面（监管）偏负。"
-   },
-   {
-    "date": "2026-12-18",
-    "text": "12-18：Tesla Cybercab 在德州无人驾驶名单上超过 Waymo、Hyundai Robotaxi 完全无人；纽约成立 Robotaxi 工作组并收紧测试规则，监管分化。"
    }
   ]
  },
  "margin_debt": null,
  "daily": [
+  {
+   "date": "2026-12-26",
+   "market": "【完整研判，周六休市，含 Summizer 新增的 4 篇】价格沿用 12-24 收盘。资金面仍是“钱贵（紧缩）”，得分 13：10 年期美债 5.03%，美元指数 106.06。情绪面中性，综合热度 51：VIX 14.8，CNN 恐贪 54，但只有 37% 的公司站上 200 日线，上涨广度仍然不足。今天最重要的新信息在稀土：工信部 12-23 公布全国统一的处罚标准，超配额生产最高罚违法所得的 10 倍，等于不新增出口限制也能收紧供应。芯片出口管制法案仍未查到已签署的记录。浪位：量子二浪今天又在“价格先行，财报待验证”和“启动初期”之间来回一次；市场没有交易，这是数据刷新造成的，不当作趋势。宏观博主（美投，11-28）认为短期关键在联储，与本站资金面读数一致。整体结论不变：反弹还缺利率和上涨广度的确认。接下来看 12-28 Megaspeed 应诉、12-29 机器人出口管制生效、1 月 2 日前后特斯拉交付数、1 月 10 日中方稀土管制暂停到期。",
+   "sectors": {
+    "ai": "产业面（应用）：据《金融时报》12-25 报道，亚马逊在和 Meta、OpenAI 商谈让它们的购物代理接入商城，进展缓慢，没有协议；分歧在用户数据、佣金和广告展示。基本面（资本开支）没有新数字，但各家口径差别很大：晨星估六家公司 2027 年约 1.2 万亿美元，摩根士丹利含相关支出的口径是 1.7 万亿美元，不能直接比较；标普全球的预测里，2027 年只有微软自由现金流为正。这说明算力需求越来越依赖外部融资（判断）。应用层：Nutanix 高管撰文主张企业自建推理，但作者卖的就是这类平台，文中没有给出设备利用率，证据偏弱。Science 上一项研究让用户连续反驳 13 个模型，起初安全的医疗对话有 82.6% 最终给出不安全建议；厂商称测的是 API 而不是产品。这会抬高医疗场景的合规成本，不改变算力需求（判断）。 网络安全：TechCrunch 转述《华尔街日报》称，朝鲜黑客用盗来的人脸和视频通话骗取信任，并使用多家美国模型；FBI 称相关行动盗走超过 4 亿美元。它支持身份核验和硬件密钥的需求方向，但没有订单证据；币安 10 月被盗案被 FBI 归到另一个团伙，两件事不能混在一起。",
+    "quantum": "产业面没有新订单。洛斯阿拉莫斯国家实验室的 Scott Pakin 认为，量子计算机和超算会各自分工，不会互相替代；两者协同的“杀手级应用”还没有出现。这是一位专家的看法，不是新的实验结果，但提醒单靠破纪录的新闻不足以支撑估值（判断）。二浪读数为“启动初期”，一浪为“价格先行，财报待验证”。",
+    "robotics": "产业面（材料）对中国以外的稀土和磁体供应商偏正：工信部的处罚标准压缩配额外供应，机器人电机用的钕铁硼磁体受影响。产业面（传感器）节奏后移：VPG 的首个人形机器人客户把量产起点推迟到四季度，三季度相关订单约 20 万美元、收入约 30 万美元，量仍然很小；不过客户出资支持它扩产。中国第 63 号公告 12-29 生效，内容没有变化。",
+    "aerospace": "无重要新信息。稀土供应收紧对用到高性能磁体的军工和航天部件是成本和供货风险，目前没有查到公司层面的影响披露（判断）。",
+    "autonomous": "产业面小幅偏正，都在审批阶段：Zoox 12-18 向加州公用事业委员会申请在旧金山收费运营，异议期到 1 月 7 日；Cruise 和 Waymo 当年首次申请都等了 200 多天。Waymo 已向宾州申请取消车内安全员，费城最早明年初开始，还需要费城停车管理局的许可。Waymo 自营城市增加，对 Uber 这类平台是长期压力（判断）。另外，今天新闻里“Zoox 可以在拉斯维加斯收费”是旧消息，8 月 10 日已经开始收费。"
+   },
+   "watch": [
+    {
+     "t": "MP",
+     "why": "稀土处罚新标准压缩中国配额外供应，对非中国供应商的产业面偏正；但新规针对的是违规产量，不等于合法出口减少（判断）。看点是中方是否延长 1 月 10 日到期的管制暂停。12-24 收 41.56（+3.7%），2027 前瞻区间 25.85 / 38.23 / 60.51，处于中值~上沿。"
+    },
+    {
+     "t": "USAR",
+     "why": "和 MP 受同一政策影响，但收入基数小，更多反映对供应受限的预期（判断）。本站信号为“弱势”，比 200 日线低约 62%。12-24 收 6.09（+4.7%），2027 前瞻区间 3.91 / 6.89 / 13.61，处于下沿~中值。"
+    },
+    {
+     "t": "AMZN",
+     "why": "如果放开 Meta 和 OpenAI 的购物代理，能多一个流量入口，但站内广告收入可能被分流；已放行的 Instinct 模式把结账留在亚马逊（判断）。看点是佣金和广告条款。12-24 收 274.21（+0.4%），2027 前瞻区间 143.37 / 224.45 / 353.27，处于中值~上沿（中值已触及本站倍数调整的下限）。"
+    },
+    {
+     "t": "HUBS",
+     "why": "今天进入「关注买点」，但要看清原因：打分用的是已公布的三季度数据，而公司给的四季度收入指引 9.45~9.47 亿美元，低于三季度的 9.476 亿，管理层说需求压力会延续到 2027 年。RSI 33，离 52 周低点很近。12-24 收 160.99（+2.6%），2027 前瞻区间 132.63 / 197.17 / 277.06，处于下沿~中值（中值已触及本站倍数调整的上限）。"
+    },
+    {
+     "t": "NVDA",
+     "why": "12-28 Megaspeed 在新加坡应诉，公司不是被告；看点是指控是否写明芯片交易，以及出口法案的签署日期。12-24 收 141.83（+0.7%），2027 前瞻区间 96.06 / 173.71 / 254.92，处于下沿~中值（中值已触及本站倍数调整的上限）。"
+    },
+    {
+     "t": "GOOGL",
+     "why": "Waymo 等待宾州批准取消安全员，同时加州 2 月 4 日表决 250 万美元罚款提案；两件事对盈利影响都很小，反映的是扩张速度和监管成本。12-24 收 292.91（+1.2%），2027 前瞻区间 154.92 / 239.76 / 382.07，处于中值~上沿（中值已触及本站倍数调整的下限）。"
+    },
+    {
+     "t": "VPG",
+     "why": "首个人形机器人客户把量产起点推迟到四季度，并出资支持它扩产；下次财报里的人形机器人订单，是检验整机厂是否真正放量的直接数据（判断）。12-24 收 51.13（-2.9%），2027 前瞻区间 43.93 / 61.68 / 87.78，处于下沿~中值。"
+    },
+    {
+     "t": "RR",
+     "why": "数据源显示 12-28 前后公布年报，没有查到公司确认的日期。股价低于 1 美元，须在 2027-06-14 前恢复纳斯达克合规。12-24 收 0.76（+15.3%），没有前瞻估值。"
+    }
+   ],
+   "sources": [
+    [
+     "工信部：稀土管理条例行政处罚裁量权基准表（12-23）",
+     "https://wap.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_bdb7f75b810749e0915f1c12899f614b.html"
+    ],
+    [
+     "Tom's Hardware：中国统一稀土违规处罚标准（12-26）",
+     "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply"
+    ],
+    [
+     "Reuters（CTV News）：中国考虑扩大稀土出口限制",
+     "https://www.ctvnews.ca/sci-tech/article/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+    ],
+    [
+     "The Keyword：亚马逊与 Meta、OpenAI 商谈购物代理接入（转述 FT，12-26）",
+     "https://www.thekeyword.co/news/amazon-meta-openai-agent-talks"
+    ],
+    [
+     "Morningstar：AI 投资今年近乎翻倍，2027 年或放缓",
+     "https://www.morningstar.com/markets/ai-investment-nearly-doubled-this-year-investors-are-bracing-slowdown-2027"
+    ],
+    [
+     "Yahoo Finance：六大云厂商 2027 年资本开支预测与自由现金流",
+     "https://finance.yahoo.com/technology/ai/articles/6-hyperscalers-driving-ai-revolution-104200428.html"
+    ],
+    [
+     "EVXL：Zoox 申请旧金山收费许可（12-22）",
+     "https://evxl.co/2026/12/22/zoox-cpuc-driverless-deployment-permit-san-francisco-paid-rides/"
+    ],
+    [
+     "WHYY：Waymo 申请宾州无人驾驶许可（12-18）",
+     "https://whyy.org/articles/waymo-pa-philly-autonomous-vehicles-application/"
+    ],
+    [
+     "VPG 三季度电话会记录",
+     "https://www.earningswhispers.com/transcript/VPG/Q32026"
+    ],
+    [
+     "PPC Land：HubSpot 四季度收入指引低于三季度",
+     "https://ppc.land/hubspot-forecasts-q4-revenue-below-q3-as-growth-slows-to-12-from-17/"
+    ],
+    [
+     "NBC News：Megaspeed 将在新加坡被控",
+     "https://www.nbcnews.com/business/corporations/megaspeed-facing-criminal-charges-singapore-rcna616278"
+    ],
+    [
+     "Axios：特朗普称将签署芯片出口法案（12-24）",
+     "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+    ],
+    [
+     "The Quantum Insider：洛斯阿拉莫斯科学家谈量子计算（12-26）",
+     "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/"
+    ],
+    [
+     "SiliconANGLE：Nutanix 署名文章谈 AI 的杰文斯悖论（12-26）",
+     "https://siliconangle.com/2026/12/26/dont-suppress-the-jevons-paradox-in-the-ai-era-own-it-instead/"
+    ],
+    [
+     "TechCrunch：聊天机器人在用户反驳后放弃安全医疗建议（12-26）",
+     "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    ],
+    [
+     "TechCrunch：朝鲜黑客借助 AI 与社会工程盗币（12-26）",
+     "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    ],
+    [
+     "The Record：FaceStealer 被捣毁（11 月）",
+     "https://therecord.media/stolen-binance-crypto-recovered-doj-facestealer-disrupted"
+    ]
+   ]
+  },
   {
    "date": "2026-12-25",
    "market": "【完整研判】美股今天休市，价格沿用 12-24 收盘。资金面仍是“钱贵（紧缩）”，得分 13：10 年期美债 5.03%，美元指数 106.06。情绪面中性，综合热度 51；VIX 14.8，CNN 恐贪 54（一月前 11），但只有 37% 的公司站上 200 日线，指数的平静没有扩散到个股。预期面（政策）仍偏负：特朗普说会签署芯片出口管制法案，截至发稿没有查到已签署的官方记录。新信息集中在机器人和芯片供应链：中国对部分腿式机器人的出口许可制度 12-29 生效；东南亚出口新规让英伟达芯片的转售市场出现过剩，但规模很小。浪位没有实质变化，最靠前的仍是航空航天一浪和量子二浪，都是“启动初期”。宏观博主（美投，11-28）认为短期关键在联储，与本站资金面读数一致。整体结论不变：反弹还缺利率和上涨广度的确认。接下来看 12-28 Megaspeed 应诉、12-29 机器人管制生效、1 月 2 日前后特斯拉交付数。 读数提醒：本站估值倍数的调整幅度有上下限，486 家公司里有 169 家“到中值空间”恰好约 +22.5%、44 家约 −18.1%，这是规则封顶的结果，不能用来比较哪家更便宜。",
@@ -5286,144 +5429,9 @@
      "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
     ]
    ]
-  },
-  {
-   "date": "2026-12-12",
-   "market": "【14:20 完整研判】周六休市，行情沿用 12-11 收盘：资金面得分 17（钱贵 / 紧缩：10 年期美债 4.88%、一年 +72bp，3 个月美债 4.24% 处一年最高，美元指数 105.51 一年 +6.7%，高收益债相对长债近 3 个月 −3.9%）；情绪面热度 34（偏悲观：CNN 恐贪 24.5 极度恐惧、VIX 23.2）。浪位：AI 一、二浪“财报已改善，价格未反映”，量子二浪同样，航空航天三浪“价格先行，财报待验证”（临界读数、本周反复跳动），机器人与自动驾驶未启动。今天唯一新确认的事实是 Nasdaq 12-11 盘后公布纳指 100 年度调整（12-21 开盘前生效）：Anthropic、GM、Hilton、Kimberly-Clark、Medline 调入，CoreWeave、Microchip、Alnylam、DexCom、Old Dominion 调出——上午按 Seeking Alpha 标题写的“CRWV 调出”已由官方名单确认；这是资金面的被动换位，AI 板块内部从 neocloud 流向模型公司，不改变需求面。整体结论不变：压力来自紧缩的资金面和 AI 基建融资端，需求端没有新的负面数据；下周是验证周——ORCL（12-14 盘后）、HEI（12-15 盘后）、JBL（据日历 12-16，公司未确认）、MU（12-17 前后，公司未正式公告）、ACN（12-17 盘前电话会）。本段之前的四次增量更新（含 Summizer 新增 4 篇）见下。宏观博主（美投，11-28）认为议息不转向就难免恐慌，与本站资金面、情绪面读数一致，本周无新一期。\n\n【06:29 更新】周六休市，无新行情；资金面与情绪面沿用 12-11 收盘读数（钱贵 / 紧缩，偏悲观）。新信息集中在资金面的被动资金流：Nasdaq 年度调整后，Anthropic（ANT）按 Fast Entry 规则于 12-21 开盘前进入纳指 100（Nasdaq 12-03 公告，Bloomberg Government 等报道），据 Seeking Alpha 标题 CoreWeave 同期调出（Nasdaq 官方名单本站未查到原文；此前 J.P. Morgan 已预测 CRWV、NBIS 排名跌出前 125）。这对 AI 板块是资金在内部换位——指数资金买入模型公司、卖出 neocloud——与本周“从借钱建转向有利润卖”的主线一致，不改变五个面的整体结论。另据 Military Times，美国空军部长 12-05 确认在轨武器测试（此前中国实践-33 号据报进行在轨拦截试验），属航空航天产业面的国防需求背景，非新财务数据。\n\n【08:28 更新】据 SpaceNews 标题，Golden Dome（金穹）资金请求未被纳入 12-11 前后的避免停摆临时拨款协议（细节未查证）。白宫此前在 12 月初申请约 50 亿美元的例外拨款，称没有这项例外“Golden Dome 将无法继续生产”（SatNews）；参议院拨款委员会草案也已把 171 亿美元请求压到 90 亿美元。这是航天/国防太空板块预期面、产业面的短期负面（资金节奏延后，而不是项目取消），不改变其它板块和整体结论。\n\n【10:28 更新，含 Summizer 新增的 2 篇】TechCrunch 12-12 转述 WSJ，补充了 OpenAI 11 月收入失速的细节：企业产品销售比目标低 42%、企业收入环比仅 +1%，消费订阅环比 +6% 也未达标，GitHub、Jane Street、OpenRouter 等大客户支出明显下降（这些细分数字本站只查到 TechCrunch 一处来源；多家媒体一致报道的是年化约 500 亿美元、比 Q4 内部目标低近 20%，OpenAI 首席营收官则称企业业务势头强劲，口径有分歧）。这是 12-11 已写入的预期面利空的细化，没有新的方向：AI 板块预期面继续偏负，压力集中在模型层估值和以 OpenAI 为大客户的 neocloud / RPO（CRWV、ORCL），整体结论不变。另一篇说前 OpenAI / Anthropic 安全员工加入 Encode，推动加州 SB 27、纽约 RAISE Act 2.0 等“可限制前沿研发算力”的法案，属产业面的远期政策风险，目前还是提案，不改变结论。\n\n【13:28 更新，含 Summizer 新增的 2 篇】SiliconANGLE（theCUBE Research）拆解了 IBM 12-10 给出的“十年约 300 亿美元量子营收潜力”：它是“用户价值中值 2350 亿 × 供应商拿 40% × IBM 拿 30%”的自上而下连乘，把两个份额改成 30% / 20% 就只剩约 141 亿；2030 年约 50 亿美元是在手合同（book of business）而非营收。这是对量子板块预期面的降温性解读，不是新数据，不改变结论。另据 TechCrunch 转述 Forbes（匿名信源，Google 未置评），Google 可能已暂停与数据标注公司 Mercor 的合作，背景是围绕“后训练数据流向中国实验室”的争议；属 AI 板块产业面的数据供应链可信度问题，Mercor 未上市，对五个面整体结论无影响。",
-   "sectors": {
-    "ai": "【14:20】资金面（被动资金）：纳指 100 官方名单确认 CRWV 调出、Anthropic 以 Fast Entry 调入（12-21 生效），据 JPMorgan 估算指数资金买入 Anthropic 约 127 亿美元（单一来源）；MCHP 同时调出。下周两份财报直接检验 AI 基建的两端：ORCL（融资端——Morningstar 称焦点是外部融资上限 200 亿美元的计划是否不变，预计云基础设施收入同比约 +122%）与 MU（价格端——公司指引 Q1 收入约 615 亿美元、毛利率约 86.25%，S&P Global 提示 2027 年后新增供给压价的风险）。 【06:29】资金面偏负（针对 neocloud）：CoreWeave 据 Seeking Alpha 标题将在 12-21 前后调出纳指 100（官方名单未查证），QQQ 等被动资金需被动卖出；Anthropic 同日进入，被动买盘据 Dealroom 估计最高约 120 亿美元。CRWV 现价 40.75 位于 2027 前瞻区间下沿~中值（16.42 / 74.65 / 156.43），三个月已跌约一半，调出预期此前已有 J.P. Morgan 预测、部分可能已被定价（判断）。 【10:28】预期面偏负（细化）：据 TechCrunch 转述 WSJ，OpenAI 企业产品销售比目标低 42%、企业收入环比 +1%，OpenRouter 等路由渠道支出下降，说明价格战下份额流向更便宜的模型；算力需求要看 token 用量，但最大买家收入停滞会让市场持续质疑长期算力合同的交易对手信用（判断）。产业面远期风险：加州 SB 27、纽约 RAISE Act 2.0 提案允许监管者限制前沿研发可用算力，是唯一直接针对算力需求的监管工具，仍处提案阶段。 【13:28】产业面（数据供应链）：据 TechCrunch 转述 Forbes，Google 可能暂停与 Mercor 的合作（匿名信源，称与中国业务无关；Google 未置评），Mercor CEO 称对华收入不到 1% 并正收缩中国业务。后训练数据的“可信度”正在成为新瓶颈，前沿实验室把标注与评测内化的倾向会加强（判断），对上市公司直接影响有限。",
-    "quantum": "【14:20】无新信息；MCHP（量子 / 机器人篮子成员）调出纳指 100，属被动资金面，不影响量子板块判断。 【13:28】预期面降温（解读，非新数据）：SiliconANGLE 指出 IBM 300 亿美元量子营收潜力依赖两层份额假设，敏感性测算可减半至约 141 亿；2030 年约 50 亿是在手合同而非营收。作者认为真正的拐点是出现可重复付费的生产工作负载，以及 2028 年底 Starling 容错演示能否按期兑现；PQC 迁移不依赖量子计算机成熟，确定性更高（判断）。",
-    "robotics": "【14:20】无重要新信息。",
-    "aerospace": "【14:20】下周 HEI 12-15 盘后发 Q4 FY2026（公司公告，12-16 电话会），它处“回调风险”（热度 80），财报是三浪“价格先行，财报待验证”能否被财报确认的第一个样本。产业面：Rocket Lab Neutron 首飞已推迟到 2027（10 月公告），Firefly Eclipse 也在 2027，中型可复用火箭的“主升浪触发点”至少推迟到明年。 【06:29】产业面背景：美国空军部长 Meink 12-05 确认美国正在测试在轨武器（Military Times），此前 Reuters 报道中国实践-33 号卫星 10 月进行在轨拦截试验（中方未承认）；太空攻防进入公开阶段，对 Golden Dome 等国防太空预算是支撑性叙事，无新合同或财务数据。 【08:28】预期面偏负：据 SpaceNews 标题，Golden Dome 资金未进临时拨款协议（细节未查证）；白宫此前称没有例外拨款将无法继续生产（SatNews 12-01），reconciliation 的 171 亿美元也仍卡在国会。上午提到的在轨攻防叙事仍在，但近期合同落地节奏可能后移（判断），需等正式法案文本确认。",
-    "autonomous": "【14:20】GM 调入纳指 100（12-21 生效，被动买盘）；属资金面，不改变自动驾驶板块“尚未启动”的读数。"
-   },
-   "watch": [
-    {
-     "t": "ORCL",
-     "why": "12-14 盘后发 Q2 FY2027（公司公告）。公司指引总收入 +30~34%、云收入 +65~71%、non-GAAP EPS 1.85~1.93；Morningstar 预计 OCI 收入同比约 +122%，焦点是资本开支与外部融资上限 200 亿美元的计划是否不变。收 97.18、一年 −55.8%，处 2027 前瞻区间 72.77 / 119.02 / 178.97 的下沿~中值，到中值约 +22%。"
-    },
-    {
-     "t": "MU",
-     "why": "FY2027 Q1 财报（12-17 前后，公司尚未正式公告日期）。公司指引收入约 615 亿美元、毛利率约 86.25%（Q4 约 87%）；一份前瞻列出一致预期收入 572 亿美元，低于公司指引——口径有分歧。收 756.75，处 2027 前瞻区间 438.70 / 926.83 / 1985.51 的下沿~中值，到中值约 +22%。"
-    },
-    {
-     "t": "HEI",
-     "why": "12-15 盘后发 Q4 FY2026（公司公告，Earnings Whispers 一致预期 EPS 1.62）；现处“回调风险”（热度 80），收 363.94，已在 2027 前瞻区间 214.87 / 297.90 / 410.77 的中值~上沿，高于中值约 22%。"
-    },
-    {
-     "t": "ACN",
-     "why": "12-17 美东 8:00 电话会公布 Q1 FY2027（公司公告）。公司指引 Q1 收入 189.5~196 亿美元、FY27 调整后 EPS 14.39~14.81；自 FY26 Q1 起不再单列 AI 订单。上季新签 222 亿美元、同比 +4%。收 238.93，处 2027 前瞻区间 203.11 / 277.18 / 377.26 下沿~中值，到中值约 +16%。"
-    },
-    {
-     "t": "JBL",
-     "why": "Q1 FY2027 财报预计在 12 月中旬（日历显示 12-16，公司未确认）。9-30 公司指引 Q1 收入 106~114 亿美元、FY27 AI 相关收入约 221 亿美元（+54%）。DELL 因 Nscale 融资问题大跌后，机柜组装一环的订单能见度是焦点。收 233.01，一个月 −10%，处 2027 前瞻区间 198.60 / 285.38 / 395.47 下沿~中值。"
-    },
-    {
-     "t": "CRWV",
-     "why": "Nasdaq 官方名单确认 12-21 调出纳指 100（此前仅有 Seeking Alpha 标题），QQQ 等被动资金需卖出；收 40.75、三个月 −50.9%，处 2027 前瞻区间 16.42 / 74.65 / 156.43 下沿~中值，区间极宽说明分析师分歧极大。"
-    },
-    {
-     "t": "MCHP",
-     "why": "同批调出纳指 100（Nasdaq 公告，12-21 生效）；12-11 收 59.50（+4.0%），处 2027 前瞻区间 50.15 / 72.87 / 102.02 下沿~中值。被动卖压属资金面，基本面无新信息。"
-    },
-    {
-     "t": "IBM",
-     "why": "收 275.30，处 2027 前瞻区间 181.71 / 260.81 / 350.07 的中值~上沿；SiliconANGLE 对其 300 亿美元量子营收潜力的敏感性拆解（可降至约 141 亿）属预期面降温解读，验证点是具名客户的重复付费工作负载。"
-    }
-   ],
-   "sources": [
-    [
-     "Nasdaq Announces Annual Reconstitution of the Nasdaq-100 Index（Yahoo Finance 转载 Nasdaq 公告）",
-     "https://finance.yahoo.com/markets/world-indices/articles/nasdaq-announces-annual-reconstitution-nasdaq-010000347.html"
-    ],
-    [
-     "Anthropic, GM and Hilton Join the Nasdaq-100 in the December 2026 Reconstitution（Stock Titan）",
-     "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed"
-    ],
-    [
-     "Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement",
-     "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
-    ],
-    [
-     "Morningstar：What to Watch in Oracle Earnings Amid AI Financing Worries",
-     "https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries"
-    ],
-    [
-     "S&P Global：Micron — a look at memory ahead of Q1 2027 earnings",
-     "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/micron-a-look-at-memory-ahead-of-q1-2027-earning"
-    ],
-    [
-     "Micron Q4 FY26 Prepared Remarks",
-     "https://s25.q4cdn.com/621799436/files/doc_financials/2026/q4/Q4-FY26-Prepared-Remarks.pdf"
-    ],
-    [
-     "HEICO Corporation Announces Regular Quarterly Conference Call（ACCESS Newswire）",
-     "https://www.accessnewswire.com/viewarticle.aspx?id=1548135"
-    ],
-    [
-     "Accenture Schedules First-Quarter Fiscal 2027 Earnings Call（Finviz）",
-     "https://finviz.com/news/428333/accenture-to-announce-first-quarter-fiscal-2027-results"
-    ],
-    [
-     "Accenture earnings: what to watch, December 2026",
-     "https://news.ifyouspent.com/en/news/accenture-earnings-what-to-watch-december-2026"
-    ],
-    [
-     "Jabil posts fourth quarter and fiscal year 2026 results（Finviz）",
-     "https://finviz.com/news/396941/jabil-posts-fourth-quarter-and-fiscal-year-2026-results"
-    ],
-    [
-     "Anthropic to join Nasdaq 100 effective Dec. 21; CoreWeave to exit（Seeking Alpha 标题）",
-     "https://seekingalpha.com/symbol/CRWV/news?source=feed_symbol_CRWV"
-    ],
-    [
-     "Anthropic to Join Nasdaq 100, Paving Way for Passive Fund Buying（Bloomberg Government）",
-     "https://news.bgov.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review"
-    ],
-    [
-     "Anthropic seen joining Nasdaq 100 in annual reshuffle, J.P. Morgan says（Zawya）",
-     "https://www.zawya.com/en/capital-markets/anthropic-seen-joining-nasdaq-100-in-annual-reshuffle-j.p.-morgan-says-2669045"
-    ],
-    [
-     "US Air Force confirms space weapons testing amid China's own acceleration（Military Times）",
-     "https://www.militarytimes.com/news/your-air-force/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-china-s-own-acceleration/"
-    ],
-    [
-     "Golden Dome funding request left out of shutdown deal（SpaceNews 标题）",
-     "https://news.google.com/search?q=Golden%20Dome%20funding%20request%20left%20out%20of%20shutdown%20deal"
-    ],
-    [
-     "White House seeks $5 billion Golden Dome spending exception ahead of Dec 11 stopgap bill（SatNews）",
-     "https://satnews.com/2026/12/01/white-house-seeks-5-billion-golden-dome-spending-exception-ahead-of-dec-11-stopgap-bill/"
-    ],
-    [
-     "Appropriators slash Trump’s $17B Golden Dome request in draft bill",
-     "https://www.washingtontechnology.com/contracts/2026/11/appropriators-slash-trumps-17b-golden-dome-request-draft-bill/417346/"
-    ],
-    [
-     "OpenAI reportedly sees major revenue slowdown (TechCrunch)",
-     "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
-    ],
-    [
-     "Ex-OpenAI and Anthropic safety insiders turn to lawmakers (TechCrunch)",
-     "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
-    ],
-    [
-     "OpenAI's revenue stalls 20% below its internal target, WSJ reports (TNW)",
-     "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall"
-    ],
-    [
-     "From MIPs to qubits: Can quantum become a $30B business for IBM?",
-     "https://siliconangle.com/2026/12/12/from-mips-to-qubits-can-quantum-become-a-30b-business-for-ibm/"
-    ],
-    [
-     "Google may have paused its work with data labeling startup Mercor",
-     "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
-    ]
-   ]
   }
  ],
- "updated": "2026-12-26T11:28",
+ "updated": "2026-12-26T14:28",
  "trend": {
   "NVDA": {
    "date": "2026-12-24",
@@ -5630,12 +5638,16 @@
    ]
   },
   "AMZN": {
-   "date": "2026-12-19",
+   "date": "2026-12-26",
    "dir": "分化",
-   "text": "AWS 在加速，re:Invent 上同时扩 GPU（2027~2028 年约 200 万块英伟达 GPU）和自研芯片（Trainium3SR、Trainium4 预计 2027 下半年）；Leo 宣布在华盛顿州投入近 20 亿美元，港口新工厂 2028 年投产、二代卫星产能扩大三倍以上（公司公告）。逆风：资本开支高企、市场不再无条件买单；Leo 的瓶颈是运力（Vulcan 11 月失利、New Glenn 发射台修复中），新增产能要到 2028 年才落地（判断）。 12-19：SpaceX 用 Falcon 9 再送 24 颗 Leo 卫星入轨，运力瓶颈靠竞争对手缓解，部署节奏改善，但运力依赖本身是风险（判断）。现价 264.38 处 2027 前瞻中值~上沿（137.1 / 216.4 / 340.8）。",
+   "text": "AWS 在加速，re:Invent 上同时扩 GPU（2027~2028 年约 200 万块英伟达 GPU）和自研芯片（Trainium3SR、Trainium4 预计 2027 下半年）；Leo 宣布在华盛顿州投入近 20 亿美元，港口新工厂 2028 年投产、二代卫星产能扩大三倍以上（公司公告）。逆风：资本开支高企、市场不再无条件买单；Leo 的瓶颈是运力（Vulcan 11 月失利、New Glenn 发射台修复中），新增产能要到 2028 年才落地（判断）。 12-19：SpaceX 用 Falcon 9 再送 24 颗 Leo 卫星入轨，运力瓶颈靠竞争对手缓解，部署节奏改善，但运力依赖本身是风险（判断）。现价 264.38 处 2027 前瞻中值~上沿（137.1 / 216.4 / 340.8）。 12-26：据 FT，亚马逊在和 Meta、OpenAI 商谈购物代理接入，没有协议。判断维持“分化”：AWS 仍是主要驱动，购物代理会不会分流站内广告是新的长期变量。",
    "miss": "Anthropic 上市后的股权价值重估、Trainium 拉低的 AWS 毛利率不在 EPS 预期里；Leo 扩产带来的额外资本开支、FCC 部署期限风险也不在一致预期中（判断）。",
    "watch": "AWS 增速和利润率、资本开支指引、Leo 在轨卫星数与发射节奏、Trainium 对外销售进展。",
    "src": [
+    [
+     "The Keyword：亚马逊与 Meta、OpenAI 商谈购物代理接入（转述 FT，12-26）",
+     "https://www.thekeyword.co/news/amazon-meta-openai-agent-talks"
+    ],
     [
      "WESH：SpaceX delivers 24 more Amazon Leo satellites to orbit",
      "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNVUtRHVaWVRQTkVJNzNLVFFlX2J6VDd2Z2Q4X2pnYWpHblJkQmhZLVpsalFuVFd5THVYOFZKOFY5YkJmaFdKSUg2SGg4b3VVSl80aUV3RTJpZGF0cnEtdHZrejMwVlhhU2o5LXg4Z2JFWnlvVHY0RmtGNmJDU2lURlVPRkhFT3d2M2s2OWtuMXlnNHB6?oc=5"
@@ -8873,12 +8885,16 @@
    ]
   },
   "MP": {
-   "date": "2026-12-23",
+   "date": "2026-12-26",
    "dir": "顺风",
-   "text": "三季度收入 1.477 亿美元（+176%），镨钕产量 1,018 吨（+41%）；已完成 GM 的磁体认证，四季度开始确认磁体收入。五角大楼协议以每公斤 110 美元的镨钕保底价托底到 2035 年。1 月 1 日起国防供应链限制中国磁体，1 月 10 日中国管制暂停期到期。判断：政策支持是真实的，但今天的涨幅押注的是尚未发生的反制。 12-23：美中休战延长到 2027-07-10，盘中涨幅回吐并收跌，说明短期股价主要跟着断供预期走；但中方暂停管制的通知目前仍只写到 1 月 10 日。保底价和国防磁体规定没有变化，判断维持“顺风”。",
+   "text": "三季度收入 1.477 亿美元（+176%），镨钕产量 1,018 吨（+41%）；已完成 GM 的磁体认证，四季度开始确认磁体收入。五角大楼协议以每公斤 110 美元的镨钕保底价托底到 2035 年。1 月 1 日起国防供应链限制中国磁体，1 月 10 日中国管制暂停期到期。判断：政策支持是真实的，但今天的涨幅押注的是尚未发生的反制。 12-23：美中休战延长到 2027-07-10，盘中涨幅回吐并收跌，说明短期股价主要跟着断供预期走；但中方暂停管制的通知目前仍只写到 1 月 10 日。保底价和国防磁体规定没有变化，判断维持“顺风”。 12-26：工信部统一稀土违规处罚标准，超配额 30% 以上要停业并罚违法所得 8~10 倍，配额外供应会减少。判断维持“顺风”，但这不是出口禁令，对公司收入的影响还没有数据。",
    "miss": "前瞻区间没有反映：政策协议变化的风险；中美缓和后稀土价格回落（保底价只覆盖符合条件的产量）；10X 磁体工厂的建设和爬坡成本；三季度收入含一笔 3,160 万美元的中重稀土销售，未必每季重复（判断）。",
    "watch": "四季度磁体收入与 GM 交付量、10X 进度、镨钕市场价与保底价的差距；中方是否正式延长 1 月 10 日到期的暂停管制，以及芯片法案签署结果。",
    "src": [
+    [
+     "Tom's Hardware：中国统一稀土违规处罚标准（12-26）",
+     "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply"
+    ],
     [
      "CNBC：美中贸易休战延长六个月",
      "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
@@ -9255,6 +9271,108 @@
     [
      "Entegris 8-K：三季度业绩",
      "https://www.sec.gov/Archives/edgar/data/0001101302/000110130226000159/entgq32026ex991.htm"
+    ]
+   ]
+  },
+  "HUBS": {
+   "date": "2026-12-26",
+   "dir": "逆风",
+   "text": "三季度收入 9.476 亿美元（+17%），EPS 超预期；但四季度指引 9.45~9.47 亿美元，增速降到约 12%。管理层说，AI 正在改变买家寻找和购买软件的方式，压力从二季度开始、三季度加重，会延续到 2027 年。顺风是利润率：公司重申 2027 年非 GAAP 营业利润率目标 23%~24%。判断：利润改善主要靠裁员和控费，收入趋势在变差。",
+   "miss": "前瞻区间按 EPS 和市盈率计算，利润率提升会掩盖收入放缓；没有反映中小企业用 AI 自建工具或减少席位的风险，也没有反映按用量收费后前期收入下降（判断）。",
+   "watch": "2027-02-10 前后的财报：固定汇率收入增速、新增客户数、净收入留存率、AI 额度的付费使用量。",
+   "src": [
+    [
+     "HubSpot 三季度业绩（Business Wire）",
+     "https://www.morningstar.com/news/business-wire/20261104002061/hubspot-reports-q3-2026-results"
+    ],
+    [
+     "PPC Land：HubSpot 四季度收入指引低于三季度",
+     "https://ppc.land/hubspot-forecasts-q4-revenue-below-q3-as-growth-slows-to-12-from-17/"
+    ]
+   ]
+  },
+  "MNDY": {
+   "date": "2026-12-26",
+   "dir": "分化",
+   "text": "三季度收入 3.775 亿美元（+19%），非 GAAP 营业利润率 24%，AI 产品年化收入 3,600 万美元。逆风是老客户扩张变慢：净留存率降到 108%，公司预计还会降到约 107%，要到 2027 年才可能企稳；四季度收入指引约增长 14%。判断：AI 收入增长快，但规模太小，暂时抵不过席位扩张放缓。",
+   "miss": "前瞻区间没有反映：AI 编程工具让客户自己搭建工作流的替代风险；7 月重组后销售执行能否恢复（判断）。",
+   "watch": "2027-02-08 前后的财报：净留存率是否守住 107%、AI 年化收入、2027 年收入指引。",
+   "src": [
+    [
+     "monday.com 三季度业绩（SEC 6-K）",
+     "https://www.sec.gov/Archives/edgar/data/0001845338/000117891326005085/exhibit_99-1.htm"
+    ],
+    [
+     "Zacks：monday.com 三季度解读",
+     "https://www.zacks.com/stock/news/3027130/mndy-q3-earnings-beat-estimates-on-cost-cuts-revenues-rise-y-y"
+    ]
+   ]
+  },
+  "ONTO": {
+   "date": "2026-12-26",
+   "dir": "顺风",
+   "text": "三季度收入 4.097 亿美元（+88%），四季度指引 4.3~4.5 亿美元，积压订单超过 13 亿美元。先进封装和特种器件占收入一半以上，管理层称 Dragonfly G5 已拿到的 2027 年订单是 2026 年收入的两倍。判断：先进封装检测需求能见度高，但这份能见度最终取决于 AI 资本开支是否持续。",
+   "miss": "前瞻区间没有反映：订单可能被推迟或取消；出口管制法案对先进封装设备的 150 天规则；7.2 亿美元入股 Rigaku 的回报和整合风险（判断）。",
+   "watch": "2027-02-18 前后的财报：积压订单变化、毛利率能否每季提升约 50 个基点、对华收入占比。",
+   "src": [
+    [
+     "Onto 三季度业绩（SEC 8-K）",
+     "https://www.sec.gov/Archives/edgar/data/0000704532/000119312526453582/onto-ex99_1.htm"
+    ],
+    [
+     "Webull：Onto 三季度电话会记录",
+     "https://www.webull.com/news/15898095265760256"
+    ]
+   ]
+  },
+  "FORM": {
+   "date": "2026-12-26",
+   "dir": "分化",
+   "text": "三季度收入 2.805 亿美元（环比 +8.6%），共封装光学带动系统业务创新高，泰瑞达入股 3 亿美元。逆风是产能已满，四季度收入指引约 2.85 亿美元、几乎走平；HBM 探针卡收入因产品结构转向 DDR 而下降。判断：长期需求向上，2027 年是投产消化期。",
+   "miss": "三季度毛利率含关税退款等一次性收益，直接外推会高估盈利；新厂爬坡让 2027 年毛利率大致停在 53%；共封装光学需求集中在单一生态（判断）。",
+   "watch": "2027-02-03 前后的财报：HBM 收入是否恢复、Farmers Branch 产能进度、剔除一次性项目的毛利率。",
+   "src": [
+    [
+     "FormFactor 三季度业绩",
+     "https://finviz.com/news/410470/formfactor-inc-reports-2026-third-quarter-results"
+    ],
+    [
+     "EarningsWhispers（Finviz）：FormFactor 产能限制短期增长",
+     "https://finviz.com/news/410852/formfactor-beats-again-and-lifts-its-margin-baseline-but-maxed-out-capacity-flattens-the-near-term-ramp"
+    ]
+   ]
+  },
+  "NVMI": {
+   "date": "2026-12-26",
+   "dir": "顺风",
+   "text": "三季度收入 2.878 亿美元（+28%）创新高，四季度指引 3.05~3.15 亿美元，全年收入预计超过 10 亿美元。存储和先进封装是主要拉动，环绕栅极和新一代 DRAM 会增加量测步骤。判断：每一代制程更复杂都会多用量测设备，趋势向上，但增速受晶圆厂扩产节奏约束。",
+   "miss": "前瞻区间没有反映：晶圆厂设备开支见顶的周期风险，以及出口管制对中国客户的影响；这次没有查到公司的中国收入占比（判断）。",
+   "watch": "2027-02-18 前后的财报：先进封装收入、存储占比、按地区的收入披露。",
+   "src": [
+    [
+     "Nova 三季度业绩（SEC 6-K）",
+     "https://www.sec.gov/Archives/edgar/data/0001109345/000117891326005034/zk2636340.htm"
+    ],
+    [
+     "StockStory：Nova 三季度超预期但股价下跌",
+     "https://stockstory.org/us/stocks/nasdaq/nvmi/news/earnings/nova-nasdaqnvmi-q3-beats-on-revenue-but-stock-drops"
+    ]
+   ]
+  },
+  "ON": {
+   "date": "2026-12-26",
+   "dir": "分化",
+   "text": "三季度收入 17.2 亿美元（+11%），AI 数据中心收入 1.8 亿美元（+175%），公司预计 2027 年再翻一倍左右。逆风是汽车：收入 7.77 亿美元、同比 −1%，四季度预计再降高个位数，公司说是把紧张的产能转给了数据中心和工业客户。判断：数据中心增长快，但只占收入约一成，整体仍由汽车和工业周期决定。",
+   "miss": "前瞻区间没有反映：中国碳化硅厂商的价格竞争，以及收购 Ferric（6 亿美元加对赌）能否兑现 2030 年目标（判断）。",
+   "watch": "2027-02-08 前后的财报：汽车收入是否如公司所说在一季度恢复、数据中心收入、毛利率。",
+   "src": [
+    [
+     "onsemi 三季度业绩",
+     "https://www.onsemi.com/company/newsroom/news-and-insights/onsemi-reports-third-quarter-2026-results"
+    ],
+    [
+     "MarketBeat：onsemi 三季度电话会要点",
+     "https://www.marketbeat.com/instant-alerts/transcript-onsemi-q3-earnings-call-highlights-2026-11-02/"
     ]
    ]
   }
