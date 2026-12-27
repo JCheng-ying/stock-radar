@@ -13109,5 +13109,285 @@
     ]
    }
   ]
+ },
+ "robotics/humanoid/magnet": {
+  "updated": "2026-12-27",
+  "note": "分歧在从哪一段切入：MP 和 USA Rare Earth 做“矿到磁体”，Lynas 以氧化物为主、磁体靠合作，Energy Fuels 靠收购补齐后段，TMC 还在等采矿许可。目前没有查到哪一家公布了人形机器人磁体订单。",
+  "companies": {
+   "MP": {
+    "products": "镨钕氧化物、钕铁硼磁体（得州 Independence 工厂）",
+    "what": "把矿石提炼成镨钕，再做成强力磁铁。磁铁装进电机，电机才能又小又有劲。",
+    "diff": "美国本土从矿山到磁体都有。Independence 规划年产 3,000 吨，10X 工厂规划 7,000 吨，但要到 2028 年底才调试。",
+    "ties": "GM 已完成磁体认证，四季度开始确认收入；苹果磁体预计 2027 年下半年开始贡献收入。",
+    "src": [
+     [
+      "Nasdaq：MP Materials 三季度电话会记录",
+      "https://nasdaq.com/articles/mp-materials-mp-q3-2026-earnings-call-transcript"
+     ],
+     [
+      "MP Materials 三季度业绩（Morningstar 转载）",
+      "https://www.morningstar.com/news/business-wire/20261105634092/mp-materials-reports-third-quarter-2026-results"
+     ]
+    ]
+   },
+   "USAR": {
+    "products": "Stillwater 钕铁硼磁体；Serra Verde 混合稀土碳酸盐；LCM 稀土金属与合金",
+    "what": "既卖磁铁成品，也卖做磁铁用的稀土原料和合金。",
+    "diff": "三季度首次实现磁体商业销售。一期 A 线 3 月投产，加上 B 线后产能预计 2027 年一季度达到年 1,200 吨；9 月完成收购 Serra Verde，补上了矿源。",
+    "ties": "公司称各环节都有客户，但没有点名磁体客户。",
+    "src": [
+     [
+      "USA Rare Earth 三季度业绩（Finviz 转载新闻稿）",
+      "https://finviz.com/news/419432/usa-rare-earth-reports-third-quarter-2026-financial-results"
+     ],
+     [
+      "Mining.com：Stillwater 磁体产线投产",
+      "https://www.mining.com/usa-rare-earth-commissions-new-magnet-production-line-at-oklahoma-plant/"
+     ]
+    ]
+   },
+   "UUUU": {
+    "products": "稀土氧化物；韩国工厂的钕铁硼合金；拟收购的 VAC 磁体业务",
+    "what": "本业是铀，同时提炼稀土，并生产做磁铁前一步的合金。",
+    "diff": "靠收购补齐后段：8 月完成收购 ASM，约 19 亿美元收购德国磁体厂 VAC 仍待完成。镝、铽扩产要到 2028 年初；9 月合金销售只有约 40 万美元。",
+    "ties": "GM 7 月 1 日通知终止与 VAC 美国子公司的长期供货协议，双方在仲裁；收购价可能调整。",
+    "src": [
+     [
+      "Energy Fuels 三季度业绩（Morningstar 转载）",
+      "https://www.morningstar.com/news/pr-newswire/20261104to89432/energy-fuels-announces-q3-2026-results"
+     ],
+     [
+      "Kitco（Reuters）：GM 取消美国新磁体厂协议（10-23）",
+      "https://www.kitco.com/news/off-the-wire/2026-10-23/gm-cancels-deal-new-us-rare-earth-magnet-plant-documents-say"
+     ]
+    ]
+   },
+   "LYSDY": {
+    "products": "镨钕、镝、铽、钐氧化物",
+    "what": "把稀土矿分离成高纯度原料，卖给金属厂和磁体厂。镝和铽能让磁铁在高温下不掉磁。",
+    "diff": "中国以外少数能同时供应轻、重稀土的公司。9 月季度镨钕产量 2,082 吨，镝铽 23 吨；磁体环节靠合作，不是自己单独做。",
+    "ties": "日本 Jare 长期包销；与 Noveon 合作供应美国磁体；与韩国 JS Link 规划马来西亚 3,000 吨磁体厂。",
+    "src": [
+     [
+      "Mining Weekly：Lynas 首次产出氧化钐",
+      "https://www.miningweekly.com/article/lynas-expands-heavy-rare-earths-suite-with-first-samarium-production-2026-03-19"
+     ],
+     [
+      "Argus：Jare 与 Lynas 扩大稀土供应协议",
+      "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2799354-jare-australia-s-lynas-expand-rare-earth-supply-deal"
+     ],
+     [
+      "Mining.com：Lynas 与 Noveon 合作供应美国磁体",
+      "https://www.mining.com/web/lynas-partners-with-noveon-for-rare-earth-magnets-supply-to-us"
+     ],
+     [
+      "Kalkine：Lynas 9 月季度产量",
+      "https://kalkine.com.au/news/mining/lynas-rare-earths-asxlyc-record-output-and-growth-projects"
+     ]
+    ]
+   },
+   "TMC": {
+    "products": "深海多金属结核（尚未商业开采）",
+    "what": "计划从太平洋海底收集富含金属的石块。它不生产磁铁，也没有查到稀土磁体材料产品。",
+    "diff": "和其他几家不在同一阶段：12 月 15 日 NOAA 认证其申请符合要求，但还要做环境影响评估，才决定是否发许可。",
+    "ties": "没有查到磁体或机器人客户。",
+    "src": [
+     [
+      "gCaptain：TMC 深海采矿申请通过 NOAA 认证",
+      "https://gcaptain.com/the-metals-company-says-deep-sea-mining-bid-clears-noaa-certification/"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "MP",
+    "b": "GM",
+    "type": "供应",
+    "desc": "GM 完成磁体认证，四季度开始可销售磁体的交付和收入确认",
+    "src": [
+     "Nasdaq：MP Materials 三季度电话会记录",
+     "https://nasdaq.com/articles/mp-materials-mp-q3-2026-earnings-call-transcript"
+    ]
+   },
+   {
+    "a": "MP",
+    "b": "AAPL",
+    "type": "供应",
+    "desc": "管理层预计为苹果生产的磁体 2027 年下半年开始贡献收入",
+    "src": [
+     "Nasdaq：MP Materials 三季度电话会记录",
+     "https://nasdaq.com/articles/mp-materials-mp-q3-2026-earnings-call-transcript"
+    ]
+   },
+   {
+    "a": "UUUU",
+    "b": "Vacuumschmelze（VAC）",
+    "type": "收购",
+    "desc": "约 19 亿美元收购仍待完成，GM 终止协议后收购价可能调整",
+    "src": [
+     "Kitco（Reuters）：GM 取消美国新磁体厂协议（10-23）",
+     "https://www.kitco.com/news/off-the-wire/2026-10-23/gm-cancels-deal-new-us-rare-earth-magnet-plant-documents-say"
+    ]
+   },
+   {
+    "a": "GM",
+    "b": "Vacuumschmelze（VAC）",
+    "type": "客户",
+    "desc": "GM 终止长期磁体采购协议，VAC 美国子公司已提起仲裁",
+    "src": [
+     "Kitco（Reuters）：GM 取消美国新磁体厂协议（10-23）",
+     "https://www.kitco.com/news/off-the-wire/2026-10-23/gm-cancels-deal-new-us-rare-earth-magnet-plant-documents-say"
+    ]
+   },
+   {
+    "a": "LYSDY",
+    "b": "Jare（日本）",
+    "type": "客户",
+    "desc": "Jare 承诺包销 Lynas 的部分重稀土产量；Argus 不同报道写 50% 或 75%，口径不一致",
+    "src": [
+     "Argus：Jare 与 Lynas 扩大稀土供应协议",
+     "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2799354-jare-australia-s-lynas-expand-rare-earth-supply-deal"
+    ]
+   },
+   {
+    "a": "LYSDY",
+    "b": "Noveon Magnetics",
+    "type": "合作",
+    "desc": "合作供应美国稀土磁体，未披露金额",
+    "src": [
+     "Mining.com：Lynas 与 Noveon 合作供应美国磁体",
+     "https://www.mining.com/web/lynas-partners-with-noveon-for-rare-earth-magnets-supply-to-us"
+    ]
+   },
+   {
+    "a": "MP",
+    "b": "USAR",
+    "type": "竞争",
+    "desc": "两家都在美国建设从原料到钕铁硼磁体的产能；MP 规划规模更大，USAR 刚开始磁体商业销售",
+    "src": [
+     "USA Rare Earth 三季度业绩（Finviz 转载新闻稿）",
+     "https://finviz.com/news/419432/usa-rare-earth-reports-third-quarter-2026-financial-results"
+    ]
+   }
+  ]
+ },
+ "robotics/humanoid/motor": {
+  "updated": "2026-12-27",
+  "note": "各家都有能用在关节上的电机，但公开证据停在产品和展会阶段。本次没有查到 Regal Rexnord、Allient、Moog、派克或日本电产披露人形机器人电机的订单金额，不能把公司整体增长算到人形机器人头上（判断）。",
+  "companies": {
+   "RRX": {
+    "products": "Kollmorgen TBM2G 无框伺服电机，另有传动和微型齿轮产品",
+    "what": "没有外壳的电机，直接嵌进机器人关节里，省重量也省空间。",
+    "diff": "能把电机、驱动和齿轮一起供应。三季度离散自动化订单增长 26%，但这是整个业务，不是人形机器人订单。",
+    "ties": "公司案例显示 TBM2G 用户包括 RobCo（协作机器人）和 HEBI Robotics；没有查到点名的人形整机厂。",
+    "src": [
+     [
+      "Kollmorgen 案例：HEBI Robotics 采用 TBM2G",
+      "https://www.kollmorgen.com/sites/default/files/2026-03/HEBI%20Success%20Story_English_000455_RevA.pdf"
+     ],
+     [
+      "Kollmorgen：人形机器人论坛与 TBM2G",
+      "https://www.kollmorgen.com/en-us/company/events/join-regal-rexnord-motion-brands-humanoid-robot-forum-automate-2026"
+     ],
+     [
+      "Regal Rexnord 三季度业绩（Finviz 转载新闻稿）",
+      "https://finviz.com/news/414042/regal-rexnord-reports-third-quarter-2026-financial-results"
+     ]
+    ]
+   },
+   "ALNT": {
+    "products": "无框力矩电机、轴向磁通电机、ElectroFlux 系列",
+    "what": "给关节提供转动力量；轴向磁通电机像薄饼，适合又扁又需要大力气的位置。",
+    "diff": "尺寸覆盖广，直径从不到 25 毫米到 300 毫米以上。三季度订单 2.181 亿美元创纪录，公司归因于航空国防、工业和数据中心，没有单列机器人。",
+    "ties": "没有查到点名的人形机器人客户。",
+    "src": [
+     [
+      "Allient：Automate 2026 展出人形机器人电机",
+      "https://www.automate.org/motion-control/news/allient-inc-to-showcase-motion-control-and-automation-technologies-at-automate-202/anc"
+     ],
+     [
+      "Allient 三季度业绩（Finviz 转载新闻稿）",
+      "https://finviz.com/news/416075/allient-delivers-record-revenue-margins-and-orders-in-third-quarter-2026"
+     ]
+    ]
+   },
+   "MOG-A": {
+    "products": "DB Matrix 无框直驱无刷力矩电机；SmartMotor 一体化伺服",
+    "what": "电机直接连到要转动的部件上，不经过齿轮，动作更准、没有间隙。",
+    "diff": "优势在航空和国防级可靠性，最大规格外径约 22 英寸；产品页没有专门提到人形机器人。",
+    "ties": "据第三方博客，曾与意大利理工学院合作腿式机器人驱动，没有特斯拉供货的可信报道。",
+    "src": [
+     [
+      "Moog：无框直驱无刷力矩电机",
+      "https://www.moog.com/products/motors-servomotors/brushless-motors/high-performance-direct-drive-brushless-dc-motors"
+     ],
+     [
+      "Optimusk.blog：Moog 与人形机器人的关系（第三方博客）",
+      "https://optimusk.blog/blog/moog-stock/"
+     ]
+    ]
+   },
+   "PH": {
+    "products": "K 系列无框套件伺服电机",
+    "what": "只提供转子和定子，由客户装进自己的关节或设备里。",
+    "diff": "机座 32~178 毫米，最高 30,000 转/分；公司把机器人列为目标市场，但没有写人形机器人。规格来自较早的产品资料。",
+    "ties": "没有查到人形机器人客户。",
+    "src": [
+     [
+      "Parker：无框伺服电机系列",
+      "https://ph.parker.com/us/en/frameless-servo-motors-series"
+     ]
+    ]
+   },
+   "NDEKY": {
+    "products": "机器人电机；人形机器人用精密减速器",
+    "what": "电机出力，减速器把高速小力变成低速大力。",
+    "diff": "有专门的人形机器人减速器页面，10 月在上海工博会展示整体方案；没有查到专为人形机器人发布的新电机。",
+    "ties": "没有查到点名的人形整机客户。",
+    "src": [
+     [
+      "Nidec：人形机器人精密减速器",
+      "https://www.nidec.com/en/special/gearbox-humanoid/"
+     ],
+     [
+      "Nidec Journal：上海工博会展示人形机器人方案",
+      "https://journal.nidec.com/en/today/business/"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "RRX",
+    "b": "ALNT",
+    "type": "竞争",
+    "desc": "两家都在 Automate 2026 面向人形机器人推广无框电机",
+    "src": [
+     "Allient：Automate 2026 展出人形机器人电机",
+     "https://www.automate.org/motion-control/news/allient-inc-to-showcase-motion-control-and-automation-technologies-at-automate-202/anc"
+    ]
+   },
+   {
+    "a": "RRX",
+    "b": "RobCo / HEBI Robotics",
+    "type": "供应",
+    "desc": "公司列为 TBM2G 无框电机的用户；不是人形机器人整机订单",
+    "src": [
+     "Kollmorgen 案例：HEBI Robotics 采用 TBM2G",
+     "https://www.kollmorgen.com/sites/default/files/2026-03/HEBI%20Success%20Story_English_000455_RevA.pdf"
+    ]
+   },
+   {
+    "a": "MOG-A",
+    "b": "Niron Magnetics",
+    "type": "合作",
+    "desc": "据第三方博客，双方合作用氮化铁磁体设计不含稀土的执行器，先用于国防；未见一手公告",
+    "src": [
+     "Optimusk.blog：Moog 与人形机器人的关系（第三方博客）",
+     "https://optimusk.blog/blog/moog-stock/"
+    ]
+   }
+  ]
  }
 }
