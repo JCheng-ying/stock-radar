@@ -13389,5 +13389,323 @@
     ]
    }
   ]
+ },
+ "robotics/industrial/simu": {
+  "updated": "2026-12-28",
+  "note": "分工比较清楚：英伟达提供底层的渲染和物理仿真库，西门子、达索、PTC、新思在上面做各自的工业软件。因此英伟达和它们主要是合作，工业软件公司之间才是竞争（判断）。这里的效果数字多为厂商自己公布。",
+  "companies": {
+   "NVDA": {
+    "products": "Omniverse（数字孪生开发库）、Isaac Sim（机器人仿真）",
+    "what": "让工程师在电脑里搭一座虚拟工厂，先在里面试跑机器人和产线，再去真实工厂施工。",
+    "diff": "卖的是底层平台，不直接替代 CAD；各家工业软件都接入它。",
+    "ties": "西门子、达索系统、PTC、新思。",
+    "src": [
+     [
+      "西门子：Digital Twin Composer",
+      "https://news.siemens.com/en-us/digital-twin-composer-ces-2026/"
+     ],
+     [
+      "英伟达：与达索系统合作",
+      "https://nvidianews.nvidia.com/news/dassault-systemes-nvidia-industrial-ai"
+     ]
+    ]
+   },
+   "SIEGY": {
+    "products": "Digital Twin Composer（基于 Omniverse）",
+    "what": "把产品、产线和厂房放进同一个虚拟场景里，改造前先算清楚产能和投资。",
+    "diff": "同时有工业软件和工厂自动化设备。西门子称百事可乐首批部署吞吐量提高 20%、资本开支减少 10%~15%，这是厂商公布的数字。",
+    "ties": "百事可乐（部分美国工厂和仓库）、英伟达。",
+    "src": [
+     [
+      "西门子：Digital Twin Composer",
+      "https://news.siemens.com/en-us/digital-twin-composer-ces-2026/"
+     ]
+    ]
+   },
+   "PTC": {
+    "products": "Creo（CAD）、Onshape（云端 CAD）、Windchill（产品数据管理）",
+    "what": "工程师用它画零件、管理图纸版本；设计改了，后面的环节都能看到最新版。",
+    "diff": "Onshape 可以把关节等机械关系直接带进 Isaac Sim，不用手工重建。公司正被施耐德以每股 205 美元现金收购，预计 2027 年三季度前完成。",
+    "ties": "施耐德电气（收购方）、英伟达；FANUC America 被列为早期用户。",
+    "src": [
+     [
+      "PTC：Onshape 接入 Isaac Sim",
+      "https://www.ptc.com/de/news/2026/ptc-announces-onshape-nvidia-isaac-sim-workflow"
+     ],
+     [
+      "施耐德电气：收购 PTC 公告",
+      "https://www.se.com/ww/en/assets/pdf/Schneider-Electric-to-acquire-PTC"
+     ]
+    ]
+   },
+   "ADSK": {
+    "products": "Fusion（设计制造一体）、FlexSim（工厂流程仿真）",
+    "what": "从画图到加工在一个软件里完成；FlexSim 模拟工厂里物料和人怎么流动，找出堵点。",
+    "diff": "建筑和制造都覆盖。据 Zacks，截至 10 月的季度制造业务收入约 4.03 亿美元，同比 +13%；没有单独披露 Fusion 收入。",
+    "ties": "没有查到点名的机器人或工厂大客户。",
+    "src": [
+     [
+      "Zacks：Autodesk 三季度业绩",
+      "https://www.zacks.com/stock/news/3035329/autodesk-q3-earnings-beat-on-strong-renewals-revenues-rise-y-y"
+     ],
+     [
+      "Autodesk：Fusion 行业云与 FlexSim",
+      "https://adsknews.autodesk.com/en/news/fusion-industry-cloud-unlocks-ai/"
+     ]
+    ]
+   },
+   "BSY": {
+    "products": "iTwin（基础设施数字孪生）、Cesium（三维地理平台）",
+    "what": "给桥梁、电网、水厂建一个会更新的三维模型，用来设计和检查老化。",
+    "diff": "面向基础设施，不是工厂产线，与这个零件只是部分相关（判断）。三季度收入 4.215 亿美元，同比 +12.2%，净留存率 110%。",
+    "ties": "谷歌（三维地图内容）；Cesium 有接入 Omniverse 的插件。",
+    "src": [
+     [
+      "Bentley：2026 年三季度业绩",
+      "https://www.bentley.com/en/news/bentley-systems-announces-third-quarter-2026-results/"
+     ],
+     [
+      "Bentley：与谷歌合作（2024）",
+      "https://www.bentley.com/en/news/bentley-systems-partners-with-google-to-bring-powerful-geospatial-context-and-capabilities-to-infrastructure/"
+     ]
+    ]
+   },
+   "达索系统": {
+    "products": "3DEXPERIENCE 平台、DELMIA（生产系统虚拟孪生）",
+    "what": "DELMIA 用来在虚拟世界里排产线、试流程；同一平台还覆盖设计和仿真。",
+    "diff": "2 月宣布与英伟达长期合作，把 Omniverse 的物理 AI 库接入 DELMIA；它的云 OUTSCALE 在三大洲部署英伟达算力。",
+    "ties": "英伟达；公告点名 Lucid、欧姆龙、Bel 等。",
+    "src": [
+     [
+      "英伟达：与达索系统合作",
+      "https://nvidianews.nvidia.com/news/dassault-systemes-nvidia-industrial-ai"
+     ]
+    ]
+   },
+   "SNPS": {
+    "products": "Ansys 仿真软件（2025 年 7 月并入新思）",
+    "what": "用计算代替做实物试验，算结构会不会断、散热够不够。",
+    "diff": "强在物理仿真精度，不是工厂布局软件。英伟达 2025 年 12 月以每股 414.79 美元入股 20 亿美元，合作不排他。",
+    "ties": "英伟达（股东兼合作方）。",
+    "src": [
+     [
+      "英伟达：与新思战略合作",
+      "https://nvidianews.nvidia.com/news/nvidia-and-synopsys-announce-strategic-partnership-to-revolutionize-engineering-and-design"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "NVDA",
+    "b": "SIEGY",
+    "type": "合作",
+    "desc": "西门子的 Digital Twin Composer 建立在 Omniverse 库之上",
+    "src": [
+     "西门子：Digital Twin Composer",
+     "https://news.siemens.com/en-us/digital-twin-composer-ces-2026/"
+    ]
+   },
+   {
+    "a": "SIEGY",
+    "b": "PEP",
+    "type": "客户",
+    "desc": "百事可乐用它改造部分美国工厂和仓库",
+    "src": [
+     "西门子：Digital Twin Composer",
+     "https://news.siemens.com/en-us/digital-twin-composer-ces-2026/"
+    ]
+   },
+   {
+    "a": "NVDA",
+    "b": "达索系统",
+    "type": "合作",
+    "desc": "长期合作，Omniverse 物理 AI 库接入 DELMIA",
+    "src": [
+     "英伟达：与达索系统合作",
+     "https://nvidianews.nvidia.com/news/dassault-systemes-nvidia-industrial-ai"
+    ]
+   },
+   {
+    "a": "PTC",
+    "b": "NVDA",
+    "type": "合作",
+    "desc": "Onshape 设计可直接进入 Isaac Sim 做机器人仿真",
+    "src": [
+     "PTC：Onshape 接入 Isaac Sim",
+     "https://www.ptc.com/de/news/2026/ptc-announces-onshape-nvidia-isaac-sim-workflow"
+    ]
+   },
+   {
+    "a": "施耐德电气",
+    "b": "PTC",
+    "type": "收购",
+    "desc": "每股 205 美元现金，预计 2027 年三季度前完成，尚待监管等条件",
+    "src": [
+     "施耐德电气：收购 PTC 公告",
+     "https://www.se.com/ww/en/assets/pdf/Schneider-Electric-to-acquire-PTC"
+    ]
+   },
+   {
+    "a": "NVDA",
+    "b": "SNPS",
+    "type": "合作",
+    "desc": "英伟达入股 20 亿美元，共同做工程仿真和数字孪生，合作不排他",
+    "src": [
+     "英伟达：与新思战略合作",
+     "https://nvidianews.nvidia.com/news/nvidia-and-synopsys-announce-strategic-partnership-to-revolutionize-engineering-and-design"
+    ]
+   },
+   {
+    "a": "BSY",
+    "b": "GOOGL",
+    "type": "合作",
+    "desc": "把谷歌的三维地图内容接入基础设施软件",
+    "src": [
+     "Bentley：与谷歌合作（2024）",
+     "https://www.bentley.com/en/news/bentley-systems-partners-with-google-to-bring-powerful-geospatial-context-and-capabilities-to-infrastructure/"
+    ]
+   }
+  ]
+ },
+ "robotics/industrial/vision": {
+  "updated": "2026-12-28",
+  "note": "路线分两类：康耐视、基恩士卖带 AI 的整套视觉系统；Basler、Teledyne 主要卖相机等部件。斑马从条码扫描扩到三维视觉。行业在复苏：Basler 前三季度订单 +62%，康耐视三季度收入创季度新高。没有查到可靠的最新份额数据。",
+  "companies": {
+   "CGNX": {
+    "products": "In-Sight 智能相机、OneVision 云端训练平台",
+    "what": "装在产线上的“眼睛”，检查零件有没有装错、有没有划痕，也读包裹条码。",
+    "diff": "模型在云端训练、在相机上运行；OneVision 5 月正式上市，公司称测试以来已有 100 多家客户使用。三季度收入 3.13 亿美元，同比 +13%，毛利率 70.8%。",
+    "ties": "公司没有点名客户；全年展望上调的原因之一是物流业务较强。",
+    "src": [
+     [
+      "康耐视：2026 年三季度业绩（Finviz 转载）",
+      "https://finviz.com/news/416077/cognex-reports-third-quarter-2026-results"
+     ],
+     [
+      "康耐视：OneVision 推广进展",
+      "https://www.aap.com.au/aapreleases/cision20260513ae56115/"
+     ]
+    ]
+   },
+   "KYCCF": {
+    "products": "VS 系列内置 AI 智能相机，VS-G 控制器型",
+    "what": "拍照后自己判断产品是否合格，不用另配电脑。",
+    "diff": "镜头可以电动光学变焦。据 Roboflow（同业厂商，有立场），基恩士直销并派人现场演示，康耐视多走经销商和集成商。",
+    "ties": "没有查到点名的大客户。",
+    "src": [
+     [
+      "基恩士：VS 系列",
+      "https://www.keyence.com/products/vision/vision-sys/vs/"
+     ],
+     [
+      "Roboflow：康耐视与基恩士对比（同业厂商观点）",
+      "https://blog.roboflow.com/cognex-vs-keyence/"
+     ]
+    ]
+   },
+   "ZBRA": {
+    "products": "NS42 视觉传感器、CV70 相机、3S 系列三维传感器、Aurora 软件",
+    "what": "原来主要做扫码枪，现在也让机器人看清箱子的位置和形状，方便抓取和分拣。",
+    "diff": "2025 年收购 Photoneo 后补上三维视觉；Aurora 软件来自原 Matrox。10 月在斯图加特 VISION 展主推物流方案。",
+    "ties": "没有查到新的点名客户。",
+    "src": [
+     [
+      "斑马：VISION 2026 新品",
+      "https://www.zebra.com/gb/en/about-zebra/newsroom/press-releases/2026/zebra-technologies-debuts-new-3d-and-ai-solutions-for-logistics-at-vision-2026.html"
+     ],
+     [
+      "斑马：完成收购 Photoneo",
+      "https://www.zebra.com/us/en/about-zebra/newsroom/press-releases/2025/zebra-technologies-completes-acquisition-of-photoneo.html"
+     ]
+    ]
+   },
+   "TDY": {
+    "products": "Linea ML 32K 线扫描相机；DALSA、FLIR IIS、e2v 等品牌",
+    "what": "线扫描相机像复印机一样逐行拍，适合检查高速移动的印刷品和卷材。",
+    "diff": "把多个成像品牌合并为 Teledyne Vision Solutions，一维、二维、三维相机都有；机器视觉只是集团业务的一部分。",
+    "ties": "没有查到点名客户。",
+    "src": [
+     [
+      "Laser Focus World：Linea ML 32K",
+      "https://www.laserfocusworld.com/directory/detectors-and-imaging/cameras/press-release/55408796/teledyne-launches-linea-ml-32k-camera-for-ultra-high-resolution-imaging"
+     ],
+     [
+      "Wiley：Teledyne 整合机器视觉业务",
+      "https://wileyindustrynews.com/en/news/teledyne-vision-solutions-camera-manufacturer-unifies-machine-vision-portfolio"
+     ]
+    ]
+   },
+   "NOVT": {
+    "products": "JADAK 机器视觉与条码模块、ThingMagic RFID 模块",
+    "what": "装进医疗设备里的小模块，用来认试管、药品和员工胸卡。",
+    "diff": "主要面向医疗设备厂，不是工厂质检的直接对手（判断）。三季度收入约 3.05 亿美元，同比 +23%，其中约 13 个百分点来自收购；没有单列视觉业务。",
+    "ties": "Identiv（RFID 标签合作）；没有点名设备客户。",
+    "src": [
+     [
+      "Novanta：医疗 RFID 方案",
+      "https://novanta.com/precision-medicine/?p=537"
+     ],
+     [
+      "Novanta：2026 年三季度业绩（Finviz 转载）",
+      "https://finviz.com/news/419603/novanta-announces-financial-results-for-the-third-quarter-2026"
+     ]
+    ]
+   },
+   "Basler": {
+    "products": "工业相机与视觉部件",
+    "what": "给设备厂供应相机，由客户自己搭检测系统。",
+    "diff": "复苏弹性大：前三季度订单 2.786 亿欧元（+62%），收入 2.274 亿欧元（+35%），全年收入展望上调到 2.95 亿~3 亿欧元。",
+    "ties": "业绩公告没有按客户拆分。",
+    "src": [
+     [
+      "Basler：2026 年前三季度业绩",
+      "https://www.finanzwire.com/press-release/9-month-result-for-2026-basler-reports-significant-growth-in-sales-and-earnings-2026-forecast-raised-1BiuUO71Wsd"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "CGNX",
+    "b": "KYCCF",
+    "type": "竞争",
+    "desc": "都卖内置 AI 的智能相机；一个多走集成商，一个直销（同业厂商的说法）",
+    "src": [
+     "Roboflow：康耐视与基恩士对比（同业厂商观点）",
+     "https://blog.roboflow.com/cognex-vs-keyence/"
+    ]
+   },
+   {
+    "a": "ZBRA",
+    "b": "Photoneo",
+    "type": "收购",
+    "desc": "2025 年完成，补上三维机器视觉",
+    "src": [
+     "斑马：完成收购 Photoneo",
+     "https://www.zebra.com/us/en/about-zebra/newsroom/press-releases/2025/zebra-technologies-completes-acquisition-of-photoneo.html"
+    ]
+   },
+   {
+    "a": "Basler",
+    "b": "TDY",
+    "type": "竞争",
+    "desc": "第三方市场报告把两家都列为主要工业相机厂商",
+    "src": [
+     "Deep Insights：工业相机竞争格局报告（2025）",
+     "https://marketresearch.com/Deep-Insights-Research-Co-DIR-v4285/Global-Industrial-Machine-Vision-Camera-39392607"
+    ]
+   },
+   {
+    "a": "NOVT",
+    "b": "INVE",
+    "type": "合作",
+    "desc": "Identiv 提供 RFID 标签，与 Novanta 的读写模块一起卖给医疗设备厂",
+    "src": [
+     "RFID Journal：Identiv 与 Novanta 合作",
+     "https://www.rfidjournal.com/?p=223024"
+    ]
+   }
+  ]
  }
 }
