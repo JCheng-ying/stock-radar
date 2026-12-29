@@ -13707,5 +13707,269 @@
     ]
    }
   ]
+ },
+ "ai/chip/interposer": {
+  "updated": "2026-12-29",
+  "note": "路线分歧在于用什么把几颗芯片连起来：台积电的 CoWoS 是主流，Intel 的 EMIB 只在需要连接的地方埋一小块硅桥，封测厂则承接外溢订单并发展扇出方案。产能和客户数字多来自媒体和分析师，公司大多没有确认；没有查到 12 月的新产能数据。",
+  "companies": {
+   "TSM": {
+    "products": "CoWoS-S / CoWoS-L；下一代面板级封装 CoPoS",
+    "what": "把 GPU 和高带宽内存并排放在同一块底板上，让它们高速传数据。没有这一步，AI 芯片做好了也不能用。",
+    "diff": "规模最大：据报道 2026 年底月产能约 13 万片，2028 年底目标 26 万片。CoPoS 改用方形面板，据报道 2028~2029 年放量。",
+    "ties": "据报道英伟达占 2026 年一半以上产能；其余客户有博通、AMD、Google 等。",
+    "src": [
+     [
+      "TrendForce：CoWoS 产能据报 2028 年翻倍",
+      "https://www.trendforce.com/news/2026/09/14/news-tsmc-reportedly-targets-22-2nm-16-3nm-capacity-boost-by-mid-2027-cowos-to-double-by-2028/"
+     ],
+     [
+      "TrendForce：台积电据报扩大 CoWoS 前段外包",
+      "https://www.trendforce.com/news/2026/08/05/news-tsmc-reportedly-expands-outsourcing-of-key-cowos-front-end-step-to-osats-amid-rising-nvidia-asic-demand/"
+     ],
+     [
+      "TrendForce：CoPoS 试产线与 2028~2029 年放量",
+      "https://www.trendforce.com/news/2026/04/13/news-tsmc-advances-panel-level-packaging-copos-pilot-line-reportedly-set-for-june-completion-2028-29-ramp-eyed/"
+     ]
+    ]
+   },
+   "INTC": {
+    "products": "EMIB、EMIB-T、Foveros",
+    "what": "用嵌在基板里的小块硅桥连接芯片，不需要一整块大中介层。",
+    "diff": "想做台积电之外的第二选择。查到的资料称 EMIB-T 还没有用在已出货的商业产品上，点名的外部大客户都指向 2027~2028 年的产品。",
+    "ties": "据 The Information 报道，Google 预订 2028 年 300 多万颗 TPU；另有报道提到 Meta 和亚马逊。各方没有确认。",
+    "src": [
+     [
+      "Tom's Hardware：Google 据报向 Intel 预订 300 多万颗 TPU",
+      "https://www.tomshardware.com/tech-industry/google-reportedly-books-intel-for-more-than-3-million-tpus-in-2028"
+     ],
+     [
+      "TrendForce：Intel EMIB 据报获 Google、Meta 采用",
+      "https://www.trendforce.com/news/2026/05/04/news-intels-emib-reportedly-gains-traction-at-google-meta-yields-said-to-reach-90-milestone/"
+     ]
+    ]
+   },
+   "AMKR": {
+    "products": "高密度扇出 HDFO、2.5D 封装",
+    "what": "替芯片公司做最后的封装和测试，把多颗小芯片拼成一颗大芯片。",
+    "diff": "三季度计算类收入环比 +25%，两个新的 2.5D 项目计划四季度投产；亚利桑那两期合计约 120 亿美元，一期 2027 年底完工。",
+    "ties": "自 2025 年以来与约 12 家客户签了预付款安排，没有点名；据 TrendForce，Intel 把部分 EMIB 生产外包给它的韩国工厂。",
+    "src": [
+     [
+      "Amkor：2026 年三季度业绩",
+      "https://investingnews.com/amkor-technology-reports-financial-results-for-the-third-quarter-2026/"
+     ],
+     [
+      "Stock Observer：Amkor 三季度电话会要点",
+      "https://www.thestockobserver.com/2026/10/26/amkor-technology-q3-earnings-call-highlights.html"
+     ]
+    ]
+   },
+   "ASX": {
+    "products": "LEAP 先进封装、FOCoS 扇出平台；子公司矽品",
+    "what": "全球主要的封装代工厂，接台积电做不完的 CoWoS 工序，也做自己的扇出方案。",
+    "diff": "增长快：2026 年 LEAP 收入目标上调到 40 亿美元以上，管理层预计 2027 年翻倍；资本开支预算 115 亿美元。",
+    "ties": "据业内估计承接台积电 CoWoS-S 外包的 40%~50%；矽品与英伟达关系密切（据报道）。",
+    "src": [
+     [
+      "Finviz：日月光 2026 年三季度业绩",
+      "https://finviz.com/news/411096/ase-technology-holding-co-ltd-reports-its-unaudited-consolidated-financial-results-for-the-third-quarter-of-2026"
+     ],
+     [
+      "中央社 Focus Taiwan：日月光上调先进封装目标",
+      "https://focustaiwan.tw/business/202610300006"
+     ],
+     [
+      "TrendForce：矽品斗六厂动工，2028 年投产",
+      "https://www.trendforce.com/news/2026/08/12/news-ases-spil-breaks-ground-on-nearly-twd-100b-plant-in-douliu-to-boost-cowos-capacity-operations-set-for-2028/"
+     ],
+     [
+      "TrendForce：台积电据报扩大 CoWoS 前段外包",
+      "https://www.trendforce.com/news/2026/08/05/news-tsmc-reportedly-expands-outsourcing-of-key-cowos-front-end-step-to-osats-amid-rising-nvidia-asic-demand/"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "TSM",
+    "b": "ASX",
+    "type": "合作",
+    "desc": "据报道，台积电计划把更多 CoWoS 工序外包给日月光和矽品，不再只外包后段",
+    "src": [
+     "TrendForce：台积电据报扩大 CoWoS 前段外包",
+     "https://www.trendforce.com/news/2026/08/05/news-tsmc-reportedly-expands-outsourcing-of-key-cowos-front-end-step-to-osats-amid-rising-nvidia-asic-demand/"
+    ]
+   },
+   {
+    "a": "INTC",
+    "b": "GOOGL",
+    "type": "供应",
+    "desc": "据 The Information 报道，Google 预订 Intel 在 2028 年生产 300 多万颗 TPU，双方没有确认",
+    "src": [
+     "Tom's Hardware：Google 据报向 Intel 预订 300 多万颗 TPU",
+     "https://www.tomshardware.com/tech-industry/google-reportedly-books-intel-for-more-than-3-million-tpus-in-2028"
+    ]
+   },
+   {
+    "a": "TSM",
+    "b": "NVDA",
+    "type": "供应",
+    "desc": "据报道英伟达预订了 2026 年约 80 万~85 万片 CoWoS 产能，占一半以上",
+    "src": [
+     "TrendForce：台积电据报扩大 CoWoS 前段外包",
+     "https://www.trendforce.com/news/2026/08/05/news-tsmc-reportedly-expands-outsourcing-of-key-cowos-front-end-step-to-osats-amid-rising-nvidia-asic-demand/"
+    ]
+   },
+   {
+    "a": "INTC",
+    "b": "META",
+    "type": "供应",
+    "desc": "据分析师，Meta 自研 CPU 预计采用 EMIB，未经确认",
+    "src": [
+     "TrendForce：Intel EMIB 据报获 Google、Meta 采用",
+     "https://www.trendforce.com/news/2026/05/04/news-intels-emib-reportedly-gains-traction-at-google-meta-yields-said-to-reach-90-milestone/"
+    ]
+   }
+  ]
+ },
+ "robotics/surgical/scope": {
+  "updated": "2026-12-29",
+  "note": "这个零件分三层：奥林巴斯、Stryker、Karl Storz 卖整套影像系统；索尼、Teledyne 提供传感器和显示器；STERIS 主要做内窥镜耗材和手术室服务。整机厂的竞争点从 4K 转向 3D 和荧光成像（判断）。没有查到可靠的最新份额数据。",
+  "companies": {
+   "OLYMY": {
+    "products": "VISERA ELITE III 手术影像平台",
+    "what": "医生做微创手术时的“眼睛”，把体内画面放大到屏幕上，可以看 3D，也能用荧光显示血流。",
+    "diff": "4K、3D、窄带成像和荧光集中在一台机器上，功能用软件开启；2026 年 3 月在美国上市。逆风：10 月收到 FDA 新的警告信，部分日本产内窥镜被限制进口。",
+    "ties": "与索尼的合资公司 Sony Olympus Medical 共同开发。",
+    "src": [
+     [
+      "MassDevice：奥林巴斯在美国推出 VISERA ELITE III",
+      "https://www.massdevice.com/olympus-launches-next-gen-surgical-imaging-platform/"
+     ],
+     [
+      "Quartr：奥林巴斯 2027 财年二季度摘要",
+      "https://quartr.com/events/olympus-corporation-7733-q2-2027_F9b6CpuV"
+     ]
+    ]
+   },
+   "SONY": {
+    "products": "4K 图像传感器技术、3D 手术显示器",
+    "what": "提供看清画面的核心部件：摄像头里的传感器和手术室里的显示器。",
+    "diff": "自己不主推整套内窥镜，而是把相机技术用到医疗上；这只占索尼很小一部分业务（判断）。",
+    "ties": "奥林巴斯（合资公司 2013 年成立）。",
+    "src": [
+     [
+      "Sony：与奥林巴斯合作开发手术内窥镜系统（2022）",
+      "https://www.sony.co.jp/en/news-release/202209/22-0914E"
+     ],
+     [
+      "Sony：手术与内窥镜显示器",
+      "https://pro.sony/ue_US/healthcare/surgicalimaging/endoscopy"
+     ]
+    ]
+   },
+   "SYK": {
+    "products": "1788 摄像平台（4K + 荧光）",
+    "what": "手术室里的摄像系统，用荧光标出血管、组织或病灶。",
+    "diff": "强项是荧光成像，已获准配合 CYTALUX 显示肺癌病灶；查到的产品页没有强调 3D。据 Kalkine，三季度内窥镜业务收入约 10.2 亿美元，同比 +13.9%。",
+    "ties": "没有查到点名的手术机器人客户。",
+    "src": [
+     [
+      "Stryker：1788 平台",
+      "https://www.stryker.com/us/en/endoscopy/products/1788-platform.html?gad_source=1"
+     ],
+     [
+      "Kalkine：Stryker 三季度业绩拆分",
+      "https://kalkine.ca/news/corporate-earnings/what-explains-stryker-nysesyk-posting-196-eps-alongside-adjusted-eps-of-352"
+     ]
+    ]
+   },
+   "STE": {
+    "products": "内窥镜耗材、消毒与手术室产品",
+    "what": "不做镜头，主要保证内窥镜用得上、洗得干净。",
+    "diff": "收入更像“按手术量收费”：截至 9 月的季度耗材增长 10%，公司称部分来自内窥镜手术量增加。与 3D 成像的关系较远（判断）。",
+    "ties": "没有查到点名客户；计划收购 Xodus Medical（患者体位产品）。",
+    "src": [
+     [
+      "STERIS：2027 财年二季度业绩（Finviz 转载）",
+      "https://finviz.com/news/416089/steris-announces-financial-results-for-fiscal-2027-second-quarter"
+     ]
+    ]
+   },
+   "TDY": {
+    "products": "e2v 医疗 CMOS 图像传感器（镜头前端小芯片）",
+    "what": "把很小的摄像芯片装在镜子最前端，适合一次性和软性内窥镜。",
+    "diff": "只卖部件，不卖整机；公司称也在看手术机器人方向，医疗只是集团业务的一部分。",
+    "ties": "没有查到点名客户。",
+    "src": [
+     [
+      "Teledyne：医疗与生命科学",
+      "https://www.teledynevisionsolutions.com/solutions/medical-life-sciences/"
+     ]
+    ]
+   },
+   "Karl Storz": {
+    "products": "IMAGE1 S RUBINA、3D 影像系统",
+    "what": "德国未上市的内窥镜厂，影像系统也装在别家的手术机器人上。",
+    "diff": "从自己做机器人转为给别家配影像：6 月据报道停止 Senhance 和 Luna，7 月宣布与 Moon Surgical、Sovato 合作。",
+    "ties": "美敦力 Hugo、Moon Surgical Maestro、Sovato。",
+    "src": [
+     [
+      "美敦力：Hugo 与 RUBINA 影像说明",
+      "https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/products/surgical-robotics/robotic-assisted-surgery/hugo-rubina-icg-launch-us-infosheet.pdf"
+     ],
+     [
+      "MassDevice：Moon Surgical 与 Karl Storz 合作",
+      "https://www.massdevice.com/moon-surgical-karl-storz-collab-surgical-robotics/"
+     ],
+     [
+      "MassDevice：Karl Storz 停止 Senhance 与 Luna",
+      "https://www.massdevice.com/karl-storz-realigns-asensus-luna-senhance/"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "SONY",
+    "b": "OLYMY",
+    "type": "合作",
+    "desc": "2013 年成立合资公司，共同开发支持 4K、3D 和红外的手术内窥镜系统",
+    "src": [
+     "Sony：与奥林巴斯合作开发手术内窥镜系统（2022）",
+     "https://www.sony.co.jp/en/news-release/202209/22-0914E"
+    ]
+   },
+   {
+    "a": "Karl Storz",
+    "b": "MDT",
+    "type": "供应",
+    "desc": "美敦力 Hugo 手术机器人使用 IMAGE1 S RUBINA 荧光影像系统",
+    "src": [
+     "美敦力：Hugo 与 RUBINA 影像说明",
+     "https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/products/surgical-robotics/robotic-assisted-surgery/hugo-rubina-icg-launch-us-infosheet.pdf"
+    ]
+   },
+   {
+    "a": "Karl Storz",
+    "b": "Moon Surgical",
+    "type": "合作",
+    "desc": "把 3D 影像和器械与 Maestro 机器人搭配，先在美国推出",
+    "src": [
+     "MassDevice：Moon Surgical 与 Karl Storz 合作",
+     "https://www.massdevice.com/moon-surgical-karl-storz-collab-surgical-robotics/"
+    ]
+   },
+   {
+    "a": "Karl Storz",
+    "b": "Asensus Surgical",
+    "type": "收购",
+    "desc": "2024 年收购；据报道 2026 年 6 月停止 Senhance 和 Luna 两款机器人，团队并入研发部门",
+    "src": [
+     "MassDevice：Karl Storz 停止 Senhance 与 Luna",
+     "https://www.massdevice.com/karl-storz-realigns-asensus-luna-senhance/"
+    ]
+   }
+  ]
  }
 }
