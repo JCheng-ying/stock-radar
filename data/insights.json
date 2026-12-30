@@ -13971,5 +13971,327 @@
     ]
    }
   ]
+ },
+ "ai/phone/battery": {
+  "updated": "2026-12-30",
+  "note": "手机电池的量在亚洲厂商手里（ATL、欣旺达），美股里的硅负极新公司正在转向无人机和智能眼镜；快充芯片这边，Navitas 主动退出手机，重心转向 AI 数据中心。所以这个零件对美股公司的收入拉动比名字看起来小（判断）。",
+  "companies": {
+   "ENVX": {
+    "products": "AI-1（约 900 Wh/L）、AI-2（目标 1,000 Wh/L）硅负极电池",
+    "what": "同样大小的电池装更多电，让手机跑 AI 时更耐用，也能塞进眼镜这类小设备。",
+    "diff": "手机进度推迟：据业绩会摘要，主要手机客户把要求提高到 1,000 Wh/L，公司暂停 AI-1 手机出货，潜在手机收入推到 2028 年或以后；增长改靠无人机，三季度收入 1,100 万美元，同比 +38%。来源对 AI-1 是否通过认证说法不一。",
+    "ties": "荣耀（主要手机客户，尚未量产）；AI-2 样品已送 24 家智能眼镜客户。",
+    "src": [
+     [
+      "Yahoo：Enovix 三季度业绩会要点",
+      "https://finance.yahoo.com/markets/stocks/articles/enovix-corp-envx-q3-2026-170322446.html"
+     ],
+     [
+      "MLQ：Enovix 退后手机电池业务",
+      "https://mlq.ai/news/enovix-guides-2027-revenue-to-65-million-to-85-million-and-steps-back-from-smartphone-batteries-as-drones-lift-q3/"
+     ]
+    ]
+   },
+   "AMPX": {
+    "products": "SiCore 系列，新品 SiCore 500（500 Wh/kg）",
+    "what": "用硅代替石墨存电，重量更轻，主要让无人机飞得更久。",
+    "diff": "不走手机路线：客户集中在无人机和高空平台，自己不建厂，由伙伴代工。三季度收入 3,910 万美元，同比 +83%，毛利率 27%。没有查到手机客户。",
+    "ties": "Quantum Systems（无人机）、Sceye（高空平台）。",
+    "src": [
+     [
+      "Amprius 三季度业绩（SEC）",
+      "https://www.sec.gov/Archives/edgar/data/0001899287/000189928726000069/ampx-2026x11x03x8kex991.htm"
+     ],
+     [
+      "Amprius 三季度演示材料",
+      "https://d1io3yog0oux5.cloudfront.net/_218ff761ba855eb08019e6c817938002/amprius/db/2337/29870/presentation/Amprius_Technologies_Q3_2026_Earnings_Presentation.pdf"
+     ]
+    ]
+   },
+   "NVTS": {
+    "products": "GaNFast 氮化镓功率芯片",
+    "what": "让充电器做得更小、充得更快；同类芯片也用在 AI 机柜的供电上。",
+    "diff": "已基本退出手机和低端消费市场，预计年底相关收入接近零；重心转到 AI 数据中心。三季度收入 1,400 万美元，环比 +33%。",
+    "ties": "GlobalFoundries（美国代工第五代 GaN）。",
+    "src": [
+     [
+      "Navitas 三季度业绩（SEC）",
+      "https://www.sec.gov/Archives/edgar/data/1821769/000162828026069489/exhibit991-navitassemicond.htm"
+     ]
+    ]
+   },
+   "POWI": {
+    "products": "PowiGaN 电源芯片",
+    "what": "放在充电器和家电电源里，把插座的电高效变成设备能用的电。",
+    "diff": "仍留在消费市场，但客户更分散，家电占比较大。三季度收入 1.255 亿美元，同比 +6%；公司称消费类收入因家电需求疲软而下降。没有单独披露手机充电器收入。",
+    "ties": "没有查到点名的手机客户。",
+    "src": [
+     [
+      "Power Integrations 三季度业绩（SEC）",
+      "https://www.sec.gov/Archives/edgar/data/833640/000083364026000152/powi-20261104xexx991.htm"
+     ],
+     [
+      "Benzinga：三季度业绩会纪要",
+      "https://www.benzinga.com/news/26/11/62896991/power-integrations-q3-2026-earnings-call-transcript"
+     ]
+    ]
+   },
+   "ATL": {
+    "products": "硅碳负极手机电池（TDK 子公司）",
+    "what": "给手机供应成品电芯，硅碳材料让折叠屏和超薄机装下更大电量。",
+    "diff": "TDK 称其在小型硅负极电池里占比很高，但没有查到 2026 年的份额数据；采用者以中国手机品牌为主。",
+    "ties": "Group14（硅碳材料供应商）；据 SMM 报道供应苹果折叠机，苹果未确认。",
+    "src": [
+     [
+      "DIGITIMES：TDK 新一代硅负极电池计划",
+      "https://www.digitimes.com/news/a20260107PD231/tdk-silicon-electronic-components-launch-technology.html"
+     ],
+     [
+      "Group14：为 ATL 量产供货（2023）",
+      "https://group14.technology/resources/press-releases/group14-enters-production-to-power-the-next-generation-of-smartphones-for-atl/"
+     ],
+     [
+      "SMM：苹果折叠机电池（据报道）",
+      "https://news.metal.com/newscontent/103239978-Apples-Foldable-Smartphone-to-Utilize-Dual-Silicon-Carbon-Anode-Batteries-with-5000-mAh-Capacity"
+     ]
+    ],
+    "unverified": true
+   },
+   "欣旺达": {
+    "products": "手机电池电芯与电池包",
+    "what": "把电芯做成手机能直接装的电池包，供给多数主流手机品牌。",
+    "diff": "出货规模大：按招股文件引用的数据，2024 年手机电池全球份额 34.3%；据报道 2026 年上半年仍超过 30%。没有查到硅碳产品的具体出货。",
+    "ties": "小米、荣耀、OPPO、vivo、联想、传音。",
+    "src": [
+     [
+      "FX168：欣旺达递表港交所",
+      "https://www.fx168news.com/article/%E4%BA%9A%E5%A4%AA%E8%82%A1%E5%B8%82-991023"
+     ],
+     [
+      "搜狐：欣旺达 2026 年近况",
+      "https://www.sohu.com/a/1112754245_120646855"
+     ]
+    ],
+    "unverified": true
+   }
+  },
+  "relations": [
+   {
+    "a": "ENVX",
+    "b": "荣耀",
+    "type": "客户",
+    "desc": "荣耀是主要手机认证客户，已把能量密度要求提高到 1,000 Wh/L，量产推迟",
+    "src": [
+     "MLQ：Enovix 退后手机电池业务",
+     "https://mlq.ai/news/enovix-guides-2027-revenue-to-65-million-to-85-million-and-steps-back-from-smartphone-batteries-as-drones-lift-q3/"
+    ]
+   },
+   {
+    "a": "Group14",
+    "b": "ATL",
+    "type": "供应",
+    "desc": "提供 SCC55 硅碳材料，用于 ATL 的手机电池",
+    "src": [
+     "Group14 公告",
+     "https://group14.technology/resources/press-releases/group14-enters-production-to-power-the-next-generation-of-smartphones-for-atl/"
+    ]
+   },
+   {
+    "a": "ATL",
+    "b": "AAPL",
+    "type": "供应",
+    "desc": "据报道独家供应折叠机的硅碳电池，苹果未确认",
+    "src": [
+     "SMM 报道",
+     "https://news.metal.com/newscontent/103239978-Apples-Foldable-Smartphone-to-Utilize-Dual-Silicon-Carbon-Anode-Batteries-with-5000-mAh-Capacity"
+    ]
+   },
+   {
+    "a": "GFS",
+    "b": "NVTS",
+    "type": "供应",
+    "desc": "在美国纽约州 Malta 工厂代工第五代 GaN 芯片，首批已出货",
+    "src": [
+     "Navitas 三季度业绩",
+     "https://www.sec.gov/Archives/edgar/data/1821769/000162828026069489/exhibit991-navitassemicond.htm"
+    ]
+   },
+   {
+    "a": "AMPX",
+    "b": "Quantum Systems",
+    "type": "供应",
+    "desc": "为 Vector 和 Twister 侦察无人机扩大供应电池",
+    "src": [
+     "Amprius 三季度演示材料",
+     "https://d1io3yog0oux5.cloudfront.net/_218ff761ba855eb08019e6c817938002/amprius/db/2337/29870/presentation/Amprius_Technologies_Q3_2026_Earnings_Presentation.pdf"
+    ]
+   }
+  ]
+ },
+ "ai/phone/soc": {
+  "updated": "2026-12-30",
+  "note": "2026 年旗舰手机芯片一起进入 2nm，苹果、高通、联发科都由台积电代工，竞争点转到封装、内存带宽和 NPU。但手机总量受内存涨价拖累，高通手机收入同比 -26%：芯片更强，不等于这块生意在增长（判断）。",
+  "companies": {
+   "QCOM": {
+    "products": "骁龙 8 Elite Gen 6 / Gen 6 Pro（命名各来源不一）",
+    "what": "安卓旗舰手机的大脑，把处理器、图形、AI 计算和通信放在一颗芯片里。",
+    "diff": "安卓高端的主力，自研 Oryon CPU。逆风明显：最新一季手机收入 51.4 亿美元，同比 -26%；公司预计 2027 财年手机占比低于一半，转向汽车和数据中心。",
+    "ties": "三星（据报道用于 Galaxy S27 部分机型）；台积电代工；苹果基带订单在减少。",
+    "src": [
+     [
+      "高通 2026 财年四季度业绩（SEC）",
+      "https://www.sec.gov/Archives/edgar/data/0000804328/000080432826000127/qcom092726erex991.htm"
+     ],
+     [
+      "Yahoo：高通业绩会要点",
+      "https://finance.yahoo.com/markets/stocks/articles/qualcomm-inc-qcom-q4-2026-051630325.html"
+     ],
+     [
+      "Beebom：骁龙 8 Elite Gen 6 Pro 规格",
+      "https://gadgets.beebom.com/guides/snapdragon-8-elite-gen-6-pro-benchmark-specs"
+     ]
+    ]
+   },
+   "AAPL": {
+    "products": "A20 Pro",
+    "what": "只给苹果自己的设备用，负责系统运行和本机 AI。",
+    "diff": "软硬件一起设计，不对外卖；首款 2nm iPhone 芯片。据报道采用 WMCM 封装，让内存离计算单元更近、带宽更高。性能数字以苹果口径为主，缺少独立验证。",
+    "ties": "台积电（独家代工，判断）；用于 iPhone 18 Pro。",
+    "src": [
+     [
+      "Wikipedia：Apple A20 Pro",
+      "https://en.wikipedia.org/wiki/Apple_A20_Pro"
+     ],
+     [
+      "9to5Mac：A20 的两项升级（发布前传闻）",
+      "https://9to5mac.com/2026/07/20/iphone-18-pros-new-a20-chip-rumored-to-bring-two-major-upgrades/"
+     ]
+    ]
+   },
+   "ARM": {
+    "products": "Armv9 架构、CSS 计算子系统、CSS for Mobile 2",
+    "what": "不卖手机芯片，卖设计图纸：别人用它的架构造芯片，按颗交版税。",
+    "diff": "几乎所有手机芯片都绕不开它。三季度版税 6.70 亿美元，同比 +8%；手机出货受内存涨价拖累，靠每颗更高的费率弥补。",
+    "ties": "OPPO、vivo 等采用其 SME2 技术；与高通有诉讼。",
+    "src": [
+     [
+      "Arm 2027 财年二季度业绩",
+      "https://www.stocktitan.net/news/ARM/arm-holdings-plc-reports-results-for-the-second-quarter-of-the-av0ndb7sihti.html"
+     ],
+     [
+      "Benzinga：Arm 业绩会纪要",
+      "https://www.benzinga.com/news/26/11/62899916/arm-holdings-q2-2027-earnings-call-transcript"
+     ]
+    ]
+   },
+   "联发科": {
+    "products": "天玑 9600 Pro（2nm）、天玑 9600M（3nm）",
+    "what": "和高通争夺安卓手机的主芯片，给中国品牌的旗舰机供货。",
+    "diff": "首款台积电 2nm 芯片，采用双 NPU；强在与中国品牌合作紧密。没有查到可靠的最新份额。",
+    "ties": "vivo X500 Pro 系列首发，OPPO 随后。",
+    "src": [
+     [
+      "MobiDevices：天玑 9600 Pro 发布",
+      "https://mobidevices.com/en/mediatek-dimensity-9600-pro"
+     ],
+     [
+      "WazzupTech：vivo 和 OPPO 首批采用",
+      "https://wazzuptechph.com/mediatek-launches-2nm-dimensity-9600-pro-vivo-and-oppo-could-be-first-to-use-it/"
+     ]
+    ]
+   },
+   "TSM": {
+    "products": "N2 / N2P 制程与先进封装",
+    "what": "把各家的设计图变成真正的芯片，是这个零件共同的上游。",
+    "diff": "苹果、高通、联发科的 2nm 旗舰都在这里生产，谁的手机卖得好它都受益；风险是手机总量下滑和 2nm 涨价被客户抵制（判断）。",
+    "ties": "苹果、联发科、高通（据报道用 N2P）。",
+    "src": [
+     [
+      "Wikipedia：Apple A20 Pro",
+      "https://en.wikipedia.org/wiki/Apple_A20_Pro"
+     ],
+     [
+      "MobiDevices：天玑 9600 Pro 发布",
+      "https://mobidevices.com/en/mediatek-dimensity-9600-pro"
+     ],
+     [
+      "Beebom：骁龙 8 Elite Gen 6 Pro 规格",
+      "https://gadgets.beebom.com/guides/snapdragon-8-elite-gen-6-pro-benchmark-specs"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "TSM",
+    "b": "AAPL",
+    "type": "供应",
+    "desc": "为 A20 Pro 提供 2nm 代工",
+    "src": [
+     "Wikipedia：Apple A20 Pro",
+     "https://en.wikipedia.org/wiki/Apple_A20_Pro"
+    ]
+   },
+   {
+    "a": "TSM",
+    "b": "联发科",
+    "type": "供应",
+    "desc": "天玑 9600 Pro 是联发科首款台积电 2nm 芯片",
+    "src": [
+     "MobiDevices",
+     "https://mobidevices.com/en/mediatek-dimensity-9600-pro"
+    ]
+   },
+   {
+    "a": "联发科",
+    "b": "vivo",
+    "type": "供应",
+    "desc": "X500 Pro 系列首发天玑 9600 Pro",
+    "src": [
+     "MobiDevices",
+     "https://mobidevices.com/en/mediatek-dimensity-9600-pro"
+    ]
+   },
+   {
+    "a": "QCOM",
+    "b": "三星",
+    "type": "供应",
+    "desc": "据报道用于 Galaxy S27 Pro 和 Ultra，三星未在来源中确认",
+    "src": [
+     "SamMobile",
+     "https://www.sammobile.com/news/galaxy-s27-snapdragon-chip-more-specifications-leak/"
+    ]
+   },
+   {
+    "a": "三星",
+    "b": "QCOM",
+    "type": "竞争",
+    "desc": "自研 Exynos 2700 预计用于部分地区的 Galaxy S27，减少外购",
+    "src": [
+     "Android Authority",
+     "https://www.androidauthority.com/samsung-exynos-2700-announced-3748958/"
+    ]
+   },
+   {
+    "a": "AAPL",
+    "b": "QCOM",
+    "type": "替代",
+    "desc": "iPhone 逐步改用自研基带，高通来自苹果的收入继续下降",
+    "src": [
+     "Yahoo：高通业绩会要点",
+     "https://finance.yahoo.com/markets/stocks/articles/qualcomm-inc-qcom-q4-2026-051630325.html"
+    ]
+   },
+   {
+    "a": "QCOM",
+    "b": "ARM",
+    "type": "竞争",
+    "desc": "10 月陪审团认定 Arm 违反架构授权协议，只判赔 2 美元；高通能否暂停支付版税，来源中尚无裁决结果",
+    "src": [
+     "CNBC",
+     "https://www.cnbc.com/2026/10/13/delaware-jury-qualcomm-arm-license-agreement.html"
+    ]
+   }
+  ]
  }
 }

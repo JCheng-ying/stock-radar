@@ -3,6 +3,11 @@
   "NVDA": [
    {
     "date": "2026-12-30",
+    "text": "资金面偏负：联储纪要显示几乎所有官员预计继续加息，收盘 -2.5%；没有查到公司自身的新利空，趋势判断维持“分化”。",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike"
+   },
+   {
+    "date": "2026-12-30",
     "text": "预期面（合规）中性：印尼经济统筹部长称境内英伟达芯片用于本国数据中心、不转售；这是单方表态，没有独立核实，趋势判断维持“分化”。",
     "url": "https://finance.yahoo.com/technology/articles/indonesia-says-does-not-export-083339861.html"
    },
@@ -20,11 +25,6 @@
     "date": "2026-12-29",
     "text": "预期面（客户融资）小幅偏负：据 TechCrunch 引用 PitchBook，2026 年参与 139 笔创业投资，2025 年为 67 笔；文章判断 2027 年会放慢，依赖其资金的 neocloud 和新实验室更脆弱（判断）。趋势判断维持“分化”。",
     "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
-   },
-   {
-    "date": "2026-12-29",
-    "text": "预期面有争议、方向未定：马斯克说“据我所知”SpaceX 与其他客户同价，与《纽约时报》的折扣和返利报道相反；毛利率影响要等财报验证，趋势判断维持“分化”。",
-    "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262363830-elon-musk-denies-spacex-nvidia-chip-discounts-tradingkey"
    }
   ],
   "ANET": [
@@ -122,6 +122,11 @@
   ],
   "IONQ": [
    {
+    "date": "2026-12-30",
+    "text": "资金面偏正：1 月 4 日纳入标普中盘 400，带来一次性被动买盘；基本面没有变化。",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/flex-set-join-p-500-225400172.html"
+   },
+   {
     "date": "2026-12-29",
     "text": "资金面偏正：1 月 4 日开盘前纳入标普中盘 400，带来指数基金的被动买入，盘前约 +6%~7%；收入预期没有变化，趋势判断维持“分化”。",
     "url": "https://www.investing.com/news/stock-market-news/axiom-solutions-to-join-sp-500-as-ionq-enters-midcap-400-in-index-reshuffle-5105351"
@@ -140,11 +145,6 @@
     "date": "2026-12-18",
     "text": "情绪面↑：与阿联酋网络安全委员会合作，叠加后量子迁移加速，全板块普涨，+11.1% 收 36.72，高于 2027 中值 30.4；收入预期没有变化。",
     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeWc1NXlFWEh6YWhzZVMtQlZzZXcyYW85VHJ0azBfX1l2MnlGbEtPc1lfT2dEN1o1S19QVl9yRU9aZmc2c2VaM3dIcnVHeV9XSmJpS3IxVHlLQkNGVkJuYlI5WWV0dE9aLXQxcHFsZ2ctUlJ5dVd1bHI2WlBXVTV4cE0zMlF6TzM3a0QzZ3E1NTJLRXJwRGNGaUlkeDE2TFdnRjQwcmpDRXRSOGF5Vk1wSzd6a2xWeUFtc0hrV0dmUmlSeGs5VXZJZ1BkMUpMMURyTHFCd0YyTXRDZjRi0gHiAUFVX3lxTE5LYi1qNVh4N1NhcGI4dVdXRGtKX3M1SDI4eExyVUZIaXItNEt5MF9Qb09IVFl5TV90cmpqVnhkM29ucElyU2RXcDN3VjNhS1ktcElwVTFsRzhiUkswT0ZiYUdlNGNzVWlhTG5TcHdld2Vsd3BETFNZd2syXzk4WVZtU2NCNUNmSGpDVXpkRXVDakdoUTVzYWlFR2IzTGZSakZhSUdhaGpPc2R1THl0Z2VDN2VhNUh5RDlIamtwZUNMTEVhbm0xMnlJd3JTWjQ2M2NZRmlMQURJd3lMNGdvSGk3UUE?oc=5"
-   },
-   {
-    "date": "2026-12-11",
-    "text": "预期面偏负（政策）：BIS 对量子上游（大型氦制冷、Cryo-ECAD、超稳谐振腔）实施全球出口许可，海外交付和合作多一道审批。",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ3R1d1FoNUhPVlZIZVRrUkgxLWEtbXlDbXFVNkZfQV8yZGpvOVh1bzhHNjRBY0JmbHpjWEY0SzBrLTB2X1B6OTlvY3FkTlUzcXhqWU9tcEVEejdJeFpGQ2l2YlBRMWwwX3lkRm9veGl2dTVmSHdfSUtvcndjSDc1WUFsOHRrdzREUlhUMUJRWGYzYWVtaFV2VTJjd0Qzb2dHN1o3NWtYcXdWMFRJbHN4cXBn?oc=5"
    }
   ],
   "QNT": [
@@ -216,6 +216,11 @@
   "WULF": [
    {
     "date": "2026-12-30",
+    "text": "资金面偏负：收盘 -7.7%，随 AI 云板块下跌；没有查到合同取消，压力主要来自利率和融资担忧（判断）。",
+    "url": "https://fourweekmba.com/coreweave-iren-terawulf-6-ai-data-center-stocks-lose-billions-december-30-2026/"
+   },
+   {
+    "date": "2026-12-30",
     "text": "产业面小幅偏正（公司自述）：Lake Mariner 有双路 345kV 供电，基本不需要柴油发电机，CB-5 预计 2027 年初上线；没有新合同，趋势判断维持“分化”。",
     "url": "https://www.datacenterdynamics.com/en/analysis/from-coal-and-bitcoins-to-sandwiches-and-ai/"
    },
@@ -233,11 +238,6 @@
     "date": "2026-11-20",
     "text": "产业面兑现：肯塔基 480MW 园区（客户 Anthropic、Google 兜底、Fluor 总包）进入钢结构施工，首栋 2027 年上线。",
     "url": "https://www.datacenterdynamics.com/en/news/terawulf-starts-construction-at-kentucky-data-center-campus/"
-   },
-   {
-    "date": "2026-11-08",
-    "text": "谷歌为 TeraWulf 肯塔基数据中心提供信用担保——大厂用自身信用帮中小开发商降低融资成本。",
-    "url": "https://www.datacenterdynamics.com/en/news/google-to-serve-as-credit-backstop-for-terawulf-data-center-in-kentucky/"
    }
   ],
   "AGLT": [
@@ -730,6 +730,11 @@
   "SPCX": [
    {
     "date": "2026-12-30",
+    "text": "【补充并更正早间口径】马斯克称是他本人因数据归属争议短暂切断了 Anthropic 访问，与《纽约时报》“Anthropic 投诉后切断”的说法不一致；他没有否认用过 Claude 的输出。没有查到算力合同变更，预期面仍有不确定性。",
+    "url": "https://srnnews.com/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports/"
+   },
+   {
+    "date": "2026-12-30",
     "text": "预期面（客户关系）偏负：据《纽约时报》（Reuters 转述），工程师曾暗中用 Claude 训练 Grok，访问在 11 月被切断；Anthropic 到 2029 年最多可能向公司支付 1,205 亿美元算力费。没有查到合同变更，趋势判断维持“分化”。",
     "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html"
    },
@@ -747,11 +752,6 @@
     "date": "2026-12-23",
     "text": "资金面压力上升：据报道 2027 年将采购约 2,500 亿美元芯片，超出目前披露的资金；同日承认限制乌克兰 Starlink 速度，监管风险上升。",
     "url": "https://www.ctol.digital/news/spacex-nvidia-250-billion-chip-order-stifel-senate-pwc/"
-   },
-   {
-    "date": "2026-12-22",
-    "text": "产业面偏正：Starship 首次在同一次任务中回收助推器和飞船，完全复用得到演示；复飞间隔和翻修成本尚无数据。",
-    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase"
    }
   ],
   "CBRS": [
@@ -916,6 +916,11 @@
   "XPEV": [
    {
     "date": "2026-12-30",
+    "text": "预期面（政策）偏正、股价没有跟随：收盘 9.15（-1.7%）；等 1 月初的 12 月交付数据验证。",
+    "url": "https://eletric-vehicles.com/general/china-to-pay-new-ev-buyers-up-to-2000-in-2027-without-a-trade-in/"
+   },
+   {
+    "date": "2026-12-30",
     "text": "预期面（政策）偏正：中国 2027 年补贴新增不置换直接购买新能源车一档（6%，最高 1.3 万元），德意志银行把小鹏列为首要受益者，理由是固定封顶对大众价位车型更有利。对毛利率的影响未知，趋势判断维持“分化”。",
     "url": "https://greenshift.earth/electric-vehicles/xpeng/db-names-xpeng-top-beneficiary-china-2027-nev-subsidy-policy-cnevpost"
    },
@@ -933,11 +938,6 @@
     "date": "2026-12-29",
     "text": "产业面小幅偏正：CEO 称人形机器人业务三到四年内利润会超过汽车，IRON 计划 2027 年 1 月量产；没有公布订单，近期收入预期不变（判断）。CarNewsChina 本月早些时候引述的说法是三到五年。",
     "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
-   },
-   {
-    "date": "2026-11-16",
-    "text": "基本面分化：三季度收入 +19%、毛利率 18.9%（同比 −1.2pp）、EPS 低于预期约 32%；四季度交付指引 16.9 万~17.4 万辆、全年海外目标超 10 万辆（Seeking Alpha 标题）——销量向上、利润率向下。",
-    "url": "https://seekingalpha.com/symbol/XPEV/news"
    }
   ],
   "BIDU": [
@@ -1071,6 +1071,11 @@
   ],
   "ASML": [
    {
+    "date": "2026-12-30",
+    "text": "产业面偏正：SK 海力士公告采购约 65.3 亿欧元 DUV 光刻机，分批交付到 2028 年底；进度和付款仍可能调整。对华销售受限的预期面压力没有解除。",
+    "url": "https://www.sec.gov/Archives/edgar/data/0002120882/000119312526513909/d525747d6k.htm"
+   },
+   {
     "date": "2026-12-28",
     "text": "法案放行后首日收涨 4.3%：情绪面偏正，原因未查到；MATCH 法案对预期面的压力没有解除（判断）。",
     "url": "https://www.vlsi.kr/en/wts-chip-rerating-2027-equipment-en/"
@@ -1089,11 +1094,6 @@
     "date": "2026-12-22",
     "text": "预期面偏负：公司称法案会削弱其在中国履行维修义务的能力、可能加剧芯片短缺；但运营不会立即改变，2027 年 DUV 浸没式产能 +30% 的计划不变，产业面需求未变。",
     "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
-   },
-   {
-    "date": "2026-12-21",
-    "text": "预期面偏负：含 MATCH 法案的管制包过两院、待总统签署，对华 DUV 浸没式设备受限从假设变成临近事件；JPMorgan 估计收入减少约 10%。维修是全面禁止还是需美国许可，各来源说法不一。",
-    "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
    }
   ],
   "TEAM": [
@@ -1889,6 +1889,11 @@
   ],
   "ARQQ": [
    {
+    "date": "2026-12-30",
+    "text": "情绪面偏正：随安全股上涨 17.9%，没有查到公司公告；有报道误称它纳入标普中盘 400，实际是 IonQ。",
+    "url": "https://www.gurufocus.com/news/9275684/why-arqit-quantum-arqq-stock-is-soaring-today-cybersecurity-peers-rally"
+   },
+   {
     "date": "2026-11-30",
     "text": "预期面偏负：Anthropic 对 NIST 格密码标准的新量子攻击经审查组评估不具现实性（>2^1000 次量子操作），11-30 暴涨的“标准被攻破”叙事被否定；后量子迁移的产业面需求不变，情绪面回吐风险上升。",
     "url": "https://thequantuminsider.com/2026/11/30/anthropic-finds-theoretical-quantum-attack-on-math-behind-u-s-security-standards/"
@@ -2675,6 +2680,11 @@
   "NRG": [
    {
     "date": "2026-12-30",
+    "text": "收盘 -0.8%：1.2 GW 新电厂的产业面利好没有推动股价，市场可能更看重 2029 年底才投产和 32 亿美元投入（判断）。",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001013871/000110465926141492/tm2632852d1_ex99-1.htm"
+   },
+   {
+    "date": "2026-12-30",
     "text": "产业面 / 基本面偏正：签下 15 年购电协议，在德州新建 1.2 GW 燃气电厂，投资约 32 亿美元，预计满负荷后每年约 5 亿美元调整后 EBITDA；但首台机组 2029 年底才投运，近期利润不变。",
     "url": "https://www.sec.gov/Archives/edgar/data/0001013871/000110465926141492/tm2632852d1_ex99-1.htm"
    }
@@ -2682,8 +2692,20 @@
   "S": [
    {
     "date": "2026-12-30",
+    "text": "情绪面偏正：收盘 +7.7%，低于盘中的 +12.3%；驱动仍是板块事件，不是公司订单。",
+    "url": "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30"
+   },
+   {
+    "date": "2026-12-30",
     "text": "情绪面偏正：随安全板块盘中 +12.3% 至 41.07，没有查到公司自身的消息；处于 2027 前瞻中值~上沿，信号为「回调风险」。",
     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+   }
+  ],
+  "BB": [
+   {
+    "date": "2026-12-30",
+    "text": "情绪面偏正：随安全板块上涨 11.7%，没有查到公司重大公告；基本面数据仍以 12 月 17 日财报为准。",
+    "url": "https://www.ibtimes.com.au/blackberry-shares-jump-cybersecurity-rally-qnx-growth-1882413"
    }
   ]
  },
@@ -2691,7 +2713,7 @@
   "ai": [
    {
     "date": "2026-12-30",
-    "text": "产业面（供电）：德州 129 台燃气轮机的“可移动”许可受到质疑，现场发电的审批风险上升；合规争议可能影响算力上线时间，但需求判断不变（判断）。 NRG 与一家 AI 巨头签下 15 年购电协议，在德州新建 1.2 GW 燃气电厂，长期电力需求再获一份合同确认；网络安全股大涨属于情绪面，尚无对应订单（判断）。 SpaceX 被曝用 Claude 训练 Grok，而 Anthropic 是它的算力大客户，算力收入集中在少数客户的风险更受关注；没有查到合同变更（判断）。"
+    "text": "产业面（供电）：德州 129 台燃气轮机的“可移动”许可受到质疑，现场发电的审批风险上升；合规争议可能影响算力上线时间，但需求判断不变（判断）。 NRG 与一家 AI 巨头签下 15 年购电协议，在德州新建 1.2 GW 燃气电厂，长期电力需求再获一份合同确认；网络安全股大涨属于情绪面，尚无对应订单（判断）。 SpaceX 被曝用 Claude 训练 Grok，而 Anthropic 是它的算力大客户，算力收入集中在少数客户的风险更受关注；没有查到合同变更（判断）。 收盘补充：联储纪要偏鹰，高负债 AI 云公司的资金面压力上升；SK 海力士约 65.3 亿欧元 DUV 订单说明存储扩产仍在推进。"
    },
    {
     "date": "2026-12-29",
@@ -2713,7 +2735,7 @@
   "quantum": [
    {
     "date": "2026-12-30",
-    "text": "一浪、二浪早盘上调后，在 07:42 又退回“尚未启动”和“财报已改善，价格未反映”；连续第二天没能保住上涨广度，也没有查到新的行业催化。"
+    "text": "一浪、二浪早盘上调后，在 07:42 又退回“尚未启动”和“财报已改善，价格未反映”；连续第二天没能保住上涨广度，也没有查到新的行业催化。 收盘补充：IonQ 将于 1 月 4 日纳入标普中盘 400，是资金面的一次性变化，不改变板块浪位。"
    },
    {
     "date": "2026-12-29",
@@ -2803,49 +2825,117 @@
  "daily": [
   {
    "date": "2026-12-30",
-   "market": "（盘前 / 早间增量，完整研判 14:20 发布）【06:28 更新，含 Summizer 新增的 4 篇】隔夜没有改变整体结论的消息。基本面（销量）偏正的是小鹏：2026 年海外交付超过 10 万辆，完成全年目标。产业面（AI 供电）小幅偏负：德州一份最多 129 台燃气轮机的许可申请受到国会议员质疑，文件显示许可费由 SpaceX 支付，现场自建电厂的审批多了一层法律不确定性（判断）。预期面（合规）中性：印尼否认转出口英伟达芯片，这是政府单方表态，没有独立核实。\n\n甲骨文向博通借款、Google 芯片产量、台积电 800 亿美元资本开支和 Gemini 代码被盗，今早仍有大量报道，但主要内容昨天已经写过。资金面仍是“钱贵（紧缩）”，得分 11，10 年期美债 5.06%；情绪面中性，热度 49。今天看联储 12 月会议纪要。\n\n【07:28 更新，含 Summizer 新增的 1 篇】预期面（政策）偏正，直接涉及的是小鹏：中国公布 2027 年购车补贴，不置换旧车、直接买新能源车也能拿车价的 6%，最高 1.3 万元，燃油车退出补贴。补贴规模和起始日期还没有公布，小鹏开盘后仍小幅下跌，市场没有明显反应。情绪面（上涨广度）偏正：量子一浪升到“价格先行，财报待验证”，量子二浪和航天二浪升到“启动初期”。这是开盘约 40 分钟的盘中信号，昨天早盘同样的上调到收盘全部收回，暂不当作趋势确认（判断）。资金面和整体结论不变。\n\n【08:28 更新，含 Summizer 新增的 1 篇】情绪面（上涨广度）转弱：07:28 记录的量子一浪、二浪和航天二浪的上调，07:42 已全部收回；自动驾驶三浪也从“价格先行，财报待验证”退回“尚未启动”。这已是连续第二天早盘上调后收回。预期面多了一项利润质量的提醒：亚马逊的净利润会随 Anthropic 股价波动，但 AWS 的经营利润不受影响。整体结论不变：资金面得分 11，仍是“钱贵（紧缩）”，10 年期美债 5.07%；情绪面中性，热度 47。\n\n【09:29 更新，含 Summizer 新增的 2 篇】产业面（AI 供电）偏正：NRG 与一家未具名的云和 AI 巨头签下 15 年购电协议，将在德州新建 1.2 GW 燃气电厂，总投资约 32 亿美元，说明客户仍愿意为 2029 年以后的电力签长约。情绪面出现分化：网络安全股盘中大涨（SentinelOne +12.3%、Okta +8.0%、CrowdStrike +5.3%），触发因素是怀俄明州因网络攻击进入紧急状态，以及昨天已写过的 Gemini 代码被盗；同一天 StoneX 以估值为由下调 Palo Alto，股价仍创新高。安全股是情绪先行，没有查到对应的新订单（判断）。整体结论不变：资金面得分 11，仍是“钱贵（紧缩）”，10 年期美债 5.06%；情绪面中性，热度 46。\n\n【10:28 更新】预期面（客户关系）偏负，直接涉及的是 SpaceX：据《纽约时报》（Reuters 转述），SpaceX 工程师曾暗中用 Anthropic 的 Claude 训练 Grok，相关访问在 11 月被切断。Anthropic 同时是 SpaceX 的算力大客户，按其上市文件，到 2029 年最多可能支付 1,205 亿美元；目前没有查到这份合同被取消或缩减的报道，所以变化的是续约的不确定性，不是已确认的收入（判断）。SpaceX 盘中 -3.5% 至 149.10。整体结论不变：资金面得分 11，仍是“钱贵（紧缩）”；情绪面热度 45。",
+   "market": "【完整研判，收盘后；已并入今天的 5 次增量，含 Summizer 新增的 1 篇】标普 -0.8% 至 7,331.44，纳指 -0.8% 至 24,729.82，道指 -1.0% 至 49,962.51，连跌三天。今天最重要的是资金面：联储 12 月会议纪要显示，全体官员支持把利率加到 4.00%~4.25%，几乎所有人的基准预测都包含继续加息，多数人认为通胀回落已经停滞，还有少数人愿意考虑一次加息超过 25 个基点。这让“钱贵”持续更久的可能性上升（判断）。\n\n资金面仍是“钱贵（紧缩）”，得分 11：10 年期美债 5.06%，美元指数 106.98，近一年最高位附近。情绪面“中性”，热度 44：VIX 16.8，CNN 恐贪 44（一周前 52），只有 34% 的公司站上 200 日线。浪位没有变化：早盘量子和航天的上调当天全部收回，AI 二浪仍是“价格先行，财报待验证”。\n\n个股分化很大：英伟达 -2.5%，高负债的 AI 云和矿场转型公司普遍跌 5%~8%；网络安全股大涨，Rubrik +10.2%、SentinelOne +7.7%，但走在订单之前（判断）。产业面的好消息来自存储扩产：SK 海力士公告向 ASML 采购约 65.3 亿欧元 DUV 光刻机。\n\n宏观博主（美投，11-28）认为短期最关键的是联储，与今天的资金面读数一致；他当时判断联储若不转向，市场难免恐慌，而目前 VIX 仍不到 17，这一点还没有出现。整体结论：利率没有给出支撑，上涨广度也不足，财报改善还没有传到股价（判断）。接下来看 1 月 1 日前后芯片出口法案生效、1 月 4 日 IonQ 指数调整、1 月 6~9 日 CES、1 月 26~27 日议息会议。",
    "sectors": {
-    "ai": "【06:28】产业面（供电）小幅偏负：德州环境质量委员会（TCEQ）已建议批准 Kleberg 县最多 129 台“可移动”燃气轮机，但尚未正式批准；众议员 Casar 认为可移动许可违反州和联邦要求，要求 1 月 4 日前答复。SpaceX 是否控制申请公司没有得到确认。\n\n产业面（机房）中性偏正：TeraWulf 称，双路 345kV 供电的旧电厂可以基本不装柴油发电机，从而避开超过三年的机组交期。这是公司自述，但说明并网容量的质量和总兆瓦数同样重要（判断）。\n\n产业面（存储）是早期线索：中国公司 Innosilicon（芯动科技）展示把 DRAM 直接叠在逻辑芯片上的产品，标称带宽 32 TB/s，约等于 16 组 HBM4。公司称已是实际产品，但没有公布客户和用途，Tom's Hardware 提醒数字可能有笔误；暂不影响 HBM 需求判断（判断）。\n\n【08:28】预期面（利润质量）偏谨慎，涉及亚马逊：第三方测算，如果 Anthropic 股价跌回上市首日收盘价，亚马逊持股的税前价值会减少约 1,100 亿美元。这类变动记在营业利润之外，不影响现金和 AWS 经营；亚马逊还没有说明上市后是否每季按市价计量。Barron's 今天的标题看好亚马逊 2027 年股价，同时提示 Anthropic 业绩的影响（细节未查证）。\n\n产业面（设备退役）中性：DCD 的一篇观点文章主张，采购服务器时就应定好退役方案。作者从事电子回收，有利益相关，文中也没有给出二手价格。真正影响 GPU 抵押融资的是二手卡成交价和云厂商的折旧年限，目前没有新数据（判断）。\n\n【09:29】产业面（供电）偏正：NRG 的德州电厂约 1 GW 供新数据中心、约 200 MW 供 ERCOT 电网，首台机组 2029 年底投运，2030 年初达到全部合约容量；公司预计满负荷后每年贡献约 5 亿美元调整后 EBITDA。同一客户还在谈另外 2.4 GW，但公司提示未必能签成。设备来自 NRG 此前与 GE Vernova、TIC 的合作所锁定的产能，公告没有说这是 GE Vernova 的新订单。\n\n情绪面（安全）升温，预期面分化：怀俄明州州长宣布紧急状态，州政府系统遭攻击，部分居民信息被盗，工资系统受影响；官员称黑客使用了 AI 工具，攻击者身份未公布。BofA 恢复覆盖 Okta，给出买入评级和 250 美元目标价，但盘中 261.93 已高于这个目标价；StoneX 把 Palo Alto 从买入降到持有，并撤回 400 美元目标价。Okta、CrowdStrike、SentinelOne 都处于「回调风险」，涨幅走在订单和 ARR 数据之前（判断）。\n\n产业面（agent 安全）小幅偏正：未上市的 Entrust 收购 PlainID，把实时授权并入身份安全平台，金额未披露。老牌厂商继续收购 agent 安全的单点能力，Okta 等身份厂商面临补齐同类功能的压力（判断）。\n\n【10:28】预期面（算力客户集中）偏负，涉及 SpaceX：据《纽约时报》对十多名现任和前任员工的采访（转述），工程师用 Claude 的回答改进 Grok 超过一年，违反 Anthropic 禁止用其模型开发竞品的条款。参与 Grok 训练的人员据称被永久禁用，特斯拉工程师的访问受牵连，几天后恢复。SpaceX 和特斯拉没有回应；Anthropic 的回应，Reuters 写“未立即回复”，Electrek 写“拒绝置评”。据 Trending Topics，Anthropic 占 SpaceX 三季度收入的 34.5%，合同的首个不可取消期在 2027 年初结束，之后任一方可提前 90 天通知退出；这两点只见于这一家来源，没有核对上市文件。（利益相关：本站文字由 Anthropic 的 Claude 协助整理。）\n\n产业面（出口合规）中性，涉及英伟达：据 Tom's Hardware 转述《金融时报》，中国公司 Gate of the Era 一边经营芜湖的数据中心项目，一边被指售出约 4 亿美元的禁售 B200；公司否认卖过 B200。相关销售指控在 2025 年 7 月已有报道，这次的新内容主要是它的正规业务，不改变对英伟达的判断（判断）。",
-    "quantum": "【06:28】资金面小幅偏正，金额都不大：加州宣布 3,000 万美元量子投资，其中 600 万美元给 UC San Diego 建创新中心，重点是让更多研究者用上量子系统，没有公布采用哪家的机器；欧盟签下 2,500 万欧元合同，用一颗微型卫星测试量子密钥分发，周期 42 个月。后者属于量子通信，与量子计算机的进展无关。两件事都不改变上市量子公司的近期收入（判断）。\n\n【07:28】情绪面偏正，待收盘确认：一浪升到“价格先行，财报待验证”，二浪升到“启动初期”；盘中 IonQ +4.1%、Rigetti +2.2%、D-Wave +1.6%，没有查到新的行业催化。产业面没有变化：The Quantum Insider 的 2027 年预测认为，量子处理器会更多接入现有超算中心，但不太可能出现戏剧性的量子优势；后量子密码和并购会更活跃。这是媒体预测，不是订单；科技巨头收购量子公司的说法也没有对应到具体交易（判断）。\n\n【08:28】情绪面回落：一浪退回“尚未启动”，二浪退回“财报已改善，价格未反映”，07:28 的上调作废。一浪站上 50 日线的公司占 50%，低于 55% 的门槛；IonQ 仍涨 3.4%，Rigetti 和 D-Wave 已转跌 0.6% 和 1.7%，板块内部没有跟上。",
-    "robotics": "【08:28】情绪面继续降温：Agility Robotics 盘中 -8.9% 至 13.40，连续第三个交易日大幅下跌，没有查到当天的公司公告。下一个可验证的节点是 1 月 6~9 日 CES 上的 Digit 5 样机演示；产业面没有变化。",
-    "aerospace": "【06:28】产业面小幅偏正：欧盟把 2,500 万欧元的卫星量子密钥验证合同授予 Thales Alenia Space 西班牙公司牵头的五家联合体，可不经招标追加最多 1,250 万欧元；金额分到五家、42 个月，对集团业绩影响很小（判断）。监管面对 SpaceX 小幅偏负：德州燃气轮机许可受到质疑，影响的是 AI 算力供电，不是发射业务（判断）。\n\n【07:28】情绪面偏正，待收盘确认：二浪从“财报已改善，价格未反映”升到“启动初期”，新满足的条件是上涨广度；没有查到新的订单催化。\n\n【08:28】情绪面回落：二浪退回“财报已改善，价格未反映”，07:28 的上调作废；财报类条件没有变化，缺的仍是上涨广度。",
-    "autonomous": "【06:28】基本面（销量）偏正，只涉及小鹏：2026 年海外交付首次超过 10 万辆，比 2025 年的 45,008 辆增长约 122%；公司计划 2027 年在海外推出五款车，并让海外销量再翻一倍以上。这是整车销量，不是自动驾驶收入。\n\n【07:28】预期面（政策）偏正，影响的是中国整车销量，不是自动驾驶收入：2027 年补贴中，报废旧车买新能源车补 12%（最高 2 万元），置换补 8%（最高 1.5 万元），两项与 2026 年相同；新增不置换直接购买补 6%（最高 1.3 万元），并首次纳入皮卡。因为有封顶，车价越低，补贴占比越高。德意志银行据此把小鹏列为首要受益者，其后是零跑和比亚迪，对理想、蔚来的看法较为分化；但它仍预计 2027 年中国国内乘用车零售下降 3%，补贴更像是托底，而不是带来新一轮增长（判断）。\n\n【08:28】情绪面偏弱：三浪从“价格先行，财报待验证”退回“尚未启动”，上涨广度不再达标；毛利率和 EBITDA 利润率仍达标。三浪样本只有几家公司，信号容易来回跳动（判断）。"
+    "ai": "产业面（设备）偏正：SK 海力士向 ASML 采购约 65.3 亿欧元 DUV 光刻机，分批交付到 2028 年底，说明存储厂仍在按多年需求扩产；但扩产也会增加 2028 年前后的供给（判断）。\n\n资金面（融资链）偏负：联储纪要偏鹰，CoreWeave -4.7%、IREN -7.6%、TeraWulf -7.7%，没有查到当天有客户取消合同。Summizer 今天的文章补充了甲骨文向供应商借款的条款：最多 157 亿美元、利率 5.5%、以所购设备抵押。这笔授信 12 月中旬已在文件里披露，不是新增资金；出借方是博通、用途是 OpenAI 芯片，仍只见于媒体报道。\n\n产业面（供电）方向不一：NRG 签下 15 年购电协议，在德州新建 1.2 GW 燃气电厂，偏正；与 SpaceX 有关的 129 台燃气轮机许可受到议员质疑，偏负。\n\n情绪面（安全）过热：Gemini 代码被盗和怀俄明州网络攻击推动安全股大涨，Okta、CrowdStrike、SentinelOne、Rubrik 都处于「回调风险」。\n\n预期面（算力客户）说法有分歧：《纽约时报》称 SpaceX 工程师违规用 Claude 训练 Grok；马斯克说访问是他主动切断的，用量“微不足道”，并称特斯拉上周与 Anthropic 签了长期协议，Anthropic 尚未宣布。没有查到算力合同变更。（利益相关：本站文字由 Anthropic 的 Claude 协助整理。）",
+    "quantum": "资金面偏正，只涉及 IonQ：1 月 4 日开盘前纳入标普中盘 400，收盘 +5.8%；这是一次性的被动买盘，不是订单（判断）。情绪面：Arqit +17.9%，随安全股上涨，没有查到公司公告；有报道把它写成纳入指数的公司，经核对，纳入的是 IonQ。加州 3,000 万美元量子投资和欧盟 2,500 万欧元量子密钥卫星合同金额都不大。一浪仍是“尚未启动”，二浪仍是“财报已改善，价格未反映”。",
+    "robotics": "无重要新信息。情绪面继续降温：Agility Robotics -9.6% 至 13.30，没有查到当天的公司公告；下一个验证点是 1 月 6~9 日 CES 的 Digit 5 样机演示。USA Rare Earth -8.4%，回吐了 12 月 28 日的部分涨幅。",
+    "aerospace": "产业面小幅偏正：Thales Alenia Space 西班牙公司牵头拿到欧盟 2,500 万欧元卫星合同，对集团业绩影响很小（判断）。SpaceX -2.3%，压力来自 AI 业务的客户关系和德州供电许可，不是发射业务（判断）。一浪、二浪都是“财报已改善，价格未反映”：财报四项全部达标，缺的是相对强度和上涨广度。",
+    "autonomous": "基本面（销量）和预期面（政策）偏正，直接涉及小鹏：2026 年海外交付超过 10 万辆，中国 2027 年补贴新增“不置换也能领”一档；两者都是整车销量，不是自动驾驶收入。产业面：据报道，特斯拉 Robotaxi 车队自动驾驶里程超过 2,000 万英里（仅见标题，未核实）；Waymo 因风暴暂停洛杉矶和湾区服务，说明恶劣天气仍限制运营时间（判断）。三浪都是“尚未启动”。"
    },
    "watch": [
     {
-     "t": "XPEV",
-     "why": "2026 年海外交付超过 10 万辆，全年目标完成。接下来看 1 月初公布的 12 月总交付能否达到四季度指引所需的约 5.9 万~6.4 万辆，以及海外占比上升能否改善毛利率。12-29 收盘 9.31，2027 前瞻区间 8.50 / 10.23 / 12.90，处于下沿~中值。 2027 年新能源车补贴新增“不置换也能领”一档，德意志银行把它列为首要受益者；看地方细则的起始日期和资金规模。盘中 -0.8% 至 9.24，2027 前瞻区间更新为 8.46 / 10.12 / 12.66，仍处于下沿~中值。"
+     "t": "ASML",
+     "why": "SK 海力士约 65.3 亿欧元的 DUV 订单抬高了 2027~2028 年的能见度；看 1 月 27 日财报如何说明 MATCH 法案对中国收入的影响。信号为「关注买点」。 收盘 1367.67（-0.5%），2027 前瞻区间 824.57 / 1675.05 / 2439.68，处于下沿~中值。"
+    },
+    {
+     "t": "NVDA",
+     "why": "联储纪要后领跌；看芯片出口法案生效后，公司是否调整对华收入假设。信号为「关注买点」，但政策和竞争压力没有解除（判断）。 收盘 136.67（-2.5%），2027 前瞻区间 92.57 / 167.39 / 245.64，处于下沿~中值。"
     },
     {
      "t": "SPCX",
-     "why": "看 TCEQ 是否在 1 月 4 日前答复，以及 129 台燃气轮机的许可能否签发；它与申请公司的关系尚未确认。12-29 收盘 154.50，2027 前瞻区间 10.65 / 166.40 / 627.90，处于下沿~中值。【10:28】另看 Anthropic 算力合同在 2027 年初之后是否续留。盘中 149.10（-3.5%），2027 前瞻区间更新为 0 / 162.75 / 619.53，仍处于下沿~中值。"
+     "why": "看 Anthropic 算力合同在 2027 年初之后是否续留，以及德州燃气轮机许可能否在 1 月 4 日前得到答复。马斯克与《纽约时报》对切断访问的说法不一致。 收盘 151.0（-2.3%），2027 前瞻区间 0.0 / 163.79 / 623.46，处于下沿~中值。"
     },
     {
      "t": "WULF",
-     "why": "看 CB-5 能否在 2027 年初按期上线，以及肯塔基项目的融资成本。12-29 收盘 10.61，2027 前瞻区间 5.93 / 14.62 / 26.27，处于下沿~中值。"
+     "why": "利率上行直接抬高在建项目的融资成本；看 CB-5 能否在 2027 年初按期上线。 收盘 9.79（-7.7%），2027 前瞻区间 5.34 / 13.6 / 24.67，处于下沿~中值。"
     },
     {
-     "t": "AMZN",
-     "why": "看四季度财报如何计量 Anthropic 持股，以及 AWS 经营利润能否单独支撑预期。盘中 273.54，2027 前瞻区间 142.99 / 223.90 / 352.31，处于中值~上沿。"
+     "t": "IONQ",
+     "why": "1 月 4 日纳入标普中盘 400；看被动买盘结束后，股价能否由订单和收入支撑。 收盘 33.92（+5.8%），2027 前瞻区间 17.83 / 28.14 / 40.09，处于中值~上沿。"
     },
     {
-     "t": "AGLT",
-     "why": "连续三个交易日大跌后，看 1 月 6~9 日 CES 的 Digit 5 样机演示能否带来订单细节。盘中 13.40，2027 前瞻区间 1.26 / 11.00 / 42.20，处于中值~上沿。"
+     "t": "ARQQ",
+     "why": "两天大涨没有对应公告：2026 财年收入只有 99 万美元，公司称现金约可用 20 个月；看 1 月可能公布的投标结果。 收盘 22.73（+17.9%），没有可用的 2027 前瞻区间。"
     },
     {
-     "t": "PANW",
-     "why": "StoneX 下调到持有后股价仍创新高，看二季度财报的有机增速能否接住估值：StoneX 预计收入增速从本财年上半年的约 38% 降到下半年的 18%。盘中 531.44，2027 前瞻区间 637.12 / 862.02 / 1154.06，低于下沿；但区间用了 151~262 倍市盈率，可靠性低（判断）。"
+     "t": "BB",
+     "why": "涨幅来自安全板块联动和 CES 预期；QNX 四季度收入指引 8,500 万~8,900 万美元，低于三季度的 9,270 万。信号为「回调风险」。 收盘 14.46（+11.7%），2027 前瞻区间 6.98 / 11.84 / 18.15，处于中值~上沿。"
     },
     {
-     "t": "OKTA",
-     "why": "看安全事件能否转化为收入加速：公司给出的四季度收入增速指引只有 10%~11%。盘中 +8.0% 至 261.93，2027 前瞻区间 150.17 / 214.40 / 364.16，处于中值~上沿，信号为「回调风险」。"
+     "t": "S",
+     "why": "看事件热度能否变成新增 ARR：三季度净新增 ARR 5,800 万美元，四季度收入指引增速约 20%。信号为「回调风险」。 收盘 39.41（+7.7%），2027 前瞻区间 18.52 / 32.26 / 53.79，处于中值~上沿。"
     },
     {
      "t": "NRG",
-     "why": "看同一客户另外 2.4 GW 能否签成，以及 1.2 GW 项目的许可、并网和税收协议进度；首台机组要到 2029 年底。盘中 107.69（+0.1%），2027 前瞻区间 91.22 / 131.89 / 196.45，处于下沿~中值。"
+     "why": "看同一客户另外 2.4 GW 能否签成，以及 1.2 GW 项目的许可和并网；首台机组要到 2029 年底。 收盘 106.74（-0.8%），2027 前瞻区间 90.41 / 130.73 / 194.72，处于下沿~中值。"
+    },
+    {
+     "t": "XPEV",
+     "why": "看 12 月交付能否达到四季度指引所需的约 5.9 万~6.4 万辆，以及 2027 年补贴的地方细则。 收盘 9.15（-1.7%），2027 前瞻区间 8.38 / 10.02 / 12.54，处于下沿~中值。"
     }
    ],
    "sources": [
+    [
+     "Bloomberg：联储纪要显示全体官员支持 12 月加息",
+     "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike"
+    ],
+    [
+     "Reuters（KELO 转载）：联储 12 月会议纪要",
+     "https://kelo.com/2026/12/30/fed-minutes-to-detail-debate-over-inflation-longer-term-economic-changes/"
+    ],
+    [
+     "Yahoo Finance：12-30 美股指数收盘",
+     "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html"
+    ],
+    [
+     "Unusual Whales：12-30 收盘与安全股涨幅",
+     "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30"
+    ],
+    [
+     "CNBC：12-30 市场直播",
+     "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html"
+    ],
+    [
+     "SK 海力士 6-K（SEC）：DUV 设备采购",
+     "https://www.sec.gov/Archives/edgar/data/0002120882/000119312526513909/d525747d6k.htm"
+    ],
+    [
+     "MLQ：SK 海力士采购 ASML DUV 的交付安排",
+     "https://mlq.ai/news/sk-hynix-to-buy-694b-in-asml-duv-lithography-scanners-over-two-years-lifting-2026-orders-past-21t-won/"
+    ],
+    [
+     "Reuters（SRN 转载）：马斯克称是自己切断 Anthropic",
+     "https://srnnews.com/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports/"
+    ],
+    [
+     "Stock Analysis：马斯克反驳报道并称特斯拉签长期协议",
+     "https://stockanalysis.com/news/musk-says-he-cut-off-anthropic-claude/"
+    ],
+    [
+     "SiliconANGLE：甲骨文向博通借款",
+     "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/"
+    ],
+    [
+     "Ultrathink：两家公司文件中的贷款条款与未证实部分",
+     "https://ultrathink.ai/news/oracle-broadcom-15-7-billion-jalapeno-loan-reported"
+    ],
+    [
+     "FourWeekMBA：AI 数据中心股 12-30 下跌",
+     "https://fourweekmba.com/coreweave-iren-terawulf-6-ai-data-center-stocks-lose-billions-december-30-2026/"
+    ],
+    [
+     "标普指数调整公告（Yahoo 转载）：IonQ 纳入中盘 400",
+     "https://finance.yahoo.com/markets/stocks/articles/flex-set-join-p-500-225400172.html"
+    ],
+    [
+     "GuruFocus：Arqit 随安全股上涨",
+     "https://www.gurufocus.com/news/9275684/why-arqit-quantum-arqq-stock-is-soaring-today-cybersecurity-peers-rally"
+    ],
+    [
+     "IBTimes：黑莓随安全板块上涨",
+     "https://www.ibtimes.com.au/blackberry-shares-jump-cybersecurity-rally-qnx-growth-1882413"
+    ],
     [
      "DCD：德州议员质疑与 SpaceX 有关的燃气电厂许可",
      "https://www.datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant/"
@@ -5486,7 +5576,7 @@
    }
   }
  ],
- "updated": "2026-12-30T12:27",
+ "updated": "2026-12-30T14:26",
  "trend": {
   "NVDA": {
    "date": "2026-12-29",
@@ -8460,9 +8550,9 @@
    ]
   },
   "ASML": {
-   "date": "2026-12-27",
+   "date": "2026-12-30",
    "dir": "分化",
-   "text": "顺风：AI 带动先进制程与存储扩产，EUV 仍无替代。逆风：MATCH 法案将随出口管制法案在 1 月 1 日前后自动成为法律，盟国有 150 天跟进。受管制设备的对华销售按推定拒绝处理，维修需要许可证，但没有推定拒绝。收入影响的估计不一：JPMorgan 约 10%，另有分析为 12%~15%。荷兰首相称法案“不必要、不明智”。判断：长期需求顺风，未来半年的预期面由政策主导，方向维持“分化”。",
+   "text": "顺风：AI 带动先进制程与存储扩产，EUV 仍无替代。逆风：MATCH 法案将随出口管制法案在 1 月 1 日前后自动成为法律，盟国有 150 天跟进。受管制设备的对华销售按推定拒绝处理，维修需要许可证，但没有推定拒绝。收入影响的估计不一：JPMorgan 约 10%，另有分析为 12%~15%。荷兰首相称法案“不必要、不明智”。判断：长期需求顺风，未来半年的预期面由政策主导，方向维持“分化”。 12-30：SK 海力士公告采购约 65.3 亿欧元 DUV 光刻机，交付到 2028 年底，非中国需求的能见度提高；对华限制没有变化，判断维持“分化”。",
    "miss": "前瞻区间没有反映：中国收入在法案通过后的断崖（含服务收入）、中国本土光刻替代加速的长期份额损失，以及半导体资本开支周期在 2028 年放缓的可能（判断）。",
    "watch": "荷兰是否跟进以及 150 天期限；维修和零件许可的执行口径；1 月 27 日财报的中国收入占比、订单与 2027 年收入指引。",
    "src": [
@@ -8489,6 +8579,10 @@
     [
      "EU Insider：维修条款与 150 天期限（12-10）",
      "https://www.euinsider.eu/news/match-act-ndaa-asml-netherlands-nvidia-smuggling-2026"
+    ],
+    [
+     "SK 海力士 6-K：DUV 采购",
+     "https://www.sec.gov/Archives/edgar/data/0002120882/000119312526513909/d525747d6k.htm"
     ]
    ]
   },
@@ -9708,6 +9802,126 @@
     [
      "Finviz：Upstart EPS 不及预期并下调指引",
      "https://finviz.com/news/414486/upstart-misses-on-eps-and-cuts-guidance-as-macro-pressure-hits-balance-sheet-income-despite-record-contribution-profit"
+    ]
+   ]
+  },
+  "NRG": {
+   "date": "2026-12-30",
+   "dir": "顺风",
+   "text": "顺风：AI 数据中心愿意签长期购电合同，公司拿到 15 年协议，在德州新建 1.2 GW 燃气电厂，预计满负荷后每年约 5 亿美元调整后 EBITDA。逆风：投资约 32 亿美元，首台机组 2029 年底才投运。判断：方向向上，但兑现集中在 2029 年以后。",
+   "miss": "2027 前瞻区间基本不含新电厂的贡献；也没有反映施工超支、并网延误、单一客户集中，以及 5% 以上长期利率对项目回报的侵蚀（判断）。",
+   "watch": "另外 2.4 GW 是否签约、项目许可与并网进度、净负债与资本开支、已签约数据中心容量。",
+   "src": [
+    [
+     "NRG 公告：1.2 GW 电厂与 15 年购电协议",
+     "https://www.sec.gov/Archives/edgar/data/0001013871/000110465926141492/tm2632852d1_ex99-1.htm"
+    ]
+   ]
+  },
+  "BB": {
+   "date": "2026-12-30",
+   "dir": "分化",
+   "text": "顺风：车载与机器人底层软件 QNX 三季度收入约 9,270 万美元，同比 +35%，全年指引上调到 3.30 亿~3.34 亿美元。逆风：安全通信业务指引小幅下调到 2.59 亿~2.63 亿美元，QNX 四季度指引环比回落。判断：业务在变好，但近一个月 +51% 主要是情绪推动。",
+   "miss": "前瞻区间按整家公司算，没有拆开高增长的 QNX 和留存承压的安全业务；汽车产量下滑、车厂转用其他系统的风险也没有反映（判断）。",
+   "watch": "QNX 收入与订单积压、安全通信业务的净留存率、CES 之后是否有机器人客户的量产合同。",
+   "src": [
+    [
+     "BlackBerry 2027 财年三季度业绩",
+     "https://www.stocktitan.net/news/BB/black-berry-reports-third-quarter-fiscal-year-2027-l9s3jg6gezhg.html"
+    ],
+    [
+     "IBTimes：黑莓 12-30 上涨原因",
+     "https://www.ibtimes.com.au/blackberry-shares-jump-cybersecurity-rally-qnx-growth-1882413"
+    ]
+   ]
+  },
+  "S": {
+   "date": "2026-12-30",
+   "dir": "分化",
+   "text": "顺风：三季度 ARR 12.76 亿美元，同比 +21%，净新增 ARR 5,800 万美元，创三季度新高；非 GAAP 经营利润率 14%，AI 攻击增多推高安全预算的讨论。逆风：GAAP 经营利润率仍是 -13.1%，四季度收入指引增速约 20%，没有明显加速。判断：经营在改善，股价走得更快。",
+   "miss": "前瞻区间按非 GAAP 盈利计算，没有反映股权激励的稀释、与 CrowdStrike 和微软的价格竞争，以及安全事件热度退去后的估值回落（判断）。",
+   "watch": "净新增 ARR 增速、GAAP 经营亏损、大客户数量、2028 财年首次指引。",
+   "src": [
+    [
+     "SentinelOne 2027 财年三季度业绩（SEC）",
+     "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000062/sentineloneq327exhibit991.htm"
+    ],
+    [
+     "Unusual Whales：12-30 安全股涨幅",
+     "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30"
+    ]
+   ]
+  },
+  "ARQQ": {
+   "date": "2026-12-30",
+   "dir": "分化",
+   "text": "顺风：后量子加密迁移和国防需求在增加，公司 10 月随联合体拿到 NATO 安全网络合同。逆风：2026 财年收入只有 99 万美元，经营亏损 5,490 万美元，中东一份重要合同已停止确认收入。判断：产业方向向上，但公司还没有证明能把需求变成规模收入。",
+   "miss": "没有可用的前瞻估值区间；需要留意的是增发稀释（9 月底现金约 5,100 万美元，公司称约可用 20 个月）、单一合同中断，以及标准算法由大厂免费集成的竞争（判断）。",
+   "watch": "14 项投标的中标结果、NATO 合同金额、半年收入、现金余额。",
+   "src": [
+    [
+     "Arqit 2026 财年业绩",
+     "https://ir.arqit.uk/news-events/press-releases/detail/137/arqit-quantum-inc-announces-financial-results-for-fiscal-year-2026"
+    ],
+    [
+     "GuruFocus：Arqit 12-30 上涨",
+     "https://www.gurufocus.com/news/9275684/why-arqit-quantum-arqq-stock-is-soaring-today-cybersecurity-peers-rally"
+    ]
+   ]
+  },
+  "HMC": {
+   "date": "2026-12-30",
+   "dir": "分化",
+   "text": "顺风：摩托车和北美混动支撑利润，上半财年经营利润 6,487 亿日元，同比 +48.1%，全年预测从 6,500 亿上调到 7,800 亿日元。逆风：上半财年电动车相关损失 4,848 亿日元，中国业务疲软，公司提示下半年有成本和地缘风险。判断：混动现金流在为电动车收缩买单。",
+   "miss": "前瞻区间按盈利恢复计算，没有反映：下一代电动车落后后的份额损失、中国市场继续萎缩、日元升值，以及电动车损失超出全年 5,200 亿日元预算的可能（判断）。",
+   "watch": "北美混动销量、摩托车利润率、下半财年电动车损失是否约 350 亿日元、中国销量。",
+   "src": [
+    [
+     "Investing.com：本田上半财年业绩会纪要",
+     "https://www.investing.com/news/transcripts/earnings-call-transcript-honda-posts-strong-h1-profit-but-shares-slip-on-china-ev-losses-h1-2026-93CH-5016028"
+    ]
+   ]
+  },
+  "HTLD": {
+   "date": "2026-12-30",
+   "dir": "分化",
+   "text": "顺风：行业运力收缩，客户价格改善，三季度经营比率（成本占收入，越低越好）从 103.7% 降到 98.7%，净利润转正到 100 万美元。逆风：收入 1.795 亿美元，同比 -8.7%，燃油、维修和人工成本上升。判断：周期在见底，但盈利仍很薄。",
+   "miss": "前瞻 EPS 假设运价继续回升；基数极低时，小幅成本变化就会让 EPS 大幅偏离。公司长期目标是经营比率 85%，距离还很远（判断）。",
+   "watch": "2027 年合同续约涨幅、经营比率能否低于 95%、收入是否止跌、油价。",
+   "src": [
+    [
+     "Heartland 三季度业绩（SEC）",
+     "https://www.sec.gov/Archives/edgar/data/0000799233/000079923326000045/htld2026q3earningsrelease.htm"
+    ]
+   ]
+  },
+  "SNDR": {
+   "date": "2026-12-30",
+   "dir": "顺风",
+   "text": "顺风：三季度整车运输经营利润 4,370 万美元，同比 +121%，每车每周收入 +8%；多式联运经营利润 +35%。公司把全年调整后 EPS 指引上调到 1.00~1.10 美元，并称运价还有上行空间。逆风：物流业务经营比率 100%，几乎不赚钱。判断：运价周期向上，业务结构比单一整车公司更稳。",
+   "miss": "前瞻区间没有反映运力重新进入后运价回落、理赔成本上升，以及消费和工业货量走弱的风险（判断）。",
+   "watch": "1 月 28 日前后的四季度财报、2027 年 EPS 指引、每车每周收入、物流业务经营比率。",
+   "src": [
+    [
+     "Schneider 三季度业绩（SEC）",
+     "https://www.sec.gov/Archives/edgar/data/0001692063/000169206326000058/a2026q3exhibit991earnings.htm"
+    ]
+   ]
+  },
+  "VECO": {
+   "date": "2026-12-30",
+   "dir": "分化",
+   "text": "顺风：最新一季收入同比 +26%，与 Axcelis 的合并若完成，产品线更宽（判断），监管审批只差中国市场监管总局。逆风：完成时间从 2026 年下半年推迟到 2027 年一季度，出口管制升级时审批更难预测（判断）。股价短期主要跟随合并进度（判断）。",
+   "miss": "前瞻区间按独立公司计算，没有反映换股合并后股价与 Axcelis 绑定、审批被否或附条件、合并后对中国收入的依赖，以及整合成本（判断）。",
+   "watch": "中国审批结果、美国反垄断许可重新申报、合并完成日期、先进封装订单。",
+   "src": [
+    [
+     "Axcelis 三季度 10-Q：仅剩中国审批",
+     "https://www.sec.gov/Archives/edgar/data/0001113232/000110465926123333/acls-20260930x10q.htm"
+    ],
+    [
+     "TokenPost：合并目标推迟到 2027 年一季度",
+     "https://www.tokenpost.com/news/business/47075"
     ]
    ]
   }
