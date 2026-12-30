@@ -3466,3 +3466,6 @@
 {"ts": "2026-12-30T16:08:23+00:00", "title": "💥 AGLT 单日 -8.1%", "body": "Agility Robotics, Inc. 收于 13.52。信号：中性。", "priority": "low", "sent": true}
 {"ts": "2026-12-30T16:08:23+00:00", "title": "💥 INVZ 单日 -8.8%", "body": "Innoviz Technologies Ltd. 收于 2.12。信号：观察。", "priority": "low", "sent": true}
 {"ts": "2026-12-30T16:08:23+00:00", "title": "💥 KSCP 单日 -9.4%", "body": "Knightscope, Inc. 收于 0.35。信号：观察。", "priority": "low", "sent": true}
+{"ts": "2026-12-30T17:07:12+00:00", "title": "🟢 ASX 进入「关注买点」", "body": "ASE Technology Holding Co., Ltd：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 44；处于52周区间的 47% 位置；偏离200日线 -14%", "priority": "high", "sent": true}
+{"ts": "2026-12-30T17:12:15+00:00", "title": "🟢 ASML 进入「关注买点」", "body": "ASML Holding N.V. - New York Re：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 50；处于52周区间的 33% 位置；偏离200日线 -14%", "priority": "high", "sent": true}
+{"ts": "2026-12-30T17:12:15+00:00", "title": "🚀 SAIL 单日 +8.2%", "body": "SailPoint, Inc. 收于 30.52。信号：回调风险。", "priority": "low", "sent": true}
