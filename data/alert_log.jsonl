@@ -3540,3 +3540,9 @@
 {"ts": "2026-12-31T19:10:22+00:00", "title": "🔴 CACI 进入「回调风险」", "body": "CACI International, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 57；处于52周区间的 92% 位置；偏离200日线 +23%", "priority": "normal", "sent": true}
 {"ts": "2026-12-31T19:10:22+00:00", "title": "🔴 CHPT 进入「回调风险」", "body": "ChargePoint Holdings, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 54；处于52周区间的 79% 位置；偏离200日线 +48%", "priority": "normal", "sent": true}
 {"ts": "2026-12-31T19:12:53+00:00", "title": "🌊 自动驾驶 三浪：价格先行，财报待验证", "body": "此前：尚未启动。已满足：上涨广度、毛利率（产品力）、EBITDA 利润率（经营效率）", "priority": "high", "sent": true}
+{"ts": "2026-12-31T19:37:46+00:00", "title": "🟢 TKR 进入「关注买点」", "body": "Timken Company (The)：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 46；处于52周区间的 37% 位置；偏离200日线 -10%", "priority": "high", "sent": true}
+{"ts": "2026-12-31T19:37:47+00:00", "title": "🟢 WDC 进入「关注买点」", "body": "Western Digital Corporation：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 53；处于52周区间的 31% 位置；偏离200日线 -19%", "priority": "high", "sent": true}
+{"ts": "2026-12-31T20:09:27+00:00", "title": "🌊 AI 二浪：启动初期", "body": "此前：价格先行，财报待验证。已满足：相对强度、收入增速、EBITDA 利润率（经营效率）、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-31T20:09:27+00:00", "title": "🔴 PRCT 进入「回调风险」", "body": "PROCEPT BioRobotics Corporation：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 61；处于52周区间的 73% 位置；偏离200日线 +30%", "priority": "normal", "sent": true}
+{"ts": "2026-12-31T20:13:09+00:00", "title": "🌊 AI 二浪：价格先行，财报待验证", "body": "此前：启动初期。已满足：相对强度、收入增速、RPO（长期大单）", "priority": "high", "sent": true}
+{"ts": "2026-12-31T20:13:09+00:00", "title": "💥 DDD 单日 -8.0%", "body": "3D Systems Corporation 收于 1.36。信号：弱势。", "priority": "low", "sent": true}
