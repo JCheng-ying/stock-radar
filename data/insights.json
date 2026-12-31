@@ -14293,5 +14293,325 @@
     ]
    }
   ]
+ },
+ "ai/rack/cable": {
+  "updated": "2026-12-31",
+  "note": "这里其实是两门生意：机柜内部的无源铜缆背板（安费诺、泰科），和机柜之间带芯片的有源铜缆（Credo、Astera，Marvell 新加入）。Vera Rubin 的托盘内部取消了线缆，但机柜背部仍有 4 个线缆模块、约 5,000 根铜缆。再下一代 Kyber 改用电路板中背板，会减少线缆用量；英伟达说 2027 年，SemiAnalysis 据报道认为要到 2028 年。精炼铜关税 1 月 1 日生效，可能抬高材料成本（判断）。",
+  "companies": {
+   "APH": {
+    "products": "Paladin HD2 背板连接器、NVLink 线缆模块",
+    "what": "把一个机柜里的几十颗 GPU 连成一台大计算机。每次插拔托盘都靠它对准上千个触点，信号不能出错。",
+    "diff": "AI 机柜背板的主要供应商，规模最大：三季度 IT 数据通信收入同比 +117%，占公司收入 48%，其中约四分之三来自 AI。风险是 Kyber 改用中背板后线缆价值下降，连接器可能补回一部分（判断）。",
+    "ties": "英伟达 NVL72 机柜（据拆解报告，公司未点名客户）；也为 Marvell 的有源电缆做制造。",
+    "src": [
+     [
+      "Investing.com：安费诺三季度电话会",
+      "https://www.investing.com/news/transcripts/earnings-call-transcript-amphenol-tops-q3-2026-estimates-as-ai-demand-surges-93CH-4980430"
+     ],
+     [
+      "BigGo：Vera Rubin 机柜拆解",
+      "https://finance.biggo.com/news/YTE6b54BoicNoOgC7T_y"
+     ],
+     [
+      "Webull（24/7 Wall St.）：Marvell 推出有源电缆",
+      "https://www.webull.com/news/16063835780908032"
+     ]
+    ]
+   },
+   "TEL": {
+    "products": "STRADA Whisper Ultra 336G 背板、224G 有源电缆",
+    "what": "做机柜里的高速插头和线缆，也做供电连接，让服务器托盘可以像抽屉一样插拔。",
+    "diff": "产品线覆盖铜缆、近封装光学和供电，押注比较分散。数字数据网络收入单季 9.49 亿美元，同比 +34%；预计 2027 财年再增加 10 亿美元以上，主要来自 AI。体量明显小于安费诺的同类业务。",
+    "ties": "没有查到公司确认的 NVL72 份额；有第三方说法称它是备选供应商，未经证实。",
+    "src": [
+     [
+      "泰科电子：OCP 2026 展品",
+      "https://www.te.com/en/about-te/news-center/ocp-2026.html"
+     ],
+     [
+      "泰科电子 2026 财年四季度业绩（SEC）",
+      "https://www.sec.gov/Archives/edgar/data/0001385157/000110465926119326/tel-ex99d1.htm"
+     ],
+     [
+      "Yahoo：泰科四季度电话会要点",
+      "https://finance.yahoo.com/markets/stocks/articles/te-connectivity-tel-said-q4-080423832.html"
+     ]
+    ]
+   },
+   "CRDO": {
+    "products": "ZeroFlap 有源铜缆（AEC）、1.6T 有源光缆 ALC（开发中）",
+    "what": "普通铜线跑高速信号时传不远。它在线缆两端加芯片，把信号修复后再送出去，用来连接相邻机柜，比光模块省电，也更少断线。",
+    "diff": "有源铜缆的领先者，单季约出货 100 万根，收入 5.40 亿美元，同比 +102%。弱点是集中：一家客户约占收入一半。Marvell 12 月推出同类成品线缆，价格和份额都会受考验（判断）。",
+    "ties": "据报道客户包括亚马逊、微软和 xAI；公司只披露大客户占比。",
+    "src": [
+     [
+      "Credo 2027 财年二季度业绩（SEC）",
+      "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm"
+     ],
+     [
+      "BigGo：Credo 业绩会",
+      "https://finance.biggo.com/news/US_CRDO_2026-12-01"
+     ],
+     [
+      "Webull（24/7 Wall St.）：Marvell 推出有源电缆",
+      "https://www.webull.com/news/16063835780908032"
+     ]
+    ]
+   },
+   "ALAB": {
+    "products": "Aries 6 智能线缆模块（PCIe 6）、Taurus 以太网线缆模块",
+    "what": "提供装进线缆里的信号修复芯片和模块，让 GPU、处理器和交换机之间的铜线可以更长，PCIe 6 线缆最长 7 米。",
+    "diff": "多数情况下不卖整根线，而是把模块交给线缆厂装配；自家的 Scorpio 交换芯片已成为最大产品线，线缆只是其中一部分。三季度收入 5.85 亿美元，同比 +154%。",
+    "ties": "与 Molex 等线缆厂合作；客户未具名。",
+    "src": [
+     [
+      "Astera Labs 三季度业绩（SEC）",
+      "https://www.sec.gov/Archives/edgar/data/0001736297/000173629726000044/q326exhibit991.htm"
+     ],
+     [
+      "Astera Labs：PCIe 6 智能线缆模块",
+      "https://www.asteralabs.com/resources/blog/enabling-multi-rack-ai-clusters-with-aries-smart-cable-modules-for-pcie-6/"
+     ]
+    ]
+   },
+   "MRVL": {
+    "products": "800G / 1.6T 有源电缆",
+    "what": "和 Credo 做同一件事：在铜缆两端加信号处理芯片，连接相邻机柜。",
+    "diff": "新进入者。原来只向线缆厂卖芯片，12 月开始推成品；800G 最长 9 米、1.6T 最长 6 米。目前在送样，预计 2027 年一季度全面供货，还没有收入。",
+    "ties": "安费诺、Infraeo、Molex 负责制造。",
+    "src": [
+     [
+      "Webull（24/7 Wall St.）：Marvell 推出有源电缆",
+      "https://www.webull.com/news/16063835780908032"
+     ]
+    ]
+   },
+   "Molex": {
+    "products": "有源电缆与高速连接器",
+    "what": "给数据中心制造高速线缆和插头。",
+    "diff": "未上市（科氏工业旗下），与芯片厂分工：芯片来自 Astera 或 Marvell，自己做线缆制造。没有查到可靠份额。",
+    "ties": "Astera Labs、Marvell。",
+    "src": [
+     [
+      "Astera Labs：PCIe 6 智能线缆模块",
+      "https://www.asteralabs.com/resources/blog/enabling-multi-rack-ai-clusters-with-aries-smart-cable-modules-for-pcie-6/"
+     ],
+     [
+      "Webull（24/7 Wall St.）：Marvell 推出有源电缆",
+      "https://www.webull.com/news/16063835780908032"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "APH",
+    "b": "NVDA",
+    "type": "供应",
+    "desc": "据拆解报告，为 Vera Rubin 机柜提供 Paladin HD2 背板连接器；公司没有点名确认",
+    "src": [
+     "BigGo：Vera Rubin 机柜拆解",
+     "https://finance.biggo.com/news/YTE6b54BoicNoOgC7T_y"
+    ]
+   },
+   {
+    "a": "MRVL",
+    "b": "CRDO",
+    "type": "竞争",
+    "desc": "12 月推出 800G / 1.6T 成品有源电缆，进入 Credo 的主要市场；目前只在送样",
+    "src": [
+     "Webull（24/7 Wall St.）：Marvell 推出有源电缆",
+     "https://www.webull.com/news/16063835780908032"
+    ]
+   },
+   {
+    "a": "APH",
+    "b": "MRVL",
+    "type": "合作",
+    "desc": "负责制造 Marvell 的有源电缆",
+    "src": [
+     "Webull（24/7 Wall St.）：Marvell 推出有源电缆",
+     "https://www.webull.com/news/16063835780908032"
+    ]
+   },
+   {
+    "a": "Molex",
+    "b": "MRVL",
+    "type": "合作",
+    "desc": "负责制造 Marvell 的有源电缆",
+    "src": [
+     "Webull（24/7 Wall St.）：Marvell 推出有源电缆",
+     "https://www.webull.com/news/16063835780908032"
+    ]
+   },
+   {
+    "a": "APH",
+    "b": "TEL",
+    "type": "竞争",
+    "desc": "两家都做 AI 机柜的高速背板和连接器；泰科在 OCP 2026 展示了 336G 背板",
+    "src": [
+     "泰科电子：OCP 2026 展品",
+     "https://www.te.com/en/about-te/news-center/ocp-2026.html"
+    ]
+   },
+   {
+    "a": "NVDA",
+    "b": "APH",
+    "type": "替代",
+    "desc": "Kyber Galaxy 用一块电路板中背板代替线缆模块；地面版的时间说法不一，对安费诺的影响是判断",
+    "src": [
+     "TechTimes：Kyber 用电路板代替线缆",
+     "https://www.techtimes.com/articles/332009/20261202/nvidia-kyber-galaxy-orbital-ai-rack-swaps-cables-circuit-board-tied-reported-kyber-delay.htm"
+    ]
+   }
+  ]
+ },
+ "ai/rack/dpu": {
+  "updated": "2026-12-31",
+  "note": "网卡负责把每颗 GPU 接进网络，DPU 是带处理器的网卡，另外承担存储、安全和虚拟化。新一代都到了 800G。分歧在于：英伟达把网卡、交换机和 GPU 打包卖，博通和 AMD 押注开放的以太网标准（UEC），Marvell 主要替云厂商定制。没有查到可靠的最新份额数据。",
+  "companies": {
+   "NVDA": {
+    "products": "ConnectX-9 SuperNIC、BlueField-4 DPU",
+    "what": "ConnectX-9 让成千上万颗 GPU 互相传数据；BlueField-4 像服务器里的管家，处理存储、安全和管理，让主处理器专心干活。",
+    "diff": "和自家 GPU、交换机一起设计，整机柜销售最顺；BlueField-4 还扩展到 AI 上下文存储（STX）。代价是客户更依赖一家供应商。早期采用者以新兴 AI 云为主，大型云厂商多有自己的方案（判断）。",
+    "ties": "计划采用 STX 的有 CoreWeave、Crusoe、IREN、Lambda、Mistral AI、Nebius、Oracle 云和 Vultr。",
+    "src": [
+     [
+      "英伟达：BlueField-4 STX 发布",
+      "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Launches-BlueField-4-STX-Storage-Architecture-With-Broad-Industry-Adoption/default.aspx"
+     ],
+     [
+      "ServeTheHome：BlueField-4",
+      "https://www.servethehome.com/nvidia-bluefield-4-with-64-arm-cores-and-800g-networking-announced-for-2026/"
+     ],
+     [
+      "GPU Machines：BlueField-4 与 ConnectX-9 的分工",
+      "https://gpumachines.com/blog/bluefield-4-vs-connectx-9-ai-server-dpu"
+     ]
+    ]
+   },
+   "AVGO": {
+    "products": "Thor Ultra（800G 以太网卡）",
+    "what": "单纯把服务器高速接入以太网，数据可以同时走多条路，丢包时只补发缺的部分。",
+    "diff": "完全符合 UEC 开放标准，可与不同厂商的 GPU 和交换机搭配；自家交换芯片强，网卡是补充。2025 年 10 月宣布送样，没有查到量产时间和量产客户。",
+    "ties": "Arista、戴尔、HPE、联想表态支持，不等于已经采购。",
+    "src": [
+     [
+      "博通：Thor Ultra 发布",
+      "https://investors.broadcom.com/news-releases/news-release-details/broadcom-introduces-industrys-first-800g-ai-ethernet-nic"
+     ],
+     [
+      "Investing.com：Thor Ultra 的支持厂商",
+      "https://www.investing.com/news/company-news/broadcom-launches-industrys-first-800g-ai-ethernet-nic-93CH-4286351"
+     ]
+    ]
+   },
+   "AMD": {
+    "products": "Pensando Vulcano（800G AI 网卡）",
+    "what": "给 AMD 的 AI 机柜做对外联网，让多个机柜一起训练同一个模型。",
+    "diff": "每颗 MI455X 最多配三张，随 Helios 机柜一起出货，销量取决于 Helios。AMD 称机柜已投产，但它自己的白皮书写着尚未投产部署，说法不一致。",
+    "ties": "OpenAI、Meta、微软、甲骨文计划采用 Helios；Vulcano 单独的出货量没有披露。",
+    "src": [
+     [
+      "AI 数据中心指南：交换芯片、网卡与 DPU",
+      "https://aidatacenterguide.com/part-8-networking-fabrics-and-optics/8-3-network-silicon-switch-asics-nics-and-dpus"
+     ],
+     [
+      "AI Wiki：AMD Helios 机柜",
+      "https://aiwiki.ai/wiki/amd_helios_rack"
+     ],
+     [
+      "AMD 白皮书",
+      "https://docs.amd.com/api/khub/documents/5svVJKgHvyQcE2iFkT0AfA/content"
+     ],
+     [
+      "DCD：微软将部署 AMD Helios",
+      "https://www.datacenterdynamics.com/en/news/microsoft-to-deploy-amd-helios-rackscale-solution-to-support-inference-workloads-and-azure-services/"
+     ]
+    ]
+   },
+   "MRVL": {
+    "products": "OCTEON DPU、定制网卡",
+    "what": "按云厂商的要求设计专用网络芯片，让对方不必买通用网卡。",
+    "diff": "重点从标准品转向定制：投资者日材料把定制网卡列为 AI 芯片的配套产品，并称定制芯片已向四大云厂商出货，没有单列网卡收入。",
+    "ties": "谷歌：7 月 29 日签商业协议，范围包括网络接口控制器和存储控制器；协议不等于保证采购。",
+    "src": [
+     [
+      "Marvell 8-K：与谷歌的商业协议",
+      "https://www.sec.gov/Archives/edgar/data/1835632/000119312526356217/d412696d8k.htm"
+     ],
+     [
+      "Converge Digest：Marvell 与谷歌 TPU",
+      "https://convergedigest.com/marvell-google-tpu-custom-silicon-120-billion/"
+     ],
+     [
+      "Marvell 2026 投资者日材料",
+      "https://d1io3yog0oux5.cloudfront.net/_85e59a5431ea95f20741eb3f01fe5195/marvell/db/3710/35393/presentation/marvell-investor-day-2026-presentaion-deck.pdf"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "NVDA",
+    "b": "CoreWeave",
+    "type": "客户",
+    "desc": "计划采用 BlueField-4 STX 做 AI 上下文存储；是否已部署，来源中没有说明",
+    "src": [
+     "英伟达：BlueField-4 STX 发布",
+     "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Launches-BlueField-4-STX-Storage-Architecture-With-Broad-Industry-Adoption/default.aspx"
+    ]
+   },
+   {
+    "a": "NVDA",
+    "b": "ORCL",
+    "type": "客户",
+    "desc": "甲骨文云被列为 BlueField-4 STX 早期采用者",
+    "src": [
+     "英伟达：BlueField-4 STX 发布",
+     "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Launches-BlueField-4-STX-Storage-Architecture-With-Broad-Industry-Adoption/default.aspx"
+    ]
+   },
+   {
+    "a": "MRVL",
+    "b": "GOOGL",
+    "type": "合作",
+    "desc": "为 TPU 生态开发定制芯片，包括网络接口控制器；谷歌获得最多约 5,897 万股认股权证",
+    "src": [
+     "Marvell 8-K：与谷歌的商业协议",
+     "https://www.sec.gov/Archives/edgar/data/1835632/000119312526356217/d412696d8k.htm"
+    ]
+   },
+   {
+    "a": "AMD",
+    "b": "MSFT",
+    "type": "供应",
+    "desc": "微软计划在 Azure 部署 Helios 机柜；其中 Vulcano 的用量没有披露",
+    "src": [
+     "DCD：微软将部署 AMD Helios",
+     "https://www.datacenterdynamics.com/en/news/microsoft-to-deploy-amd-helios-rackscale-solution-to-support-inference-workloads-and-azure-services/"
+    ]
+   },
+   {
+    "a": "AVGO",
+    "b": "NVDA",
+    "type": "竞争",
+    "desc": "Thor Ultra 以开放以太网标准对抗英伟达的整套网络方案",
+    "src": [
+     "CloudZat：Thor Ultra 对比 ConnectX-9",
+     "https://cloudzat.com/broadcom-thor-ultra-vs-nvidia-connectx-9/"
+    ]
+   },
+   {
+    "a": "AVGO",
+    "b": "ANET",
+    "type": "合作",
+    "desc": "Arista 在 Thor Ultra 发布时表态支持",
+    "src": [
+     "Investing.com：Thor Ultra 的支持厂商",
+     "https://www.investing.com/news/company-news/broadcom-launches-industrys-first-800g-ai-ethernet-nic-93CH-4286351"
+    ]
+   }
+  ]
  }
 }

@@ -3546,3 +3546,11 @@
 {"ts": "2026-12-31T20:09:27+00:00", "title": "🔴 PRCT 进入「回调风险」", "body": "PROCEPT BioRobotics Corporation：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 61；处于52周区间的 73% 位置；偏离200日线 +30%", "priority": "normal", "sent": true}
 {"ts": "2026-12-31T20:13:09+00:00", "title": "🌊 AI 二浪：价格先行，财报待验证", "body": "此前：启动初期。已满足：相对强度、收入增速、RPO（长期大单）", "priority": "high", "sent": true}
 {"ts": "2026-12-31T20:13:09+00:00", "title": "💥 DDD 单日 -8.0%", "body": "3D Systems Corporation 收于 1.36。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-31T20:38:24+00:00", "title": "🔴 CHPT 进入「回调风险」", "body": "ChargePoint Holdings, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 54；处于52周区间的 80% 位置；偏离200日线 +49%", "priority": "normal", "sent": true}
+{"ts": "2026-12-31T20:38:24+00:00", "title": "🔴 DOCU 进入「回调风险」", "body": "DocuSign, Inc.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 54；处于52周区间的 87% 位置；偏离200日线 +35%", "priority": "normal", "sent": true}
+{"ts": "2026-12-31T20:38:24+00:00", "title": "🔴 HMC 进入「回调风险」", "body": "Honda Motor Company, Ltd.：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 59；处于52周区间的 94% 位置；偏离200日线 +19%", "priority": "normal", "sent": true}
+{"ts": "2026-12-31T20:38:24+00:00", "title": "🔴 PRCT 进入「回调风险」", "body": "PROCEPT BioRobotics Corporation：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 62；处于52周区间的 74% 位置；偏离200日线 +31%", "priority": "normal", "sent": true}
+{"ts": "2026-12-31T20:38:25+00:00", "title": "🚀 INDI 单日 +9.9%", "body": "indie Semiconductor, Inc. 收于 1.73。信号：弱势。", "priority": "low", "sent": true}
+{"ts": "2026-12-31T21:08:58+00:00", "title": "🟢 SMRT 进入「关注买点」", "body": "SmartRent, Inc.：基本面在改善、预期差为正，而价格处在悲观区——利空大概率已充分定价。（此前：趋势中）\nRSI 34；处于52周区间的 40% 位置；偏离200日线 +5%", "priority": "high", "sent": true}
+{"ts": "2026-12-31T21:08:58+00:00", "title": "🔴 CAES 进入「回调风险」", "body": "Cantor Equity Partners VII, Inc：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：谨慎）\nRSI 69；处于52周区间的 83% 位置", "priority": "normal", "sent": true}
+{"ts": "2026-12-31T21:08:59+00:00", "title": "🔴 TMO 进入「回调风险」", "body": "Thermo Fisher Scientific Inc：价格处在极度乐观区，利好大概率已被消化，追高的盈亏比差。（此前：趋势中）\nRSI 57；处于52周区间的 97% 位置；偏离200日线 +23%", "priority": "normal", "sent": true}
