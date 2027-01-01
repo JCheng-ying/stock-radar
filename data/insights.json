@@ -14613,5 +14613,267 @@
     ]
    }
   ]
+ },
+ "robotics/humanoid/model": {
+  "updated": "2027-01-01",
+  "note": "路线分三种：谷歌和英伟达把模型提供给多家整机厂；特斯拉把自家模型只装在自己的机器人上；Meta 还在内部研究。关键分歧是通用模型能不能直接换到别的机器人上使用，目前多数成绩来自公司自述，缺少统一的第三方测试（判断）。",
+  "companies": {
+   "GOOGL": {
+    "products": "Gemini Robotics 2（控制动作）、Gemini Robotics ER 2（理解环境、规划步骤）",
+    "what": "让机器人听懂人话、看懂周围，再把任务变成手脚动作的 AI 模型。ER 负责想清楚先做什么，另一个模型负责动起来。",
+    "diff": "据行业媒体，新版能控制整台人形机器人，而不只是手臂。开放范围说法不一：有的说开发者都能用，有的说只有 ER 2 广泛开放。",
+    "ties": "据行业媒体，发布伙伴是 Apptronik、波士顿动力和 Agile Robots。",
+    "src": [
+     [
+      "Robozaps：Gemini Robotics 2",
+      "https://blog.robozaps.com/b/gemini-robotics-2-humanoid-robot-ai"
+     ],
+     [
+      "Wikipedia：Gemini Robotics",
+      "https://en.wikipedia.org/wiki/Gemini_Robotics"
+     ]
+    ]
+   },
+   "NVDA": {
+    "products": "Isaac GR00T N 系列模型、Isaac Sim / Lab 仿真软件、GR00T 参考人形机器人",
+    "what": "给机器人公司用的基础模型和训练工具：先在虚拟世界里练习，再把学到的动作装到真机器人上。",
+    "diff": "模型、仿真软件和机载芯片配套提供，自己不卖整机。GR00T N2 在 2026 年 3 月预览，原计划年底前推出，没有查到已正式发布的确认。",
+    "ties": "公司列出采用 GR00T N 模型的有智元、Humanoid、LG 电子、NEURA 和 Noble Machines；参考机器人由宇树提供，面向大学和研究机构。",
+    "src": [
+     [
+      "The Humanoid Group：GR00T N2 预览",
+      "https://thehumanoidgroup.com/news/article/nvidia-gr00t-n2-preview-gtc-2026"
+     ],
+     [
+      "NVIDIA：GR00T 参考人形机器人",
+      "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-NVIDIA-Isaac-GR00T-Reference-Humanoid-Robot-for-Academic-Research/default.aspx"
+     ]
+    ]
+   },
+   "TSLA": {
+    "products": "Optimus 自用模型，与汽车 FSD 共用技术路线",
+    "what": "让 Optimus 靠摄像头看路、认物并决定动作的软件，思路来自特斯拉的自动驾驶。",
+    "diff": "只供自己使用。12 月 31 日的视频称踢球、搬沙发和分拣都没有人遥控，但没有独立验证；Forbes 提到公司过去在活动中用过遥控。",
+    "ties": "没有外部客户；模型、芯片和整机都由特斯拉自己做。",
+    "src": [
+     [
+      "Forbes：特斯拉展示 Optimus Gen 3",
+      "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/"
+     ],
+     [
+      "Yahoo Finance：特斯拉三季度电话会记录",
+      "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-q3-2026-earnings-075846970.html"
+     ]
+    ]
+   },
+   "META": {
+    "products": "未发布商用模型；内部有 Meta Robotics Studio 和人形原型 Max",
+    "what": "研究怎样让 AI 助手拥有身体，目前是实验项目，不是可以买到的产品。",
+    "diff": "起步较晚，靠收购补团队：2026 年 5 月买下机器人 AI 公司 ARI，金额未披露。发言人称原型只用于内部研究，没有销售计划。",
+    "ties": "据 The Information（转述），原型与中国傅利叶合作，约三个月做成。",
+    "src": [
+     [
+      "Quartz：Meta 收购 Assured Robot Intelligence",
+      "https://qz.com/meta-acquires-assured-robot-intelligence-humanoid-robotics-050126"
+     ],
+     [
+      "Technology.org：Meta 人形机器人原型与傅利叶",
+      "https://www.technology.org/2026/11/02/meta-humanoid-robot-fourier-max-prototype/"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "GOOGL",
+    "b": "波士顿动力",
+    "type": "合作",
+    "desc": "波士顿动力在 2026 年 CES 宣布采用 Gemini Robotics；据行业媒体，Atlas 的推理层用微调后的 Gemini ER，动作模型仍是自研。",
+    "src": [
+     "Humanoids Daily：Atlas 在现代佐治亚工厂的试点",
+     "https://www.humanoidsdaily.com/news/boston-dynamics-atlas-hmgma-end-to-end-sequencing-pilot"
+    ]
+   },
+   {
+    "a": "GOOGL",
+    "b": "Apptronik",
+    "type": "合作",
+    "desc": "Apptronik 的 Apollo 2 是 Gemini Robotics 2 的主要演示机器人（据行业媒体）。",
+    "src": [
+     "Robozaps：Gemini Robotics 2",
+     "https://blog.robozaps.com/b/gemini-robotics-2-humanoid-robot-ai"
+    ]
+   },
+   {
+    "a": "NVDA",
+    "b": "宇树",
+    "type": "合作",
+    "desc": "英伟达的 GR00T 参考人形机器人由宇树提供，面向研究机构。",
+    "src": [
+     "NVIDIA：GR00T 参考人形机器人",
+     "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-NVIDIA-Isaac-GR00T-Reference-Humanoid-Robot-for-Academic-Research/default.aspx"
+    ]
+   },
+   {
+    "a": "NVDA",
+    "b": "AGLT",
+    "type": "供应",
+    "desc": "Agility 新一代 Digit 5 的机载计算统一采用英伟达 IGX Thor。",
+    "src": [
+     "The Next Web：Digit 5 采用英伟达 IGX Thor",
+     "https://thenextweb.com/news/agility-robotics-digit-5-nvidia-igx-thor"
+    ]
+   },
+   {
+    "a": "META",
+    "b": "Assured Robot Intelligence",
+    "type": "收购",
+    "desc": "Meta 2026 年 5 月收购这家机器人 AI 公司，团队并入超级智能实验室，金额未披露。",
+    "src": [
+     "Quartz：Meta 收购 Assured Robot Intelligence",
+     "https://qz.com/meta-acquires-assured-robot-intelligence-humanoid-robotics-050126"
+    ]
+   },
+   {
+    "a": "META",
+    "b": "傅利叶",
+    "type": "合作",
+    "desc": "据 The Information（转述），双方合作做出人形原型 Max，只用于内部研究。",
+    "src": [
+     "Technology.org：Meta 人形机器人原型与傅利叶",
+     "https://www.technology.org/2026/11/02/meta-humanoid-robot-fourier-max-prototype/"
+    ]
+   }
+  ]
+ },
+ "robotics/humanoid/oem": {
+  "updated": "2027-01-01",
+  "note": "整机厂的差别在于“卖给谁、现在有没有人付钱”：Agility 已在工厂和仓库收费部署，但收入很小；特斯拉和小鹏在建大产能，还没有公布外部客户；丰田更像用户和研究伙伴。设计产能不等于订单，也不等于已经造出来（判断）。",
+  "companies": {
+   "TSLA": {
+    "products": "Optimus（Gen 3）",
+    "what": "外形和人相近的通用机器人，目标是先在工厂干活，以后进家庭。",
+    "diff": "产能目标最大：弗里蒙特产线按年产 100 万台设计，10 月称大部分设备已就位，奥斯汀在建第二座工厂。但管理层称手部还没定型，约一年后才适合交给客户，爬坡也需要一年以上。",
+    "ties": "先供自己工厂使用，没有公布外部客户。",
+    "src": [
+     [
+      "Yahoo Finance：特斯拉三季度电话会记录",
+      "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-q3-2026-earnings-075846970.html"
+     ],
+     [
+      "Forbes：特斯拉展示 Optimus Gen 3",
+      "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/"
+     ]
+    ]
+   },
+   "AGLT": {
+    "products": "Digit（在役）、Digit 5（2027 年上半年开始提前交付，年底前全面供货）",
+    "what": "专门搬料箱的双足机器人，用在仓库和工厂里，把箱子从货架搬到传送带或小车上。",
+    "diff": "少数已有付费客户的纯人形机器人上市公司。已承诺部署的设施，10 月新闻稿写 9 处，另加 GXO 两处；据检索摘要，12 月业务更新写 13 处，原文未能打开核对。Digit 5 的 3 亿美元承诺订单要满足合同里程碑和产品规格才算数。据报道 2026 年上半年收入只有 17.4 万美元。",
+    "ties": "客户包括 GXO、舍弗勒、丰田加拿大工厂和 Mercado Libre。",
+    "src": [
+     [
+      "Agility：GXO 扩展到两处新设施（10-26）",
+      "https://www.agilityrobotics.com/content/agility-robotics-highlights-commercial-momentum-and-growing-enterprise-demand-for-digit-humanoid-robot"
+     ],
+     [
+      "Agility：12 月业务更新",
+      "https://investors.agilityrobotics.com/static-files/ff293a3c-7037-443e-b328-230cebb39978"
+     ],
+     [
+      "Yahoo Finance：Agility 3 亿美元承诺订单与 Digit 5",
+      "https://finance.yahoo.com/technology/ai/articles/agility-robotics-targets-2027-digit-221203852.html"
+     ],
+     [
+      "SEC：Agility S-1/A",
+      "https://www.sec.gov/Archives/edgar/data/0002074973/000121390026120832/ea0312345-s1a1_agility.htm"
+     ]
+    ]
+   },
+   "XPEV": {
+    "products": "IRON",
+    "what": "外形接近真人的机器人，第一批打算放在小鹏门店当导购。",
+    "diff": "公司计划 2027 年 1 月开始硬件量产，一季度进门店，二季度在中国公开发布；有媒体称 2026 年 9 月已有首台下线，说法不一。公司称全身 76 个自由度、三颗图灵芯片共 2,250 TOPS。",
+    "ties": "先供自家门店，没有公布外部订单。",
+    "src": [
+     [
+      "GlobeNewswire：小鹏 IRON 量产计划（11-26）",
+      "https://www.globenewswire.com/news-release/2026/11/26/3410647/0/en/xpeng-achieves-new-milestone-in-humanoid-robotics-as-iron-brings-human-centric-intelligence-into-the-mass-production-era.html"
+     ],
+     [
+      "Robotics & Automation News：小鹏准备量产 IRON",
+      "https://roboticsandautomationnews.com/2026/11/27/the-iron-age-xpeng-prepares-for-mass-production-of-its-humanoid-robot/107831/"
+     ]
+    ]
+   },
+   "TM": {
+    "products": "没有在售的人形整机；自研的 T-HR3 是 2017 年的产品",
+    "what": "在这个零件里主要是用户和研究方：在工厂试用别人的机器人，并研究让机器人学会新动作的模型。",
+    "diff": "没有公布自己的量产计划；丰田研究院的“大行为模型”用在波士顿动力的 Atlas 上。",
+    "ties": "加拿大伍德斯托克工厂以租用方式部署 7 台 Agility Digit。",
+    "src": [
+     [
+      "Semafor：丰田在加拿大工厂部署 Agility 机器人",
+      "https://www.semafor.com/article/02/18/2026/toyota-deploys-agility-humanoids-at-canadian-plant"
+     ],
+     [
+      "Korea Herald：现代与丰田的人形机器人竞争",
+      "https://www.koreaherald.com/article/10685783"
+     ]
+    ]
+   }
+  },
+  "relations": [
+   {
+    "a": "AGLT",
+    "b": "TM",
+    "type": "客户",
+    "desc": "丰田加拿大工厂以“机器人即服务”方式部署 7 台 Digit，搬运料箱。",
+    "src": [
+     "Semafor：丰田在加拿大工厂部署 Agility 机器人",
+     "https://www.semafor.com/article/02/18/2026/toyota-deploys-agility-humanoids-at-canadian-plant"
+    ]
+   },
+   {
+    "a": "AGLT",
+    "b": "GXO",
+    "type": "客户",
+    "desc": "GXO 使用 Digit，并在 10 月宣布扩展到美国另外两处设施，预计 2027 年初开始部署。",
+    "src": [
+     "Agility：GXO 扩展到两处新设施（10-26）",
+     "https://www.agilityrobotics.com/content/agility-robotics-highlights-commercial-momentum-and-growing-enterprise-demand-for-digit-humanoid-robot"
+    ]
+   },
+   {
+    "a": "TM",
+    "b": "波士顿动力",
+    "type": "合作",
+    "desc": "丰田研究院用大行为模型帮助 Atlas 提升动作能力。",
+    "src": [
+     "Korea Herald：现代与丰田的人形机器人竞争",
+     "https://www.koreaherald.com/article/10685783"
+    ]
+   },
+   {
+    "a": "TSLA",
+    "b": "XPEV",
+    "type": "竞争",
+    "desc": "两家都从造车延伸到人形机器人，并都用自研芯片；目前都没有公布外部客户。",
+    "src": [
+     "GlobeNewswire：小鹏 IRON 量产计划（11-26）",
+     "https://www.globenewswire.com/news-release/2026/11/26/3410647/0/en/xpeng-achieves-new-milestone-in-humanoid-robotics-as-iron-brings-human-centric-intelligence-into-the-mass-production-era.html"
+    ]
+   },
+   {
+    "a": "TSLA",
+    "b": "Figure",
+    "type": "竞争",
+    "desc": "都把通用人形机器人做成量产产品。据行业网站，Figure 称 2026 年 7 月第 1,000 台 Figure 03 下线，没有独立验证。",
+    "src": [
+     "Venture Atlas：Figure 03",
+     "https://www.ventureatlas.org/product/figure-ai-figure-03"
+    ]
+   }
+  ]
  }
 }
